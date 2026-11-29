@@ -8,6 +8,8 @@ last_verified: '2026-11-12'
 
 # FAQ: AI agents and money
 
+Context: [shopping and merchant payments](glossary.md#shopping-and-merchant-payments), [investing and brokerage](glossary.md#investing-and-brokerage), and [reading account data only, no money moving](glossary.md#reading-account-data-only-no-money-moving)
+
 AI agents can already trade at five launch brokers and pay through card-network programs, payment tokens and wallets, but each sets its own approval rules. Every answer below is short, cited and links to the page with the details; anything the sources do not confirm stays "unknown". Not investment advice.
 
 ## Which brokers let AI agents trade?
@@ -24,6 +26,8 @@ Sometimes. Alpaca has a separate [paper trading](glossary.md#paper-trading) endp
 
 ## Can an AI agent pay for things for me?
 
+This is about paying a merchant or checking out, not about placing a trade.
+
 Yes, through several programs, each with limits. Visa lets approved agent builders pay with tokenized Visa credentials, under purchase instructions the consumer approved.[^pm-01] Mastercard lets only registered agents pay, using agentic tokens.[^pm-05][^pm-06] Stripe's shared [payment tokens](glossary.md#payment-token) carry usage and expiry limits.[^pm-08] Robinhood's Agentic Credit Card asks you to approve each purchase or set a monthly limit.[^rh-09] OpenAI's ChatGPT Wallet asks for a biometric check before each purchase, for ChatGPT Pro users in the US.[^oa-01] See [Payments](payments/README.md).
 
 ## Can my AI agent buy from any website?
@@ -31,6 +35,8 @@ Yes, through several programs, each with limits. Visa lets approved agent builde
 No. Some merchants forbid agents in their terms. eBay bans buy-for-me agents without its prior express permission.[^eb-01] United bans the use of AI agents to make, change or service a ticket or to buy any product.[^ua-01] See [Merchants and outside agents](payments/merchants-and-outside-agents.md).
 
 ## Do banks let outside AI agents into my account?
+
+This is about access to a bank account. In the sources below, that is often read-only; it is not the same as paying a merchant or placing a trade.
 
 Often not fully, according to news reports. They say several big US banks block outside agents that log in with a customer's password,[^bl-02][^bl-08] and that most allow read-only access at best, while some build their own AI tools.[^bl-01][^bl-02] See [Banks and outside agents](personal-money/banks-and-outside-agents.md).
 

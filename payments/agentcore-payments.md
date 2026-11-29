@@ -31,6 +31,8 @@ field_sources:
 
 # Amazon Bedrock AgentCore payments
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 Amazon Bedrock AgentCore payments is an AWS service that lets an AI agent pay for paid APIs, [MCP](../glossary.md#mcp) servers and web content. AWS says it became generally available in August 2026, and that agents pay over open protocols like [x402](../glossary.md#x402) and [MPP](../glossary.md#mpp) with payment limits and full observability.[^aw-02]
 
 ## What does AgentCore payments do?

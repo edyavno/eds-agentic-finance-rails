@@ -34,6 +34,8 @@ field_sources:
 
 # Grok Bot
 
+Context: [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving), [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments), and [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 Grok Bot can read your balances, spending and investments from accounts you link through Plaid, and it can pay at checkout with Stripe Link or X Money. Reading accounts is read-only, and each purchase waits for your approval.[^gb-01][^gb-02][^gb-05]
 
 ## How does Grok Bot connect to your accounts?
@@ -59,6 +61,8 @@ Grok Bot can read your balances, spending and investments from accounts you link
 - Grok Bot's approval system checks each action and shows an approval card with the operation and its inputs when one needs your OK. xAI recommends setting explicit boundaries for purchases and financial transfers.[^gb-04]
 
 ## Can Grok Bot connect to Coinbase?
+
+This is a different connection from the read-only Finance integration above.
 
 Yes. Coinbase lists Grok Bot as a supported app for its remote [MCP](../glossary.md#mcp), which lets an AI app work with your Coinbase account.[^cb-09] This is separate from the read-only Finance integration above: Coinbase says its connection covers trading, portfolio management and x402 payments.[^cb-09] See [Coinbase](../providers/coinbase.md#how-do-i-connect-coinbase-from-my-ai-app) for the steps in the other apps Coinbase lists.
 

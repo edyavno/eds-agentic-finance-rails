@@ -26,6 +26,8 @@ field_sources:
 
 # Claude Duet
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 Claude Duet is a proactive agent app from Anthropic, in research preview. It asks for your approval before it pays, sends a sensitive message or deletes anything, and it cannot trade securities or move money between your accounts.[^cl-03][^cl-04]
 
 ## What does it do with money?

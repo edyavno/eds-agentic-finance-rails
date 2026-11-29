@@ -8,7 +8,7 @@ A source-linked wiki of how brokers and financial services let AI agents in: whi
 
 The wiki covers five areas:
 
-- **Trading:** brokers that let agents read accounts and place orders. Start at [Trading](trading.md).
+- **Trading:** which brokers let AI agents place trades, and who approves them. Start at [Trading](trading.md).
 - **Payments:** card networks, payment tokens and protocols that let agents pay. Start at [payments](payments/README.md).
 - **Personal money agents:** AI agents that work with bank and card data, banks' own AI tools, and how banks treat outside agents. Start at [personal money agents](personal-money/README.md).
 - **Rails:** the shared plumbing underneath, such as identity, mandates and payment protocols. Start at [rails](rails/README.md).

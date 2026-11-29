@@ -8,6 +8,8 @@ last_verified: '2026-11-12'
 
 # Connect an MCP client
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 To connect an MCP client, add the server URL or command the broker documents, then sign in or supply the broker's API credentials. The commands below come from each launch broker's own setup pages; use the paper or sandbox option first where one exists.
 
 ## Robinhood

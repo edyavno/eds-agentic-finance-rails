@@ -8,6 +8,8 @@ last_verified: '2026-11-27'
 
 # Glossary
 
+Context: [shopping and merchant payments](#shopping-and-merchant-payments), [investing and brokerage](#investing-and-brokerage), and [reading account data only, no money moving](#reading-account-data-only-no-money-moving)
+
 Short, plain-English definitions of recurring terms in this wiki. These entries describe general concepts, not a particular product. Provider-specific meanings stay on the provider pages.
 
 ## 2FA
@@ -166,6 +168,10 @@ A design where a person reviews or approves an agent's action before it takes ef
 
 In Plaid, one login at a financial institution. When you link a bank through Plaid, the app gets an Item with its own identifier and access token. Linking the same account twice makes two Items.
 
+## Investing and brokerage
+
+When an AI agent places trades or works with a brokerage or investment account. It is a different job from [shopping and merchant payments](#shopping-and-merchant-payments) or [reading account data only, no money moving](#reading-account-data-only-no-money-moving).
+
 ## Know Your Agent (KYA)
 
 A way for a bank or merchant to learn who an agent is and whom it represents, what authority and mandate it has, and what assurance exists about it. The Monetary Authority of Singapore says it will facilitate the development of a Know Your Agent protocol for trusted information exchange between customer agents and financial institutions. Its text and date are unknown.[^ma-01] NETS and Ant International say they will explore interoperability between Know-Your-Agent frameworks.[^nt-01] See [Agent identity](rails/agent-identity.md#what-is-know-your-agent).
@@ -266,6 +272,10 @@ A published description of how a server expects a client to sign in, including t
 
 The shared plumbing that agent access to money runs on, separate from any single provider: how agents connect, sign in, prove who they are, carry a person's consent and pay. See [Rails](rails/README.md).
 
+## Reading account data only, no money moving
+
+When an AI agent reads information such as balances and transactions, and does not move money. It is a different job from [shopping and merchant payments](#shopping-and-merchant-payments) or [investing and brokerage](#investing-and-brokerage).
+
 ## Refresh token
 
 A credential an app can use to get a new access token without asking the person to sign in again.
@@ -285,6 +295,10 @@ Named permissions in an [OAuth](#oauth) sign-in request, which limit what the ap
 ## Seven-day rolling average
 
 A way of smoothing a daily series by taking the average of the last seven days at each point, so a single day's jump does not dominate the picture. A seven-day moving average is the same idea.
+
+## Shopping and merchant payments
+
+When an AI agent pays a merchant or checks out on a person's behalf. This wiki also calls that [agentic commerce](#agentic-commerce). It is a different job from [investing and brokerage](#investing-and-brokerage) or [reading account data only, no money moving](#reading-account-data-only-no-money-moving).
 
 ## Stablecoin
 

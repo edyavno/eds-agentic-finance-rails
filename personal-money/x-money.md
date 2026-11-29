@@ -32,7 +32,9 @@ field_sources:
 
 # X Money
 
-X Money is a money account inside the X app for people in the United States. An agent connected through the Grok Bot plugin can read the balance and transactions, pay with the X Money card, and send or request money, but each action that moves money needs your approval.[^xm-01]
+Context: [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving), [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments), and sending cash or paying a bill
+
+X Money is a money account inside the X app for people in the United States. An agent connected through the Grok Bot plugin can do three different things, each with its own rules: read the balance and transactions, with no money moving; pay a merchant with the X Money card; and send or request money. Each action that moves money needs your approval.[^xm-01]
 
 ## What is X Money?
 

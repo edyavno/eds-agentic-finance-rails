@@ -38,6 +38,8 @@ field_sources:
 
 # Meta Muse
 
+Context: [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving), and [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 Muse is Meta's personal AI agent. It launched on 2026-09-08 with Plaid-powered account connections in its finance features.[^pb-01]
 
 ## What it does with money
@@ -47,6 +49,8 @@ Muse is Meta's personal AI agent. It launched on 2026-09-08 with Plaid-powered a
 - A CNBC report says people who gave Muse access to bank and card statements used it as a budgeting coach and to cancel unneeded subscriptions.[^pb-03]
 
 ## How does Muse pay for things?
+
+The points above are about reading account data. This section is about paying a merchant at checkout, which is a separate job.
 
 - **With your approval.** Meta says Muse can help you make purchases online and always asks for your approval before completing one.[^mm-01]
 - **Link by Stripe.** Meta recommends paying with Link by Stripe, which issues a one-time card number for each purchase so your real card number stays private.[^mm-01] Stripe says Meta integrated Link's wallet for agents with Muse for US consumers, and that you approve the transaction total in the chat.[^sp-01] See [Link wallet for agents](../payments/link-wallet-for-agents.md). Stripe's chief economist, writing on a personal account on 2026-11-20, says Link's agent wallet powers payments for personal agents including Muse, Instinct, and Grok, and that daily spend on Link Agent Wallet was nearly 80-fold higher in mid-November than at the start of September, measured as a [seven-day rolling average](../glossary.md#seven-day-rolling-average). The figures are for Link agent spend as a whole, not for Muse alone.[^sp-04] See [How much are agents spending?](../payments/link-wallet-for-agents.md#how-much-are-agents-spending).

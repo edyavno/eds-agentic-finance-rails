@@ -28,6 +28,8 @@ field_sources:
 
 # AP2 (Agent Payments Protocol)
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 AP2 is an open protocol for agent payments. It is built so a merchant can trust that an agent's request reflects what the user actually wants.[^pm-13] It uses [mandates](../glossary.md#mandates).
 
 ## Mandates

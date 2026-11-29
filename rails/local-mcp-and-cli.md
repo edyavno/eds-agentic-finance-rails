@@ -8,6 +8,8 @@ last_verified: '2026-11-18'
 
 # Local MCP servers and CLIs
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 Some providers publish servers or [CLIs](../glossary.md#cli) you run locally with API credentials.
 
 | Provider | Local option | Credentials | Safety defaults | Sources |

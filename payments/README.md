@@ -8,7 +8,9 @@ last_verified: '2026-11-27'
 
 # Payments
 
-This section covers how an AI agent pays for things on a person's behalf, often called [agentic commerce](../glossary.md#agentic-commerce). Each program has its own page. Each page starts with a short record: who runs it, what an agent can do, what the person controls, whether there is an official [MCP](../glossary.md#mcp) server, and how available it is. Every value is sourced or says "unknown." The same records are in [data/programs.json](../data/programs.json).
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments), and sending cash or paying a bill
+
+This section covers how an AI agent pays for things on a person's behalf, often called [agentic commerce](../glossary.md#agentic-commerce). Each program has its own page. Each page starts with a short record: who runs it, what an agent can do, what the person controls, whether there is an official [MCP](../glossary.md#mcp) server, and how available it is. Every value is sourced or says "unknown." The same records are in [data/programs.json](../data/programs.json). Most pages here are about paying a merchant. A few cover sending cash or paying a bill; those pages say so.
 
 ## The programs
 

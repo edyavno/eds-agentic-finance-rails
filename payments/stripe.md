@@ -32,6 +32,8 @@ field_sources:
 
 # Stripe
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 Stripe has two agent pieces in the cited sources: shared payment tokens for agent purchases, and an official [MCP](../glossary.md#mcp) server. Stripe also co-maintains [ACP](agentic-commerce-protocol.md).[^pm-07]
 
 ## Shared payment tokens

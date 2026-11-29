@@ -28,6 +28,8 @@ field_sources:
 
 # Lightspark Agent Accounts
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 Lightspark launched Agent Accounts on 2026-11-17. It lets AI agents hold, spend, send and receive money on behalf of a person or business. Lightspark says agent platforms, marketplaces and fintechs can offer the accounts under their own brands.[^ls-01]
 
 ## How it works

@@ -29,6 +29,8 @@ field_sources:
 
 # ChatGPT Wallet
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 ChatGPT Wallet lets an agent in ChatGPT pay a merchant for you, without the agent or the merchant seeing your actual card details. OpenAI announced it on 2026-11-13 and built it with American Express, Mastercard and Visa.[^oa-01]
 
 ## How a purchase works

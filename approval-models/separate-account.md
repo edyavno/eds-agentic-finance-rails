@@ -8,6 +8,8 @@ last_verified: '2026-11-19'
 
 # Separate account
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 **What it means:** the broker gives the agent its own account (or portfolio) and enforces that orders only happen there. Your other money is out of reach for trading, though the agent may still be able to *read* other accounts.
 
 **What it does not mean:** it does not, on its own, require approval for each order.

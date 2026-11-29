@@ -25,6 +25,8 @@ field_sources:
 
 # Tasks in Gemini
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 Tasks in Gemini is a mode in Google's Gemini app that can carry out tasks for you, including shopping. Google says Gemini now uses the [Agent Payments Protocol (AP2)](../glossary.md#ap2) to make purchases, and that it can check out with a Google Pay integration.[^gg-04]
 
 This is separate from [Gemini with Google Wallet](gemini-google-wallet.md), which answers money questions from Wallet data and is read-only.

@@ -8,6 +8,8 @@ last_verified: '2026-11-27'
 
 # Overview: the race to be agent-friendly
 
+Context: [shopping and merchant payments](glossary.md#shopping-and-merchant-payments), [investing and brokerage](glossary.md#investing-and-brokerage), [reading account data only, no money moving](glossary.md#reading-account-data-only-no-money-moving), and sending cash or paying a bill
+
 In 2026, several brokers started publishing official ways for AI agents to read accounts and place orders, mostly as [MCP](glossary.md#mcp) servers. Others are blocking outside agents. This wiki tracks both, with a source for every claim.
 
 ## Who has official agent access
@@ -33,6 +35,8 @@ On the watchlist, not yet a provider page: PrimeXBT announced on 2026-11-04 an M
 
 ## Who is blocking agents
 
+This section is about whether a bank or broker lets an outside agent in, and whether that access is read-only or can also trade or move money.
+
 - **JPMorgan Chase:** its CEO said it will not allow outside agents into customer accounts, and a spokeswoman said the bank blocks external agents for retail customers (news report).[^bl-01] In a later Banking Dive report, Dimon said JPMorgan is "not going to allow just any outside agent to come in inside the company because it's too risky for the clients and for JPMorgan," and warned customers about "liability transfer."[^bl-07]
 - **Banks more broadly:** reports say JPMorgan, Morgan Stanley, Bank of America, Citi and Wells Fargo are detecting or blocking unvetted agents in customer accounts.[^bl-02][^bl-08]
 - **Charles Schwab:** reported to block agents that log in on clients' behalf and any agent moving money,[^bl-04][^bl-06] while piloting its own Schwab MCP Server with Claude for select clients.[^bl-05] Other third-party reports likewise say Schwab is blocking outside agents that use client credentials or browser automation, will not allow agents to move money, and is steering clients toward Charley, while describing MCP access for a client's chosen model to check balances and do research with no money movement.[^bl-10] Quartz, citing The Epoch Times, also reported that Schwab planned to let third-party models connect through MCP with defined permissions, including a bar on transferring funds.[^bl-09] A third-party RIABiz article published November 13, 2026, quotes the announcement as letting thinkorswim-enabled clients "prepare, place, and manage trades, all with the client in-the-loop, through their own AI platform," and quotes sources saying the announcement "does not at all impact or target RIAs or advisors" and "doesn’t cover advisor-managed accounts." The article's Key Points box is labeled "AI generated." The headline framing that Anthropic's days are numbered is the publisher's opinion, not a fact used here.[^bl-11]
@@ -43,6 +47,8 @@ Except for the Citi and Chase terms, these are mostly news reports, not primary 
 
 ## Payments
 
+This section is about agents paying merchants or checking out, not about placing trades or reading a bank account.
+
 Card networks, payment companies and open protocols are building ways for agents to pay. Each has a page in [Payments](payments/README.md).
 
 - **Card networks:** [Visa Intelligent Commerce](payments/visa-intelligent-commerce.md) lets approved agent builders pay with tokenized Visa credentials,[^pm-01] and [Mastercard Agent Pay](payments/mastercard-agent-pay.md) lets only registered agents pay with agentic tokens.[^pm-05] On 2026-11-17 Visa opened its [Agentic Ready](glossary.md#agentic-ready) program to merchants, payment providers and acquirers, with more than 140 participants at launch.[^pm-26] On 2026-11-12 Mastercard and partners announced a live flight purchase by an AI agent that used Agent Pay and [Verifiable Intent](glossary.md#verifiable-intent).[^pm-17]
@@ -52,6 +58,8 @@ Card networks, payment companies and open protocols are building ways for agents
 - **Newer accounts and cloud services:** [Amazon Bedrock AgentCore payments](payments/agentcore-payments.md) lets agents pay over x402 and MPP within a session budget,[^aw-02] and [Lightspark Agent Accounts](payments/lightspark-agent-accounts.md) lets an agent hold and spend money within limits the account holder sets.[^ls-01]
 
 ## Personal money agents
+
+This section is about everyday money in bank and card accounts. Some tools only read balances and transactions. Some can also pay a merchant or move cash. Each line says which.
 
 Personal AI agents now read people's bank and card data. Banks are pushing back. See [Personal money agents](personal-money/README.md).
 
@@ -68,7 +76,7 @@ Personal AI agents now read people's bank and card data. Banks are pushing back.
 - [Providers](providers/README.md) lists the brokers covered, [comparisons](comparisons/README.md) put them side by side, and [sources](sources/README.md) lists every outside page the wiki cites.
 - [Approval models](approval-models/README.md) explain who approves an agent's order.
 - [Build it](build/README.md) is for engineers and coding agents.
-- [What changed](changelog/README.md) (latest: [2026-11-27](changelog/2026-11-27.md); earlier: [2026-11-25](changelog/2026-11-25.md), [2026-11-23](changelog/2026-11-23.md), [2026-11-22](changelog/2026-11-22.md), [2026-11-21](changelog/2026-11-21.md), [2026-11-20](changelog/2026-11-20.md), [2026-11-19](changelog/2026-11-19.md), [2026-11-18](changelog/2026-11-18.md), [2026-11-17](changelog/2026-11-17.md), [2026-11-15](changelog/2026-11-15.md), [2026-11-14](changelog/2026-11-14.md), [2026-11-13](changelog/2026-11-13.md), [2026-11-12](changelog/2026-11-12.md)) and [gaps](gaps.md) show what is new and what is still unknown.
+- [What changed](changelog/README.md) (latest: [2026-11-29](changelog/2026-11-29.md); earlier: [2026-11-27](changelog/2026-11-27.md), [2026-11-25](changelog/2026-11-25.md), [2026-11-23](changelog/2026-11-23.md), [2026-11-22](changelog/2026-11-22.md), [2026-11-21](changelog/2026-11-21.md), [2026-11-20](changelog/2026-11-20.md), [2026-11-19](changelog/2026-11-19.md), [2026-11-18](changelog/2026-11-18.md), [2026-11-17](changelog/2026-11-17.md), [2026-11-15](changelog/2026-11-15.md), [2026-11-14](changelog/2026-11-14.md), [2026-11-13](changelog/2026-11-13.md), [2026-11-12](changelog/2026-11-12.md)) and [gaps](gaps.md) show what is new and what is still unknown.
 
 ## Sources
 

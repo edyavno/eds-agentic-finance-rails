@@ -27,6 +27,8 @@ field_sources:
 
 # Perplexity Personal CFO
 
+Context: [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving)
+
 Perplexity lets people connect bank and other accounts through Plaid and ask questions about their own money. These facts come from Plaid's posts. Perplexity's own page could not be fetched, so the wiki attributes them to Plaid.[^pb-12][^pb-13]
 
 ## What does Plaid say it does?

@@ -33,6 +33,8 @@ field_sources:
 
 # Gemini with Google Wallet
 
+Context: [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving)
+
 Google's Gemini app can answer money questions from your Google Wallet data, and from bank, card, loan and investment accounts you link to Wallet through Plaid. Google and Plaid both say its access is read-only: Gemini cannot move, manage or invest your money.[^gg-01][^pb-08] Plaid is a [data aggregator](../glossary.md#data-aggregator).
 
 ## What can Gemini do with your money data?

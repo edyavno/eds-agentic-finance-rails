@@ -8,6 +8,10 @@ last_verified: '2026-11-27'
 
 # Approval models
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage), and [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
+These models are about who approves a trade at a broker, before the order reaches the market. They are not the same as the approvals used when an agent pays a merchant or reads a bank account.
+
 An approval model answers one question: **before an agent's order reaches the market, who or what has to say yes?** Providers often offer more than one, so provider pages list every model they document, default path first.
 
 | Model | One line | Launch-broker examples |
@@ -321,7 +325,9 @@ The five launch brokers, placed by who has to say yes and whether the [broker or
 
 </details>
 
-Outside the broker chart, a shopper can also set limits and approvals in a merchant [Agent Profile](../glossary.md#agent-profile), as Walmart describes for its [Agent Gateway](../glossary.md#agent-gateway-walmart).[^wm-02] The UK's Financial Conduct Authority tells consumers to consider whether they want to consent to every transaction, set limits, or let decisions be made for them.[^fc-02] In [Tasks in Gemini](../personal-money/gemini-tasks.md), you can set a hard spending cap, and Gemini is designed to ask for confirmation or pre-approval before clicking "Buy," unless you set a routine action to "Always allow".[^gg-04] See [Meta Muse](../personal-money/meta-muse.md#where-can-muse-shop) and [Mandates and data access](../rails/mandates-and-data-access.md#what-have-a-regulator-and-two-banks-said-about-agent-authority).
+## Approvals when an agent shops
+
+The chart above is about trades at a broker. Paying a merchant uses a different set of limits and approvals. Outside the broker chart, a shopper can also set limits and approvals in a merchant [Agent Profile](../glossary.md#agent-profile), as Walmart describes for its [Agent Gateway](../glossary.md#agent-gateway-walmart).[^wm-02] The UK's Financial Conduct Authority tells consumers to consider whether they want to consent to every transaction, set limits, or let decisions be made for them.[^fc-02] In [Tasks in Gemini](../personal-money/gemini-tasks.md), you can set a hard spending cap, and Gemini is designed to ask for confirmation or pre-approval before clicking "Buy," unless you set a routine action to "Always allow".[^gg-04] See [Meta Muse](../personal-money/meta-muse.md#where-can-muse-shop) and [Mandates and data access](../rails/mandates-and-data-access.md#what-have-a-regulator-and-two-banks-said-about-agent-authority).
 
 ## Sources
 

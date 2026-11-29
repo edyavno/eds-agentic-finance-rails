@@ -28,6 +28,8 @@ field_sources:
 
 # Finances in ChatGPT
 
+Context: [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving)
+
 Finances in ChatGPT reads your connected accounts to show spending, bills, subscriptions and net worth and to answer questions. OpenAI says it cannot move money, pay bills, trade or change account settings.[^oa-05]
 
 ## How does it connect to your accounts?

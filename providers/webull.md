@@ -34,6 +34,8 @@ field_sources:
 
 # Webull
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 ## Can an AI agent trade at Webull?
 
 Yes. Webull has two official agent paths:

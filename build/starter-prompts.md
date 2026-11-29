@@ -8,6 +8,8 @@ last_verified: '2026-11-21'
 
 # Starter prompts
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments), [investing and brokerage](../glossary.md#investing-and-brokerage), and [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving)
+
 Copy a prompt into your AI assistant or coding agent. Research prompts come first; [prompts for coding agents](#prompts-for-coding-agents) are further down.
 
 ## Research prompts

@@ -32,6 +32,8 @@ field_sources:
 
 # Visa CLI
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 Visa CLI, built by Visa Crypto Labs, gives an AI agent a signing key once its owner passes a US Visa card check. The agent's requests are signed under the [Trusted Agent Protocol](../glossary.md#trusted-agent-protocol-tap), and new agents are listed in the [Visa Agent Directory](../glossary.md#visa-agent-directory). A connected agent can take paid tasks and pay per-request APIs in [OUSD](../glossary.md#ousd), within the limits the owner set.[^pm-27][^pm-28]
 
 This is a Visa product. It is not the same program as [Visa Intelligent Commerce](visa-intelligent-commerce.md), which covers tokenized Visa credentials for approved agent builders.

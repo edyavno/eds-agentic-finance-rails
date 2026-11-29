@@ -25,6 +25,8 @@ field_sources:
 
 # Mastercard Agent Pay
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 Mastercard says only registered agents can transact with Agent Pay, and that payments are traceable through Mastercard network tokens. It covers both consumer and business use cases.[^pm-05]
 
 ## How it works

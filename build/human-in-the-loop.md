@@ -8,6 +8,8 @@ last_verified: '2026-11-12'
 
 # Human-in-the-loop patterns
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 Where the broker can hold an order until a person confirms it, use that. Otherwise, limit the money the agent can reach and put the approval step in your own client.[^wb-07][^ib-07][^rh-04][^rh-10][^al-05] See [human in the loop](../glossary.md#human-in-the-loop). The patterns below explain how.
 
 ## 1. Prefer broker-side approval when it exists

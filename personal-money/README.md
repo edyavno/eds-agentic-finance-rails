@@ -8,7 +8,9 @@ last_verified: '2026-11-27'
 
 # Personal money agents
 
-This section covers AI agents that help a person manage everyday money: seeing balances, spotting subscriptions, moving cash. It also covers the plumbing that connects them to bank accounts, and how banks respond. Each tool has its own page with a short, sourced record. The same records are in [data/programs.json](../data/programs.json).
+Context: [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving), [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments), and sending cash or paying a bill
+
+This section covers AI agents that help a person manage everyday money: seeing balances, spotting subscriptions, moving cash. Some only read balances and transactions, with no money moving. Some can also pay a merchant or move cash, including paying a bill. Each page says which. It also covers the plumbing that connects them to bank accounts, and how banks respond. Each tool has its own page with a short, sourced record. The same records are in [data/programs.json](../data/programs.json).
 
 ## The pages
 
@@ -348,7 +350,7 @@ Testing used 30 payment-advice tasks, with and without the framework, across fou
 - **The connection.** A [data aggregator](../glossary.md#data-aggregator), such as Plaid, links the agent to your bank with your permission.[^pb-01] This is a form of [open banking](../glossary.md#open-banking). [How a Plaid connection works](plaid.md#how-does-a-plaid-connection-work) walks through the steps.
 - **The bank.** Banks decide what outside agents can do. News reports say most allow read-only access at best, while some build their own AI tools.[^bl-01][^bl-02]
 
-Some of these agents also pay. Stripe's [Link wallet for agents](../payments/link-wallet-for-agents.md) is used by Muse, Grok Bot and Instinct, Claude Duet pays with a one-time card from a wallet like it, and OpenAI's dots can pay merchants through [ChatGPT Wallet](../payments/chatgpt-wallet.md).[^sp-01][^cl-03][^oa-01] Copilot, Alexa+ and Apple's assistants have no page, because no primary source is cited for them yet.
+Some of these agents also pay a merchant at checkout, which is different from reading a bank account or sending cash. Stripe's [Link wallet for agents](../payments/link-wallet-for-agents.md) is used by Muse, Grok Bot and Instinct, Claude Duet pays with a one-time card from a wallet like it, and OpenAI's dots can pay merchants through [ChatGPT Wallet](../payments/chatgpt-wallet.md).[^sp-01][^cl-03][^oa-01] Copilot, Alexa+ and Apple's assistants have no page, because no primary source is cited for them yet.
 
 ## Related pages
 

@@ -30,6 +30,8 @@ field_sources:
 
 # PayPal
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 PayPal's agent tools are for businesses that use PayPal. They let an AI agent work with PayPal's APIs.[^pm-11]
 
 ## MCP server

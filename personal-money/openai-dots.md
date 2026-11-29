@@ -29,6 +29,10 @@ field_sources:
 
 # OpenAI dots
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
+This page is about a dot paying a merchant, not about reading Finances in ChatGPT.
+
 A dot is an always-on OpenAI agent with its own cloud computer. It can buy with a card saved on a merchant's website after you approve the purchase. OpenAI's pages do not say whether a dot can read your Finances data.[^oa-07][^oa-08]
 
 ## What can a dot do with money?

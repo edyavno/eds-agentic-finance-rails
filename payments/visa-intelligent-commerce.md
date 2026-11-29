@@ -29,6 +29,8 @@ field_sources:
 
 # Visa Intelligent Commerce
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 Visa Intelligent Commerce (VIC) lets agent providers, wallet providers and agent enablers buy things for consumers with Visa credentials. Visa says it provides network-level controls, consumer-approved purchase instructions, agent validation and tokenized payment credentials.[^pm-01] See [payment token](../glossary.md#payment-token).
 
 ## Who can use it

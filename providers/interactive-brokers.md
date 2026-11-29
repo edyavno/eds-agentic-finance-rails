@@ -34,6 +34,8 @@ notifications: unknown
 
 # Interactive Brokers
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 ## Can an AI agent trade at Interactive Brokers?
 
 Yes, but by default you review and submit every order. Interactive Brokers runs an [MCP](../glossary.md#mcp) server for AI platforms such as ChatGPT, Claude, Grok and Perplexity. With the default **AI Integration**, the AI generates trade instructions and you review and submit every order.[^ib-01] Instructions show up in an IBKR app such as Client Portal, where you confirm or reject them.[^ib-07]

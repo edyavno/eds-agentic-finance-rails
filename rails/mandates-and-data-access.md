@@ -8,13 +8,19 @@ last_verified: '2026-11-25'
 
 # Mandates and data access
 
-A [mandate](../glossary.md#mandates) records what a user authorized an agent to do, and AP2 is a payments protocol built on them.[^pm-13] On data access, the US personal financial data rights rule (CFPB Section 1033) went through a reconsideration notice in August 2025, and a November 2026 report says it could become a vehicle to regulate AI agents.[^pb-05][^pb-04]
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments), and [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving)
+
+This page covers two different jobs. First, a mandate can record what a person authorized an agent to pay. Second, separate rules cover whether an agent may read financial account data, usually without moving money. The sections below take those in turn.
+
+A [mandate](../glossary.md#mandates) records what a user authorized an agent to do, and AP2 is a payments protocol built on them.[^pm-13]
 
 ## Which protocol uses mandates?
 
 - **AP2 (Agent Payments Protocol):** a protocol for agent-initiated payments built on [mandates](../glossary.md#mandates), designed to work with A2A and [MCP](../glossary.md#mcp).[^pm-13] A reference implementation and samples are on GitHub.[^pm-12] Details: [AP2](../payments/ap2.md).
 
 ## What rules cover agent access to financial data?
+
+This section is about reading or sharing account data, not about paying a merchant.
 
 - **CFPB Section 1033 (personal financial data rights):** the rule went through a reconsideration notice in August 2025.[^pb-05] A November 2026 report says the rule, then at OMB, could become a vehicle to regulate AI agents.[^pb-04]
 - **Aggregators:** Plaid powers account connections for Meta's Muse agent.[^pb-01] Plaid says it built [Data Transparency Messaging](../glossary.md#data-transparency-messaging) into its Link screen to help customers stay in compliance with the 1033 rule, so people see which data types an app requests and why.[^pb-16] JPMorganChase and Plaid renewed their data access agreement on 2025-09-16. The release says it includes a pricing structure and does not give the price, which is unknown.[^jp-01] Plaid's own MCP servers are for dashboard diagnostics and a [sandbox](../glossary.md#sandbox) coding toolkit, not end-user account access.[^pb-02] A September 27, 2026 CNBC article covers Muse as a personal agent, including consumers giving the AI access to banking and credit card statements.[^pb-03] More in [Personal money agents](../personal-money/README.md), including [Meta Muse](../personal-money/meta-muse.md), [Plaid MCP servers](../personal-money/plaid.md) and [Banks and outside agents](../personal-money/banks-and-outside-agents.md).
@@ -56,9 +62,9 @@ Rules and risk are background here, not a focus. A January 27, 2026 FINRA blog, 
 ## Sources
 
 [^pm-13]: [AP2 - Agent Payments Protocol Documentation](../sources/pm-13.md). AP2 Protocol, official, retrieved 2026-11-12.
+[^pm-12]: [GitHub - google-agentic-commerce/AP2: Building a Secure and Interoperable Future for AI-Driven Payments. · GitHub](../sources/pm-12.md). Google (GitHub), official, retrieved 2026-11-12.
 [^pb-05]: [Federal Register](../sources/pb-05.md). Federal Register, official, retrieved 2026-11-12.
 [^pb-04]: [AI agents scramble banks' fight with fintechs](../sources/pb-04.md). POLITICO, third-party, retrieved 2026-11-12.
-[^pm-12]: [GitHub - google-agentic-commerce/AP2: Building a Secure and Interoperable Future for AI-Driven Payments. · GitHub](../sources/pm-12.md). Google (GitHub), official, retrieved 2026-11-12.
 [^pb-01]: [Plaid powers Meta's new AI agent, Muse - Plaid](../sources/pb-01.md). Plaid, official, retrieved 2026-11-12.
 [^pb-16]: [Data Transparency Messaging migration guide (Plaid Docs)](../sources/pb-16.md). Plaid Docs, official, retrieved 2026-11-18.
 [^jp-01]: [JPMorganChase and Plaid announce an extension to their data access agreement](../sources/jp-01.md). JPMorganChase, official, retrieved 2026-11-18.

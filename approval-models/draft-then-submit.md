@@ -8,6 +8,8 @@ last_verified: '2026-11-20'
 
 # Draft, then you submit
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 **What it means:** the agent's output is an instruction, not an order. You open the broker's app, review it, and submit or reject it.
 
 ## Which broker uses draft, then you submit?

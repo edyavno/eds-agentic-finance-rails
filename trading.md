@@ -7,6 +7,8 @@ last_verified: '2026-11-23'
 
 # Trading
 
+Context: [investing and brokerage](glossary.md#investing-and-brokerage)
+
 ## Which brokers let AI agents trade, and who approves the order?
 
 All eight providers here publish an official [MCP](glossary.md#mcp) server for AI agents.[^al-02][^cb-01][^ib-01][^kr-01][^pu-01][^rh-01][^sc-01][^wb-02] The providers differ on who says yes before an order reaches the market.

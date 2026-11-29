@@ -7,6 +7,8 @@ page_status: current
 
 # Analyses
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 Answers to questions asked of the wiki that are worth keeping are saved here, with the question, the date and footnoted sources. An analysis is never used as a source for another page.
 
 - [AP2 vs ACP vs x402: which AI agent payment protocol does what?](ap2-vs-acp-vs-x402.md)

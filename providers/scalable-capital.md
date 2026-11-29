@@ -31,6 +31,8 @@ field_sources:
 
 # Scalable Capital
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 ## Can an AI agent trade at Scalable Capital?
 
 Yes, at the Full access level, and only after you confirm each order. Scalable MCP connects a compatible AI app to selected Scalable services. Scalable says it is an additional way to access your account and does not replace the Scalable App or website.[^sc-01]

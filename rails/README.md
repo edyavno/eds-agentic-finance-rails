@@ -8,16 +8,18 @@ last_verified: '2026-11-20'
 
 # Rails
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments), [investing and brokerage](../glossary.md#investing-and-brokerage), and [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving)
+
 "Rails" here means the shared plumbing that agent access runs on, separate from any single provider.
 
 | Rail | What it covers |
 |---|---|
 | [Remote MCP with OAuth](remote-mcp-oauth.md) | Hosted MCP servers, OAuth discovery metadata, client registration |
 | [Local MCP servers and CLIs](local-mcp-and-cli.md) | Servers and CLIs you run yourself with API keys |
-| [Agent payments](agent-payments.md) | Card-network agent programs, payment tokens, HTTP 402 payments. One page per program in [Payments](../payments/README.md) |
+| [Agent payments](agent-payments.md) | Shopping and merchant payments: card-network programs, payment tokens, HTTP 402. One page per program in [Payments](../payments/README.md) |
 | [Agent identity](agent-identity.md) | Signing agent traffic so sites can tell which agent is calling |
-| [Mandates and data access](mandates-and-data-access.md) | Proof of what a user authorized, and the rules on sharing financial data |
-| [Institutional markets](institutional-markets.md) | Agents negotiating and trading between firms, with a human approving the final terms |
+| [Mandates and data access](mandates-and-data-access.md) | Two topics: signed proof for agent payments, and rules on sharing (usually read-only) financial account data |
+| [Institutional markets](institutional-markets.md) | Investing and brokerage between firms, with a human approving the final terms |
 
 These pages are starter overviews and will get more detail as we add sources. Each claim is cited.
 

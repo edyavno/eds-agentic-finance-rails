@@ -8,6 +8,8 @@ last_verified: '2026-11-12'
 
 # AI Partition
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 **What it means:** a broker-defined, separately funded sub-account where the AI may trade on criteria you set, without per-order approval. Access is gated by eligibility rules.
 
 ## Which broker offers an AI Partition?

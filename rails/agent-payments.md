@@ -8,6 +8,8 @@ last_verified: '2026-11-27'
 
 # Agent payments
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments), and sending cash or paying a bill
+
 AI agents pay through card-network programs, limited payment tokens, open commerce protocols and payments built into a web request.[^pm-01][^pm-05][^pm-08][^pm-07][^pm-14] The table lists each rail; every program also has its own page in [Payments](../payments/README.md).
 
 | Rail | What it is | Sources |
@@ -35,6 +37,8 @@ AI agents pay through card-network programs, limited payment tokens, open commer
 
 ## Which brokers also let agents pay?
 
+The rest of this page is about paying merchants or services. A few brokers also offer a payment feature, which is separate from placing a trade.
+
 - Coinbase for Agents lets an agent pay for data and research with x402 from a USDC balance.[^cb-01]
 - Robinhood's Agentic Credit Card gives an agent a dedicated virtual card through Robinhood Banking's MCP server, with a spending limit you set and a choice of manual approvals.[^rh-10][^rh-09] Details: [Robinhood Agentic Credit Card](../payments/robinhood-agentic-credit-card.md).
 
@@ -43,6 +47,8 @@ For the three open protocols side by side, see [AP2 vs ACP vs x402](../analyses/
 Each program has its own page, with a sourced record, in the [Payments](../payments/README.md) section. AP2, which records what a user authorized, is on [AP2](../payments/ap2.md).
 
 ## Can an agent pay bills?
+
+Paying a bill is not the same as checking out at a merchant, and it is not a trade.
 
 In Singapore, AXS has opened its bill payment network to AI agents. AXS says it does this through its [MCP](../glossary.md#mcp) server.[^ax-01]
 

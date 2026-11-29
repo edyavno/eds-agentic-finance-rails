@@ -33,6 +33,8 @@ field_sources:
 
 # Cashfree Wallet
 
+Context: sending cash or paying a bill
+
 Cashfree Wallet is a wallet in India that an [MCP](../glossary.md#mcp) server can pay from. The user tops it up and sets the rules; the agent pays bills through India's [Bharat Bill Payment System (BBPS)](../glossary.md#bbps) and never sees the user's card, UPI or bank details.[^cf-01][^cf-02]
 
 ## How an agent connects

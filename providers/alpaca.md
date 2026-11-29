@@ -35,6 +35,8 @@ field_sources:
 
 # Alpaca
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 ## Can an AI agent trade at Alpaca?
 
 Yes. Alpaca is an API-first broker with several official agent options: hosted [MCP](../glossary.md#mcp) servers behind [OAuth](../glossary.md#oauth), a local Trading MCP server you run with [API keys](../glossary.md#api-key), and a [CLI](../glossary.md#cli).[^al-03] The hosted Trading MCP is at `https://api.alpaca.markets/mcp`, with a [paper-trading](../glossary.md#paper-trading) twin at `https://paper-api.alpaca.markets/mcp`.[^al-03] Hosted access currently supports Cursor, Claude Code and Codex through plugins.[^al-03]

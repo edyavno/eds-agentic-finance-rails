@@ -23,6 +23,8 @@ field_sources:
 
 # JPMorgan Smart Cash
 
+Context: sending cash or paying a bill
+
 Smart Cash is JPMorgan Chase's own AI tool. All facts here come from one news report, not from the bank.[^bl-01]
 
 ## What the report says

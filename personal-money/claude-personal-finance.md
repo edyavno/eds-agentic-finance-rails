@@ -27,6 +27,8 @@ field_sources:
 
 # Claude Personal Finance
 
+Context: [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving)
+
 Claude's Personal Finance feature reads balances and transactions from banks you link through Plaid. Access is read-only: it cannot move, manage or invest your money.[^cl-01][^cl-02]
 
 ## How does it connect to your accounts?

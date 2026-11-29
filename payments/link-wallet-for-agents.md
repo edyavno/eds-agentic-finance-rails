@@ -29,6 +29,8 @@ field_sources:
 
 # Link wallet for agents
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 Link is Stripe's consumer wallet. Its agent wallet lets an agent ask for a one-time card or a shared payment token for one purchase, and the person approves that request in Link first.[^sp-02]
 
 ## How does a purchase work?

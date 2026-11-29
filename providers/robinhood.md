@@ -34,6 +34,8 @@ field_sources:
 
 # Robinhood
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 ## Can an AI agent trade at Robinhood?
 
 Yes, in a separate agentic account. Robinhood runs an official remote Trading [MCP](../glossary.md#mcp) server for outside agents at `https://agent.robinhood.com/mcp/trading`.[^rh-01][^rh-13]

@@ -30,6 +30,10 @@ field_sources:
 
 # Robinhood Agentic Credit Card
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
+This page is about an agent paying for a purchase with a virtual card. It is not about placing trades. Trading uses a separate Robinhood Trading MCP; see [Robinhood](../providers/robinhood.md).
+
 The Agentic Credit Card is a [virtual card](../glossary.md#virtual-card) inside the Robinhood Gold Card. You connect an AI agent to the Robinhood Banking [MCP](../glossary.md#mcp) server, then create the card during setup.[^rh-09] Robinhood announced it on 2026-05-27, alongside Agentic Trading.[^rh-10]
 
 ## What the agent can do

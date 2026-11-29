@@ -8,6 +8,8 @@ last_verified: '2026-11-27'
 
 # Agent identity
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments), [investing and brokerage](../glossary.md#investing-and-brokerage), and [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving)
+
 Agents can prove who they are to websites and merchants by signing their web requests, as Web Bot Auth and the card-network programs built on it do, by carrying proof that a real person delegated them, or through on-chain identity registries.[^id-01][^pm-03][^pm-06][^id-04][^id-07] The table lists each approach.
 
 | Approach | What it is | Sources |
@@ -28,6 +30,8 @@ Agents can prove who they are to websites and merchants by signing their web req
 
 ## Why does agent identity matter for finance?
 
+This section is about access to financial accounts, not about paying a merchant.
+
 Banks in our sources say they block agents that log in with customer credentials or browser automation.[^bl-04][^bl-08] Signed, identifiable agent traffic is one way a provider could tell a sanctioned agent from an unvetted one.
 
 [Agent Detection](../glossary.md#agent-detection) is the other side of the same problem. Plaid launched it on 2026-11-16 so that banks and fintechs can see whether a session is a person or an AI agent, and which AI provider the agent is linked to, even when the agent does not announce itself.[^pb-06]
@@ -35,6 +39,8 @@ Banks in our sources say they block agents that log in with customer credentials
 ERC-8004 says payments are orthogonal to the protocol and not covered here, but it gives examples of how x402 payments can enrich feedback signals.[^id-07]
 
 ## What is Know Your Agent?
+
+This term is used for both shopping and access to a financial account.
 
 [Know Your Agent](../glossary.md#know-your-agent-kya) is a term for a bank or merchant learning who an agent is and what it may do. Two sources describe plans for it.
 
@@ -48,6 +54,8 @@ ERC-8004 says payments are orthogonal to the protocol and not covered here, but 
 
 ## How do merchants tell a person's agent from a bot?
 
+This section is about shopping and merchant payments.
+
 Sardine says a shopping agent usually shops through a cloud browser in a data center, so a merchant sees a data center IP address and a headless browser. Sardine says these are signals often seen in card testing or credential stuffing attacks.[^sd-01] Sardine's [Know Your Human](../glossary.md#know-your-human-kyh) is its answer: it captures signals from the customer's own device and ties them to the agent's session.[^sd-01] Sardine says the agent passes a few extra HTTP headers to the merchant, which uses Sardine to retrieve the customer's device and IP signals.[^sd-02] These are Sardine's claims about its own product. See [Merchants and outside agents](../payments/merchants-and-outside-agents.md#what-does-sardine-say-about-agent-checkouts).
 
 Akamai's blog says it verifies Visa TAP signatures at the edge, so a merchant can let a verified agent browse a catalog while checkout, login or account changes follow stricter rules. These are Akamai's own claims.[^ak-01]
@@ -55,6 +63,8 @@ Akamai's blog says it verifies Visa TAP signatures at the edge, so a merchant ca
 Cloudflare Radar's Black Friday / Cyber Monday 2026 Spotlight, updated hourly, is a network-level look at personal-agent requests. When the page was read at about 1:17 PM ET (America/New_York) on 27 November 2026, it showed personal-agent share of requests up from 0.02% in the 1–7 October baseline to 0.05% in the last 7 days, 98.39% of personal-agent requests allowed and 1.61% blocked, and the United States as 75.4% of that global traffic. Requests to cart, payment and purchase pages were shown as all personal agents +535% versus the baseline, with Muse +919%, dots +148% and Gemini Tasks +784%.[^ra-01] Forter's own page, retrieved at about 1:16 PM ET the same day, reported that agentic orders on its merchant network so far that Cyber Week were 107 times a year earlier, and that 20% of agentic orders in the week of 16 November 2026 checked out through a commerce protocol. Those are Forter's vendor-reported figures.[^ft-01] See [Merchants and outside agents](../payments/merchants-and-outside-agents.md#what-do-holiday-traffic-reports-say-about-personal-agents).
 
 ## How do agents from different firms identify each other?
+
+This section is about agents acting for firms, including investing and brokerage.
 
 BNY says its [Agentic Negotiation Protocol](../glossary.md#agentic-negotiation-protocol-anp) verifies participants and allows them to connect securely, so the agents can exchange offers and counteroffers.[^bn-01] See [Institutional markets](institutional-markets.md).
 

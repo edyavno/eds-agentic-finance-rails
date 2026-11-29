@@ -8,6 +8,8 @@ last_verified: '2026-11-19'
 
 # Providers
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 A provider here is a broker or exchange that lets an AI agent connect to a trading account. Each provider has its own page. A page says whether an agent can place orders, who approves each order, what the agent can see, and how to connect, and it names the source behind every fact. Where no source confirms a value, the page says "unknown".
 
 ## Which providers are covered?

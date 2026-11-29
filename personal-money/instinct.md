@@ -27,6 +27,8 @@ field_sources:
 
 # Instinct
 
+Context: [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving), and [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 Instinct is a personal assistant that works through iMessage and WhatsApp. Plaid says it powers read-only financial account connections for US users, and Stripe says Link's agent wallet helps power Instinct's payments.[^pb-09][^sp-01]
 
 ## How does it connect to your accounts?
@@ -37,8 +39,10 @@ Instinct is a personal assistant that works through iMessage and WhatsApp. Plaid
 
 ## What can it do with money?
 
+The Plaid connection above is read-only. Paying a merchant is a separate job.
+
 - Plaid gives examples: splitting grocery bills with a roommate, where Instinct finds the orders, works out who owes what and messages each roommate their share; and flagging a possible duplicate charge and offering to draft a dispute, with approval asked before any next step.[^pb-09]
-- Stripe says its Link agent wallet helps power payments for Instinct. [Link wallet for agents](../payments/link-wallet-for-agents.md) explains how it works.[^sp-01] Stripe's chief economist, writing on a personal account on 2026-11-20, says Link's agent wallet powers payments for personal agents including Muse, Instinct, and Grok, and that daily spend on Link Agent Wallet was nearly 80-fold higher in mid-November than at the start of September, measured as a [seven-day rolling average](../glossary.md#seven-day-rolling-average). The figures are for Link agent spend as a whole, not for Instinct alone.[^sp-04] See [How much are agents spending?](../payments/link-wallet-for-agents.md#how-much-are-agents-spending).
+- **Paying a merchant.** Stripe says its Link agent wallet helps power payments for Instinct. [Link wallet for agents](../payments/link-wallet-for-agents.md) explains how it works.[^sp-01] Stripe's chief economist, writing on a personal account on 2026-11-20, says Link's agent wallet powers payments for personal agents including Muse, Instinct, and Grok, and that daily spend on Link Agent Wallet was nearly 80-fold higher in mid-November than at the start of September, measured as a [seven-day rolling average](../glossary.md#seven-day-rolling-average). The figures are for Link agent spend as a whole, not for Instinct alone.[^sp-04] See [How much are agents spending?](../payments/link-wallet-for-agents.md#how-much-are-agents-spending).
 - A CNBC report says JPMorgan blocks outside agents such as Muse and Instinct from account access. See [Banks and outside agents](banks-and-outside-agents.md).[^bl-01]
 
 ## Company-reported figures

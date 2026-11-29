@@ -26,6 +26,8 @@ field_sources:
 
 # Nous
 
+Context: [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving)
+
 Nous is a household AI agent in the UK. It looks after bills and household admin, and Nous says it makes decisions and takes action for a household rather than only recommending.[^ns-01][^ns-03]
 
 ## What it does with money

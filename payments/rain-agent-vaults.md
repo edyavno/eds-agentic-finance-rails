@@ -27,6 +27,8 @@ field_sources:
 
 # Rain Agent Vaults
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 Rain Agent Vaults give an AI agent its own funded balance. The agent can spend, receive and send money from it, but only what is in the vault and only within rules its owner sets. Rain announced Agent Vaults on 2026-11-10.[^rn-01]
 
 ## How it works

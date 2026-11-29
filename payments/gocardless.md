@@ -31,6 +31,8 @@ field_sources:
 
 # GoCardless agentic payments
 
+Context: sending cash or paying a bill
+
 GoCardless, a UK payments company, hosts an [MCP](../glossary.md#mcp) server that lets a business's AI agent set up a [Direct Debit](../glossary.md#direct-debit) mandate or take a one-off bank payment on a payer's behalf.[^gc-02] The rails it names are Direct Debit and [open banking](../glossary.md#open-banking).[^gc-01]
 
 ## How an agent connects

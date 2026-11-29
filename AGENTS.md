@@ -1,5 +1,7 @@
 # AGENTS.md
 
+Context: [shopping and merchant payments](glossary.md#shopping-and-merchant-payments), [investing and brokerage](glossary.md#investing-and-brokerage), and [reading account data only, no money moving](glossary.md#reading-account-data-only-no-money-moving)
+
 How to read, cite and analyze this wiki. For AI agents and the people who use them.
 
 ## Where to start

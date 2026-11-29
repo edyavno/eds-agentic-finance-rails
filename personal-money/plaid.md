@@ -29,6 +29,8 @@ field_sources:
 
 # Plaid MCP servers
 
+Context: [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving)
+
 Plaid is the [data aggregator](../glossary.md#data-aggregator) behind Meta Muse's account connections.[^pb-01] It also powers account connections for other assistants, listed [below](#which-assistants-connect-through-plaid). Its own [MCP](../glossary.md#mcp) servers, though, are for developers. They are not a way for an agent to reach a person's bank account.[^pb-02]
 
 ## The two servers

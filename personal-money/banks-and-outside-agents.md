@@ -8,6 +8,8 @@ last_verified: '2026-11-27'
 
 # Banks and outside agents
 
+Context: [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving), [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments), and sending cash or paying a bill
+
 Most of what is known here comes from news reports, not from the banks. Each line says which.
 
 ## The short version

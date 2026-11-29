@@ -8,6 +8,8 @@ last_verified: '2026-11-12'
 
 # Build it
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 Start here if you are wiring an agent to a brokerage account.
 
 1. [Connect an MCP client](connect-an-mcp-client.md): the documented connection commands for each launch broker.

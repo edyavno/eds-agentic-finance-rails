@@ -8,6 +8,8 @@ last_verified: '2026-11-18'
 
 # Comparisons
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 A comparison puts several providers next to each other on the same questions, so you can see where they differ. Each value is sourced on the comparison page, and a value that no source confirms says "unknown".
 
 ## What is compared?

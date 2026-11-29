@@ -8,6 +8,8 @@ last_verified: '2026-11-20'
 
 # Institutional markets
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 Most of this wiki covers an agent acting for one person. This page covers agents acting for firms that trade with each other. So far it has one example: a pilot U.S. Treasury bill negotiation by BNY and Microsoft.
 
 ## What did BNY and Microsoft do?

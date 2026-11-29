@@ -8,6 +8,8 @@ last_verified: '2026-11-27'
 
 # Gaps
 
+Context: [shopping and merchant payments](glossary.md#shopping-and-merchant-payments), [investing and brokerage](glossary.md#investing-and-brokerage), [reading account data only, no money moving](glossary.md#reading-account-data-only-no-money-moving), and sending cash or paying a bill
+
 The biggest open questions are the brokers' agent terms and agreements, none of which are collected yet, and the limits on agent orders. Items come from unknown fields, sources that need a second check and reader feedback, and are removed when a source closes them. Nothing here is a claim about the providers.
 
 ## Highest priority
@@ -22,6 +24,8 @@ The biggest open questions are the brokers' agent terms and agreements, none of 
 7. **Independent tests.** Only Robinhood and IBKR have independent write-ups in our sources.[^rh-02][^ib-03]
 
 ## Payments and personal money agents
+
+The items below are not brokerage trades. They cover agents paying merchants, tools that only read account data, and bank or cash-movement questions. Each bullet says which.
 
 - **Fees** for agent payments: none of the cited [payments](payments/README.md) sources give them.
 - **Production MCP addresses** for Visa Intelligent Commerce and Mastercard Agent Pay. Mastercard does have an official MCP server, but it serves developer documentation only, so whether Agent Pay has an MCP for payments is still unknown.[^pm-19][^pm-20] See [Mastercard Agent Pay](payments/mastercard-agent-pay.md#does-mastercard-have-an-mcp-server).

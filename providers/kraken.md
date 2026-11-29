@@ -36,6 +36,8 @@ field_sources:
 
 # Kraken
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 ## Can an AI agent trade at Kraken?
 
 Yes, through a server that runs on your own machine. Kraken's [CLI](../glossary.md#cli), kraken-cli, includes an [MCP](../glossary.md#mcp) server, kraken-mcp, that runs over [stdio](../glossary.md#stdio). It serves 152 of the CLI's 188 commands as MCP tools for Claude, Cursor, GitHub Copilot, Windsurf and other MCP clients.[^kr-01] The server is not exposed as a network service, and Kraken does not host an MCP endpoint.[^kr-01]

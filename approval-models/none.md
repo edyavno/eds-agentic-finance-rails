@@ -8,6 +8,8 @@ last_verified: '2026-11-12'
 
 # None at the broker
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 **What it means:** no broker-side approval step is documented. Guardrails, if any, are in software you control.
 
 ## Which brokers have no broker-side approval?

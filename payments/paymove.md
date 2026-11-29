@@ -28,6 +28,8 @@ field_sources:
 
 # paymove
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 paymove is a payments company in Poland. Its AI Payments docs describe agents that can browse a merchant catalog and pay with [BLIK](../glossary.md#blik) on the user's behalf.[^pv-01]
 
 ## How an agent connects

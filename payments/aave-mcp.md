@@ -39,6 +39,8 @@ field_sources:
 
 # Aave MCP
 
+Context: [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving), and sending cash or paying a bill
+
 Aave MCP is Aave's official [MCP](../glossary.md#mcp) server for Aave V3 and V4. An agent can look up markets, inspect a wallet's positions, including the health factor (how close a borrowing position is to liquidation), simulate an action, and prepare a transaction. Nothing goes on chain until the user's own wallet signs it.[^aa-01][^aa-03]
 
 ## How an agent connects

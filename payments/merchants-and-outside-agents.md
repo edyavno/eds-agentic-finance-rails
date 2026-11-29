@@ -8,6 +8,8 @@ last_verified: '2026-11-27'
 
 # Merchants and outside agents
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 An agent that can pay still needs the merchant to accept it. Some merchants now forbid AI agents in their terms. Each line below comes from the merchant's own terms or help pages.
 
 ## The short version

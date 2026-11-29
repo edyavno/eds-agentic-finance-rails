@@ -8,6 +8,8 @@ last_verified: '2026-11-20'
 
 # Per-order confirm
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 **What it means:** the agent can build a complete order, but the broker holds it until you confirm it in the broker's app or website.
 
 ## Which brokers ask you to confirm each order?

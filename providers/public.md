@@ -35,6 +35,8 @@ field_sources:
 
 # Public
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 ## Can an AI agent trade at Public?
 
 Yes. Public runs a hosted [MCP](../glossary.md#mcp) server that connects a Public.com brokerage account to Claude, ChatGPT, Codex, Meta Muse, Perplexity and Grok.[^pu-02] Placing a trade through any of these apps is a real order using real money in your Public account.[^pu-02] All orders are live; there is no [paper trading](../glossary.md#paper-trading) mode.[^pu-06]

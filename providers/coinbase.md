@@ -33,9 +33,11 @@ field_sources:
 
 # Coinbase
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage), and [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 ## Can an AI agent trade at Coinbase?
 
-Yes. Coinbase for Agents connects AI apps to a Coinbase account for crypto, equities and derivatives trading, portfolio management and [x402](../glossary.md#x402) payments.[^cb-01] It launched on 2026-06-11 with an [MCP](../glossary.md#mcp) server and a [CLI](../glossary.md#cli). At launch, crypto spot and derivatives were enabled and stocks were described as coming.[^cb-07] The current docs list eligible US stocks.[^cb-01]
+Yes. Coinbase for Agents is a brokerage connection: it lets AI apps trade crypto, equities and derivatives and manage a portfolio. It also lets an agent make [x402](../glossary.md#x402) payments, which is a separate job from placing a trade.[^cb-01] It launched on 2026-06-11 with an [MCP](../glossary.md#mcp) server and a [CLI](../glossary.md#cli). At launch, crypto spot and derivatives were enabled and stocks were described as coming.[^cb-07] The current docs list eligible US stocks.[^cb-01]
 
 There are two ways in: a remote MCP server at `https://agents.coinbase.com/mcp` using [OAuth](../glossary.md#oauth), and a local CLI that uses a CDP [API key](../glossary.md#api-key).[^cb-01]
 

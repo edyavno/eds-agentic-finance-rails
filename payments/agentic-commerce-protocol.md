@@ -25,6 +25,8 @@ field_sources:
 
 # Agentic Commerce Protocol (ACP)
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
+
 ACP is an open standard for connecting buyers, their AI agents and businesses so they can complete purchases. OpenAI and Stripe maintain the specification, and it is in beta.[^pm-07]
 
 ## What is in the spec

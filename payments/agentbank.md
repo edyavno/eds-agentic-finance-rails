@@ -31,6 +31,8 @@ field_sources:
 
 # AgentBank
 
+Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments), and sending cash or paying a bill
+
 AgentBank is an [MCP](../glossary.md#mcp) server that lets an AI agent collect money, hold it, convert it and send it to bank accounts in local currency, within limits and approvals its owner sets.[^ag-01] It describes itself as crypto banking services for AI agents, not a bank.[^ag-03]
 
 ## How an agent connects

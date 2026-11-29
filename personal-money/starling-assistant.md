@@ -25,6 +25,8 @@ field_sources:
 
 # Starling Assistant
 
+Context: sending cash or paying a bill
+
 Starling Bank is adding payments to its in-app Starling Assistant. A customer can speak or type a prompt, the assistant sets up the payment, and the customer authorises it with a tap on the screen.[^st-01] It is a bank's own agent inside its own app, not an outside agent that logs in to a bank account.
 
 ## What can the assistant do?

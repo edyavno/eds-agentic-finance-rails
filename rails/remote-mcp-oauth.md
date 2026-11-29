@@ -8,6 +8,8 @@ last_verified: '2026-11-14'
 
 # Remote MCP with OAuth
 
+Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
+
 Most launch brokers host an MCP server that clients reach over HTTP and authorize with OAuth.
 
 ## How does a client find a broker's OAuth setup?
