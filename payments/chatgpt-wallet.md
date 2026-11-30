@@ -68,6 +68,10 @@ OpenAI's help page gives these steps for an eligible Chase card:[^oa-02]
 
 You must be the primary cardholder, not an authorized user.[^oa-02] See also [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-about-shopping-with-a-card) for a news report on Chase and agents that shop with a card number.
 
+## Shopify stores
+
+Shopify says its agentic checkout is now available for ChatGPT, letting AI agents buy a store's products for shoppers through the store's Shopify checkout. Merchants can turn it off in ChatGPT settings in Agentic Storefronts.[^sh-01] Whether those purchases use ChatGPT Wallet is unknown.
+
 ## Related ChatGPT pages
 
 - [Finances in ChatGPT](../personal-money/chatgpt-finances.md) reads your accounts through Plaid. It is separate from the wallet and cannot move money.[^oa-05]
@@ -86,6 +90,7 @@ All programs: [Payments](README.md).
 [^oa-04]: [Accept payments - OpenAI Commerce](../sources/oa-04.md). OpenAI Developers, official, retrieved 2026-11-15.
 [^oa-03]: [ChatGPT Wallet terms](../sources/oa-03.md). OpenAI, official, retrieved 2026-11-15.
 [^pm-29]: [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](../sources/pm-29.md). Klarna and Adyen (Business Wire release on Klarna's investor site), official, retrieved 2026-11-23.
+[^sh-01]: [Manage agentic checkout for ChatGPT](../sources/sh-01.md). Shopify, official, retrieved 2026-11-30.
 [^oa-05]: [Finances in ChatGPT (OpenAI Help Center)](../sources/oa-05.md). OpenAI, official, retrieved 2026-11-18.
 [^oa-07]: [Dots privacy, security, and safety FAQs (OpenAI Help Center)](../sources/oa-07.md). OpenAI, official, retrieved 2026-11-18.
 

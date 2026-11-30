@@ -329,6 +329,8 @@ The five launch brokers, placed by who has to say yes and whether the [broker or
 
 The chart above is about trades at a broker. Paying a merchant uses a different set of limits and approvals. Outside the broker chart, a shopper can also set limits and approvals in a merchant [Agent Profile](../glossary.md#agent-profile), as Walmart describes for its [Agent Gateway](../glossary.md#agent-gateway-walmart).[^wm-02] The UK's Financial Conduct Authority tells consumers to consider whether they want to consent to every transaction, set limits, or let decisions be made for them.[^fc-02] In [Tasks in Gemini](../personal-money/gemini-tasks.md), you can set a hard spending cap, and Gemini is designed to ask for confirmation or pre-approval before clicking "Buy," unless you set a routine action to "Always allow".[^gg-04] See [Meta Muse](../personal-money/meta-muse.md#where-can-muse-shop) and [Mandates and data access](../rails/mandates-and-data-access.md#what-have-a-regulator-and-two-banks-said-about-agent-authority). Deutsche Bundesbank's September 2026 Monthly Report says it may be necessary to calibrate an agent's mandate or level of autonomy based on the degree of human involvement, and that escalation mechanisms that trigger human review or intervention in the event of unusual constellations of data could likewise be needed.[^bb-01]
 
+Two newer shopping examples put the approval outside the agent. With TrueLayer's Pay by Bank pilot, the customer's bank enforces the spending limit and the customer authorises in the bank app.[^tl-01] With AWS AgentCore checkout, every charge needs the buyer's approval of the exact items and total, kept as a signed record the agent can't change.[^aw-04]
+
 ## Sources
 
 [^rh-04]: [Trading with your agent - Robinhood](../sources/rh-04.md). Robinhood, official, retrieved 2026-11-19.
@@ -349,6 +351,8 @@ The chart above is about trades at a broker. Paying a merchant uses a different 
 [^fc-02]: [Using AI agents](../sources/fc-02.md). Financial Conduct Authority, official, retrieved 2026-11-25.
 [^gg-04]: [Put Gemini to work for you](../sources/gg-04.md). Google, official, retrieved 2026-11-27.
 [^bb-01]: [Agentic payments: when payments learn to think](../sources/bb-01.md). Deutsche Bundesbank, official, retrieved 2026-11-29.
+[^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](../sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.
+[^aw-04]: [Amazon Bedrock AgentCore payments now supports agentic e-commerce](../sources/aw-04.md). Amazon Web Services, official, retrieved 2026-11-30.
 
 ---
 

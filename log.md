@@ -285,3 +285,14 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 ## [2026-11-30] edit | Holiday agent shopping analysis, charts and readability
 - Rewrote analyses/holiday-agent-shopping-2026.md for readability, conciseness, and answer-engine results: an answer-first lede, question-style headings, a short FAQ, and nine build-time SVG charts in place of the data tables. The pay-and-approve section is compact cards. Every existing fact and footnote was kept; unit and allowed-versus-blocked change detail was moved into the ra-02 footnote. No figure wording changed.
 - Edited: changelog/2026-11-30.md. Local publisher CSS was added for the pay cards only and was not pushed. The front page was not edited.
+
+## [2026-11-30] edit | Why Cloudflare Radar's holiday list has no Grok
+- Checked Cloudflare's own data only: the BFCM 2026 feed and page text name Muse, dots, Gemini Tasks and an Other group (Cloudsurf, DuckAssistbot, ZipchatBot); Grok, xAI and GrokAgent do not appear. The page says agents appear once they sign with Web Bot Auth, and Cloudflare's bots directory lists Grok Bot as Web Bot Auth signed. Cloudflare gives no reason for the absence, so it is recorded as unknown.
+- New source cards: ra-03 (Radar BFCM page text), ra-04 (Radar Bots Directory, Grok Bot). Official.
+- Edited: analyses/holiday-agent-shopping-2026.md (note section, FAQ item, unknown item; cites ra-02, ra-03, ra-04, ft-02, ft-03, cb-13, sp-04), changelog/2026-11-30.md. Page figures were not changed to the later feed reading. No existing facts or footnotes were removed.
+
+## [2026-11-30] ingest | TrueLayer Pay by Bank, AgentCore checkout, Stripe Link Black Friday, Shopify agentic checkout
+- Retrieved and ingested 6 source cards: tl-01 (TrueLayer and Papa Johns announcement, 2026-11-27), fc-03 (FCA Supercharged Sandbox page), aw-04 (AWS What's New, AgentCore payments for agentic e-commerce, 2026-11-29), aw-05 (AgentCore payments concepts), sp-05 (Ernie Tedeschi X Article, 2026-11-28; third-party, personal account), sh-01 (Shopify changelog, 2026-11-23). Summaries, fingerprints, short verified quotes; snapshots in the private sources folder.
+- New page: payments/truelayer.md.
+- Edited: payments/agentcore-payments.md, payments/stripe.md, payments/paypal.md, payments/link-wallet-for-agents.md, payments/merchants-and-outside-agents.md, payments/chatgpt-wallet.md, payments/README.md, rails/mandates-and-data-access.md, rails/agent-payments.md, approval-models/README.md (short prose note only; the broker chart was not edited), glossary.md (Pay by Bank, Variable recurring payments (VRP)), analyses/holiday-agent-shopping-2026.md (sp-05), changelog/2026-11-30.md. No existing facts or footnotes were removed. The front page was not edited.
+- Unknown: TrueLayer live date beyond the pilot, other banks and fees; AgentCore checkout prices; Shopify's protocol and eligibility rules; Stripe Link dollar totals and user counts.

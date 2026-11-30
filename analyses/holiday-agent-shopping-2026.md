@@ -544,6 +544,14 @@ No. Forter, Accertify and Adobe figures are each vendor-reported. Adobe's U.S. o
 </ul>
 </details>
 
+**Stripe Link (third-party).** Stripe's chief economist, in a post on his personal X account that is not an official Stripe release, used Link data, which he calls "one slice of Stripe’s total agentic transactions". He says Black Friday, 27 November 2026, was the busiest agentic day so far, with volume up 36% and transaction count up 32% against the prior peak day, 25 November. Against the Friday before, spend rose 95% and purchases 71%. Dollar amounts are unknown.[^sp-05]
+
+## Why doesn't Cloudflare Radar list Grok?
+
+Each source measures a different set of agents. Cloudflare Radar's holiday page names Muse, dots and Gemini Tasks, plus an "Other" group of Cloudsurf, DuckAssistbot and ZipchatBot. Grok and Grok Bot are not listed separately.[^ra-02][^ra-03] The page says "Personal agents appear here once they sign their requests with Web Bot Auth."[^ra-03] Cloudflare's own bots directory lists Grok Bot as signing its requests with Web Bot Auth, with the user agent GrokAgent.[^ra-04] Cloudflare does not say why Grok Bot is not on the holiday list, so the reason is unknown. Whether its requests are counted in "All personal agents" is also unknown.
+
+Other sources do name Grok. Forter puts Grok at 19% of agentic orders over 22–28 November 2026.[^ft-02][^ft-03] Coinbase puts Grok Bot first at 40.4% and Grok second at 16.4% of notional trading volume by LLM client on Coinbase for Agents, 11/09–11/15. That is trading, not holiday shopping.[^cb-13] Stripe's chief economist says Link's agent wallet powers payments for agents including Grok.[^sp-04]
+
 ## Which agents can pay, and who approves?
 
 The traffic and order figures above do not, by themselves, say whether an agent can complete a payment or who has to approve it. The cards below are from the official product pages already cited on this wiki, not from the holiday traffic reports.
@@ -612,6 +620,10 @@ In the same Cloudflare Radar official feed, read at about 12:13 AM ET (America/N
 
 Traffic and order figures from Thanksgiving weekend 2026 do not answer this. Official product pages cited on this wiki, retrieved 15–27 November 2026, say Muse, dots, Grok Bot, Tasks in Gemini, Claude Duet, and ChatGPT Wallet can pay a merchant, each with its own approval step, as described above.[^mm-01][^wm-02][^gp-01][^jd-01][^oa-08][^oa-07][^gb-05][^gb-01][^gg-04][^cl-03][^oa-01][^oa-03] Stripe says Link's agent wallet helps power Instinct's payments; a purchase-by-purchase approval step for Instinct itself is unknown in the Instinct sources cited here.[^sp-01][^pb-09] Whether Cloudsurf, DuckAssistbot, or ZipchatBot can pay is unknown.
 
+### Why doesn't Cloudflare Radar list Grok or Grok Bot?
+
+Each source measures a different set of agents. Radar's holiday page names Muse, dots, Gemini Tasks and an "Other" group, and says agents appear once they sign their requests with Web Bot Auth. Cloudflare's bots directory lists Grok Bot as signing with Web Bot Auth, but Cloudflare does not say why it is not on the holiday list, so the reason is unknown.[^ra-03][^ra-04] Forter puts Grok at 19% of agentic orders over 22–28 November 2026.[^ft-02][^ft-03]
+
 ### What is still unknown from these holiday reports?
 
 How the Cloudflare Radar page itself rounded these figures on the reading at about 12:13 AM ET (America/New_York) on 30 November 2026; request series for Claude Duet and Instinct in the Radar feed; a split of Radar shopping requests into separate cart, payment, and purchase series; Radar hourly figures after 10:00 PM ET on Sunday, 29 November 2026; Forter's daily API figures for Sunday, 29 November 2026, and an hourly Forter order series for the weekend; Adobe Saturday and Sunday U.S. online spend, and Adobe AI-traffic actuals for Black Friday, Saturday, or Sunday; whether Cloudsurf, DuckAssistbot, or ZipchatBot can pay a merchant, and who approves; and a purchase-by-purchase approval step for Instinct itself, beyond what Stripe and Plaid say on the pages cited above.
@@ -626,6 +638,7 @@ How the Cloudflare Radar page itself rounded these figures on the reading at abo
 - Adobe Saturday and Sunday U.S. online spend, and Adobe AI-traffic actuals for Black Friday, Saturday, or Sunday.
 - Whether Cloudsurf, DuckAssistbot, or ZipchatBot can pay a merchant, and who approves.
 - A purchase-by-purchase approval step for Instinct itself, beyond what Stripe and Plaid say on the pages cited above.
+- Why Cloudflare Radar's holiday page does not list Grok Bot, and whether its requests are counted in "All personal agents".
 
 ## Related
 
@@ -641,6 +654,11 @@ How the Cloudflare Radar page itself rounded these figures on the reading at abo
 [^ac-01]: [Accertify Black Friday Data Shows Dollar Volume Up 24.3% as Agentic Commerce Emerges](../sources/ac-01.md). Accertify, official, retrieved 2026-11-30.
 [^ad-01]: [Adobe Digital Insights: spending on key dates, 2026](../sources/ad-01.md). Adobe, official, retrieved 2026-11-30.
 [^ad-02]: [Adobe Digital Insights 2026 holiday shopping report](../sources/ad-02.md). Adobe, official, retrieved 2026-11-30.
+[^sp-05]: [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest agentic day so far"](../sources/sp-05.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-30.
+[^ra-03]: [Cloudflare Radar BFCM 2026 page text: which personal agents appear](../sources/ra-03.md). Cloudflare, official, retrieved 2026-11-30.
+[^ra-04]: [Cloudflare Radar Bots Directory: Grok Bot](../sources/ra-04.md). Cloudflare, official, retrieved 2026-11-30.
+[^cb-13]: [Coinbase on X: "Which AI agent is the most popular on Coinbase?" (with video chart)](../sources/cb-13.md). Coinbase (@coinbase on X), official, retrieved 2026-11-21.
+[^sp-04]: [Ernie Tedeschi on X: "The agentic story on the eve of the 2026 holiday season"](../sources/sp-04.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-22.
 [^mm-01]: [How Muse works with payments (Meta Help Center)](../sources/mm-01.md). Meta, official, retrieved 2026-11-18.
 [^wm-02]: [Making It Possible for Agents to Shop on Behalf of Customers](../sources/wm-02.md). Walmart, official, retrieved 2026-11-25.
 [^gp-01]: [Now Muse Can Do the Grocery Run, With Gopuff Delivering in Minutes](../sources/gp-01.md). Gopuff, official, retrieved 2026-11-25.

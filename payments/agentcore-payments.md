@@ -4,10 +4,10 @@ id: agentcore-payments
 title: Amazon Bedrock AgentCore payments
 summary: AWS service that lets an agent pay for APIs, MCP servers and content over x402 and MPP within a per-session budget. Since 2026-11-19 it can also pay AWS Marketplace sellers in US dollars on the AWS bill, with no crypto wallet.
 page_status: current
-last_verified: '2026-11-20'
+last_verified: '2026-11-30'
 kind: payment-protocol
 operator: Amazon Web Services (AWS)
-agent_can: Pay for paid APIs, MCP servers and web content over x402 and the Machine Payments Protocol, through a configured wallet provider, and pay x402-enabled AWS Marketplace sellers per request in US dollars on the AWS bill
+agent_can: Pay for paid APIs, MCP servers and web content over x402 and the Machine Payments Protocol, through a configured wallet provider, and pay x402-enabled AWS Marketplace sellers per request in US dollars on the AWS bill. Since 2026-11-29 it can also add checkout to shopping agents through Stripe, PayPal and Amazon Pay, with the buyer approving the exact items and total
 user_controls: Each payment session has a budget limit and an expiry, and further payments are denied once either is reached. Developers can also set spending limits and approved sellers with AgentCore policy, and AWS Marketplace purchases appear in AWS CloudTrail and AWS Cost Explorer
 mcp_server: unknown
 endpoint: unknown
@@ -20,6 +20,7 @@ field_sources:
   - aw-01
   - aw-02
   - aw-03
+  - aw-04
   user_controls:
   - aw-01
   - aw-02
@@ -70,6 +71,16 @@ For payments outside AWS Marketplace, AWS says the service integrates with two w
 
 AWS also says AgentCore payments offers a ready-to-use Coinbase x402 Bazaar MCP server that exposes more than 10,000 pay-per-use x402 endpoints through AgentCore Gateway.[^aw-03] Coinbase's own post says it is partnering with AWS to unlock native agent payments on AWS AgentCore.[^cb-12] See [x402](x402.md) and [Coinbase](../providers/coinbase.md).
 
+## How does checkout for shopping agents work?
+
+AWS announced on 2026-11-29 that developers can use AgentCore payments to add checkout to shopping agents and connect them to Stripe, PayPal and Amazon Pay.[^aw-04]
+
+- **Buyer approval.** Every charge needs the buyer's approval of the exact items and total. AgentCore keeps a signed record of that approval, called a payment mandate, that the agent can't change. The approval expires 15 minutes after the buyer approves.[^aw-04][^aw-05]
+- **Card details.** Buyers pay in the payment provider's own form, so card and wallet details never reach the agent.[^aw-04]
+- **When money is taken.** INSTANT charges now. FUTURE authorizes now and captures later. SETUP lets the buyer approve a maximum amount for later charges without the buyer present; it is Stripe only.[^aw-05]
+- **Merchant controls.** Merchants set spending limits through AgentCore policy and stay the [merchant of record](../glossary.md#merchant-of-record), with their existing provider, fraud and dispute processes.[^aw-04]
+- **Regions.** US East (N. Virginia), US East (Ohio), US West (Oregon), Europe (Ireland) and Europe (Paris). Prices are on a separate AWS pricing page and are unknown here.[^aw-04]
+
 ## What is still unknown?
 
 - The list of AWS Regions where AgentCore payments is available. AWS says only "all AWS Regions where AgentCore payments is available".[^aw-01]
@@ -85,6 +96,8 @@ AWS also says AgentCore payments offers a ready-to-use Coinbase x402 Bazaar MCP 
 [^aw-03]: [Amazon Bedrock AgentCore payments: Enable secure microtransaction payments for AI agents](../sources/aw-03.md). Amazon Web Services (AgentCore Developer Guide), official, retrieved 2026-11-20.
 [^aw-01]: [AWS Marketplace now supports agentic payments with AgentCore](../sources/aw-01.md). Amazon Web Services, official, retrieved 2026-11-20.
 [^cb-12]: [System Update: Take control of your money with Coinbase](../sources/cb-12.md). Coinbase, official, retrieved 2026-11-20.
+[^aw-04]: [Amazon Bedrock AgentCore payments now supports agentic e-commerce](../sources/aw-04.md). Amazon Web Services, official, retrieved 2026-11-30.
+[^aw-05]: [AgentCore payments concepts](../sources/aw-05.md). Amazon Web Services, official, retrieved 2026-11-30.
 
 ---
 

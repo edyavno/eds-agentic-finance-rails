@@ -282,10 +282,10 @@
       "kind": "payment-protocol",
       "page": "payments/agentcore-payments.md",
       "page_status": "current",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-11-30",
       "summary": "AWS service that lets an agent pay for APIs, MCP servers and content over x402 and MPP within a per-session budget. Since 2026-11-19 it can also pay AWS Marketplace sellers in US dollars on the AWS bill, with no crypto wallet.",
       "operator": "Amazon Web Services (AWS)",
-      "agent_can": "Pay for paid APIs, MCP servers and web content over x402 and the Machine Payments Protocol, through a configured wallet provider, and pay x402-enabled AWS Marketplace sellers per request in US dollars on the AWS bill",
+      "agent_can": "Pay for paid APIs, MCP servers and web content over x402 and the Machine Payments Protocol, through a configured wallet provider, and pay x402-enabled AWS Marketplace sellers per request in US dollars on the AWS bill. Since 2026-11-29 it can also add checkout to shopping agents through Stripe, PayPal and Amazon Pay, with the buyer approving the exact items and total",
       "user_controls": "Each payment session has a budget limit and an expiry, and further payments are denied once either is reached. Developers can also set spending limits and approved sellers with AgentCore policy, and AWS Marketplace purchases appear in AWS CloudTrail and AWS Cost Explorer",
       "mcp_server": "unknown",
       "endpoint": "unknown",
@@ -318,6 +318,11 @@
           {
             "id": "aw-03",
             "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/payments.html",
+            "authority": "official"
+          },
+          {
+            "id": "aw-04",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
             "authority": "official"
           }
         ],
@@ -366,6 +371,16 @@
           "id": "aw-03",
           "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/payments.html",
           "card": "sources/aw-03.md"
+        },
+        {
+          "id": "aw-04",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+          "card": "sources/aw-04.md"
+        },
+        {
+          "id": "aw-05",
+          "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/payments-concepts.html",
+          "card": "sources/aw-05.md"
         },
         {
           "id": "cb-12",
@@ -725,6 +740,11 @@
           "id": "pm-29",
           "url": "https://investors.klarna.com/News--Events/news/news-details/2026/Adyen-Merchants-Can-Now-Offer-Klarna-in-AI-Agent-Checkout/default.aspx",
           "card": "sources/pm-29.md"
+        },
+        {
+          "id": "sh-01",
+          "url": "https://changelog.shopify.com/posts/manage-whether-ai-agents-can-buy-your-products-for-shoppers-through-chatgpt",
+          "card": "sources/sh-01.md"
         }
       ],
       "unknown_fields": [
@@ -1015,6 +1035,11 @@
           "id": "sp-04",
           "url": "https://x.com/ernietedeschi/status/2123852064027471901",
           "card": "sources/sp-04.md"
+        },
+        {
+          "id": "sp-05",
+          "url": "https://x.com/ernietedeschi/status/2126761033972727947",
+          "card": "sources/sp-05.md"
         }
       ],
       "unknown_fields": [
@@ -1290,6 +1315,11 @@
       },
       "sources": [
         {
+          "id": "aw-04",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+          "card": "sources/aw-04.md"
+        },
+        {
           "id": "pm-10",
           "url": "https://developer.paypal.com/ai-tools/mcp-server",
           "card": "sources/pm-10.md"
@@ -1551,6 +1581,16 @@
       },
       "sources": [
         {
+          "id": "aw-04",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+          "card": "sources/aw-04.md"
+        },
+        {
+          "id": "aw-05",
+          "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/payments-concepts.html",
+          "card": "sources/aw-05.md"
+        },
+        {
           "id": "pm-07",
           "url": "https://github.com/agentic-commerce-protocol/agentic-commerce-protocol",
           "card": "sources/pm-07.md"
@@ -1602,6 +1642,74 @@
         }
       ],
       "unknown_fields": []
+    },
+    {
+      "id": "truelayer",
+      "section": "payment",
+      "title": "TrueLayer agentic Pay by Bank",
+      "kind": "payment-protocol",
+      "page": "payments/truelayer.md",
+      "page_status": "current",
+      "last_verified": "2026-11-30",
+      "summary": "In a UK pilot with Papa Johns, an AI agent paid by Pay by Bank from the customer's linked bank account, within a spending limit the customer set with their bank. The customer approves in the bank app and can cancel at any time.",
+      "operator": "TrueLayer",
+      "agent_can": "Pay a merchant by Pay by Bank from the bank account the customer linked to their merchant account, within the customer's limits (Papa Johns pilot)",
+      "user_controls": "The customer sets a spending limit with their bank that no AI agent can exceed, per merchant or over set periods. Authorisation happens in the customer's bank app, so no credentials are shared with the agent. The bank declines anything above the limit, and the customer can cancel the mandate with the merchant or in their banking app at any time",
+      "mcp_server": "unknown",
+      "endpoint": "unknown",
+      "availability": "A pilot with Papa Johns in the UK, run through the FCA's Supercharged Sandbox. A wider live date, other banks and fees are unknown",
+      "notes": "",
+      "field_sources": {
+        "operator": [
+          {
+            "id": "tl-01",
+            "url": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/",
+            "authority": "official"
+          }
+        ],
+        "agent_can": [
+          {
+            "id": "tl-01",
+            "url": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/",
+            "authority": "official"
+          }
+        ],
+        "user_controls": [
+          {
+            "id": "tl-01",
+            "url": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/",
+            "authority": "official"
+          }
+        ],
+        "availability": [
+          {
+            "id": "tl-01",
+            "url": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/",
+            "authority": "official"
+          },
+          {
+            "id": "fc-03",
+            "url": "https://www.fca.org.uk/firms/innovation/supercharged-sandbox",
+            "authority": "official"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "fc-03",
+          "url": "https://www.fca.org.uk/firms/innovation/supercharged-sandbox",
+          "card": "sources/fc-03.md"
+        },
+        {
+          "id": "tl-01",
+          "url": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/",
+          "card": "sources/tl-01.md"
+        }
+      ],
+      "unknown_fields": [
+        "mcp_server",
+        "endpoint"
+      ]
     },
     {
       "id": "visa-cli",

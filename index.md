@@ -61,6 +61,7 @@ Every page in the wiki, generated from page headers.
 - [Rain Agent Vaults](payments/rain-agent-vaults.md) (current): Rain's funded balance for AI agents. The owner funds a vault and sets rules, and the agent pays with a single-use virtual Visa or Mastercard card issued for each purchase. Sold to companies that build agents.
 - [Robinhood Agentic Credit Card](payments/robinhood-agentic-credit-card.md) (current): A virtual card inside the Robinhood Gold Card that your AI agent uses through the Robinhood Banking MCP. You approve each purchase or set a required monthly limit.
 - [Stripe](payments/stripe.md) (current): Stripe offers shared payment tokens, which give a seller scoped, time-limited use of a customer's payment method for agent purchases, plus an official MCP server at mcp.stripe.com.
+- [TrueLayer agentic Pay by Bank](payments/truelayer.md) (current): In a UK pilot with Papa Johns, an AI agent paid by Pay by Bank from the customer's linked bank account, within a spending limit the customer set with their bank. The customer approves in the bank app and can cancel at any time.
 - [Visa CLI](payments/visa-cli.md) (current): A Visa Crypto Labs product: after a US Visa card check, an agent gets a signing key, is listed in the Visa Agent Directory, and can take paid tasks and pay HTTP 402 requests in OUSD within limits the owner set.
 - [Visa Intelligent Commerce](payments/visa-intelligent-commerce.md) (current): Visa's agent payments program: approved agent builders get tokenized Visa credentials, network-level controls and consumer-approved purchase instructions.
 - [x402](payments/x402.md) (current): An open payment standard built on HTTP 402 Payment Required: the server asks for payment inside the request, and the client pays and retries. Coinbase uses it.
@@ -148,7 +149,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (274)
+## Sources (282)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -184,6 +185,8 @@ Every page in the wiki, generated from page headers.
 | [aw-01](sources/aw-01.md): AWS Marketplace now supports agentic payments with AgentCore | Amazon Bedrock AgentCore payments | Amazon Web Services | official | 2026-11-20 |
 | [aw-02](sources/aw-02.md): Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments | Amazon Bedrock AgentCore payments | Amazon Web Services (AWS Machine Learning Blog) | official | 2026-11-20 |
 | [aw-03](sources/aw-03.md): Amazon Bedrock AgentCore payments: Enable secure microtransaction payments for AI agents | Amazon Bedrock AgentCore payments | Amazon Web Services (AgentCore Developer Guide) | official | 2026-11-20 |
+| [aw-04](sources/aw-04.md): Amazon Bedrock AgentCore payments now supports agentic e-commerce | AgentCore payments | Amazon Web Services | official | 2026-11-30 |
+| [aw-05](sources/aw-05.md): AgentCore payments concepts | AgentCore payments | Amazon Web Services | official | 2026-11-30 |
 | [ax-01](sources/ax-01.md): AXS Pioneers Agentic Bill Payments in South-East Asia, Opening Its Bill Payment Network to AI-Powered Partners | AXS agentic bill payments | AXS | official | 2026-11-20 |
 | [bb-01](sources/bb-01.md): Agentic payments: when payments learn to think | Agentic payments | Deutsche Bundesbank | official | 2026-11-29 |
 | [bk-01](sources/bk-01.md): Booking.com: Terms and Conditions (Customer terms of service) | Booking.com | Booking.com | official | 2026-11-18 |
@@ -225,6 +228,7 @@ Every page in the wiki, generated from page headers.
 | [eb-01](sources/eb-01.md): User Agreement \| eBay | eBay | eBay | official | 2026-11-15 |
 | [fc-01](sources/fc-01.md): Our approach to Agentic AI | Agentic AI regulation | Financial Conduct Authority | official | 2026-11-25 |
 | [fc-02](sources/fc-02.md): Using AI agents | Agentic AI regulation | Financial Conduct Authority | official | 2026-11-25 |
+| [fc-03](sources/fc-03.md): Supercharged Sandbox | TrueLayer | Financial Conduct Authority | official | 2026-11-30 |
 | [fr-01](sources/fr-01.md): Speech by Governor Barr: Some Potential Financial Stability Implications of Artificial Intelligence | Banks and outside agents | Board of Governors of the Federal Reserve System | official | 2026-11-23 |
 | [ft-01](sources/ft-01.md): Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026 | agentic commerce | Forter | official | 2026-11-27 |
 | [ft-02](sources/ft-02.md): Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026 | personal agents | Forter | official | 2026-11-30 |
@@ -370,6 +374,8 @@ Every page in the wiki, generated from page headers.
 | [pv-02](sources/pv-02.md): paymove for agents | paymove | paymove | official | 2026-11-27 |
 | [ra-01](sources/ra-01.md): Personal agents are shopping this holiday season | personal agents | Cloudflare | official | 2026-11-27 |
 | [ra-02](sources/ra-02.md): Cloudflare Radar BFCM 2026 official data feed | personal agents | Cloudflare | official | 2026-11-30 |
+| [ra-03](sources/ra-03.md): Cloudflare Radar BFCM 2026 page text: which personal agents appear | personal agents | Cloudflare | official | 2026-11-30 |
+| [ra-04](sources/ra-04.md): Cloudflare Radar Bots Directory: Grok Bot | personal agents | Cloudflare | official | 2026-11-30 |
 | [rh-01](sources/rh-01.md): Onboarding an external agent \| Robinhood | Robinhood | Robinhood | official | 2026-11-19 |
 | [rh-02](sources/rh-02.md): Robinhood MCP Server: What 73 Tools and an OAuth Handshake Look Like Up Close — DeskTested | Robinhood | DeskTested | third-party | 2026-11-12 |
 | [rh-04](sources/rh-04.md): Trading with your agent \| Robinhood | Robinhood | Robinhood | official | 2026-11-19 |
@@ -390,14 +396,17 @@ Every page in the wiki, generated from page headers.
 | [sc-03](sources/sc-03.md): How are orders approved and protected when using Scalable MCP? \| Scalable Capital Help Center | Scalable Capital | Scalable Capital Help Center | official | 2026-11-19 |
 | [sd-01](sources/sd-01.md): Know Your Human (KYH): Fraud prevention for agentic commerce | Sardine Know Your Human | Sardine | official | 2026-11-20 |
 | [sd-02](sources/sd-02.md): Know Your Human (KYH) for Agentic Commerce \| Sardine | Sardine Know Your Human | Sardine | official | 2026-11-20 |
+| [sh-01](sources/sh-01.md): Manage agentic checkout for ChatGPT | Merchants and outside agents | Shopify | official | 2026-11-30 |
 | [so-01](sources/so-01.md): Solana Foundation Launches Pay.sh in Collaboration with Google Cloud | pay.sh | Solana Foundation | official | 2026-11-23 |
 | [sp-01](sources/sp-01.md): Stripe helps Meta Muse shop with Link | Link wallet for agents | Stripe | official | 2026-11-18 |
 | [sp-02](sources/sp-02.md): Giving agents the ability to pay (Stripe) | Link wallet for agents | Stripe | official | 2026-11-18 |
 | [sp-03](sources/sp-03.md): Helping personal agents shop more intelligently and reliably with Link (Stripe) | Link wallet for agents | Stripe | official | 2026-11-18 |
 | [sp-04](sources/sp-04.md): Ernie Tedeschi on X: "The agentic story on the eve of the 2026 holiday season" | Link wallet for agents | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-11-22 |
+| [sp-05](sources/sp-05.md): Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest agentic day so far" | Link wallet for agents | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-11-30 |
 | [st-01](sources/st-01.md): 'Talk to transact': Starling customers can use their voice to send money | Starling Bank | Starling Bank | official | 2026-11-18 |
 | [tc-01](sources/tc-01.md): More banks say customers using AI agents are on their own — even if they get hacked (TechCrunch) | Banks (Citi, JPMorgan, Bank of America, PNC, Citizens) | TechCrunch | third-party | 2026-11-20 |
 | [tg-01](sources/tg-01.md): Terms & Conditions : Target | Target | Target | official | 2026-11-18 |
+| [tl-01](sources/tl-01.md): Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment | TrueLayer | TrueLayer | official | 2026-11-30 |
 | [tt-01](sources/tt-01.md): GitHub - tastytrade/tastytrade-mcp: MCP server for the tastytrade open API: quotes, positions, balances, and dry-run-gated order flow for LLM agents.  | tastytrade | tastytrade (GitHub) | official | 2026-11-12 |
 | [tt-02](sources/tt-02.md): Open API MCP Brings AI to Your tastytrade Account | tastytrade | tastytrade | official | 2026-11-12 |
 | [tt-03](sources/tt-03.md): MCP Server · tastytrade Developer Docs | tastytrade | tastytrade Developer Docs | official | 2026-11-12 |

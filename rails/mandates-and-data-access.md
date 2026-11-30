@@ -61,6 +61,10 @@ On 2026-11-19 the Monetary Authority of Singapore (MAS) spoke about who is respo
 
 Rules and risk are background here, not a focus. A January 27, 2026 FINRA blog, "Emerging Trend in [GenAI](../glossary.md#genai): Observations on AI Agents," discusses member firms' use of AI agents.[^id-05] FINRA's 2026 Annual Regulatory Oversight Report has a GenAI section on emerging agent trends, describing AI agents as systems that can autonomously perform and complete tasks on behalf of a user.[^id-06]
 
+## How does a bank-set limit work for an agent payment?
+
+In a UK pilot with Papa Johns, TrueLayer says an AI agent paid by [Pay by Bank](../glossary.md#pay-by-bank) using Lloyds' and NatWest's [variable recurring payment](../glossary.md#variable-recurring-payments-vrp) APIs. The customer sets up the mandate once, with limits per merchant or over set periods; the bank checks every payment and declines anything above the limit, and the customer can cancel at any time.[^tl-01] It ran in the FCA's Supercharged Sandbox.[^fc-03] See [TrueLayer agentic Pay by Bank](../payments/truelayer.md).
+
 ## Sources
 
 [^pm-13]: [AP2 - Agent Payments Protocol Documentation](../sources/pm-13.md). AP2 Protocol, official, retrieved 2026-11-12.
@@ -81,6 +85,8 @@ Rules and risk are background here, not a focus. A January 27, 2026 FINRA blog, 
 [^jp-02]: [Digital Services Agreement (J.P. Morgan Chase)](../sources/jp-02.md). JPMorgan Chase, official, retrieved 2026-11-20.
 [^id-05]: [Emerging Trend in GenAI: Observations on AI Agents](../sources/id-05.md). FINRA, official, retrieved 2026-11-12.
 [^id-06]: [GenAI: Continuing and Emerging Trends (FINRA 2026 oversight report)](../sources/id-06.md). FINRA, official, retrieved 2026-11-12.
+[^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](../sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.
+[^fc-03]: [Supercharged Sandbox](../sources/fc-03.md). Financial Conduct Authority, official, retrieved 2026-11-30.
 
 ---
 

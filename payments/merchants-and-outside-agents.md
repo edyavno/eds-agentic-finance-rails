@@ -73,6 +73,13 @@ Forter's own Agentic BFCM page, retrieved at about 1:16 PM ET the same day, repo
 
 The two reports measure different things (requests on Cloudflare's network, and orders Forter identified on its merchant network) and should not be read as the same series.
 
+## Can merchants let agents check out?
+
+Some platforms now let merchants choose to sell through agents.
+
+- **Shopify.** Since 2026-11-23, Shopify's agentic checkout, formerly called direct checkout, lets AI agents buy a store's products for shoppers through its Shopify checkout, now including ChatGPT. For eligible stores it is on by default when Manage for me or Automatically enable new channels is on, and existing opt-outs still apply. Merchants can turn it off in ChatGPT settings in Agentic Storefronts.[^sh-01] Which protocol it uses and which stores are eligible are unknown.
+- **AWS.** Since 2026-11-29, AgentCore payments lets developers add checkout to shopping agents through Stripe, PayPal and Amazon Pay, with merchants staying the merchant of record. See [AgentCore payments](agentcore-payments.md).[^aw-04]
+
 ## Related
 
 - [Banks and outside agents](../personal-money/banks-and-outside-agents.md): the same question for bank accounts.
@@ -100,6 +107,8 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^sd-02]: [Know Your Human (KYH) for Agentic Commerce - Sardine](../sources/sd-02.md). Sardine, official, retrieved 2026-11-20.
 [^ra-01]: [Personal agents are shopping this holiday season](../sources/ra-01.md). Cloudflare, official, retrieved 2026-11-27.
 [^ft-01]: [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](../sources/ft-01.md). Forter, official, retrieved 2026-11-27.
+[^sh-01]: [Manage agentic checkout for ChatGPT](../sources/sh-01.md). Shopify, official, retrieved 2026-11-30.
+[^aw-04]: [Amazon Bedrock AgentCore payments now supports agentic e-commerce](../sources/aw-04.md). Amazon Web Services, official, retrieved 2026-11-30.
 
 ---
 

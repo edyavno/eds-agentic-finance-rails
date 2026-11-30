@@ -123,6 +123,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Connect Claude - AgentBank docs](ag-06.md) | AgentBank | official | 2026-11-19 |
 | [Account revocation - AgentBank docs](ag-07.md) | AgentBank | official | 2026-11-19 |
 | [Configure thresholds - AgentBank docs](ag-08.md) | AgentBank | official | 2026-11-19 |
+| [Amazon Bedrock AgentCore payments now supports agentic e-commerce](aw-04.md) | Amazon Web Services | official | 2026-11-30 |
+| [AgentCore payments concepts](aw-05.md) | Amazon Web Services | official | 2026-11-30 |
 | [GitHub - agentic-commerce-protocol/agentic-commerce-protocol: The Agentic Commerce Protocol (ACP) is an interaction model and open standard for connec](pm-07.md) | ACP (GitHub) | official | 2026-11-12 |
 | [NETS and Ant International Deepen Partnership to Empower Singapore’s Businesses for a Future in Agentic Commerce with Agentic Mobile Protocol](nt-01.md) | NETS (Network for Electronic Transfers) | official | 2026-11-20 |
 | [Agentic payments: when payments learn to think](bb-01.md) | Deutsche Bundesbank | official | 2026-11-29 |
@@ -153,6 +155,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Giving agents the ability to pay (Stripe)](sp-02.md) | Stripe | official | 2026-11-18 |
 | [Helping personal agents shop more intelligently and reliably with Link (Stripe)](sp-03.md) | Stripe | official | 2026-11-18 |
 | [Ernie Tedeschi on X: "The agentic story on the eve of the 2026 holiday season"](sp-04.md) | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-11-22 |
+| [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest agentic day so far"](sp-05.md) | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-11-30 |
 | [Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (Ant International page)](an-01.md) | Mastercard (posted by Ant International) | official | 2026-11-20 |
 | [Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (PR Newswire)](an-02.md) | Mastercard (via PR Newswire) | official | 2026-11-20 |
 | [Mastercard Agent Pay: secure, scalable and trusted agentic AI](pm-05.md) | Mastercard | official | 2026-11-12 |
@@ -164,6 +167,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [GitHub - Mastercard/developers-agent-toolkit](pm-21.md) | Mastercard (GitHub) | official | 2026-11-19 |
 | [Mastercard unveils new tools and collaborations to power smarter, safer agentic commerce](pm-22.md) | Mastercard | official | 2026-11-19 |
 | [Mastercard Open Finance US (Mastercard Developers documentation)](pm-24.md) | Mastercard Developers | official | 2026-11-19 |
+| [Manage agentic checkout for ChatGPT](sh-01.md) | Shopify | official | 2026-11-30 |
 | [pay.sh](pm-33.md) | pay.sh | official | 2026-11-23 |
 | [Solana Foundation Launches Pay.sh in Collaboration with Google Cloud](so-01.md) | Solana Foundation | official | 2026-11-23 |
 | [AI Payments](pv-01.md) | paymove | official | 2026-11-27 |
@@ -185,6 +189,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Model Context Protocol (MCP) \| Stripe Documentation (Markdown version)](pm-18.md) | Stripe Docs | official | 2026-11-19 |
 | [Give your agents controlled access to analyze your data and move funds](pm-30.md) | Stripe | official | 2026-11-23 |
 | [Issuing for agents - Stripe Documentation](pm-31.md) | Stripe Docs | official | 2026-11-23 |
+| [Supercharged Sandbox](fc-03.md) | Financial Conduct Authority | official | 2026-11-30 |
+| [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](tl-01.md) | TrueLayer | official | 2026-11-30 |
 | [Visa CLI docs: Introduction](pm-27.md) | Visa CLI docs (Visa Crypto Labs) | official | 2026-11-23 |
 | [Visa CLI docs: What's live today](pm-28.md) | Visa CLI docs (Visa Crypto Labs) | official | 2026-11-23 |
 | [Visa Developer Center](pm-01.md) | Visa Developer | official | 2026-11-12 |
@@ -353,6 +359,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](ft-01.md) | Forter | official | 2026-11-27 |
 | [Personal agents are shopping this holiday season](ra-01.md) | Cloudflare | official | 2026-11-27 |
 | [Cloudflare Radar BFCM 2026 official data feed](ra-02.md) | Cloudflare | official | 2026-11-30 |
+| [Cloudflare Radar BFCM 2026 page text: which personal agents appear](ra-03.md) | Cloudflare | official | 2026-11-30 |
+| [Cloudflare Radar Bots Directory: Grok Bot](ra-04.md) | Cloudflare | official | 2026-11-30 |
 | [Make Holiday Shopping Agent-Ready with Visa TAP](ak-01.md) | Akamai | official | 2026-11-25 |
 
 ### Trading

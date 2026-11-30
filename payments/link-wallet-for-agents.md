@@ -259,6 +259,16 @@ The attached chart's category split, for the last seven days through November 19
 | Who is included | The article says Link Agent Wallet powers payments for personal agents including Muse, Instinct, and Grok. The spend figures are for Link agent spend as a whole, not for any one app. |
 | Unknown | Dollar amounts and user counts. |
 
+## What happened on Black Friday 2026?
+
+On 2026-11-28 Stripe's chief economist, again on his personal X account rather than in an official Stripe release, said Black Friday, 27 November 2026, was the busiest day so far for agentic spending in Link data, which he calls "one slice of Stripe’s total agentic transactions".[^sp-05]
+
+- Volume was up 36% and transaction count up 32% against the prior peak day, 25 November.[^sp-05]
+- Against the Friday before, spend rose 95%, purchases 71%, and the number of shoppers using agents 49%. One-third of Black Friday agentic shoppers were making their first agentic purchase.[^sp-05]
+- Retail was the largest share of agentic spend that day, double its October average. Over the past 7 days, he says, agentic spending reached 99x its September 1 level.[^sp-05]
+
+Dollar amounts and user counts are unknown.
+
 ## Unknown
 
 - Whether Link's agent wallet has an official MCP server or a public endpoint for consumer agents. The cited posts describe a command-line tool and APIs but no MCP address.
@@ -280,6 +290,7 @@ More on payments: [Payments](README.md).
 [^bl-13]: [JPMorgan Stops AI Agents From Using Customer Credit Cards (PYMNTS)](../sources/bl-13.md). PYMNTS, third-party, retrieved 2026-11-19.
 [^sp-03]: [Helping personal agents shop more intelligently and reliably with Link (Stripe)](../sources/sp-03.md). Stripe, official, retrieved 2026-11-18.
 [^sp-04]: [Ernie Tedeschi on X: "The agentic story on the eve of the 2026 holiday season"](../sources/sp-04.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-22.
+[^sp-05]: [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest agentic day so far"](../sources/sp-05.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-30.
 
 ---
 

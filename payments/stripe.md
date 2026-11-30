@@ -95,6 +95,10 @@ Stripe also runs Link, a consumer wallet that gives an agent a one-time-use card
 
 Visa lists Stripe among the initial participants in its [Agentic Ready](../glossary.md#agentic-ready) program for the acceptance ecosystem, announced 2026-11-17. Stripe says it is testing ways to recognize agent-initiated payments, strengthen merchant controls and improve approval rates.[^pm-26] Visa's release for Europe, dated 2026-11-18, also lists Stripe among its more than 85 initial acceptance participants there.[^pm-25] See [Visa Intelligent Commerce](visa-intelligent-commerce.md).
 
+## AgentCore checkout
+
+Since 2026-11-29, AWS's AgentCore payments can connect shopping agents to Stripe for checkout. Its SETUP mode, which lets a buyer approve a maximum amount for later charges, is Stripe only. See [AgentCore payments](agentcore-payments.md#how-does-checkout-for-shopping-agents-work).[^aw-04][^aw-05]
+
 ## Unknown
 
 Fees for shared payment tokens. No cited source confirms it, so the wiki says unknown.
@@ -115,6 +119,8 @@ All programs: [Payments](README.md).
 [^sp-01]: [Stripe helps Meta Muse shop with Link](../sources/sp-01.md). Stripe, official, retrieved 2026-11-18.
 [^pm-26]: [CORRECTING and REPLACING Visa Expands Agentic Ready to Help Scale Trusted AI Commerce Globally](../sources/pm-26.md). Visa, official, retrieved 2026-11-20.
 [^pm-25]: [Visa Expands Agentic Ready to Help Scale Trusted AI Commerce across Europe](../sources/pm-25.md). Visa (Visa UK newsroom), official, retrieved 2026-11-20.
+[^aw-04]: [Amazon Bedrock AgentCore payments now supports agentic e-commerce](../sources/aw-04.md). Amazon Web Services, official, retrieved 2026-11-30.
+[^aw-05]: [AgentCore payments concepts](../sources/aw-05.md). Amazon Web Services, official, retrieved 2026-11-30.
 
 ---
 

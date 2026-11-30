@@ -246,6 +246,10 @@ Practice trading with simulated money. Also called paper mode.
 
 A sign-in method that uses your device's fingerprint, face scan or PIN instead of a password. It is tied to your device and the site you made it for, so it cannot be typed into a fake page.
 
+## Pay by Bank
+
+Paying straight from a bank account through [open banking](#open-banking), instead of with a card. In [TrueLayer's](payments/truelayer.md) UK pilot with Papa Johns, an AI agent paid this way from the customer's linked bank account, within a limit the customer set with their bank.[^tl-01]
+
 ## Payment handler
 
 A published way for a payment provider to plug into an agent checkout. Adyen built its Klarna integration on Klarna's open payment-handler specification. The announcement does not link that specification, so its URL is unknown.[^pm-29]
@@ -334,6 +338,10 @@ A Visa protocol that lets a merchant check an agent's identity using HTTP Messag
 
 User acceptance testing. A test environment used to try a system before using the live one. See also [sandbox](#sandbox).
 
+## Variable recurring payments (VRP)
+
+An open banking payment set up by a [mandate](#mandates). In TrueLayer's description, the customer sets up the mandate once, choosing spending limits per merchant or over set periods, and the bank checks every payment against them. TrueLayer says its Papa Johns pilot was the first use of Lloyds' and NatWest's VRP APIs for agentic payments; the bank declines anything above the customer's limit, and the customer can cancel at any time.[^tl-01]
+
 ## Verifiable Intent
 
 Mastercard's way of tying a customer's approval of a specific purchase to the payment, so the payment can be checked against what the customer approved.
@@ -374,6 +382,7 @@ A protocol for paying for a resource as part of a web request, often used so an 
 [^sd-01]: [Know Your Human (KYH): Fraud prevention for agentic commerce](sources/sd-01.md). Sardine, official, retrieved 2026-11-20.
 [^aw-03]: [Amazon Bedrock AgentCore payments: Enable secure microtransaction payments for AI agents](sources/aw-03.md). Amazon Web Services (AgentCore Developer Guide), official, retrieved 2026-11-20.
 [^pm-27]: [Visa CLI docs: Introduction](sources/pm-27.md). Visa CLI docs (Visa Crypto Labs), official, retrieved 2026-11-23.
+[^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.
 [^pm-29]: [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](sources/pm-29.md). Klarna and Adyen (Business Wire release on Klarna's investor site), official, retrieved 2026-11-23.
 [^pm-03]: [GitHub - visa/trusted-agent-protocol: Establishing a universal standard of trust between AI agents and merchants for the next phase of agentic commerc](sources/pm-03.md). Visa (GitHub), official, retrieved 2026-11-12.
 [^pm-28]: [Visa CLI docs: What's live today](sources/pm-28.md). Visa CLI docs (Visa Crypto Labs), official, retrieved 2026-11-23.

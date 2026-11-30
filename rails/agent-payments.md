@@ -30,6 +30,7 @@ AI agents pay through card-network programs, limited payment tokens, open commer
 | [Cashfree Wallet](../payments/cashfree-wallet.md) | A wallet in India whose AgentPay MCP server pays everyday bills through [BBPS](../glossary.md#bbps), within a budget or mandate the user approved | [^cf-01][^cf-02][^cf-03] |
 | [paymove](../payments/paymove.md) | Agents in Poland can browse a catalog and pay with [BLIK](../glossary.md#blik); each payment is confirmed in the customer's banking app. An x402 balance mode exists but is switched off | [^pv-01] |
 | [GoCardless agentic payments](../payments/gocardless.md) | A GoCardless-hosted MCP server can set up a Direct Debit mandate or take a one-off bank payment, with a secure form and final approval. Early access in the UK, in the FCA AI Live Testing programme | [^gc-01][^gc-02] |
+| [TrueLayer agentic Pay by Bank](../payments/truelayer.md) | In a UK pilot with Papa Johns, an AI agent paid by Pay by Bank over Lloyds' and NatWest's variable recurring payment APIs, within a limit the customer set with their bank. Run in the FCA's Supercharged Sandbox | [^tl-01][^fc-03] |
 | [x402](../payments/x402.md) | Open, HTTP-native payment standard built on HTTP 402 | [^pm-14][^pm-15] |
 | [pay.sh](https://pay.sh/) | A client and gateway for x402 and MPP payments in stablecoins on Solana, launched 2026-05-05 by the Solana Foundation with Google Cloud | [^pm-33][^so-01] |
 | [Amazon Bedrock AgentCore payments](../payments/agentcore-payments.md) | AWS service for agents to pay over x402 and MPP within per-session budgets. Since 2026-11-19 it can also pay AWS Marketplace sellers in US dollars on the AWS bill | [^aw-01][^aw-03] |
@@ -104,6 +105,8 @@ The Agentic Mobile Protocol ([AMP](../glossary.md#agentic-mobile-protocol-amp)) 
 [^pv-01]: [AI Payments](../sources/pv-01.md). paymove, official, retrieved 2026-11-27.
 [^gc-01]: [Take payments through AI agents](../sources/gc-01.md). GoCardless, official, retrieved 2026-11-27.
 [^gc-02]: [What we learned building the UK’s first agentic bank payment](../sources/gc-02.md). GoCardless, official, retrieved 2026-11-27.
+[^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](../sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.
+[^fc-03]: [Supercharged Sandbox](../sources/fc-03.md). Financial Conduct Authority, official, retrieved 2026-11-30.
 [^pm-15]: [x402 specification v2](../sources/pm-15.md). x402 Foundation (GitHub), official, retrieved 2026-11-12.
 [^pm-33]: [pay.sh](../sources/pm-33.md). pay.sh, official, retrieved 2026-11-23.
 [^so-01]: [Solana Foundation Launches Pay.sh in Collaboration with Google Cloud](../sources/so-01.md). Solana Foundation, official, retrieved 2026-11-23.
