@@ -18,7 +18,9 @@ These sources are not one series and should not be added together. Some Adobe fi
 - **Adobe.** U.S. online spend, which is not specifically about agents, was $7.1 billion on Thanksgiving and $13.1 billion on Black Friday, both actuals.[^ad-01][^ad-02]
 - **Accertify.** On Black Friday, 55% of merchants experienced agent-facilitated transactions, but it appeared in well under 1% of all purchases.[^ac-01]
 - **Stripe Link (third-party).** Black Friday was the busiest agentic day so far; against the prior Friday, spend rose 95%, purchases 71%, and shoppers 49%.[^sp-05]
-- **Cloudflare Radar.** In the last 7 days versus 1–7 October, the change in requests to cart, payment and purchase pages was 526.4 for all personal agents and 925.0 for Muse; 98.3% of personal-agent requests were allowed.[^ra-02]
+- **Cloudflare Radar.** In the last 7 days versus 1–7 October, requests to cart, payment and purchase pages were up 526.4% for all personal agents and up 925.0% for Muse; 98.3% of personal-agent requests were allowed.[^ra-02]
+
+No source published total counts or dollar totals for agent shopping. The only totals on this page cover all online shopping, agents and people together, such as Adobe's $7.1 billion Thanksgiving and $13.1 billion Black Friday U.S. online spend.[^ad-01][^ad-02]
 
 Coverage is limited. Forter's public daily API, in the reading at about 12:13 AM ET (America/New_York) on 30 November 2026, ended on Saturday, 28 November 2026.[^ft-03] A later reading at about 11:17 AM ET the same day includes Sunday, 29 November 2026.[^ft-04] Adobe's spending table left Saturday and Sunday blank.[^ad-01] Radar's hourly series ends at 10:00 PM ET on Sunday, 29 November 2026.[^ra-02]
 
@@ -28,19 +30,19 @@ Forter reports orders and spend it identified as placed by AI agents on its merc
 
 <figure class="afr-cheatsheet-visual" id="chart-forter-mix">
 <svg role="img" viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-forter-mix-title chart-forter-mix-desc">
-  <title id="chart-forter-mix-title">Forter share of agentic orders, 22–28 Nov</title>
+  <title id="chart-forter-mix-title">Forter share of agentic orders, 22–28 Nov, percent</title>
   <desc id="chart-forter-mix-desc">Forter vendor-reported actuals for share of agentic orders over the last 7 days, 22–28 November 2026, as shown at about 12:13 AM ET on 30 November 2026: Muse 53 percent, Grok 19 percent, ChatGPT 18 percent, Instinct 6 percent, ChatGPT Agent 2 percent, and Google 2 percent.</desc>
   <rect width="360" height="200" fill="var(--light)"/>
-  <text x="8" y="16" fill="var(--dark)" font-size="13" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Forter share of agentic orders, 22–28 Nov</text>
+  <text x="8" y="16" fill="var(--dark)" font-size="13" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Forter share of agentic orders, 22–28 Nov, percent</text>
   <line x1="118" y1="168" x2="306" y2="168" stroke="var(--lightgray)" stroke-width="1"/>
   <line x1="118.0" y1="28" x2="118.0" y2="168" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="118.0" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0</text>
+  <text x="118.0" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0%</text>
   <line x1="180.66666666666666" y1="28" x2="180.66666666666666" y2="168" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="180.66666666666666" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">20</text>
+  <text x="180.66666666666666" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">20%</text>
   <line x1="243.33333333333331" y1="28" x2="243.33333333333331" y2="168" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="243.33333333333331" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">40</text>
+  <text x="243.33333333333331" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">40%</text>
   <line x1="306.0" y1="28" x2="306.0" y2="168" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="306.0" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">60</text>
+  <text x="306.0" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">60%</text>
   <text x="212.0" y="194" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">Share of agentic orders, percent</text>
   <text x="112" y="41" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Muse</text>
   <rect x="118" y="28" width="166.07" height="16" rx="3" fill="var(--secondary)"/>
@@ -97,26 +99,26 @@ Adobe reports U.S. online spend, which is not specifically about agent shopping,
 
 <figure class="afr-cheatsheet-visual" id="chart-adobe-spend">
 <svg role="img" viewBox="0 0 360 176" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-adobe-spend-title chart-adobe-spend-desc">
-  <title id="chart-adobe-spend-title">Adobe: U.S. online spend on key dates</title>
+  <title id="chart-adobe-spend-title">Adobe: U.S. online spend on key dates, $ billions</title>
   <desc id="chart-adobe-spend-desc">Adobe Digital Insights vendor-reported U.S. online spend in billions, as shown at about 12:13 AM ET on 30 November 2026: Thanksgiving 7.1, Black Friday 13.1, both actuals. Saturday, Sunday, and Cyber Monday were blank on the key-dates table, so those values are unknown. These figures are not specifically about agent shopping.</desc>
   <rect width="360" height="176" fill="var(--light)"/>
-  <text x="8" y="16" fill="var(--dark)" font-size="13" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Adobe: U.S. online spend on key dates</text>
+  <text x="8" y="16" fill="var(--dark)" font-size="13" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Adobe: U.S. online spend on key dates, $ billions</text>
   <line x1="118" y1="144" x2="306" y2="144" stroke="var(--lightgray)" stroke-width="1"/>
   <line x1="118.0" y1="28" x2="118.0" y2="144" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="118.0" y="156" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0</text>
+  <text x="118.0" y="156" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">$0</text>
   <line x1="180.66666666666666" y1="28" x2="180.66666666666666" y2="144" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="180.66666666666666" y="156" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">5</text>
+  <text x="180.66666666666666" y="156" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">$5</text>
   <line x1="243.33333333333331" y1="28" x2="243.33333333333331" y2="144" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="243.33333333333331" y="156" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">10</text>
+  <text x="243.33333333333331" y="156" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">$10</text>
   <line x1="306.0" y1="28" x2="306.0" y2="144" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="306.0" y="156" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">15</text>
-  <text x="212.0" y="170" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">U.S. online spend, billions</text>
+  <text x="306.0" y="156" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">$15</text>
+  <text x="212.0" y="170" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">U.S. online spend, $ billions</text>
   <text x="112" y="41" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Thanksgiving</text>
   <rect x="118" y="28" width="88.99" height="16" rx="3" fill="var(--secondary)"/>
-  <text x="210.99" y="40" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">7.1</text>
+  <text x="210.99" y="40" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">$7.1B</text>
   <text x="112" y="65" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Black Friday</text>
   <rect x="118" y="52" width="164.19" height="16" rx="3" fill="var(--tertiary)"/>
-  <text x="286.19" y="64" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">13.1</text>
+  <text x="286.19" y="64" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">$13.1B</text>
   <text x="112" y="89" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Saturday</text>
   <rect x="118" y="76" width="188" height="16" rx="3" fill="none" stroke="var(--lightgray)" stroke-width="1" stroke-dasharray="3 2"/>
   <text x="124" y="88" fill="var(--gray)" font-size="11" font-family="system-ui, -apple-system, sans-serif">unknown</text>
@@ -133,8 +135,8 @@ Adobe reports U.S. online spend, which is not specifically about agent shopping,
 <details class="afr-cheatsheet-sources">
 <summary>Data for this chart</summary>
 <ul>
-<li>Thanksgiving: 7.1 (actual)</li>
-<li>Black Friday: 13.1 (actual)</li>
+<li>Thanksgiving: $7.1 billion (actual)</li>
+<li>Black Friday: $13.1 billion (actual)</li>
 <li>Saturday: unknown (blank on the table)</li>
 <li>Sunday: unknown (blank on the table)</li>
 <li>Cyber Monday: unknown on this table (the holiday report states a $15.1 billion forecast, not plotted)</li>
@@ -143,21 +145,21 @@ Adobe reports U.S. online spend, which is not specifically about agent shopping,
 
 <figure class="afr-cheatsheet-visual" id="chart-adobe-ai-traffic">
 <svg role="img" viewBox="0 0 360 110" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-adobe-ai-traffic-title chart-adobe-ai-traffic-desc">
-  <title id="chart-adobe-ai-traffic-title">Adobe AI-driven traffic to U.S. retail sites</title>
+  <title id="chart-adobe-ai-traffic-title">Adobe AI-driven traffic to U.S. retail sites, year-over-year percent</title>
   <desc id="chart-adobe-ai-traffic-desc">Adobe Digital Insights vendor-reported figures, as shown at about 12:13 AM ET on 30 November 2026: Thanksgiving year-over-year growth accelerated to 163 percent, worded as an actual; overall year-over-year growth is projected to reach 130 percent, a season-long forecast. These are not the same window. A Black Friday, Saturday, or Sunday AI-traffic actual is unknown.</desc>
   <rect width="360" height="110" fill="var(--light)"/>
-  <text x="8" y="16" fill="var(--dark)" font-size="13" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Adobe AI-driven traffic to U.S. retail sites</text>
+  <text x="8" y="16" fill="var(--dark)" font-size="13" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Adobe AI-driven traffic to U.S. retail sites, year-over-year percent</text>
   <line x1="118" y1="84" x2="306" y2="84" stroke="var(--lightgray)" stroke-width="1"/>
   <line x1="118.0" y1="28" x2="118.0" y2="84" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="118.0" y="96" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0</text>
+  <text x="118.0" y="96" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0%</text>
   <line x1="165.0" y1="28" x2="165.0" y2="84" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="165.0" y="96" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">50</text>
+  <text x="165.0" y="96" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">50%</text>
   <line x1="212.0" y1="28" x2="212.0" y2="84" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="212.0" y="96" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">100</text>
+  <text x="212.0" y="96" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">100%</text>
   <line x1="259.0" y1="28" x2="259.0" y2="84" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="259.0" y="96" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">150</text>
+  <text x="259.0" y="96" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">150%</text>
   <line x1="306.0" y1="28" x2="306.0" y2="84" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="306.0" y="96" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">200</text>
+  <text x="306.0" y="96" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">200%</text>
   <text x="212.0" y="108" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">Year-over-year growth, percent</text>
   <text x="112" y="41" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Thanksgiving actual</text>
   <rect x="118" y="28" width="153.22" height="16" rx="3" fill="var(--secondary)"/>
@@ -187,21 +189,21 @@ Accertify reports agent-facilitated transactions and agentic average order value
 
 <figure class="afr-cheatsheet-visual" id="chart-link-black-friday">
 <svg role="img" viewBox="0 0 360 134" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-link-black-friday-title chart-link-black-friday-desc">
-  <title id="chart-link-black-friday-title">Stripe Link agentic change, Black Friday vs prior Friday</title>
+  <title id="chart-link-black-friday-title">Stripe Link agentic percent change, Black Friday vs prior Friday</title>
   <desc id="chart-link-black-friday-desc">Third-party figures from Stripe's chief economist, on a personal X account rather than an official Stripe release, for Link data described as one slice of Stripe's total agentic transactions: on Black Friday, 27 November 2026, versus the prior Friday, spend rose 95 percent, purchases 71 percent, and shoppers 49 percent. Dollar amounts are unknown.</desc>
   <rect width="360" height="134" fill="var(--light)"/>
-  <text x="8" y="16" fill="var(--dark)" font-size="13" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Stripe Link agentic change, Black Friday vs prior Friday</text>
+  <text x="8" y="16" fill="var(--dark)" font-size="13" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Stripe Link agentic percent change, Black Friday vs prior Friday</text>
   <line x1="118" y1="108" x2="306" y2="108" stroke="var(--lightgray)" stroke-width="1"/>
   <line x1="118.0" y1="28" x2="118.0" y2="108" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="118.0" y="120" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0</text>
+  <text x="118.0" y="120" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0%</text>
   <line x1="165.0" y1="28" x2="165.0" y2="108" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="165.0" y="120" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">25</text>
+  <text x="165.0" y="120" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">25%</text>
   <line x1="212.0" y1="28" x2="212.0" y2="108" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="212.0" y="120" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">50</text>
+  <text x="212.0" y="120" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">50%</text>
   <line x1="259.0" y1="28" x2="259.0" y2="108" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="259.0" y="120" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">75</text>
+  <text x="259.0" y="120" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">75%</text>
   <line x1="306.0" y1="28" x2="306.0" y2="108" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="306.0" y="120" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">100</text>
+  <text x="306.0" y="120" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">100%</text>
   <text x="212.0" y="132" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">Change versus the prior Friday, percent</text>
   <text x="112" y="41" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Spend</text>
   <rect x="118" y="28" width="178.60" height="16" rx="3" fill="var(--secondary)"/>
@@ -233,56 +235,57 @@ The charts and numbers in this section come from Cloudflare Radar. They are actu
 
 Cloudflare Radar does not list Grok or Grok Bot separately on its holiday charts.[^ra-02][^ra-03] Cloudflare's bots directory shows Grok Bot signs requests with Web Bot Auth; why either name is missing is unknown.[^ra-04]
 
-In the last 7 days versus 1–7 October, the feed's change in requests to cart, payment and purchase pages was All personal agents 526.4, Muse 925.0, dots 129.7, Gemini Tasks 605.9, and Other 208.8. Personal-agent share of requests was 0.05176% in the last 7 days, against a baseline of 0.01892%.[^ra-02]
+In the last 7 days versus 1–7 October, requests to cart, payment and purchase pages were up 526.4% for all personal agents, 925.0% for Muse, 129.7% for dots, 605.9% for Gemini Tasks, and 208.8% for Other. The combined all-personal-agents rate is lower than Muse's because slower-growing agents pull the combined rate down, and personal agents were still a tiny share of all requests (0.05176% in the last 7 days, against a baseline of 0.01892%), so large percentage jumps start from a small base.[^ra-02]
 
 <figure class="afr-cheatsheet-visual" id="chart-radar-shopping-change">
-<svg role="img" viewBox="0 0 360 176" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-radar-shopping-change-title chart-radar-shopping-change-desc">
-  <title id="chart-radar-shopping-change-title">Shopping-page request change, last 7 days</title>
-  <desc id="chart-radar-shopping-change-desc">Horizontal bars of the Cloudflare Radar official feed change in requests to cart, payment and purchase pages in the last 7 days versus 1–7 October 2026: All personal agents 526.4, Muse 925.0, dots 129.7, Gemini Tasks 605.9, and Other 208.8.</desc>
-  <rect width="360" height="176" fill="var(--light)"/>
-  <text x="8" y="16" fill="var(--dark)" font-size="13" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Shopping-page request change, last 7 days</text>
-  <line x1="118" y1="144" x2="306" y2="144" stroke="var(--lightgray)" stroke-width="1"/>
-  <line x1="118.0" y1="28" x2="118.0" y2="144" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="118.0" y="156" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0</text>
-  <line x1="155.6" y1="28" x2="155.6" y2="144" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="155.6" y="156" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">200</text>
-  <line x1="193.2" y1="28" x2="193.2" y2="144" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="193.2" y="156" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">400</text>
-  <line x1="230.8" y1="28" x2="230.8" y2="144" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="230.8" y="156" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">600</text>
-  <line x1="268.4" y1="28" x2="268.4" y2="144" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="268.4" y="156" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">800</text>
-  <line x1="306.0" y1="28" x2="306.0" y2="144" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="306.0" y="156" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">1000</text>
-  <text x="212.0" y="170" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">Feed change versus 1–7 October</text>
-  <text x="112" y="41" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">All</text>
-  <rect x="118" y="28" width="98.96" height="16" rx="3" fill="var(--secondary)"/>
-  <text x="220.96" y="40" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">526.4</text>
-  <text x="112" y="65" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Muse</text>
-  <rect x="118" y="52" width="173.90" height="16" rx="3" fill="var(--tertiary)"/>
-  <text x="295.90" y="64" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">925.0</text>
-  <text x="112" y="89" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">dots</text>
-  <rect x="118" y="76" width="24.38" height="16" rx="3" fill="color-mix(in srgb, var(--secondary) 55%, var(--light))"/>
-  <text x="146.38" y="88" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">129.7</text>
-  <text x="112" y="113" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Gemini Tasks</text>
-  <rect x="118" y="100" width="113.91" height="16" rx="3" fill="color-mix(in srgb, var(--tertiary) 55%, var(--light))"/>
-  <text x="235.91" y="112" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">605.9</text>
-  <text x="112" y="137" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Other</text>
-  <rect x="118" y="124" width="39.25" height="16" rx="3" fill="var(--darkgray)"/>
-  <text x="161.25" y="136" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">208.8</text>
+<svg role="img" viewBox="0 0 360 196" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-radar-shopping-change-title chart-radar-shopping-change-desc">
+  <title id="chart-radar-shopping-change-title">Percent change in requests to cart, payment and purchase pages, last 7 days vs 1–7 October</title>
+  <desc id="chart-radar-shopping-change-desc">Horizontal bars of the Cloudflare Radar official feed percent change in requests to cart, payment and purchase pages in the last 7 days versus 1–7 October 2026: All personal agents up 526.4 percent, Muse up 925.0 percent, dots up 129.7 percent, Gemini Tasks up 605.9 percent, and Other up 208.8 percent.</desc>
+  <rect width="360" height="196" fill="var(--light)"/>
+  <text x="8" y="14" fill="var(--dark)" font-size="12" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Percent change in requests to cart, payment</text>
+  <text x="8" y="28" fill="var(--dark)" font-size="12" font-family="system-ui, -apple-system, sans-serif" font-weight="600">and purchase pages, last 7 days vs 1–7 October</text>
+  <line x1="118" y1="160" x2="306" y2="160" stroke="var(--lightgray)" stroke-width="1"/>
+  <line x1="118.0" y1="44" x2="118.0" y2="160" stroke="var(--lightgray)" stroke-width="1"/>
+  <text x="118.0" y="172" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0%</text>
+  <line x1="155.6" y1="44" x2="155.6" y2="160" stroke="var(--lightgray)" stroke-width="1"/>
+  <text x="155.6" y="172" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">200%</text>
+  <line x1="193.2" y1="44" x2="193.2" y2="160" stroke="var(--lightgray)" stroke-width="1"/>
+  <text x="193.2" y="172" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">400%</text>
+  <line x1="230.8" y1="44" x2="230.8" y2="160" stroke="var(--lightgray)" stroke-width="1"/>
+  <text x="230.8" y="172" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">600%</text>
+  <line x1="268.4" y1="44" x2="268.4" y2="160" stroke="var(--lightgray)" stroke-width="1"/>
+  <text x="268.4" y="172" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">800%</text>
+  <line x1="306.0" y1="44" x2="306.0" y2="160" stroke="var(--lightgray)" stroke-width="1"/>
+  <text x="306.0" y="172" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">1000%</text>
+  <text x="212.0" y="186" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">Percent change versus 1–7 October</text>
+  <text x="112" y="57" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">All</text>
+  <rect x="118" y="44" width="98.96" height="16" rx="3" fill="var(--secondary)"/>
+  <text x="220.96" y="56" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">+526.4%</text>
+  <text x="112" y="81" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Muse</text>
+  <rect x="118" y="68" width="173.90" height="16" rx="3" fill="var(--tertiary)"/>
+  <text x="287.90" y="80" text-anchor="end" fill="var(--light)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">+925.0%</text>
+  <text x="112" y="105" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">dots</text>
+  <rect x="118" y="92" width="24.38" height="16" rx="3" fill="color-mix(in srgb, var(--secondary) 55%, var(--light))"/>
+  <text x="146.38" y="104" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">+129.7%</text>
+  <text x="112" y="129" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Gemini Tasks</text>
+  <rect x="118" y="116" width="113.91" height="16" rx="3" fill="color-mix(in srgb, var(--tertiary) 55%, var(--light))"/>
+  <text x="235.91" y="128" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">+605.9%</text>
+  <text x="112" y="153" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Other</text>
+  <rect x="118" y="140" width="39.25" height="16" rx="3" fill="var(--darkgray)"/>
+  <text x="161.25" y="152" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">+208.8%</text>
 </svg>
-<figcaption>Cloudflare Radar official data feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026. Actuals. Requests, not orders or spend.</figcaption>
+<figcaption>Cloudflare Radar official data feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026. Actuals. Percent change in requests to cart, payment and purchase pages, last 7 days versus 1–7 October 2026. Requests, not orders or spend.</figcaption>
 </figure>
 <p class="afr-chart-note" role="note"><strong>Note.</strong> Neither Grok nor Grok Bot is listed separately. <a href="#why-doesnt-cloudflare-radar-list-grok-or-grok-bot">Why this chart has no Grok or Grok Bot</a></p>
 
 <details class="afr-cheatsheet-sources">
 <summary>Data for this chart</summary>
 <ul>
-<li>All personal agents 526.4</li>
-<li>Muse 925.0</li>
-<li>dots 129.7</li>
-<li>Gemini Tasks 605.9</li>
-<li>Other 208.8</li>
+<li>All personal agents: +526.4%</li>
+<li>Muse: +925.0%</li>
+<li>dots: +129.7%</li>
+<li>Gemini Tasks: +605.9%</li>
+<li>Other: +208.8%</li>
 </ul>
 </details>
 
@@ -292,21 +295,21 @@ The United States was 75.28% of global all-personal-agent traffic in that feed. 
 
 <figure class="afr-cheatsheet-visual" id="chart-radar-us-mix">
 <svg role="img" viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-radar-us-mix-title chart-radar-us-mix-desc">
-  <title id="chart-radar-us-mix-title">Agent mix inside the United States</title>
+  <title id="chart-radar-us-mix-title">Agent mix inside the United States, percent</title>
   <desc id="chart-radar-us-mix-desc">Of personal-agent traffic in the United States, in the Cloudflare Radar official feed, Muse was 69.63 percent, dots 19.74 percent, Gemini Tasks 4.06 percent, and Other 6.57 percent. Claude Duet and Instinct series are unknown.</desc>
   <rect width="360" height="200" fill="var(--light)"/>
-  <text x="8" y="16" fill="var(--dark)" font-size="13" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Agent mix inside the United States</text>
+  <text x="8" y="16" fill="var(--dark)" font-size="13" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Agent mix inside the United States, percent</text>
   <line x1="118" y1="168" x2="306" y2="168" stroke="var(--lightgray)" stroke-width="1"/>
   <line x1="118.0" y1="28" x2="118.0" y2="168" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="118.0" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0</text>
+  <text x="118.0" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0%</text>
   <line x1="165.0" y1="28" x2="165.0" y2="168" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="165.0" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">20</text>
+  <text x="165.0" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">20%</text>
   <line x1="212.0" y1="28" x2="212.0" y2="168" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="212.0" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">40</text>
+  <text x="212.0" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">40%</text>
   <line x1="259.0" y1="28" x2="259.0" y2="168" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="259.0" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">60</text>
+  <text x="259.0" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">60%</text>
   <line x1="306.0" y1="28" x2="306.0" y2="168" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="306.0" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">80</text>
+  <text x="306.0" y="180" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">80%</text>
   <text x="212.0" y="194" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">Share of US personal-agent traffic, percent</text>
   <text x="112" y="41" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Muse</text>
   <rect x="118" y="28" width="163.63" height="16" rx="3" fill="var(--secondary)"/>
@@ -343,19 +346,20 @@ The United States was 75.28% of global all-personal-agent traffic in that feed. 
 </ul>
 </details>
 
-The daily figures below are multiples of one shared baseline: the average day of all personal-agent all-activity requests over 1–7 October 2026. They are not multiples of each agent's own early-October baseline. Each day is a UTC day, which starts at 7:00 PM ET the evening before. All-activity request multiples peaked on Black Friday at 3.197 for all personal agents, then were 2.955 on Saturday and 2.936 on Sunday. Shopping-page request multiples peaked on Black Friday at 0.01431 for all personal agents.[^ra-02]
+The daily figures below are multiples of one shared baseline: the average day of all personal-agent all-activity requests over 1–7 October 2026. They are not multiples of each agent's own early-October baseline. Each day is a UTC day, which starts at 7:00 PM ET the evening before. All-activity request multiples peaked on Black Friday at 3.197× for all personal agents, then were 2.955× on Saturday and 2.936× on Sunday. Shopping-page request multiples peaked on Black Friday at 0.01431× for all personal agents.[^ra-02]
 
 <details class="afr-cheatsheet-sources">
 <summary>Daily Cloudflare Radar figures from this reading</summary>
 <ul>
-<li>All-activity, Thanksgiving (UTC 2026-11-26): All 2.947, Muse 2.102, dots 0.6455, Gemini Tasks 0.08146, Other 0.1182</li>
-<li>All-activity, Black Friday (UTC 2026-11-27): All 3.197, Muse 2.323, dots 0.6558, Gemini Tasks 0.09028, Other 0.1286</li>
-<li>All-activity, Saturday (UTC 2026-11-28): All 2.955, Muse 2.201, dots 0.5502, Gemini Tasks 0.08722, Other 0.1173</li>
-<li>All-activity, Sunday (UTC 2026-11-29): All 2.936, Muse 2.168, dots 0.5663, Gemini Tasks 0.08371, Other 0.1185</li>
-<li>Shopping-page, Thanksgiving (UTC 2026-11-26): All 0.01319, Muse 0.009245, dots 0.002911, Gemini Tasks 0.0003084, Other 0.0007278</li>
-<li>Shopping-page, Black Friday (UTC 2026-11-27): All 0.01431, Muse 0.01184, dots 0.001579, Gemini Tasks 0.0003022, Other 0.0005921</li>
-<li>Shopping-page, Saturday (UTC 2026-11-28): All 0.01013, Muse 0.007987, dots 0.001326, Gemini Tasks 0.0001665, Other 0.0006538</li>
-<li>Shopping-page, Sunday (UTC 2026-11-29): All 0.009813, Muse 0.00742, dots 0.001536, Gemini Tasks 0.0002097, Other 0.0006476</li>
+<li>Units: all-activity and shopping-page figures are multiples (×) of the average day of all personal-agent all-activity requests over 1–7 October 2026, not of each agent's own baseline.</li>
+<li>All-activity, Thanksgiving (UTC 2026-11-26): All 2.947×, Muse 2.102×, dots 0.6455×, Gemini Tasks 0.08146×, Other 0.1182×</li>
+<li>All-activity, Black Friday (UTC 2026-11-27): All 3.197×, Muse 2.323×, dots 0.6558×, Gemini Tasks 0.09028×, Other 0.1286×</li>
+<li>All-activity, Saturday (UTC 2026-11-28): All 2.955×, Muse 2.201×, dots 0.5502×, Gemini Tasks 0.08722×, Other 0.1173×</li>
+<li>All-activity, Sunday (UTC 2026-11-29): All 2.936×, Muse 2.168×, dots 0.5663×, Gemini Tasks 0.08371×, Other 0.1185×</li>
+<li>Shopping-page, Thanksgiving (UTC 2026-11-26): All 0.01319×, Muse 0.009245×, dots 0.002911×, Gemini Tasks 0.0003084×, Other 0.0007278×</li>
+<li>Shopping-page, Black Friday (UTC 2026-11-27): All 0.01431×, Muse 0.01184×, dots 0.001579×, Gemini Tasks 0.0003022×, Other 0.0005921×</li>
+<li>Shopping-page, Saturday (UTC 2026-11-28): All 0.01013×, Muse 0.007987×, dots 0.001326×, Gemini Tasks 0.0001665×, Other 0.0006538×</li>
+<li>Shopping-page, Sunday (UTC 2026-11-29): All 0.009813×, Muse 0.00742×, dots 0.001536×, Gemini Tasks 0.0002097×, Other 0.0006476×</li>
 <li>United States: 75.28% of global all-personal-agent traffic</li>
 </ul>
 </details>
@@ -366,22 +370,22 @@ In the same official feed, 98.3% of personal-agent requests were allowed, agains
 
 <figure class="afr-cheatsheet-visual" id="chart-radar-allowed-blocked">
 <svg role="img" viewBox="0 0 360 230" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-radar-allowed-blocked-title chart-radar-allowed-blocked-desc">
-  <title id="chart-radar-allowed-blocked-title">Allowed versus blocked personal-agent requests</title>
+  <title id="chart-radar-allowed-blocked-title">Allowed versus blocked personal-agent requests, percent</title>
   <desc id="chart-radar-allowed-blocked-desc">In the Cloudflare Radar official feed, 98.3 percent of personal-agent requests were allowed, against a baseline of 96.62 percent. 1.702 percent were blocked or challenged, against a baseline of 3.379 percent. The feed does not say that a blocked or challenged request was malicious.</desc>
   <rect width="360" height="230" fill="var(--light)"/>
-  <text x="8" y="16" fill="var(--dark)" font-size="13" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Allowed versus blocked personal-agent requests</text>
+  <text x="8" y="16" fill="var(--dark)" font-size="13" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Allowed versus blocked personal-agent requests, percent</text>
   <text x="8" y="30" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Allowed</text>
   <line x1="118" y1="90" x2="306" y2="90" stroke="var(--lightgray)" stroke-width="1"/>
   <line x1="118.0" y1="38" x2="118.0" y2="90" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="118.0" y="102" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0</text>
+  <text x="118.0" y="102" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0%</text>
   <line x1="165.0" y1="38" x2="165.0" y2="90" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="165.0" y="102" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">25</text>
+  <text x="165.0" y="102" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">25%</text>
   <line x1="212.0" y1="38" x2="212.0" y2="90" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="212.0" y="102" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">50</text>
+  <text x="212.0" y="102" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">50%</text>
   <line x1="259.0" y1="38" x2="259.0" y2="90" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="259.0" y="102" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">75</text>
+  <text x="259.0" y="102" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">75%</text>
   <line x1="306.0" y1="38" x2="306.0" y2="90" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="306.0" y="102" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">100</text>
+  <text x="306.0" y="102" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">100%</text>
   <text x="112" y="51" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">This reading</text>
   <rect x="118" y="38" width="184.80" height="16" rx="3" fill="var(--secondary)"/>
   <text x="306.80" y="51" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">98.3%</text>
@@ -391,17 +395,17 @@ In the same official feed, 98.3% of personal-agent requests were allowed, agains
   <text x="8" y="116" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Blocked or challenged</text>
   <line x1="118" y1="176" x2="306" y2="176" stroke="var(--lightgray)" stroke-width="1"/>
   <line x1="118.0" y1="124" x2="118.0" y2="176" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="118.0" y="188" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0</text>
+  <text x="118.0" y="188" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0%</text>
   <line x1="155.6" y1="124" x2="155.6" y2="176" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="155.6" y="188" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">1</text>
+  <text x="155.6" y="188" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">1%</text>
   <line x1="193.2" y1="124" x2="193.2" y2="176" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="193.2" y="188" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">2</text>
+  <text x="193.2" y="188" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">2%</text>
   <line x1="230.8" y1="124" x2="230.8" y2="176" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="230.8" y="188" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">3</text>
+  <text x="230.8" y="188" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">3%</text>
   <line x1="268.4" y1="124" x2="268.4" y2="176" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="268.4" y="188" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">4</text>
+  <text x="268.4" y="188" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">4%</text>
   <line x1="306.0" y1="124" x2="306.0" y2="176" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="306.0" y="188" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">5</text>
+  <text x="306.0" y="188" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">5%</text>
   <text x="112" y="137" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">This reading</text>
   <rect x="118" y="124" width="64.00" height="16" rx="3" fill="var(--tertiary)"/>
   <text x="186.00" y="137" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">1.702%</text>
@@ -472,7 +476,11 @@ Radar's "Other" group (Cloudsurf, DuckAssistbot, and ZipchatBot) has no pages on
 
 ### How much did AI agents shop over Thanksgiving weekend 2026?
 
-They were not measured as one series. Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26–30 November 2026) at 116× a year earlier, with an average agentic order of $220 against $98 for direct purchases.[^ft-02][^ft-03] Accertify said agent-facilitated transactions appeared in well under 1% of purchases among its clients on Black Friday.[^ac-01] Adobe recorded $13.1 billion in U.S. online spend on Black Friday, an actual, not specifically about agents.[^ad-01][^ad-02] Stripe Link figures, labeled third-party, say Black Friday was the busiest agentic day so far, with spend up 95% against the prior Friday.[^sp-05] In Cloudflare Radar's official feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026, the change in requests to cart, payment and purchase pages in the last 7 days versus 1–7 October was 526.4 for all personal agents and 925.0 for Muse. Those are request actuals, not orders or spend.[^ra-02]
+They were not measured as one series. Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26–30 November 2026) at 116× a year earlier, with an average agentic order of $220 against $98 for direct purchases.[^ft-02][^ft-03] Accertify said agent-facilitated transactions appeared in well under 1% of purchases among its clients on Black Friday.[^ac-01] Adobe recorded $13.1 billion in U.S. online spend on Black Friday, an actual, not specifically about agents.[^ad-01][^ad-02] Stripe Link figures, labeled third-party, say Black Friday was the busiest agentic day so far, with spend up 95% against the prior Friday.[^sp-05] In Cloudflare Radar's official feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026, requests to cart, payment and purchase pages in the last 7 days versus 1–7 October were up 526.4% for all personal agents and up 925.0% for Muse. Those are percent changes in requests, not orders or spend.[^ra-02]
+
+### Were any totals published for agent shopping?
+
+No source published total counts or dollar totals for agent shopping. The only totals on this page cover all online shopping, agents and people together, such as Adobe's $7.1 billion Thanksgiving and $13.1 billion Black Friday U.S. online spend.[^ad-01][^ad-02]
 
 ### Do Forter, Adobe, Accertify, Stripe Link and Cloudflare Radar measure the same thing?
 
@@ -480,7 +488,7 @@ No. The Forter, Accertify, Adobe and Cloudflare Radar figures on this page were 
 
 ### How did personal-agent requests change from Thanksgiving to Sunday 2026?
 
-In Cloudflare Radar's official feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026, all-activity request multiples peaked on Black Friday at 3.197 for all personal agents, then were 2.955 on Saturday and 2.936 on Sunday. Shopping-page request multiples peaked on Black Friday at 0.01431 for all personal agents. The units are multiples of the average day of all personal-agent all-activity requests over 1–7 October 2026, not of each agent's own baseline.[^ra-02]
+In Cloudflare Radar's official feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026, all-activity request multiples peaked on Black Friday at 3.197× for all personal agents, then were 2.955× on Saturday and 2.936× on Sunday. Shopping-page request multiples peaked on Black Friday at 0.01431× for all personal agents. The units are multiples of the average day of all personal-agent all-activity requests over 1–7 October 2026, not of each agent's own baseline.[^ra-02]
 
 ### How many personal-agent requests were allowed or blocked?
 
