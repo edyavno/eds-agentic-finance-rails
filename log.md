@@ -281,3 +281,7 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 - New source cards: ra-02 (Cloudflare Radar official data feed), ft-02 (Forter Agentic BFCM page), ft-03 (Forter 7-day API), ad-01 (Adobe key-dates table), ad-02 (Adobe holiday report), ac-01 (Accertify Black Friday analysis).
 - Edited: analyses/README.md (index link), changelog/2026-11-30.md, overview.md (latest link). No existing facts or footnotes were removed. The front page was not edited by hand.
 - Not used: Salesforce's 21% / $75.8 billion predictions, Signifyd projections, and HUMAN 2025 data, as instructed.
+
+## [2026-11-30] edit | Holiday agent shopping analysis, charts and readability
+- Rewrote analyses/holiday-agent-shopping-2026.md for readability, conciseness, and answer-engine results: an answer-first lede, question-style headings, a short FAQ, and nine build-time SVG charts in place of the data tables. The pay-and-approve section is compact cards. Every existing fact and footnote was kept; unit and allowed-versus-blocked change detail was moved into the ra-02 footnote. No figure wording changed.
+- Edited: changelog/2026-11-30.md. Local publisher CSS was added for the pay cards only and was not pushed. The front page was not edited.
