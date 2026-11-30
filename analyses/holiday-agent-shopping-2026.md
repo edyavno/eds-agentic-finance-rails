@@ -16,7 +16,7 @@ Coverage is limited. Forter's public daily API, in the reading at about 12:13 AM
 
 ## What did Forter report for Thanksgiving weekend 2026?
 
-Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26–30 November 2026) at 116× a year earlier. The average agentic order was $220, against $98 for direct purchases. Over 22–28 November, Grok was 19% of agentic orders, behind Muse at 53%.[^ft-02][^ft-03] Daily shares for the API's GROK_BOT segment, and its 7-day average order of $323.4, are in the chart below.[^ft-03][^ft-04]
+Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26–30 November 2026) at 116× a year earlier. The average agentic order was $220, against $98 for direct purchases. Over 22–28 November, Grok was 19% of agentic orders, behind Muse at 53%.[^ft-02][^ft-03] Grok Bot's daily shares and its 7-day average order of $323.40 are in the chart below.[^ft-03][^ft-04]
 
 <figure class="afr-cheatsheet-visual" id="chart-forter-mix">
 <svg role="img" viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-forter-mix-title chart-forter-mix-desc">
@@ -76,10 +76,10 @@ Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26�
 
 <figure class="afr-cheatsheet-visual" id="chart-forter-grok-daily">
 <svg role="img" viewBox="0 0 360 158" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-forter-grok-daily-title chart-forter-grok-daily-desc">
-  <title id="chart-forter-grok-daily-title">Forter GROK_BOT share of agentic orders</title>
-  <desc id="chart-forter-grok-daily-desc">Forter vendor-reported actuals for the API segment GROK_BOT as a share of agentic orders: 19.28 percent on Thanksgiving, 18.04 percent on Black Friday, and 18.38 percent on Saturday, from the reading at about 12:13 AM ET on 30 November 2026. Sunday, 18.39 percent, is from a later reading at about 11:17 AM ET the same day.</desc>
+  <title id="chart-forter-grok-daily-title">Forter Grok Bot share of agentic orders</title>
+  <desc id="chart-forter-grok-daily-desc">Forter vendor-reported actuals for Grok Bot as a share of agentic orders: 19.28 percent on Thanksgiving, 18.04 percent on Black Friday, and 18.38 percent on Saturday, from the reading at about 12:13 AM ET on 30 November 2026. Sunday, 18.39 percent, is from a later reading at about 11:17 AM ET the same day.</desc>
   <rect width="360" height="158" fill="var(--light)"/>
-  <text x="8" y="16" fill="var(--dark)" font-size="13" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Forter GROK_BOT share of agentic orders</text>
+  <text x="8" y="16" fill="var(--dark)" font-size="13" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Forter Grok Bot share of agentic orders</text>
   <line x1="118" y1="132" x2="306" y2="132" stroke="var(--lightgray)" stroke-width="1"/>
   <line x1="118.0" y1="28" x2="118.0" y2="132" stroke="var(--lightgray)" stroke-width="1"/>
   <text x="118.0" y="144" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0</text>
@@ -107,7 +107,7 @@ Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26�
   <rect x="118" y="100" width="138.29" height="16" rx="3" fill="none" stroke="color-mix(in srgb, var(--tertiary) 55%, var(--light))" stroke-width="2" stroke-dasharray="3 2"/>
   <text x="260.29" y="113" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">18.39%</text>
 </svg>
-<figcaption>Forter Intelligence API, vendor-reported actuals. Thanksgiving, Black Friday, and Saturday are from the 12:13 AM ET (America/New_York) reading on 30 November 2026, window 22–28 November. Sunday is from a later reading at about 11:17 AM ET the same day, window 23–29 November. Forter's public page labels the series Grok (xAI); the API segment is GROK_BOT.</figcaption>
+<figcaption>Forter Intelligence API, vendor-reported actuals. Thanksgiving, Black Friday, and Saturday are from the 12:13 AM ET (America/New_York) reading on 30 November 2026, window 22–28 November. Sunday is from a later reading at about 11:17 AM ET the same day, window 23–29 November. Forter's public page labels the series Grok (xAI). The daily figures are for Grok Bot.</figcaption>
 </figure>
 
 <details class="afr-cheatsheet-sources">
@@ -118,8 +118,8 @@ Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26�
 <li>Saturday: 18.38%</li>
 <li>Sunday: 18.39%</li>
 <li>Thanksgiving, Black Friday, and Saturday are from the 12:13 AM ET reading, window 22–28 November. Sunday, 18.39%, is from a later reading at about 11:17 AM ET on 30 November 2026, window 23–29 November.</li>
-<li>GROK_BOT's 7-day average order in the 12:13 AM ET reading was $323.4.</li>
-<li>Forter's public page labels the series Grok (xAI); the API segment is GROK_BOT. The API does not publish separate Grok and Grok Bot series, so whether those labels are the same agent is unknown.</li>
+<li>Grok Bot's 7-day average order in the 12:13 AM ET reading was $323.40.</li>
+<li>Forter's public page labels the series Grok (xAI); the same feed names it GROK_BOT. Forter does not publish separate Grok and Grok Bot series, so whether those labels are the same agent is unknown.</li>
 </ul>
 </details>
 
