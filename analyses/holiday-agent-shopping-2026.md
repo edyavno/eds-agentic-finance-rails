@@ -1,8 +1,9 @@
 ---
 type: analysis
 title: "Personal-agent shopping, Thanksgiving and Black Friday 2026"
-summary: "Thanksgiving and Black Friday 2026 AI agent shopping is not one series. Forter put Cyber Week orders at 116× a year earlier, averaging $220 vs $98 direct."
+summary: "What Forter, Adobe, Accertify, Stripe, Shopify and Cloudflare reported about AI agent shopping over Thanksgiving and Black Friday 2026."
 page_status: current
+published: '2026-11-30'
 last_verified: '2026-11-30'
 ---
 

@@ -342,3 +342,7 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 - On analyses/holiday-agent-shopping-2026.md, shortened the title and summary so the unique title is 59 characters and the meta description is 154 characters, both covering Thanksgiving and Black Friday 2026 AI agent shopping. Replaced jargon such as vendor-reported actuals, public daily API, and official feed with plain wording in visible text, captions, and chart descriptions. Split a few long sentences. Tightened FAQ answers so they stay self-contained, mostly in one or two sentences, with the same facts and footnotes. Linked Web Bot Auth to the glossary on first use. Section order and charts were not changed. No figures were added or replaced. The front page was not edited.
 - Also updated the analyses index link text to the new title.
 - Edited: analyses/holiday-agent-shopping-2026.md, analyses/README.md, changelog/2026-11-30.md.
+## [2026-11-30] edit | holiday analysis description and published date
+- Replaced the summary on analyses/holiday-agent-shopping-2026.md with: "What Forter, Adobe, Accertify, Stripe, Shopify and Cloudflare reported about AI agent shopping over Thanksgiving and Black Friday 2026." (135 characters). Added published: 2026-11-30 for Article JSON-LD datePublished. Existing figures were not replaced. The front page was not edited.
+- Allowed a published date on ordinary wiki pages in schema/page.schema.json.
+- Edited: analyses/holiday-agent-shopping-2026.md, schema/page.schema.json, changelog/2026-11-30.md.
