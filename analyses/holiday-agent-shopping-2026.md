@@ -16,11 +16,7 @@ Coverage is limited. Forter's public daily API, in the reading at about 12:13 AM
 
 ## What did Forter report for Thanksgiving weekend 2026?
 
-Forter reports orders and spend it identified as placed by AI agents on its merchant network. These are vendor-reported actuals. Agentic orders so far this Cyber Week (26–30 November 2026) were 116× a year earlier. The average agentic order was $220, against $98 for direct purchases. That was 15.6× the first week of the latest 90 days (31 August–28 November 2026). 20% of agentic orders checked out through a commerce protocol in the week of 16 November 2026.[^ft-02][^ft-03]
-
-Over the last 7 days (22–28 November), the share of agentic orders was Muse 53%, Grok 19%, ChatGPT 18%, Instinct 6%, ChatGPT Agent 2% and Google 2%. The public daily API window in that 12:13 AM ET reading covers 22–28 November 2026; Sunday, 29 November, is unknown in that API.[^ft-02][^ft-03] Forter's public page labels the series Grok (xAI); the same API names that segment GROK_BOT and does not publish separate Grok and Grok Bot series, so whether those labels are the same agent is unknown. In that 12:13 AM ET reading, GROK_BOT's share of agentic orders was 19.28% on Thanksgiving, 18.04% on Black Friday, and 18.38% on Saturday, and its 7-day average order was $323.4.[^ft-03] A later reading of the same API at about 11:17 AM ET on 30 November 2026, covering 23–29 November, puts Sunday at 18.39%.[^ft-04]
-
-A Coinbase post about trading, not holiday shopping, lists Grok Bot and Grok as two series: 40.4% and 16.4% of notional trading volume by LLM client, 11/09–11/15.[^cb-13]
+Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26–30 November 2026) at 116× a year earlier. The average agentic order was $220, against $98 for direct purchases. Over 22–28 November, Grok was 19% of agentic orders, behind Muse at 53%.[^ft-02][^ft-03] Daily shares for the API's GROK_BOT segment, and its 7-day average order of $323.4, are in the chart below.[^ft-03][^ft-04]
 
 <figure class="afr-cheatsheet-visual" id="chart-forter-mix">
 <svg role="img" viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-forter-mix-title chart-forter-mix-desc">
@@ -69,6 +65,12 @@ A Coinbase post about trading, not holiday shopping, lists Grok Bot and Grok as 
 <li>Instinct 6%</li>
 <li>ChatGPT Agent 2%</li>
 <li>Google 2%</li>
+<li>Agentic orders so far this Cyber Week (26–30 November 2026) were 116× a year earlier.</li>
+<li>The average agentic order was $220, against $98 for direct purchases.</li>
+<li>That was 15.6× the first week of the latest 90 days (31 August–28 November 2026).</li>
+<li>20% of agentic orders checked out through a commerce protocol in the week of 16 November 2026.</li>
+<li>Forter reports orders and spend it identified as placed by AI agents on its merchant network. These are vendor-reported actuals.</li>
+<li>The public daily API window in the 12:13 AM ET reading covers 22–28 November 2026; Sunday, 29 November, is unknown in that API.</li>
 </ul>
 </details>
 
@@ -115,8 +117,13 @@ A Coinbase post about trading, not holiday shopping, lists Grok Bot and Grok as 
 <li>Black Friday: 18.04%</li>
 <li>Saturday: 18.38%</li>
 <li>Sunday: 18.39%</li>
+<li>Thanksgiving, Black Friday, and Saturday are from the 12:13 AM ET reading, window 22–28 November. Sunday, 18.39%, is from a later reading at about 11:17 AM ET on 30 November 2026, window 23–29 November.</li>
+<li>GROK_BOT's 7-day average order in the 12:13 AM ET reading was $323.4.</li>
+<li>Forter's public page labels the series Grok (xAI); the API segment is GROK_BOT. The API does not publish separate Grok and Grok Bot series, so whether those labels are the same agent is unknown.</li>
 </ul>
 </details>
+
+A Coinbase post about trading, not holiday shopping, lists Grok Bot and Grok as two series: 40.4% and 16.4% of notional trading volume by LLM client, 11/09–11/15.[^cb-13]
 
 ## What did Adobe report?
 
