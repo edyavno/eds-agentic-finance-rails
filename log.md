@@ -270,3 +270,8 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 ## [2026-11-29] edit | Context labels for shopping, brokerage, and read-only account data
 
 - Added a top-of-page context line to content pages, three glossary entries that define the jobs, and short cues where a page switches from one job to another. Reworded the front-page Trading line so it is about placing trades, not reading accounts. Did not move pages or change the rest of the front page. No existing facts or footnotes were removed.
+
+## [2026-11-29] ingest | Deutsche Bundesbank Monthly Report on agentic payments
+
+- Retrieved and ingested 1 official source card: bb-01 (Deutsche Bundesbank Monthly Report article "Agentic payments: when payments learn to think", published 2026-09-21; webfetch of the English publications page). Summary, fingerprint, short verified quotes; no full copy.
+- Edited: glossary.md (a sentence under Agentic commerce and a new Agentic payments entry), gaps.md (liability for agent payments), rails/mandates-and-data-access.md (authorisation layer), approval-models/README.md (Approvals when an agent shops; the broker chart was not edited), changelog/2026-11-29.md. No existing facts or footnotes were removed. The front page was not edited.

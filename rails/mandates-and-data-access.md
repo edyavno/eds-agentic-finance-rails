@@ -3,7 +3,7 @@ type: rail
 title: Mandates and data access
 summary: Protocols that record what a user authorized an agent to do, and the US data-rights rule that may shape agent access to bank data.
 page_status: current
-last_verified: '2026-11-25'
+last_verified: '2026-11-29'
 ---
 
 # Mandates and data access
@@ -13,6 +13,8 @@ Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-p
 This page covers two different jobs. First, a mandate can record what a person authorized an agent to pay. Second, separate rules cover whether an agent may read financial account data, usually without moving money. The sections below take those in turn.
 
 A [mandate](../glossary.md#mandates) records what a user authorized an agent to do, and AP2 is a payments protocol built on them.[^pm-13]
+
+Deutsche Bundesbank's September 2026 Monthly Report says the authorisation layer defines who grants a payment mandate to which agent and how that mandate can be encoded, reviewed and revoked in a machine-readable manner, and that mandates can only be issued to uniquely verifiable agents.[^bb-01]
 
 ## Which protocol uses mandates?
 
@@ -62,6 +64,7 @@ Rules and risk are background here, not a focus. A January 27, 2026 FINRA blog, 
 ## Sources
 
 [^pm-13]: [AP2 - Agent Payments Protocol Documentation](../sources/pm-13.md). AP2 Protocol, official, retrieved 2026-11-12.
+[^bb-01]: [Agentic payments: when payments learn to think](../sources/bb-01.md). Deutsche Bundesbank, official, retrieved 2026-11-29.
 [^pm-12]: [GitHub - google-agentic-commerce/AP2: Building a Secure and Interoperable Future for AI-Driven Payments. · GitHub](../sources/pm-12.md). Google (GitHub), official, retrieved 2026-11-12.
 [^pb-05]: [Federal Register](../sources/pb-05.md). Federal Register, official, retrieved 2026-11-12.
 [^pb-04]: [AI agents scramble banks' fight with fintechs](../sources/pb-04.md). POLITICO, third-party, retrieved 2026-11-12.

@@ -125,6 +125,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Configure thresholds - AgentBank docs](ag-08.md) | AgentBank | official | 2026-11-19 |
 | [GitHub - agentic-commerce-protocol/agentic-commerce-protocol: The Agentic Commerce Protocol (ACP) is an interaction model and open standard for connec](pm-07.md) | ACP (GitHub) | official | 2026-11-12 |
 | [NETS and Ant International Deepen Partnership to Empower Singapore’s Businesses for a Future in Agentic Commerce with Agentic Mobile Protocol](nt-01.md) | NETS (Network for Electronic Transfers) | official | 2026-11-20 |
+| [Agentic payments: when payments learn to think](bb-01.md) | Deutsche Bundesbank | official | 2026-11-29 |
 | [AWS Marketplace now supports agentic payments with AgentCore](aw-01.md) | Amazon Web Services | official | 2026-11-20 |
 | [Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments](aw-02.md) | Amazon Web Services (AWS Machine Learning Blog) | official | 2026-11-20 |
 | [Amazon Bedrock AgentCore payments: Enable secure microtransaction payments for AI agents](aw-03.md) | Amazon Web Services (AgentCore Developer Guide) | official | 2026-11-20 |

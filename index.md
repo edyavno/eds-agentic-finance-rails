@@ -124,7 +124,7 @@ Every page in the wiki, generated from page headers.
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
-- [What changed: 2026-11-29](changelog/2026-11-29.md) (current): Context labels so readers can tell whether a page is about shopping and merchant payments, investing and brokerage, or reading account data only, with no money moving. Section-switch cues on pages that cover more than one job. The front-page Trading line now says the section is about placing trades.
+- [What changed: 2026-11-29](changelog/2026-11-29.md) (current): Context labels (shopping and merchant payments, investing and brokerage, or reading account data only, with no money moving). Section-switch cues on multi-job pages. Front-page Trading line now about placing trades. Added Bundesbank's September 2026 Monthly Report on agentic payments.
 - [What changed: 2026-11-27](changelog/2026-11-27.md) (current): New pages for Tasks in Gemini, paymove and GoCardless. Cloudflare Radar and Forter holiday-traffic figures as of 27 Nov 2026, early afternoon ET. LianLian XCard as a Visa Intelligent Commerce Connect claim, and a short note on the x402 Lightning scheme.
 - [What changed: 2026-11-25](changelog/2026-11-25.md) (current): Walmart's Agent Gateway is live with Muse, plus Gopuff and JD Sports UK. New Cashfree Wallet page. FCA agentic AI pages, PayPal Agentic VC merchant terms, Google AI Mode Wallet opt-in (read-only), and Akamai's blog on verifying Visa TAP.
 - [What changed: 2026-11-23](changelog/2026-11-23.md) (current): Visa CLI, Klarna in Adyen Agentic checkout, Stripe agent fund tools, PayPal Agent Ready, pay.sh, and Aave's official MCP are on the payments pages. A Consumer Reports and Affirm draft covers payment choice; a Fed governor spoke about bank-account agents. Webull's local MCP adds Australia.
@@ -146,7 +146,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (267)
+## Sources (268)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -180,6 +180,7 @@ Every page in the wiki, generated from page headers.
 | [aw-02](sources/aw-02.md): Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments | Amazon Bedrock AgentCore payments | Amazon Web Services (AWS Machine Learning Blog) | official | 2026-11-20 |
 | [aw-03](sources/aw-03.md): Amazon Bedrock AgentCore payments: Enable secure microtransaction payments for AI agents | Amazon Bedrock AgentCore payments | Amazon Web Services (AgentCore Developer Guide) | official | 2026-11-20 |
 | [ax-01](sources/ax-01.md): AXS Pioneers Agentic Bill Payments in South-East Asia, Opening Its Bill Payment Network to AI-Powered Partners | AXS agentic bill payments | AXS | official | 2026-11-20 |
+| [bb-01](sources/bb-01.md): Agentic payments: when payments learn to think | Agentic payments | Deutsche Bundesbank | official | 2026-11-29 |
 | [bk-01](sources/bk-01.md): Booking.com: Terms and Conditions (Customer terms of service) | Booking.com | Booking.com | official | 2026-11-18 |
 | [bl-01](sources/bl-01.md): JPMorgan blocks outside AI agents like Muse, Instinct from account access | JPMorgan Chase | CNBC | third-party | 2026-11-12 |
 | [bl-02](sources/bl-02.md): Scoop: Unvetted AI agents are accessing U.S. bank accounts | Banks (JPM, MS, BofA, Citi, Wells) | Axios | third-party | 2026-11-12 |

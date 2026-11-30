@@ -3,7 +3,7 @@ type: guide
 title: Glossary
 summary: Short, plain-English definitions of recurring terms in this wiki, including MCP, OAuth, paper trading, payment tokens, open banking, and related agent-finance vocabulary.
 page_status: current
-last_verified: '2026-11-27'
+last_verified: '2026-11-29'
 ---
 
 # Glossary
@@ -44,6 +44,8 @@ A packaged set of instructions, often a SKILL.md file, that an AI agent loads to
 
 Shopping and paying done by an AI agent on a person's behalf, from finding an item to checking out.
 
+Deutsche Bundesbank's September 2026 Monthly Report treats [agentic payments](#agentic-payments) as the payment component of these applications.[^bb-01]
+
 ## Agentic Mobile Protocol (AMP)
 
 An open payment protocol built by Ant International so AI agents can execute payments through digital wallets, super apps, smart devices and other mobile interfaces. Ant International says it launched in April 2026.[^nt-01] See [Agent payments](rails/agent-payments.md#is-there-an-agent-payment-protocol-for-mobile-wallets).
@@ -51,6 +53,10 @@ An open payment protocol built by Ant International so AI agents can execute pay
 ## Agentic Negotiation Protocol (ANP)
 
 BNY's framework and control layer for authorized agents from different organizations to negotiate with each other. BNY says it is patent pending, and that it verifies the participants and lets their agents exchange offers and counteroffers.[^bn-01] See [Institutional markets](rails/institutional-markets.md).
+
+## Agentic payments
+
+Payment processes that are autonomously planned, initiated and managed in a goal-oriented way by agents. Deutsche Bundesbank's September 2026 Monthly Report says that with a high level of autonomy, agents can execute payments within a given mandate without requiring renewed human authorisation.[^bb-01]
 
 ## Agentic Ready
 
@@ -354,6 +360,7 @@ A protocol for paying for a resource as part of a web request, often used so an 
 [^gc-03]: [How we collected the UK’s first agentic account-to-account payment with Trussell](sources/gc-03.md). GoCardless, official, retrieved 2026-11-27.
 [^wm-01]: [Walmart’s Black Friday Deals Continue. Meta’s Muse Can Now Shop Them, Too.](sources/wm-01.md). Walmart, official, retrieved 2026-11-25.
 [^wm-02]: [Making It Possible for Agents to Shop on Behalf of Customers](sources/wm-02.md). Walmart, official, retrieved 2026-11-25.
+[^bb-01]: [Agentic payments: when payments learn to think](sources/bb-01.md). Deutsche Bundesbank, official, retrieved 2026-11-29.
 [^nt-01]: [NETS and Ant International Deepen Partnership to Empower Singapore’s Businesses for a Future in Agentic Commerce with Agentic Mobile Protocol](sources/nt-01.md). NETS (Network for Electronic Transfers), official, retrieved 2026-11-20.
 [^bn-01]: [BNY and Microsoft Complete First Agentic Negotiation of a U.S. Treasury Trade](sources/bn-01.md). BNY, official, retrieved 2026-11-20.
 [^pm-34]: [PayPal Agentic Commerce Merchant Virtual Card Terms](sources/pm-34.md). PayPal, official, retrieved 2026-11-25.

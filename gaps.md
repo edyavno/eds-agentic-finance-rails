@@ -3,7 +3,7 @@ type: gaps
 title: Gaps - what we do not know yet
 summary: 'Open questions the wiki cannot answer yet, ranked: missing agent terms, order limits, paper trading and more, from unknown fields and reader feedback.'
 page_status: current
-last_verified: '2026-11-27'
+last_verified: '2026-11-29'
 ---
 
 # Gaps
@@ -73,6 +73,7 @@ The items below are not brokerage trades. They cover agents paying merchants, to
 - **LianLian XCard.** The countries, fees, and the Visa Intelligent Commerce Connect claim are from Lianlian DigiTech's own press release, not a Visa page.[^ll-01] See [Visa Intelligent Commerce](payments/visa-intelligent-commerce.md).
 - **Holiday-traffic figures.** Cloudflare Radar and Forter numbers change (Radar hourly; Forter says peak-season figures refresh every hour and others daily). Forter's figures are its own vendor-reported numbers from its merchant network.[^ra-01][^ft-01]
 - **x402 Lightning scheme.** The `lnbtc` scheme describes a machine-to-machine invoice and preimage flow. It does not describe a person approving a payment.[^xf-01] See [x402](payments/x402.md).
+- **Liability for agent payments.** Deutsche Bundesbank's September 2026 Monthly Report names payments without a mandate, unwanted purchases and fraudulent merchants as cases that need clear liability agreements, and says that rules governing the consent, authorisation and authentication of payments are used to regulate liability.[^bb-01]
 
 ## Unknown fields by provider
 
@@ -152,6 +153,7 @@ These cards are prior art or competing directories. They are leads only: use the
 [^ra-01]: [Personal agents are shopping this holiday season](sources/ra-01.md). Cloudflare, official, retrieved 2026-11-27.
 [^ft-01]: [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](sources/ft-01.md). Forter, official, retrieved 2026-11-27.
 [^xf-01]: [Scheme: exact on Bitcoin Lightning (lnbtc)](sources/xf-01.md). x402 Foundation, official, retrieved 2026-11-27.
+[^bb-01]: [Agentic payments: when payments learn to think](sources/bb-01.md). Deutsche Bundesbank, official, retrieved 2026-11-29.
 [^pa-01]: [GitHub - mphinance/awesome-broker-mcp: Which brokers can an AI actually trade through? A verified directory of broker MCP servers — official vs commun](sources/pa-01.md). mphinance (GitHub), third-party, retrieved 2026-11-12.
 [^pa-02]: [GitHub - BlockRunAI/awesome-finance-mcp: A curated list of MCP servers for AI finance agents · GitHub](sources/pa-02.md). BlockRunAI (GitHub), third-party, retrieved 2026-11-12.
 [^pa-05]: [GitHub - macoloye/awesome-finance-agent: A curated list of finance agent SDKs, MCP tools, wallet infrastructure, safeguards, simulation systems, and s](sources/pa-05.md). macoloye (GitHub), third-party, retrieved 2026-11-12.
