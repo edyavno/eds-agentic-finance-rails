@@ -323,3 +323,7 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 ## [2026-11-30] edit | Drop the separate Grok Bot chart on the holiday analysis
 - On analyses/holiday-agent-shopping-2026.md, removed chart-forter-grok-daily and replaced the pointer sentence with one line: Grok Bot held 18% to 19% of agentic orders each day from Thanksgiving through Sunday, with a 7-day average order of $323.40. The daily shares (19.28%, 18.04%, 18.38%, 18.39%), reading times, and the GROK_BOT feed-name note moved into the Forter mix chart's data list. No figures were added or changed. The front page was not edited.
 - Edited: analyses/holiday-agent-shopping-2026.md, changelog/2026-11-30.md.
+## [2026-11-30] edit | Holiday analysis highlights and a final sweep
+- On analyses/holiday-agent-shopping-2026.md, removed the visible phrase "with Grok at 19% of agentic orders over 22–28 November" from the summary, lede, Forter section, and FAQ. The 19% mix figure remains in the Forter mix chart and its data list. Added a five-item weekend highlights block at the top (Forter, Adobe, Accertify, Stripe Link, Cloudflare Radar). Renamed the Cloudflare heading to a question. Tightened Forter, Adobe and Link prose so the highlights are not fully repeated. No figures were added or changed. The front page was not edited.
+- Updated the unpublished LinkedIn draft in the handoff folder so it follows the same Forter-first order. It was not sent.
+- Edited: analyses/holiday-agent-shopping-2026.md, changelog/2026-11-30.md.

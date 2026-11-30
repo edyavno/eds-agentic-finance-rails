@@ -1,7 +1,7 @@
 ---
 type: analysis
 title: "Personal-agent shopping over the 2026 Thanksgiving weekend"
-summary: "Forter's vendor-reported actuals put agentic orders this Cyber Week at 116 times a year earlier, with Grok at 19% of agentic orders over 22–28 November. This page then compares Adobe, Accertify and Stripe Link figures, and Cloudflare Radar request actuals, which are not one series."
+summary: "Forter's vendor-reported actuals put agentic orders this Cyber Week at 116 times a year earlier, with an average agentic order of $220 against $98 direct. Adobe, Accertify, Stripe Link and Cloudflare Radar published separate figures, which are not one series."
 page_status: current
 last_verified: '2026-11-30'
 ---
@@ -10,13 +10,21 @@ last_verified: '2026-11-30'
 
 Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
 
-Over Thanksgiving weekend 2026, Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26–30 November) at 116× a year earlier, and put Grok at 19% of agentic orders over 22–28 November.[^ft-02][^ft-03] Accertify, Adobe and Stripe Link published separate vendor-reported or third-party figures; some Adobe figures are forecasts.[^ac-01][^ad-01][^ad-02][^sp-05] Cloudflare Radar measured personal-agent requests on its network, not orders or spend.[^ra-02] These sources are not one series and should not be added together. Where a source did not show a figure, this page says unknown.
+## What were the highlights of Thanksgiving weekend 2026?
+
+These sources are not one series and should not be added together. Some Adobe figures are forecasts. Where a source did not show a figure, this page says unknown.
+
+- **Forter.** Agentic orders so far this Cyber Week (26–30 November 2026) were 116× a year earlier, and the average agentic order was $220, against $98 for direct purchases.[^ft-02][^ft-03]
+- **Adobe.** U.S. online spend, which is not specifically about agents, was $7.1 billion on Thanksgiving and $13.1 billion on Black Friday, both actuals.[^ad-01][^ad-02]
+- **Accertify.** On Black Friday, 55% of merchants experienced agent-facilitated transactions, but it appeared in well under 1% of all purchases.[^ac-01]
+- **Stripe Link (third-party).** Black Friday was the busiest agentic day so far; against the prior Friday, spend rose 95%, purchases 71%, and shoppers 49%.[^sp-05]
+- **Cloudflare Radar.** In the last 7 days versus 1–7 October, the change in requests to cart, payment and purchase pages was 526.4 for all personal agents and 925.0 for Muse; 98.3% of personal-agent requests were allowed.[^ra-02]
 
 Coverage is limited. Forter's public daily API, in the reading at about 12:13 AM ET (America/New_York) on 30 November 2026, ended on Saturday, 28 November 2026.[^ft-03] A later reading at about 11:17 AM ET the same day includes Sunday, 29 November 2026.[^ft-04] Adobe's spending table left Saturday and Sunday blank.[^ad-01] Radar's hourly series ends at 10:00 PM ET on Sunday, 29 November 2026.[^ra-02]
 
 ## What did Forter report for Thanksgiving weekend 2026?
 
-Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26–30 November 2026) at 116× a year earlier. The average agentic order was $220, against $98 for direct purchases. Over 22–28 November, Grok was 19% of agentic orders, behind Muse at 53%.[^ft-02][^ft-03] Grok Bot held 18% to 19% of agentic orders each day from Thanksgiving through Sunday, with a 7-day average order of $323.40.[^ft-03][^ft-04]
+Forter reports orders and spend it identified as placed by AI agents on its merchant network. These are vendor-reported actuals. The mix of agentic orders over 22–28 November is in the chart below. Grok Bot held 18% to 19% of agentic orders each day from Thanksgiving through Sunday, with a 7-day average order of $323.40.[^ft-02][^ft-03][^ft-04]
 
 <figure class="afr-cheatsheet-visual" id="chart-forter-mix">
 <svg role="img" viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-forter-mix-title chart-forter-mix-desc">
@@ -85,7 +93,7 @@ A Coinbase post about trading, not holiday shopping, lists Grok Bot and Grok as 
 
 ## What did Adobe report?
 
-Adobe reports U.S. online spend, which is not specifically about agent shopping, and AI-driven traffic to U.S. retail sites. The figures mix actuals and forecasts. On the spending table, Thanksgiving was 7.1 and Black Friday was 13.1 (billions, actuals); Saturday and Sunday were blank. The holiday report states Black Friday U.S. online spend of $13.1 billion, an actual, and Cyber Monday of $15.1 billion, a forecast. AI-driven traffic: Thanksgiving growth accelerated to 163% year over year, worded as an actual; overall year-over-year growth is projected to reach 130%, a season-long forecast. A Black Friday, Saturday, or Sunday AI-traffic actual on the Adobe pages cited here is unknown.[^ad-01][^ad-02]
+Adobe reports U.S. online spend, which is not specifically about agent shopping, and AI-driven traffic to U.S. retail sites. The figures mix actuals and forecasts. Saturday and Sunday spend were blank. Cyber Monday is a $15.1 billion forecast. AI-driven traffic on Thanksgiving grew 163% year over year, worded as an actual; the 130% season-long figure is a forecast. A Black Friday, Saturday, or Sunday AI-traffic actual on the Adobe pages cited here is unknown.[^ad-01][^ad-02]
 
 <figure class="afr-cheatsheet-visual" id="chart-adobe-spend">
 <svg role="img" viewBox="0 0 360 176" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-adobe-spend-title chart-adobe-spend-desc">
@@ -175,7 +183,7 @@ Accertify reports agent-facilitated transactions and agentic average order value
 
 ## What did Stripe Link report?
 
-**Third-party.** Stripe's chief economist, in a post on his personal X account that is not an official Stripe release, used Link data, which he calls "one slice of Stripe’s total agentic transactions". He says Black Friday, 27 November 2026, was the busiest agentic day so far, with volume up 36% and transaction count up 32% against the prior peak day, 25 November. Against the prior Friday, spend rose 95%, purchases 71%, and shoppers 49%. Dollar amounts are unknown.[^sp-05] He has also said Link's agent wallet powers payments for agents including Grok.[^sp-04]
+**Third-party.** Stripe's chief economist, posting on his personal X account rather than in an official Stripe release, used Link data he calls "one slice of Stripe’s total agentic transactions". Black Friday, 27 November 2026, was the busiest agentic day so far, with volume up 36% and transaction count up 32% against the prior peak day, 25 November. Against the prior Friday, spend rose 95%, purchases 71%, and shoppers 49%. Dollar amounts are unknown.[^sp-05] He has also said Link's agent wallet powers payments for agents including Grok.[^sp-04]
 
 <figure class="afr-cheatsheet-visual" id="chart-link-black-friday">
 <svg role="img" viewBox="0 0 360 134" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-link-black-friday-title chart-link-black-friday-desc">
@@ -217,11 +225,11 @@ Accertify reports agent-facilitated transactions and agentic average order value
 </ul>
 </details>
 
-## Cloudflare Radar data
+## What did Cloudflare Radar report?
 
 The charts and numbers in this section come from Cloudflare Radar. They are actuals from the official feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026. Radar reports personal-agent requests, not orders or spend.[^ra-02]
 
-## Why doesn't Cloudflare Radar list Grok or Grok Bot?
+### Why doesn't Cloudflare Radar list Grok or Grok Bot?
 
 Cloudflare Radar does not list Grok or Grok Bot separately on its holiday charts.[^ra-02][^ra-03] Cloudflare's bots directory shows Grok Bot signs requests with Web Bot Auth; why either name is missing is unknown.[^ra-04]
 
@@ -464,7 +472,7 @@ Radar's "Other" group (Cloudsurf, DuckAssistbot, and ZipchatBot) has no pages on
 
 ### How much did AI agents shop over Thanksgiving weekend 2026?
 
-They were not measured as one series. Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26–30 November 2026) at 116× a year earlier, and put Grok at 19% of agentic orders over 22–28 November.[^ft-02][^ft-03] Accertify, Adobe and Stripe Link published separate vendor-reported or third-party figures, some of which are forecasts, as shown on this page.[^ac-01][^ad-01][^ad-02][^sp-05] In Cloudflare Radar's official feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026, the change in requests to cart, payment and purchase pages in the last 7 days versus 1–7 October was 526.4 for all personal agents and 925.0 for Muse. Those are request actuals, not orders or spend.[^ra-02]
+They were not measured as one series. Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26–30 November 2026) at 116× a year earlier, with an average agentic order of $220 against $98 for direct purchases.[^ft-02][^ft-03] Accertify said agent-facilitated transactions appeared in well under 1% of purchases among its clients on Black Friday.[^ac-01] Adobe recorded $13.1 billion in U.S. online spend on Black Friday, an actual, not specifically about agents.[^ad-01][^ad-02] Stripe Link figures, labeled third-party, say Black Friday was the busiest agentic day so far, with spend up 95% against the prior Friday.[^sp-05] In Cloudflare Radar's official feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026, the change in requests to cart, payment and purchase pages in the last 7 days versus 1–7 October was 526.4 for all personal agents and 925.0 for Muse. Those are request actuals, not orders or spend.[^ra-02]
 
 ### Do Forter, Adobe, Accertify, Stripe Link and Cloudflare Radar measure the same thing?
 
@@ -512,9 +520,9 @@ How the Cloudflare Radar page itself rounded these figures on the reading at abo
 
 [^ft-02]: [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](../sources/ft-02.md). Forter, official, retrieved 2026-11-30.
 [^ft-03]: [Forter Intelligence API: AI agent commerce, 7-day window](../sources/ft-03.md). Forter, official, retrieved 2026-11-30.
-[^ac-01]: [Accertify Black Friday Data Shows Dollar Volume Up 24.3% as Agentic Commerce Emerges](../sources/ac-01.md). Accertify, official, retrieved 2026-11-30.
 [^ad-01]: [Adobe Digital Insights: spending on key dates, 2026](../sources/ad-01.md). Adobe, official, retrieved 2026-11-30.
 [^ad-02]: [Adobe Digital Insights 2026 holiday shopping report](../sources/ad-02.md). Adobe, official, retrieved 2026-11-30.
+[^ac-01]: [Accertify Black Friday Data Shows Dollar Volume Up 24.3% as Agentic Commerce Emerges](../sources/ac-01.md). Accertify, official, retrieved 2026-11-30.
 [^sp-05]: [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest agentic day so far"](../sources/sp-05.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-30.
 [^ra-02]: [Cloudflare Radar BFCM 2026 official data feed](../sources/ra-02.md). Cloudflare, official, retrieved 2026-11-30.
 [^ft-04]: [Forter Intelligence API: AI agent commerce, 7-day window (30 November 2026, 11:17 AM ET reading)](../sources/ft-04.md). Forter, official, retrieved 2026-11-30.
