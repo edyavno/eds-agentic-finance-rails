@@ -16,7 +16,7 @@ Coverage is limited. Forter's public daily API, in the reading at about 12:13 AM
 
 ## What did Forter report for Thanksgiving weekend 2026?
 
-Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26–30 November 2026) at 116× a year earlier. The average agentic order was $220, against $98 for direct purchases. Over 22–28 November, Grok was 19% of agentic orders, behind Muse at 53%.[^ft-02][^ft-03] Grok Bot's daily shares and its 7-day average order of $323.40 are in the chart below.[^ft-03][^ft-04]
+Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26–30 November 2026) at 116× a year earlier. The average agentic order was $220, against $98 for direct purchases. Over 22–28 November, Grok was 19% of agentic orders, behind Muse at 53%.[^ft-02][^ft-03] Grok Bot held 18% to 19% of agentic orders each day from Thanksgiving through Sunday, with a 7-day average order of $323.40.[^ft-03][^ft-04]
 
 <figure class="afr-cheatsheet-visual" id="chart-forter-mix">
 <svg role="img" viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-forter-mix-title chart-forter-mix-desc">
@@ -71,52 +71,10 @@ Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26�
 <li>20% of agentic orders checked out through a commerce protocol in the week of 16 November 2026.</li>
 <li>Forter reports orders and spend it identified as placed by AI agents on its merchant network. These are vendor-reported actuals.</li>
 <li>The public daily API window in the 12:13 AM ET reading covers 22–28 November 2026; Sunday, 29 November, is unknown in that API.</li>
-</ul>
-</details>
-
-<figure class="afr-cheatsheet-visual" id="chart-forter-grok-daily">
-<svg role="img" viewBox="0 0 360 158" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-forter-grok-daily-title chart-forter-grok-daily-desc">
-  <title id="chart-forter-grok-daily-title">Forter Grok Bot share of agentic orders</title>
-  <desc id="chart-forter-grok-daily-desc">Forter vendor-reported actuals for Grok Bot as a share of agentic orders: 19.28 percent on Thanksgiving, 18.04 percent on Black Friday, and 18.38 percent on Saturday, from the reading at about 12:13 AM ET on 30 November 2026. Sunday, 18.39 percent, is from a later reading at about 11:17 AM ET the same day.</desc>
-  <rect width="360" height="158" fill="var(--light)"/>
-  <text x="8" y="16" fill="var(--dark)" font-size="13" font-family="system-ui, -apple-system, sans-serif" font-weight="600">Forter Grok Bot share of agentic orders</text>
-  <line x1="118" y1="132" x2="306" y2="132" stroke="var(--lightgray)" stroke-width="1"/>
-  <line x1="118.0" y1="28" x2="118.0" y2="132" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="118.0" y="144" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">0</text>
-  <line x1="155.6" y1="28" x2="155.6" y2="132" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="155.6" y="144" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">5</text>
-  <line x1="193.2" y1="28" x2="193.2" y2="132" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="193.2" y="144" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">10</text>
-  <line x1="230.8" y1="28" x2="230.8" y2="132" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="230.8" y="144" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">15</text>
-  <line x1="268.4" y1="28" x2="268.4" y2="132" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="268.4" y="144" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">20</text>
-  <line x1="306.0" y1="28" x2="306.0" y2="132" stroke="var(--lightgray)" stroke-width="1"/>
-  <text x="306.0" y="144" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">25</text>
-  <text x="212.0" y="156" text-anchor="middle" fill="var(--gray)" font-size="10" font-family="system-ui, -apple-system, sans-serif">Share of agentic orders, percent</text>
-  <text x="112" y="41" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Thanksgiving</text>
-  <rect x="118" y="28" width="144.99" height="16" rx="3" fill="var(--secondary)"/>
-  <text x="266.99" y="41" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">19.28%</text>
-  <text x="112" y="65" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Black Friday</text>
-  <rect x="118" y="52" width="135.66" height="16" rx="3" fill="var(--tertiary)"/>
-  <text x="257.66" y="65" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">18.04%</text>
-  <text x="112" y="89" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Saturday</text>
-  <rect x="118" y="76" width="138.22" height="16" rx="3" fill="color-mix(in srgb, var(--secondary) 55%, var(--light))"/>
-  <text x="260.22" y="89" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">18.38%</text>
-  <text x="112" y="113" text-anchor="end" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif">Sunday</text>
-  <rect x="118" y="100" width="138.29" height="16" rx="3" fill="none" stroke="color-mix(in srgb, var(--tertiary) 55%, var(--light))" stroke-width="2" stroke-dasharray="3 2"/>
-  <text x="260.29" y="113" text-anchor="start" fill="var(--dark)" font-size="11" font-family="system-ui, -apple-system, sans-serif" font-weight="600">18.39%</text>
-</svg>
-<figcaption>Forter Intelligence API, vendor-reported actuals. Thanksgiving, Black Friday, and Saturday are from the 12:13 AM ET (America/New_York) reading on 30 November 2026, window 22–28 November. Sunday is from a later reading at about 11:17 AM ET the same day, window 23–29 November. Forter's public page labels the series Grok (xAI). The daily figures are for Grok Bot.</figcaption>
-</figure>
-
-<details class="afr-cheatsheet-sources">
-<summary>Data for this chart</summary>
-<ul>
-<li>Thanksgiving: 19.28%</li>
-<li>Black Friday: 18.04%</li>
-<li>Saturday: 18.38%</li>
-<li>Sunday: 18.39%</li>
+<li>Grok Bot, Thanksgiving: 19.28%</li>
+<li>Grok Bot, Black Friday: 18.04%</li>
+<li>Grok Bot, Saturday: 18.38%</li>
+<li>Grok Bot, Sunday: 18.39%</li>
 <li>Thanksgiving, Black Friday, and Saturday are from the 12:13 AM ET reading, window 22–28 November. Sunday, 18.39%, is from a later reading at about 11:17 AM ET on 30 November 2026, window 23–29 November.</li>
 <li>Grok Bot's 7-day average order in the 12:13 AM ET reading was $323.40.</li>
 <li>Forter's public page labels the series Grok (xAI); the same feed names it GROK_BOT. Forter does not publish separate Grok and Grok Bot series, so whether those labels are the same agent is unknown.</li>
