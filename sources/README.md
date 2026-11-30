@@ -180,6 +180,9 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](ft-02.md) | Forter | official | 2026-11-30 |
 | [Forter Intelligence API: AI agent commerce, 7-day window](ft-03.md) | Forter | official | 2026-11-30 |
 | [Forter Intelligence API: AI agent commerce, 7-day window (30 November 2026, 11:17 AM ET reading)](ft-04.md) | Forter | official | 2026-11-30 |
+| [Tobi Lütke on X: "Big Black Friday for Shopify merchants"](sh-02.md) | Tobi Lütke (@tobi on X), Shopify CEO | official | 2026-11-30 |
+| [Harley Finkelstein on X: "$7.6 billion on Black Friday"](sh-03.md) | Harley Finkelstein (@harleyf on X), Shopify president | official | 2026-11-30 |
+| [Shopify's president puts AI agent sales up 3.3x as Black Friday opens (PPC Land)](sh-04.md) | PPC Land | third-party | 2026-11-30 |
 | [Rain Agent Vaults bring embedded payments to AI agents](rn-01.md) | Rain | official | 2026-11-15 |
 | [Rain Agent Vaults \| Embedded payments for AI agents](rn-02.md) | Rain | official | 2026-11-15 |
 | [Replit Agent can now buy for your business and help you reach customers](rp-01.md) | Replit | official | 2026-11-20 |

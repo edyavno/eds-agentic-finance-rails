@@ -18,9 +18,10 @@ These sources are not one series and should not be added together. Some Adobe fi
 - **Adobe.** U.S. online spend, which is not specifically about agents, was $7.1 billion on Thanksgiving and $13.1 billion on Black Friday, both actuals.[^ad-01][^ad-02]
 - **Accertify.** On Black Friday, 55% of merchants experienced agent-facilitated transactions, but it appeared in well under 1% of all purchases.[^ac-01]
 - **Stripe Link (third-party).** Black Friday was the busiest agentic day so far; against the prior Friday, spend rose 95%, purchases 71%, and shoppers 49%.[^sp-05]
+- **Shopify.** Shopify's president said on CNBC's Squawk Box on Black Friday that sales through AI shopping agents were up about 3.3× year over year, with no dollar base given.[^sh-04]
 - **Cloudflare Radar.** In the last 7 days versus 1–7 October, requests to cart, payment and purchase pages were up 526.4% for all personal agents and up 925.0% for Muse; 98.3% of personal-agent requests were allowed.[^ra-02]
 
-No source published total counts or dollar totals for agent shopping. The only totals on this page cover all online shopping, agents and people together, such as Adobe's $7.1 billion Thanksgiving and $13.1 billion Black Friday U.S. online spend.[^ad-01][^ad-02]
+No source published total counts or dollar totals for agent shopping. The only totals on this page cover all online shopping, agents and people together, such as Adobe's $7.1 billion Thanksgiving and $13.1 billion Black Friday U.S. online spend, and Shopify's $7.6 billion Black Friday total.[^ad-01][^ad-02][^sh-02][^sh-03]
 
 Coverage is limited. Forter's public daily API, in the reading at about 12:13 AM ET (America/New_York) on 30 November 2026, ended on Saturday, 28 November 2026.[^ft-03] A later reading at about 11:17 AM ET the same day includes Sunday, 29 November 2026.[^ft-04] Adobe's spending table left Saturday and Sunday blank.[^ad-01] Radar's hourly series ends at 10:00 PM ET on Sunday, 29 November 2026.[^ra-02]
 
@@ -226,6 +227,10 @@ Accertify reports agent-facilitated transactions and agentic average order value
 <li>Shoppers: +49%</li>
 </ul>
 </details>
+
+## What did Shopify report?
+
+Shopify's president, Harley Finkelstein, said on CNBC's Squawk Box on Black Friday that sales through AI shopping agents were up about 3.3× year over year, with no dollar base given. That figure comes from third-party coverage of the live interview, not a shopify.com post, and it is not the same 3.3× Shopify reported earlier for Q3 orders from AI channels.[^sh-04] On Saturday, Shopify CEO Tobi Lütke and Finkelstein posted that Shopify merchants recorded $7.6 billion in sales on Black Friday; that total is all shopping on Shopify, not a figure for agents.[^sh-02][^sh-03]
 
 ## What did Cloudflare Radar report?
 
@@ -476,15 +481,15 @@ Radar's "Other" group (Cloudsurf, DuckAssistbot, and ZipchatBot) has no pages on
 
 ### How much did AI agents shop over Thanksgiving weekend 2026?
 
-They were not measured as one series. Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26–30 November 2026) at 116× a year earlier, with an average agentic order of $220 against $98 for direct purchases.[^ft-02][^ft-03] Accertify said agent-facilitated transactions appeared in well under 1% of purchases among its clients on Black Friday.[^ac-01] Adobe recorded $13.1 billion in U.S. online spend on Black Friday, an actual, not specifically about agents.[^ad-01][^ad-02] Stripe Link figures, labeled third-party, say Black Friday was the busiest agentic day so far, with spend up 95% against the prior Friday.[^sp-05] In Cloudflare Radar's official feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026, requests to cart, payment and purchase pages in the last 7 days versus 1–7 October were up 526.4% for all personal agents and up 925.0% for Muse. Those are percent changes in requests, not orders or spend.[^ra-02]
+They were not measured as one series. Forter's vendor-reported actuals put agentic orders so far this Cyber Week (26–30 November 2026) at 116× a year earlier, with an average agentic order of $220 against $98 for direct purchases.[^ft-02][^ft-03] Accertify said agent-facilitated transactions appeared in well under 1% of purchases among its clients on Black Friday.[^ac-01] Adobe recorded $13.1 billion in U.S. online spend on Black Friday, an actual, not specifically about agents.[^ad-01][^ad-02] Stripe Link figures, labeled third-party, say Black Friday was the busiest agentic day so far, with spend up 95% against the prior Friday.[^sp-05] Shopify's president said on CNBC's Squawk Box on Black Friday that sales through AI shopping agents were up about 3.3× year over year, with no dollar base given.[^sh-04] In Cloudflare Radar's official feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026, requests to cart, payment and purchase pages in the last 7 days versus 1–7 October were up 526.4% for all personal agents and up 925.0% for Muse. Those are percent changes in requests, not orders or spend.[^ra-02]
 
 ### Were any totals published for agent shopping?
 
-No source published total counts or dollar totals for agent shopping. The only totals on this page cover all online shopping, agents and people together, such as Adobe's $7.1 billion Thanksgiving and $13.1 billion Black Friday U.S. online spend.[^ad-01][^ad-02]
+No source published total counts or dollar totals for agent shopping. The only totals on this page cover all online shopping, agents and people together, such as Adobe's $7.1 billion Thanksgiving and $13.1 billion Black Friday U.S. online spend, and Shopify's $7.6 billion Black Friday total.[^ad-01][^ad-02][^sh-02][^sh-03]
 
-### Do Forter, Adobe, Accertify, Stripe Link and Cloudflare Radar measure the same thing?
+### Do Forter, Adobe, Accertify, Stripe Link, Shopify and Cloudflare Radar measure the same thing?
 
-No. The Forter, Accertify, Adobe and Cloudflare Radar figures on this page were read at about 12:13 AM ET (America/New_York) on 30 November 2026, except where a later Forter reading is labeled. Forter measures orders and spend it identified as placed by AI agents on its merchant network.[^ft-02][^ft-03] Adobe measures U.S. online spend, which is not specifically about agents, and AI-driven traffic to U.S. retail sites.[^ad-01][^ad-02] Accertify measures agent-facilitated transactions among its clients on Black Friday.[^ac-01] Stripe Link figures are third-party, from Stripe's chief economist on a personal account, and cover one slice of Stripe's agentic transactions.[^sp-05] Cloudflare Radar measures personal-agent requests on its network.[^ra-02] These should not be added together or read as one series.
+No. The Forter, Accertify, Adobe and Cloudflare Radar figures on this page were read at about 12:13 AM ET (America/New_York) on 30 November 2026, except where a later Forter reading is labeled. Forter measures orders and spend it identified as placed by AI agents on its merchant network.[^ft-02][^ft-03] Adobe measures U.S. online spend, which is not specifically about agents, and AI-driven traffic to U.S. retail sites.[^ad-01][^ad-02] Accertify measures agent-facilitated transactions among its clients on Black Friday.[^ac-01] Stripe Link figures are third-party, from Stripe's chief economist on a personal account, and cover one slice of Stripe's agentic transactions.[^sp-05] Shopify's 3.3× figure is president Harley Finkelstein's Black Friday remark, reported in third-party coverage of a CNBC interview, about sales through AI shopping agents, with no dollar base; the $7.6 billion figure is all Shopify merchant sales that day, not agents only.[^sh-04][^sh-02][^sh-03] Cloudflare Radar measures personal-agent requests on its network.[^ra-02] These should not be added together or read as one series.
 
 ### How did personal-agent requests change from Thanksgiving to Sunday 2026?
 
@@ -504,7 +509,7 @@ Cloudflare Radar does not list Grok or Grok Bot separately on its holiday charts
 
 ### What is still unknown from these holiday reports?
 
-How the Cloudflare Radar page itself rounded these figures on the reading at about 12:13 AM ET (America/New_York) on 30 November 2026; request series for Claude Duet and Instinct in the Radar feed; a split of Radar shopping requests into separate cart, payment, and purchase series; Radar hourly figures after 10:00 PM ET on Sunday, 29 November 2026; an hourly Forter order series for the weekend (Sunday was unknown in the 12:13 AM ET Forter API reading; a later reading at about 11:17 AM ET includes it); Adobe Saturday and Sunday U.S. online spend, and Adobe AI-traffic actuals for Black Friday, Saturday, or Sunday; whether Cloudsurf, DuckAssistbot, or ZipchatBot can pay a merchant, and who approves; and a purchase-by-purchase approval step for Instinct itself, beyond what Stripe and Plaid say on the pages cited above.
+How the Cloudflare Radar page itself rounded these figures on the reading at about 12:13 AM ET (America/New_York) on 30 November 2026; request series for Claude Duet and Instinct in the Radar feed; a split of Radar shopping requests into separate cart, payment, and purchase series; Radar hourly figures after 10:00 PM ET on Sunday, 29 November 2026; an hourly Forter order series for the weekend (Sunday was unknown in the 12:13 AM ET Forter API reading; a later reading at about 11:17 AM ET includes it); Adobe Saturday and Sunday U.S. online spend, and Adobe AI-traffic actuals for Black Friday, Saturday, or Sunday; a dollar base, order count, or share of sales for Shopify's about 3.3× year-over-year figure for sales through AI shopping agents, and any agent breakout of Shopify's $7.6 billion Black Friday total; whether Cloudsurf, DuckAssistbot, or ZipchatBot can pay a merchant, and who approves; and a purchase-by-purchase approval step for Instinct itself, beyond what Stripe and Plaid say on the pages cited above.
 
 ## Unknown
 
@@ -514,6 +519,7 @@ How the Cloudflare Radar page itself rounded these figures on the reading at abo
 - Radar hourly figures after 10:00 PM ET on Sunday, 29 November 2026.
 - An hourly Forter order series for the weekend. Sunday, 29 November 2026, was unknown in the 12:13 AM ET Forter API reading; a later reading at about 11:17 AM ET includes it.[^ft-04]
 - Adobe Saturday and Sunday U.S. online spend, and Adobe AI-traffic actuals for Black Friday, Saturday, or Sunday.
+- A dollar base, order count, or share of sales for Shopify's about 3.3× year-over-year figure for sales through AI shopping agents, and any agent breakout of Shopify's $7.6 billion Black Friday total.
 - Whether Cloudsurf, DuckAssistbot, or ZipchatBot can pay a merchant, and who approves.
 - A purchase-by-purchase approval step for Instinct itself, beyond what Stripe and Plaid say on the pages cited above.
 - Why Cloudflare Radar's holiday page lists neither Grok nor Grok Bot, and whether their requests are counted in "All personal agents".
@@ -532,7 +538,10 @@ How the Cloudflare Radar page itself rounded these figures on the reading at abo
 [^ad-02]: [Adobe Digital Insights 2026 holiday shopping report](../sources/ad-02.md). Adobe, official, retrieved 2026-11-30.
 [^ac-01]: [Accertify Black Friday Data Shows Dollar Volume Up 24.3% as Agentic Commerce Emerges](../sources/ac-01.md). Accertify, official, retrieved 2026-11-30.
 [^sp-05]: [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest agentic day so far"](../sources/sp-05.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-30.
+[^sh-04]: [Shopify's president puts AI agent sales up 3.3x as Black Friday opens (PPC Land)](../sources/sh-04.md). PPC Land, third-party, retrieved 2026-11-30.
 [^ra-02]: [Cloudflare Radar BFCM 2026 official data feed](../sources/ra-02.md). Cloudflare, official, retrieved 2026-11-30.
+[^sh-02]: [Tobi Lütke on X: "Big Black Friday for Shopify merchants"](../sources/sh-02.md). Tobi Lütke (@tobi on X), Shopify CEO, official, retrieved 2026-11-30.
+[^sh-03]: [Harley Finkelstein on X: "$7.6 billion on Black Friday"](../sources/sh-03.md). Harley Finkelstein (@harleyf on X), Shopify president, official, retrieved 2026-11-30.
 [^ft-04]: [Forter Intelligence API: AI agent commerce, 7-day window (30 November 2026, 11:17 AM ET reading)](../sources/ft-04.md). Forter, official, retrieved 2026-11-30.
 [^cb-13]: [Coinbase on X: "Which AI agent is the most popular on Coinbase?" (with video chart)](../sources/cb-13.md). Coinbase (@coinbase on X), official, retrieved 2026-11-21.
 [^sp-04]: [Ernie Tedeschi on X: "The agentic story on the eve of the 2026 holiday season"](../sources/sp-04.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-22.

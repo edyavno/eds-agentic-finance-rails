@@ -149,7 +149,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (283)
+## Sources (286)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -398,6 +398,9 @@ Every page in the wiki, generated from page headers.
 | [sd-01](sources/sd-01.md): Know Your Human (KYH): Fraud prevention for agentic commerce | Sardine Know Your Human | Sardine | official | 2026-11-20 |
 | [sd-02](sources/sd-02.md): Know Your Human (KYH) for Agentic Commerce \| Sardine | Sardine Know Your Human | Sardine | official | 2026-11-20 |
 | [sh-01](sources/sh-01.md): Manage agentic checkout for ChatGPT | Merchants and outside agents | Shopify | official | 2026-11-30 |
+| [sh-02](sources/sh-02.md): Tobi Lütke on X: "Big Black Friday for Shopify merchants" | personal agents | Tobi Lütke (@tobi on X), Shopify CEO | official | 2026-11-30 |
+| [sh-03](sources/sh-03.md): Harley Finkelstein on X: "$7.6 billion on Black Friday" | personal agents | Harley Finkelstein (@harleyf on X), Shopify president | official | 2026-11-30 |
+| [sh-04](sources/sh-04.md): Shopify's president puts AI agent sales up 3.3x as Black Friday opens (PPC Land) | personal agents | PPC Land | third-party | 2026-11-30 |
 | [so-01](sources/so-01.md): Solana Foundation Launches Pay.sh in Collaboration with Google Cloud | pay.sh | Solana Foundation | official | 2026-11-23 |
 | [sp-01](sources/sp-01.md): Stripe helps Meta Muse shop with Link | Link wallet for agents | Stripe | official | 2026-11-18 |
 | [sp-02](sources/sp-02.md): Giving agents the ability to pay (Stripe) | Link wallet for agents | Stripe | official | 2026-11-18 |
