@@ -149,7 +149,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (282)
+## Sources (283)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -233,6 +233,7 @@ Every page in the wiki, generated from page headers.
 | [ft-01](sources/ft-01.md): Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026 | agentic commerce | Forter | official | 2026-11-27 |
 | [ft-02](sources/ft-02.md): Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026 | personal agents | Forter | official | 2026-11-30 |
 | [ft-03](sources/ft-03.md): Forter Intelligence API: AI agent commerce, 7-day window | personal agents | Forter | official | 2026-11-30 |
+| [ft-04](sources/ft-04.md): Forter Intelligence API: AI agent commerce, 7-day window (30 November 2026, 11:17 AM ET reading) | personal agents | Forter | official | 2026-11-30 |
 | [gb-01](sources/gb-01.md): Grok Bot on X: "Grok Bot now connects to your finances" (with follow-up post) | Grok Bot | Grok Bot (@bot on X) | official | 2026-11-18 |
 | [gb-02](sources/gb-02.md): Finance plugin README (cursor/plugins, third_party/finance) | Grok Bot | cursor/plugins (GitHub) | official | 2026-11-18 |
 | [gb-03](sources/gb-03.md): Vault and secure sign-in (Grok Bot docs) | Grok Bot | xAI Docs | official | 2026-11-18 |

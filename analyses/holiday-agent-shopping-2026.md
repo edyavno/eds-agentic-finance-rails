@@ -10,9 +10,16 @@ last_verified: '2026-11-30'
 
 Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
 
-Over Thanksgiving weekend 2026, Cloudflare Radar measured personal-agent requests on its network. In the official feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026, requests to cart, payment and purchase pages in the last 7 days were well above the 1–7 October baseline: the feed's change was 526.4 for all personal agents and 925.0 for Muse.[^ra-02] Forter, Accertify and Adobe published vendor-reported order, spend or traffic figures that are not the same series; some Adobe figures are forecasts.[^ft-02][^ft-03][^ac-01][^ad-01][^ad-02] Where a source did not show a figure, this page says unknown.
+Over Thanksgiving weekend 2026, Cloudflare Radar measured personal-agent requests on its network. In the official feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026, the change in requests to cart, payment and purchase pages in the last 7 days versus 1–7 October was 526.4 for all personal agents and 925.0 for Muse.[^ra-02] Forter, Accertify and Adobe published vendor-reported order, spend or traffic figures that are not the same series; some Adobe figures are forecasts.[^ft-02][^ft-03][^ac-01][^ad-01][^ad-02] Where a source did not show a figure, this page says unknown.
 
-Coverage is limited. Radar's hourly series ends at 10:00 PM ET on Sunday, 29 November 2026.[^ra-02] Forter's public daily API ends on Saturday, 28 November 2026.[^ft-03] Adobe's spending table left Saturday and Sunday blank.[^ad-01]
+Coverage is limited. Radar's hourly series ends at 10:00 PM ET on Sunday, 29 November 2026.[^ra-02] Forter's public daily API, in the reading at about 12:13 AM ET, ended on Saturday, 28 November 2026.[^ft-03] A later reading at about 11:17 AM ET the same day includes Sunday, 29 November 2026.[^ft-04] Adobe's spending table left Saturday and Sunday blank.[^ad-01]
+
+## Why doesn't Cloudflare Radar list Grok or Grok Bot?
+
+Neither Grok nor Grok Bot is listed separately on Cloudflare Radar's holiday charts. The page names Muse, dots and Gemini Tasks, plus an "Other" group of Cloudsurf, DuckAssistbot and ZipchatBot.[^ra-02][^ra-03] It says "Personal agents appear here once they sign their requests with Web Bot Auth."[^ra-03] Cloudflare's bots directory lists Grok Bot as signing with Web Bot Auth, user agent GrokAgent, and does not list a separate Grok entry.[^ra-04] Cloudflare does not say why either name is absent, so the reason is unknown. Whether their requests are counted in "All personal agents" is also unknown.
+
+Other sources treat the two names differently. Forter's public page, vendor-reported actuals, labels a series "Grok (xAI)" and puts it at 19% of agentic orders over 22–28 November 2026.[^ft-02][^ft-03] The same Forter API names that segment GROK_BOT and does not publish separate Grok and Grok Bot series, so whether those labels are the same agent is unknown. In that 12:13 AM ET reading, GROK_BOT's share of agentic orders was 19.28% on Thanksgiving, 18.04% on Black Friday, and 18.38% on Saturday, and its 7-day average order was $323.4.[^ft-03] A later reading of the same API at about 11:17 AM ET on 30 November 2026, covering 23–29 November, puts Sunday at 18.39%.[^ft-04] Coinbase, measuring trading rather than shopping, lists Grok Bot and Grok as two series: 40.4% and 16.4% of notional trading volume by LLM client, 11/09–11/15.[^cb-13] Stripe's chief economist says Link's agent wallet powers payments for agents including Grok.[^sp-04]
+
 
 ## How much did AI agents shop over Thanksgiving weekend 2026?
 
@@ -58,6 +65,8 @@ In the last 7 days versus 1–7 October, the feed's change in requests to cart, 
 </svg>
 <figcaption>Cloudflare Radar official data feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026. Actuals. Requests, not orders or spend.</figcaption>
 </figure>
+<p class="afr-chart-note" role="note"><strong>Note.</strong> Neither Grok nor Grok Bot is listed separately on this chart. Cloudflare's directory shows Grok Bot signs requests with Web Bot Auth; why either name is missing is unknown. <a href="#why-doesnt-cloudflare-radar-list-grok-or-grok-bot">Why this chart has no Grok or Grok Bot</a></p>
+
 
 <details class="afr-cheatsheet-sources">
 <summary>Data for this chart</summary>
@@ -156,6 +165,8 @@ The daily figures are multiples of one shared baseline: the average day of all p
 </svg>
 <figcaption>Cloudflare Radar official data feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026. Actuals. Requests, not orders or spend.</figcaption>
 </figure>
+<p class="afr-chart-note" role="note"><strong>Note.</strong> Neither Grok nor Grok Bot is listed separately on this chart. Cloudflare's directory shows Grok Bot signs requests with Web Bot Auth; why either name is missing is unknown. <a href="#why-doesnt-cloudflare-radar-list-grok-or-grok-bot">Why this chart has no Grok or Grok Bot</a></p>
+
 
 <details class="afr-cheatsheet-sources">
 <summary>Data for this chart</summary>
@@ -253,6 +264,8 @@ The daily figures are multiples of one shared baseline: the average day of all p
 </svg>
 <figcaption>Cloudflare Radar official data feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026. Actuals. Requests, not orders or spend.</figcaption>
 </figure>
+<p class="afr-chart-note" role="note"><strong>Note.</strong> Neither Grok nor Grok Bot is listed separately on this chart. Cloudflare's directory shows Grok Bot signs requests with Web Bot Auth; why either name is missing is unknown. <a href="#why-doesnt-cloudflare-radar-list-grok-or-grok-bot">Why this chart has no Grok or Grok Bot</a></p>
+
 
 <details class="afr-cheatsheet-sources">
 <summary>Data for this chart</summary>
@@ -339,6 +352,8 @@ The United States was 75.28% of global all-personal-agent traffic in that feed. 
 </svg>
 <figcaption>Cloudflare Radar official data feed, generated at 11:30 PM ET on 29 November 2026 and read at about 12:13 AM ET (America/New_York) on 30 November 2026. Actuals. Requests, not orders or spend.</figcaption>
 </figure>
+<p class="afr-chart-note" role="note"><strong>Note.</strong> Neither Grok nor Grok Bot is listed separately on this chart. Cloudflare's directory shows Grok Bot signs requests with Web Bot Auth; why either name is missing is unknown. <a href="#why-doesnt-cloudflare-radar-list-grok-or-grok-bot">Why this chart has no Grok or Grok Bot</a></p>
+
 
 <details class="afr-cheatsheet-sources">
 <summary>Data for this chart</summary>
@@ -442,7 +457,7 @@ No. Forter, Accertify and Adobe figures are each vendor-reported. Adobe's U.S. o
 
 **Cloudflare Radar.** Personal-agent requests on Cloudflare's network. Actuals from the official feed. Last-7-day personal-agent share 0.05176%, against a 0.01892% baseline. The United States was 75.28% of global all-personal-agent traffic. Shopping-request changes versus 1–7 October were 526.4 (all), 925.0 (Muse), 129.7 (dots), 605.9 (Gemini Tasks) and 208.8 (Other). The hourly series ends at 10:00 PM ET on Sunday, 29 November 2026.[^ra-02]
 
-**Forter.** Orders and spend Forter identified as placed by AI agents on its merchant network. Vendor-reported actuals. Agentic orders so far this Cyber Week (26–30 November 2026) were 116× a year earlier. The average agentic order was $220, against $98 for direct purchases. That was 15.6× the first week of the latest 90 days (31 August–28 November 2026). 20% of agentic orders checked out through a commerce protocol in the week of 16 November 2026. Over the last 7 days (22–28 November), the share of agentic orders was Muse 53%, Grok 19%, ChatGPT 18%, Instinct 6%, ChatGPT Agent 2% and Google 2%. The public daily API window covers 22–28 November 2026. Sunday, 29 November, is unknown in that API.[^ft-02][^ft-03]
+**Forter.** Orders and spend Forter identified as placed by AI agents on its merchant network. Vendor-reported actuals. Agentic orders so far this Cyber Week (26–30 November 2026) were 116× a year earlier. The average agentic order was $220, against $98 for direct purchases. That was 15.6× the first week of the latest 90 days (31 August–28 November 2026). 20% of agentic orders checked out through a commerce protocol in the week of 16 November 2026. Over the last 7 days (22–28 November), the share of agentic orders was Muse 53%, Grok 19%, ChatGPT 18%, Instinct 6%, ChatGPT Agent 2% and Google 2%. The public daily API window in that 12:13 AM ET reading covers 22–28 November 2026; Sunday, 29 November, is unknown in that API.[^ft-02][^ft-03] Forter's public page labels the series Grok (xAI); the API segment is GROK_BOT. In that same reading, GROK_BOT's share of agentic orders was 19.28% on Thanksgiving, 18.04% on Black Friday, and 18.38% on Saturday, and its 7-day average order was $323.4.[^ft-03] A later reading at about 11:17 AM ET on 30 November 2026, covering 23–29 November, puts Sunday at 18.39%.[^ft-04]
 
 <figure class="afr-cheatsheet-visual" id="chart-forter-mix">
 <svg role="img" viewBox="0 0 360 200" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-forter-mix-title chart-forter-mix-desc">
@@ -546,12 +561,6 @@ No. Forter, Accertify and Adobe figures are each vendor-reported. Adobe's U.S. o
 
 **Stripe Link (third-party).** Stripe's chief economist, in a post on his personal X account that is not an official Stripe release, used Link data, which he calls "one slice of Stripe’s total agentic transactions". He says Black Friday, 27 November 2026, was the busiest agentic day so far, with volume up 36% and transaction count up 32% against the prior peak day, 25 November. Against the Friday before, spend rose 95% and purchases 71%. Dollar amounts are unknown.[^sp-05]
 
-## Why doesn't Cloudflare Radar list Grok?
-
-Each source measures a different set of agents. Cloudflare Radar's holiday page names Muse, dots and Gemini Tasks, plus an "Other" group of Cloudsurf, DuckAssistbot and ZipchatBot. Grok and Grok Bot are not listed separately.[^ra-02][^ra-03] The page says "Personal agents appear here once they sign their requests with Web Bot Auth."[^ra-03] Cloudflare's own bots directory lists Grok Bot as signing its requests with Web Bot Auth, with the user agent GrokAgent.[^ra-04] Cloudflare does not say why Grok Bot is not on the holiday list, so the reason is unknown. Whether its requests are counted in "All personal agents" is also unknown.
-
-Other sources do name Grok. Forter puts Grok at 19% of agentic orders over 22–28 November 2026.[^ft-02][^ft-03] Coinbase puts Grok Bot first at 40.4% and Grok second at 16.4% of notional trading volume by LLM client on Coinbase for Agents, 11/09–11/15. That is trading, not holiday shopping.[^cb-13] Stripe's chief economist says Link's agent wallet powers payments for agents including Grok.[^sp-04]
-
 ## Which agents can pay, and who approves?
 
 The traffic and order figures above do not, by themselves, say whether an agent can complete a payment or who has to approve it. The cards below are from the official product pages already cited on this wiki, not from the holiday traffic reports.
@@ -622,11 +631,11 @@ Traffic and order figures from Thanksgiving weekend 2026 do not answer this. Off
 
 ### Why doesn't Cloudflare Radar list Grok or Grok Bot?
 
-Each source measures a different set of agents. Radar's holiday page names Muse, dots, Gemini Tasks and an "Other" group, and says agents appear once they sign their requests with Web Bot Auth. Cloudflare's bots directory lists Grok Bot as signing with Web Bot Auth, but Cloudflare does not say why it is not on the holiday list, so the reason is unknown.[^ra-03][^ra-04] Forter puts Grok at 19% of agentic orders over 22–28 November 2026.[^ft-02][^ft-03]
+Neither Grok nor Grok Bot is listed separately on Radar's holiday charts. The page says agents appear once they sign with Web Bot Auth, and Cloudflare's bots directory lists Grok Bot as signing that way, but Cloudflare does not say why either name is missing, so the reason is unknown.[^ra-03][^ra-04] Forter's public page, vendor-reported actuals, puts Grok at 19% of agentic orders over 22–28 November 2026; its API names that segment GROK_BOT.[^ft-02][^ft-03]
 
 ### What is still unknown from these holiday reports?
 
-How the Cloudflare Radar page itself rounded these figures on the reading at about 12:13 AM ET (America/New_York) on 30 November 2026; request series for Claude Duet and Instinct in the Radar feed; a split of Radar shopping requests into separate cart, payment, and purchase series; Radar hourly figures after 10:00 PM ET on Sunday, 29 November 2026; Forter's daily API figures for Sunday, 29 November 2026, and an hourly Forter order series for the weekend; Adobe Saturday and Sunday U.S. online spend, and Adobe AI-traffic actuals for Black Friday, Saturday, or Sunday; whether Cloudsurf, DuckAssistbot, or ZipchatBot can pay a merchant, and who approves; and a purchase-by-purchase approval step for Instinct itself, beyond what Stripe and Plaid say on the pages cited above.
+How the Cloudflare Radar page itself rounded these figures on the reading at about 12:13 AM ET (America/New_York) on 30 November 2026; request series for Claude Duet and Instinct in the Radar feed; a split of Radar shopping requests into separate cart, payment, and purchase series; Radar hourly figures after 10:00 PM ET on Sunday, 29 November 2026; an hourly Forter order series for the weekend (Sunday was unknown in the 12:13 AM ET Forter API reading; a later reading at about 11:17 AM ET includes it); Adobe Saturday and Sunday U.S. online spend, and Adobe AI-traffic actuals for Black Friday, Saturday, or Sunday; whether Cloudsurf, DuckAssistbot, or ZipchatBot can pay a merchant, and who approves; and a purchase-by-purchase approval step for Instinct itself, beyond what Stripe and Plaid say on the pages cited above.
 
 ## Unknown
 
@@ -634,11 +643,11 @@ How the Cloudflare Radar page itself rounded these figures on the reading at abo
 - Request series for Claude Duet and Instinct in the Radar feed.
 - A split of Radar shopping requests into separate cart, payment, and purchase series.
 - Radar hourly figures after 10:00 PM ET on Sunday, 29 November 2026.
-- Forter's daily API figures for Sunday, 29 November 2026, and an hourly Forter order series for the weekend.
+- An hourly Forter order series for the weekend. Sunday, 29 November 2026, was unknown in the 12:13 AM ET Forter API reading; a later reading at about 11:17 AM ET includes it.[^ft-04]
 - Adobe Saturday and Sunday U.S. online spend, and Adobe AI-traffic actuals for Black Friday, Saturday, or Sunday.
 - Whether Cloudsurf, DuckAssistbot, or ZipchatBot can pay a merchant, and who approves.
 - A purchase-by-purchase approval step for Instinct itself, beyond what Stripe and Plaid say on the pages cited above.
-- Why Cloudflare Radar's holiday page does not list Grok Bot, and whether its requests are counted in "All personal agents".
+- Why Cloudflare Radar's holiday page lists neither Grok nor Grok Bot, and whether their requests are counted in "All personal agents".
 
 ## Related
 
@@ -654,11 +663,12 @@ How the Cloudflare Radar page itself rounded these figures on the reading at abo
 [^ac-01]: [Accertify Black Friday Data Shows Dollar Volume Up 24.3% as Agentic Commerce Emerges](../sources/ac-01.md). Accertify, official, retrieved 2026-11-30.
 [^ad-01]: [Adobe Digital Insights: spending on key dates, 2026](../sources/ad-01.md). Adobe, official, retrieved 2026-11-30.
 [^ad-02]: [Adobe Digital Insights 2026 holiday shopping report](../sources/ad-02.md). Adobe, official, retrieved 2026-11-30.
-[^sp-05]: [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest agentic day so far"](../sources/sp-05.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-30.
+[^ft-04]: [Forter Intelligence API: AI agent commerce, 7-day window (30 November 2026, 11:17 AM ET reading)](../sources/ft-04.md). Forter, official, retrieved 2026-11-30.
 [^ra-03]: [Cloudflare Radar BFCM 2026 page text: which personal agents appear](../sources/ra-03.md). Cloudflare, official, retrieved 2026-11-30.
 [^ra-04]: [Cloudflare Radar Bots Directory: Grok Bot](../sources/ra-04.md). Cloudflare, official, retrieved 2026-11-30.
 [^cb-13]: [Coinbase on X: "Which AI agent is the most popular on Coinbase?" (with video chart)](../sources/cb-13.md). Coinbase (@coinbase on X), official, retrieved 2026-11-21.
 [^sp-04]: [Ernie Tedeschi on X: "The agentic story on the eve of the 2026 holiday season"](../sources/sp-04.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-22.
+[^sp-05]: [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest agentic day so far"](../sources/sp-05.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-30.
 [^mm-01]: [How Muse works with payments (Meta Help Center)](../sources/mm-01.md). Meta, official, retrieved 2026-11-18.
 [^wm-02]: [Making It Possible for Agents to Shop on Behalf of Customers](../sources/wm-02.md). Walmart, official, retrieved 2026-11-25.
 [^gp-01]: [Now Muse Can Do the Grocery Run, With Gopuff Delivering in Minutes](../sources/gp-01.md). Gopuff, official, retrieved 2026-11-25.
