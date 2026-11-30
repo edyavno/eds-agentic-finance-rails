@@ -121,7 +121,7 @@ Every page in the wiki, generated from page headers.
 
 - [Analyses](analyses/README.md) (current): Saved answers to questions asked of the wiki, each with cited sources, including a comparison of the AP2, ACP and x402 agent payment protocols and a 2026 Thanksgiving weekend look at personal-agent shopping.
 - [AP2 vs ACP vs x402: which AI agent payment protocol does what?](analyses/ap2-vs-acp-vs-x402.md) (current): AP2, ACP and x402 compared side by side. What each agent payment protocol does, who maintains it, what it costs and its limits, with a sourced table and FAQ.
-- [Personal-agent shopping over the 2026 Thanksgiving weekend](analyses/holiday-agent-shopping-2026.md) (current): Over Thanksgiving weekend 2026, Cloudflare Radar measured personal-agent requests, while Forter, Accertify and Adobe published vendor-reported figures that are not one series. This page compares those actuals and forecasts, with a per-agent timeline, allowed versus blocked requests, and who can pay.
+- [Personal-agent shopping over the 2026 Thanksgiving weekend](analyses/holiday-agent-shopping-2026.md) (current): Forter's vendor-reported actuals put agentic orders this Cyber Week at 116 times a year earlier, with Grok at 19% of agentic orders over 22–28 November. This page then compares Adobe, Accertify and Stripe Link figures, and Cloudflare Radar request actuals, which are not one series.
 
 ## What changed
 
