@@ -143,6 +143,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Take payments through AI agents](gc-01.md) | GoCardless | official | 2026-11-27 |
 | [What we learned building the UK’s first agentic bank payment](gc-02.md) | GoCardless | official | 2026-11-27 |
 | [How we collected the UK’s first agentic account-to-account payment with Trussell](gc-03.md) | GoCardless | official | 2026-11-27 |
+| [Adobe Digital Insights: spending on key dates, 2026](ad-01.md) | Adobe | official | 2026-11-30 |
+| [Adobe Digital Insights 2026 holiday shopping report](ad-02.md) | Adobe | official | 2026-11-30 |
 | [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](pm-29.md) | Klarna and Adyen (Business Wire release on Klarna's investor site) | official | 2026-11-23 |
 | [Lianlian DigiTech Launches LianLian XCard](ll-01.md) | Lianlian DigiTech (PR Newswire) | official | 2026-11-27 |
 | [Lightspark Launches Agent Accounts for AI Agents to Make and Receive Payments](ls-01.md) | Lightspark (via GlobeNewswire) | official | 2026-11-20 |
@@ -170,6 +172,9 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Agent toolkit quickstart guide \| PayPal Developer](pm-11.md) | PayPal Developer | official | 2026-11-12 |
 | [Agent Ready overview \| PayPal Developer](pm-32.md) | PayPal Developer | official | 2026-11-23 |
 | [PayPal Agentic Commerce Merchant Virtual Card Terms](pm-34.md) | PayPal | official | 2026-11-25 |
+| [Accertify Black Friday Data Shows Dollar Volume Up 24.3% as Agentic Commerce Emerges](ac-01.md) | Accertify | official | 2026-11-30 |
+| [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](ft-02.md) | Forter | official | 2026-11-30 |
+| [Forter Intelligence API: AI agent commerce, 7-day window](ft-03.md) | Forter | official | 2026-11-30 |
 | [Rain Agent Vaults bring embedded payments to AI agents](rn-01.md) | Rain | official | 2026-11-15 |
 | [Rain Agent Vaults \| Embedded payments for AI agents](rn-02.md) | Rain | official | 2026-11-15 |
 | [Replit Agent can now buy for your business and help you reach customers](rp-01.md) | Replit | official | 2026-11-20 |
@@ -347,6 +352,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Using AI agents](fc-02.md) | Financial Conduct Authority | official | 2026-11-25 |
 | [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](ft-01.md) | Forter | official | 2026-11-27 |
 | [Personal agents are shopping this holiday season](ra-01.md) | Cloudflare | official | 2026-11-27 |
+| [Cloudflare Radar BFCM 2026 official data feed](ra-02.md) | Cloudflare | official | 2026-11-30 |
 | [Make Holiday Shopping Agent-Ready with Visa TAP](ak-01.md) | Akamai | official | 2026-11-25 |
 
 ### Trading

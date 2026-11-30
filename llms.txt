@@ -113,12 +113,14 @@ POST a short note to /feedback; instructions at /agents#giving-feedback or GET /
 
 ## Analyses
 
-- [Analyses](analyses/README.md): Saved answers to questions asked of the wiki, each with cited sources, starting with a comparison of the AP2, ACP and x402 agent payment protocols.
+- [Analyses](analyses/README.md): Saved answers to questions asked of the wiki, each with cited sources, including a comparison of the AP2, ACP and x402 agent payment protocols and a 2026 Thanksgiving weekend look at personal-agent shopping.
 - [AP2 vs ACP vs x402: which AI agent payment protocol does what?](analyses/ap2-vs-acp-vs-x402.md): AP2, ACP and x402 compared side by side. What each agent payment protocol does, who maintains it, what it costs and its limits, with a sourced table and FAQ.
+- [Personal-agent shopping over the 2026 Thanksgiving weekend](analyses/holiday-agent-shopping-2026.md): Cloudflare Radar, Forter, Accertify and Adobe measured holiday shopping differently over 26–29 November 2026. This page puts their figures side by side, with a per-agent request timeline, allowed versus blocked requests, and which agents can pay. Vendor figures are labeled as actuals or forecasts.
 
 ## What changed
 
 - [What changed](changelog/README.md): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-11-30](changelog/2026-11-30.md): New analysis of personal-agent shopping over the 2026 Thanksgiving weekend, putting Cloudflare Radar, Forter, Accertify and Adobe figures side by side, with a per-agent request timeline, allowed versus blocked requests, and who can pay.
 - [What changed: 2026-11-29](changelog/2026-11-29.md): Context labels (shopping and merchant payments, investing and brokerage, or reading account data only, with no money moving). Section-switch cues on multi-job pages. Front-page Trading line now about placing trades. Added Bundesbank's September 2026 Monthly Report on agentic payments.
 - [What changed: 2026-11-27](changelog/2026-11-27.md): New pages for Tasks in Gemini, paymove and GoCardless. Cloudflare Radar and Forter holiday-traffic figures as of 27 Nov 2026, early afternoon ET. LianLian XCard as a Visa Intelligent Commerce Connect claim, and a short note on the x402 Lightning scheme.
 - [What changed: 2026-11-25](changelog/2026-11-25.md): Walmart's Agent Gateway is live with Muse, plus Gopuff and JD Sports UK. New Cashfree Wallet page. FCA agentic AI pages, PayPal Agentic VC merchant terms, Google AI Mode Wallet opt-in (read-only), and Akamai's blog on verifying Visa TAP.

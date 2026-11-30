@@ -275,3 +275,9 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 
 - Retrieved and ingested 1 official source card: bb-01 (Deutsche Bundesbank Monthly Report article "Agentic payments: when payments learn to think", published 2026-09-21; webfetch of the English publications page). Summary, fingerprint, short verified quotes; no full copy.
 - Edited: glossary.md (a sentence under Agentic commerce and a new Agentic payments entry), gaps.md (liability for agent payments), rails/mandates-and-data-access.md (authorisation layer), approval-models/README.md (Approvals when an agent shops; the broker chart was not edited), changelog/2026-11-29.md. No existing facts or footnotes were removed. The front page was not edited.
+
+## [2026-11-30] analysis | Personal-agent shopping over the 2026 Thanksgiving weekend
+- New analysis page analyses/holiday-agent-shopping-2026.md, from the 26–29 November 2026 figures recorded in the holiday snapshot files (final reading at about 12:13 AM ET on 30 November 2026). Four sections: per-agent Radar daily multiples versus the 1–7 October baseline, with the United States at 75.28% of global traffic; allowed 98.3% versus blocked 1.702%, with baselines; Cloudflare requests, Forter orders and spend, Accertify, and Adobe side by side, each labeled actual or forecast and with coverage limits; and a table of which agents can pay and who approves, cited from existing official product pages.
+- New source cards: ra-02 (Cloudflare Radar official data feed), ft-02 (Forter Agentic BFCM page), ft-03 (Forter 7-day API), ad-01 (Adobe key-dates table), ad-02 (Adobe holiday report), ac-01 (Accertify Black Friday analysis).
+- Edited: analyses/README.md (index link), changelog/2026-11-30.md, overview.md (latest link). No existing facts or footnotes were removed. The front page was not edited by hand.
+- Not used: Salesforce's 21% / $75.8 billion predictions, Signifyd projections, and HUMAN 2025 data, as instructed.

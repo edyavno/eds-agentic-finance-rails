@@ -118,12 +118,14 @@ Every page in the wiki, generated from page headers.
 
 ## Analyses
 
-- [Analyses](analyses/README.md) (current): Saved answers to questions asked of the wiki, each with cited sources, starting with a comparison of the AP2, ACP and x402 agent payment protocols.
+- [Analyses](analyses/README.md) (current): Saved answers to questions asked of the wiki, each with cited sources, including a comparison of the AP2, ACP and x402 agent payment protocols and a 2026 Thanksgiving weekend look at personal-agent shopping.
 - [AP2 vs ACP vs x402: which AI agent payment protocol does what?](analyses/ap2-vs-acp-vs-x402.md) (current): AP2, ACP and x402 compared side by side. What each agent payment protocol does, who maintains it, what it costs and its limits, with a sourced table and FAQ.
+- [Personal-agent shopping over the 2026 Thanksgiving weekend](analyses/holiday-agent-shopping-2026.md) (current): Cloudflare Radar, Forter, Accertify and Adobe measured holiday shopping differently over 26–29 November 2026. This page puts their figures side by side, with a per-agent request timeline, allowed versus blocked requests, and which agents can pay. Vendor figures are labeled as actuals or forecasts.
 
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-11-30](changelog/2026-11-30.md) (current): New analysis of personal-agent shopping over the 2026 Thanksgiving weekend, putting Cloudflare Radar, Forter, Accertify and Adobe figures side by side, with a per-agent request timeline, allowed versus blocked requests, and who can pay.
 - [What changed: 2026-11-29](changelog/2026-11-29.md) (current): Context labels (shopping and merchant payments, investing and brokerage, or reading account data only, with no money moving). Section-switch cues on multi-job pages. Front-page Trading line now about placing trades. Added Bundesbank's September 2026 Monthly Report on agentic payments.
 - [What changed: 2026-11-27](changelog/2026-11-27.md) (current): New pages for Tasks in Gemini, paymove and GoCardless. Cloudflare Radar and Forter holiday-traffic figures as of 27 Nov 2026, early afternoon ET. LianLian XCard as a Visa Intelligent Commerce Connect claim, and a short note on the x402 Lightning scheme.
 - [What changed: 2026-11-25](changelog/2026-11-25.md) (current): Walmart's Agent Gateway is live with Muse, plus Gopuff and JD Sports UK. New Cashfree Wallet page. FCA agentic AI pages, PayPal Agentic VC merchant terms, Google AI Mode Wallet opt-in (read-only), and Akamai's blog on verifying Visa TAP.
@@ -146,7 +148,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (268)
+## Sources (274)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -157,6 +159,9 @@ Every page in the wiki, generated from page headers.
 | [aa-05](sources/aa-05.md): Aave MCP Tools | Aave MCP | Aave | official | 2026-11-23 |
 | [aa-06](sources/aa-06.md): GitHub - aave/skills | Aave MCP | Aave (GitHub) | official | 2026-11-23 |
 | [aa-07](sources/aa-07.md): @aave/mcp | Aave MCP | npm (package published by Aave) | official | 2026-11-23 |
+| [ac-01](sources/ac-01.md): Accertify Black Friday Data Shows Dollar Volume Up 24.3% as Agentic Commerce Emerges | personal agents | Accertify | official | 2026-11-30 |
+| [ad-01](sources/ad-01.md): Adobe Digital Insights: spending on key dates, 2026 | holiday shopping | Adobe | official | 2026-11-30 |
+| [ad-02](sources/ad-02.md): Adobe Digital Insights 2026 holiday shopping report | holiday shopping | Adobe | official | 2026-11-30 |
 | [ag-01](sources/ag-01.md): Connect your AI agent to real-world money \| AgentBank | AgentBank | AgentBank | official | 2026-11-19 |
 | [ag-02](sources/ag-02.md): Security and wallet control \| AgentBank | AgentBank | AgentBank | official | 2026-11-15 |
 | [ag-03](sources/ag-03.md): AgentBank FAQ: banking for AI agents \| AgentBank | AgentBank | AgentBank | official | 2026-11-15 |
@@ -222,6 +227,8 @@ Every page in the wiki, generated from page headers.
 | [fc-02](sources/fc-02.md): Using AI agents | Agentic AI regulation | Financial Conduct Authority | official | 2026-11-25 |
 | [fr-01](sources/fr-01.md): Speech by Governor Barr: Some Potential Financial Stability Implications of Artificial Intelligence | Banks and outside agents | Board of Governors of the Federal Reserve System | official | 2026-11-23 |
 | [ft-01](sources/ft-01.md): Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026 | agentic commerce | Forter | official | 2026-11-27 |
+| [ft-02](sources/ft-02.md): Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026 | personal agents | Forter | official | 2026-11-30 |
+| [ft-03](sources/ft-03.md): Forter Intelligence API: AI agent commerce, 7-day window | personal agents | Forter | official | 2026-11-30 |
 | [gb-01](sources/gb-01.md): Grok Bot on X: "Grok Bot now connects to your finances" (with follow-up post) | Grok Bot | Grok Bot (@bot on X) | official | 2026-11-18 |
 | [gb-02](sources/gb-02.md): Finance plugin README (cursor/plugins, third_party/finance) | Grok Bot | cursor/plugins (GitHub) | official | 2026-11-18 |
 | [gb-03](sources/gb-03.md): Vault and secure sign-in (Grok Bot docs) | Grok Bot | xAI Docs | official | 2026-11-18 |
@@ -362,6 +369,7 @@ Every page in the wiki, generated from page headers.
 | [pv-01](sources/pv-01.md): AI Payments | paymove | paymove | official | 2026-11-27 |
 | [pv-02](sources/pv-02.md): paymove for agents | paymove | paymove | official | 2026-11-27 |
 | [ra-01](sources/ra-01.md): Personal agents are shopping this holiday season | personal agents | Cloudflare | official | 2026-11-27 |
+| [ra-02](sources/ra-02.md): Cloudflare Radar BFCM 2026 official data feed | personal agents | Cloudflare | official | 2026-11-30 |
 | [rh-01](sources/rh-01.md): Onboarding an external agent \| Robinhood | Robinhood | Robinhood | official | 2026-11-19 |
 | [rh-02](sources/rh-02.md): Robinhood MCP Server: What 73 Tools and an OAuth Handshake Look Like Up Close — DeskTested | Robinhood | DeskTested | third-party | 2026-11-12 |
 | [rh-04](sources/rh-04.md): Trading with your agent \| Robinhood | Robinhood | Robinhood | official | 2026-11-19 |

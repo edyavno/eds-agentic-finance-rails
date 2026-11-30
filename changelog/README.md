@@ -15,13 +15,14 @@ Every update to the wiki, newest first.
 |---|---|
 | Brokers | 8 |
 | Payment and money programs | 34 |
-| Source cards | 268 |
-| Official sources | 235 |
+| Source cards | 274 |
+| Official sources | 241 |
 | Broker fields still unknown | 19 of 96 |
 | Latest broker check | 2026-11-23 |
 
 ## Updates
 
+- [What changed: 2026-11-30](2026-11-30.md): New analysis of personal-agent shopping over the 2026 Thanksgiving weekend, putting Cloudflare Radar, Forter, Accertify and Adobe figures side by side, with a per-agent request timeline, allowed versus blocked requests, and who can pay.
 - [What changed: 2026-11-29](2026-11-29.md): Context labels (shopping and merchant payments, investing and brokerage, or reading account data only, with no money moving). Section-switch cues on multi-job pages. Front-page Trading line now about placing trades. Added Bundesbank's September 2026 Monthly Report on agentic payments.
 - [What changed: 2026-11-27](2026-11-27.md): New pages for Tasks in Gemini, paymove and GoCardless. Cloudflare Radar and Forter holiday-traffic figures as of 27 Nov 2026, early afternoon ET. LianLian XCard as a Visa Intelligent Commerce Connect claim, and a short note on the x402 Lightning scheme.
 - [What changed: 2026-11-25](2026-11-25.md): Walmart's Agent Gateway is live with Muse, plus Gopuff and JD Sports UK. New Cashfree Wallet page. FCA agentic AI pages, PayPal Agentic VC merchant terms, Google AI Mode Wallet opt-in (read-only), and Akamai's blog on verifying Visa TAP.
