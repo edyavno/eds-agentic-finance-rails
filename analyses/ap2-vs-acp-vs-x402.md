@@ -1,7 +1,7 @@
 ---
 type: analysis
 title: 'AP2 vs ACP vs x402: which AI agent payment protocol does what?'
-summary: AP2, ACP and x402 compared side by side. What each agent payment protocol does, who maintains it, what it costs and its limits, with a sourced table and FAQ.
+summary: AP2 records what a person authorized an agent to do, ACP runs a checkout in an AI app, and x402 pays inside the request. All three are open specifications.
 page_status: current
 last_verified: '2026-11-17'
 ---
@@ -82,6 +82,10 @@ Choose by the job, not by the company behind it. Each protocol answers a differe
 This is a factual comparison of published specifications, not investment, legal or tax advice.
 
 ## Frequently asked questions
+
+### What is the difference between AP2, ACP and x402?
+
+AP2 records what a person authorized the agent to do,[^pm-13] ACP runs a checkout between an AI app and a business,[^pm-07] and [x402](../glossary.md#x402) pays for a web resource inside the request itself.[^pm-15] All three are open specifications under the Apache 2.0 license, not hosted services you sign up for.[^pm-12][^pm-07][^pm-14] Which one fits depends on what is being bought and what has to be proved.
 
 ### Does AP2 move money itself?
 

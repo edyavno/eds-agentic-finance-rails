@@ -1,7 +1,7 @@
 ---
 type: rail
 title: Agent payments
-summary: Starter overview of how agents pay - card-network agent programs, scoped payment tokens, open commerce protocols and HTTP 402 payments.
+summary: 'How agent payments work: card-network programs, scoped payment tokens, open commerce protocols and HTTP 402 payments. Also called agentic payments.'
 page_status: current
 last_verified: '2026-11-27'
 ---
@@ -10,7 +10,7 @@ last_verified: '2026-11-27'
 
 Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments), and sending cash or paying a bill
 
-AI agents pay through card-network programs, limited payment tokens, open commerce protocols and payments built into a web request.[^pm-01][^pm-05][^pm-08][^pm-07][^pm-14] The table lists each rail; every program also has its own page in [Payments](../payments/README.md).
+Agent payments, also called [agentic payments](../glossary.md#agentic-payments), are how AI agents pay: through card-network programs, limited payment tokens, open commerce protocols and payments built into a web request.[^pm-01][^pm-05][^pm-08][^pm-07][^pm-14] The table lists each rail; every program also has its own page in [Agentic payments](../payments/README.md).
 
 | Rail | What it is | Sources |
 |---|---|---|
@@ -35,6 +35,10 @@ AI agents pay through card-network programs, limited payment tokens, open commer
 | [pay.sh](https://pay.sh/) | A client and gateway for x402 and MPP payments in stablecoins on Solana, launched 2026-05-05 by the Solana Foundation with Google Cloud | [^pm-33][^so-01] |
 | [Amazon Bedrock AgentCore payments](../payments/agentcore-payments.md) | AWS service for agents to pay over x402 and MPP within per-session budgets. Since 2026-11-19 it can also pay AWS Marketplace sellers in US dollars on the AWS bill | [^aw-01][^aw-03] |
 | [Lightspark Agent Accounts](../payments/lightspark-agent-accounts.md) | Accounts where an agent holds and spends money within limits and approvals the owner sets; pays Visa merchants with a card valid for one purchase | [^ls-01] |
+
+## How do Visa and Mastercard agent payments compare?
+
+[Visa Intelligent Commerce](../payments/visa-intelligent-commerce.md) lets approved agent builders pay with tokenized Visa credentials, under purchase instructions the consumer approved.[^pm-01] [Mastercard Agent Pay](../payments/mastercard-agent-pay.md) lets only registered, verified agents pay, using agentic tokens, and Mastercard says each transaction is checked against authenticated user intent and explicit consent.[^pm-05][^pm-06] Both use tokenized credentials instead of the raw card number.[^pm-01][^pm-06] Fees, merchant coverage, and how widely each program is live in production are unknown.
 
 ## Which brokers also let agents pay?
 

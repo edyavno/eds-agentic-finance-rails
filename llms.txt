@@ -38,7 +38,7 @@ POST a short note to /feedback; instructions at /agents#giving-feedback or GET /
 
 ## Payments
 
-- [Payments](payments/README.md): How AI agents pay: card-network agent programs, payment tokens, wallets, protocols and agent cards, each with a sourced page, plus merchants that ban agents.
+- [Agentic payments](payments/README.md): How agent payments (also called agentic payments) work: card-network programs, payment tokens, wallets, protocols and agent cards, plus merchants that ban agents.
 - [Aave MCP](payments/aave-mcp.md): Aave's official MCP server for Aave V3 and V4. An agent can read markets and positions, including health factor, simulate an action, and prepare an unsigned transaction. The user's wallet signs every state change.
 - [AgentBank](payments/agentbank.md): An MCP server that lets an AI agent collect, hold, convert and send money, including to bank accounts in local currency, using crypto rails. The owner confirms every payment, and an approval threshold adds an extra check.
 - [Amazon Bedrock AgentCore payments](payments/agentcore-payments.md): AWS service that lets an agent pay for APIs, MCP servers and content over x402 and MPP within a per-session budget. Since 2026-11-19 it can also pay AWS Marketplace sellers in US dollars on the AWS bill, with no crypto wallet.
@@ -94,7 +94,7 @@ POST a short note to /feedback; instructions at /agents#giving-feedback or GET /
 
 - [Rails](rails/README.md): The building blocks under agent access to money - how agents connect, authenticate, pay, prove who they are, and carry a user's mandate.
 - [Agent identity](rails/agent-identity.md): How agents can prove who they are to websites and merchants - signed HTTP requests, network-run trust protocols and proof-of-human delegation.
-- [Agent payments](rails/agent-payments.md): Starter overview of how agents pay - card-network agent programs, scoped payment tokens, open commerce protocols and HTTP 402 payments.
+- [Agent payments](rails/agent-payments.md): How agent payments work: card-network programs, scoped payment tokens, open commerce protocols and HTTP 402 payments. Also called agentic payments.
 - [Institutional markets](rails/institutional-markets.md): How AI agents negotiate and trade between firms, starting with a pilot Treasury bill negotiation by BNY and Microsoft in which humans approved the final terms and the agents could not execute.
 - [Local MCP servers and CLIs](rails/local-mcp-and-cli.md): Self-run MCP servers and CLIs authenticate with API keys you hold, so their guardrails are only as strong as your local setup.
 - [Mandates and data access](rails/mandates-and-data-access.md): Protocols that record what a user authorized an agent to do, and the US data-rights rule that may shape agent access to bank data.
@@ -115,12 +115,13 @@ POST a short note to /feedback; instructions at /agents#giving-feedback or GET /
 ## Analyses
 
 - [Analyses](analyses/README.md): Saved answers to questions asked of the wiki, each with cited sources, including a comparison of the AP2, ACP and x402 agent payment protocols and a 2026 Thanksgiving weekend look at personal-agent shopping.
-- [AP2 vs ACP vs x402: which AI agent payment protocol does what?](analyses/ap2-vs-acp-vs-x402.md): AP2, ACP and x402 compared side by side. What each agent payment protocol does, who maintains it, what it costs and its limits, with a sourced table and FAQ.
+- [AP2 vs ACP vs x402: which AI agent payment protocol does what?](analyses/ap2-vs-acp-vs-x402.md): AP2 records what a person authorized an agent to do, ACP runs a checkout in an AI app, and x402 pays inside the request. All three are open specifications.
 - [Personal-agent shopping, Thanksgiving and Black Friday 2026](analyses/holiday-agent-shopping-2026.md): What Forter, Adobe, Accertify, Stripe, Shopify and Cloudflare reported about AI agent shopping over Thanksgiving and Black Friday 2026.
 
 ## What changed
 
 - [What changed](changelog/README.md): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-12-01](changelog/2026-12-01.md): Direct answers for AP2 vs ACP vs x402 and for Visa vs Mastercard agent payments. The payments section and the agent payments rail now use the phrases agent payments and agentic payments.
 - [What changed: 2026-11-30](changelog/2026-11-30.md): New analysis of personal-agent shopping over the 2026 Thanksgiving weekend, putting Cloudflare Radar, Forter, Accertify and Adobe figures side by side, with a per-agent request timeline, allowed versus blocked requests, and who can pay.
 - [What changed: 2026-11-29](changelog/2026-11-29.md): Context labels (shopping and merchant payments, investing and brokerage, or reading account data only, with no money moving). Section-switch cues on multi-job pages. Front-page Trading line now about placing trades. Added Bundesbank's September 2026 Monthly Report on agentic payments.
 - [What changed: 2026-11-27](changelog/2026-11-27.md): New pages for Tasks in Gemini, paymove and GoCardless. Cloudflare Radar and Forter holiday-traffic figures as of 27 Nov 2026, early afternoon ET. LianLian XCard as a Visa Intelligent Commerce Connect claim, and a short note on the x402 Lightning scheme.

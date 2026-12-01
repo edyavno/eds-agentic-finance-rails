@@ -352,3 +352,11 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 - On personal-money/grok-bot.md, added a short "How does shopping checkout work?" section covering product cards and Buy now (v0.78.1, 2026-10-27), promo codes and Deal Watcher (1.1.0 notes under the 2026-11-18 heading), Buy now on iPhone and Android and a Vault Needs an update flag for a refused saved card (v1.3.0, 2026-11-24), and the approval card. last_verified set to 2026-11-30. The front page was not edited.
 - No 2026-11-27 changelog entry exists; that date was not used. Unknown on the page: who processes a saved-card payment, network tokens or virtual cards, and liability; the changelog also does not say the Bot compares shipping or stock across stores.
 - Edited: personal-money/grok-bot.md, sources/gb-06.md, changelog/2026-11-30.md.
+
+## [2026-12-01] edit | SEO/AEO citation-check fixes
+- Edward approved three fixes from the 2026-12-01 AI-search citation check (t286u). No new sources. The front page was not edited. last_verified dates were left in place because official pages were not re-read.
+- On analyses/ap2-vs-acp-vs-x402.md, replaced the teaser summary with a 155-character direct-answer description, and added a FAQ "What is the difference between AP2, ACP and x402?" that restates the existing cited lead. The on-page lead was already a direct answer and was not rewritten.
+- On rails/agent-payments.md, added a cited section "How do Visa and Mastercard agent payments compare?" from existing pm-01, pm-05 and pm-06 facts already on this page and on payments/README.md. Strengthened the lede and summary to use "agent payments" and "agentic payments" (glossary link on first use). Title remains "Agent payments".
+- Retitled payments/README.md from "Payments" to "Agentic payments" (title, H1) and updated the summary and lede so "agent payments" and "agentic payments" appear naturally. Linked the lede to the rail page and the glossary.
+- Publisher: /readme stays built from the repo README (file unchanged) but is unlisted, omitted from the sitemap, and canonicalized to /. No noindex (that would fail check_production_output). Article JSON-LD is not emitted on /readme.
+- Edited: analyses/ap2-vs-acp-vs-x402.md, rails/agent-payments.md, payments/README.md, changelog/2026-12-01.md, overview.md (latest changelog link).
