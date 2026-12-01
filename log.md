@@ -346,3 +346,9 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 - Replaced the summary on analyses/holiday-agent-shopping-2026.md with: "What Forter, Adobe, Accertify, Stripe, Shopify and Cloudflare reported about AI agent shopping over Thanksgiving and Black Friday 2026." (135 characters). Added published: 2026-11-30 for Article JSON-LD datePublished. Existing figures were not replaced. The front page was not edited.
 - Allowed a published date on ordinary wiki pages in schema/page.schema.json.
 - Edited: analyses/holiday-agent-shopping-2026.md, schema/page.schema.json, changelog/2026-11-30.md.
+
+## [2026-11-30] ingest | Grok Bot shopping checkout
+- Retrieved and ingested 1 source card: gb-06, the official Grok Bot changelog at https://grok.com/product/bot/changelog (https://x.ai/changelog/bot redirects there), retrieved 2026-11-30. Official running changelog. Summary, fingerprint, short verified quotes; no full copies.
+- On personal-money/grok-bot.md, added a short "How does shopping checkout work?" section covering product cards and Buy now (v0.78.1, 2026-10-27), promo codes and Deal Watcher (1.1.0 notes under the 2026-11-18 heading), Buy now on iPhone and Android and a Vault Needs an update flag for a refused saved card (v1.3.0, 2026-11-24), and the approval card. last_verified set to 2026-11-30. The front page was not edited.
+- No 2026-11-27 changelog entry exists; that date was not used. Unknown on the page: who processes a saved-card payment, network tokens or virtual cards, and liability; the changelog also does not say the Bot compares shipping or stock across stores.
+- Edited: personal-money/grok-bot.md, sources/gb-06.md, changelog/2026-11-30.md.

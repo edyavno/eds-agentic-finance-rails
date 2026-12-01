@@ -2,13 +2,13 @@
 type: personal-money
 id: grok-bot
 title: Grok Bot
-summary: Grok Bot can read balances, spending and investments from accounts you link through Plaid, read-only. It can also pay with a Link one-time card or X Money, with a prompt to approve each purchase.
+summary: Grok Bot can read balances, spending and investments from accounts you link through Plaid, read-only. It can also shop from product cards and pay with a Link one-time card or X Money, with a prompt to approve each purchase.
 page_status: current
-last_verified: '2026-11-22'
+last_verified: '2026-11-30'
 kind: personal-agent
 operator: xAI
-agent_can: Through its Finance integration, answer questions about balances, spending, subscriptions and investments from bank, card and investment accounts linked through Plaid, read-only. Separately, pay at checkout with Stripe Link or X Money, with an approval step for each purchase
-user_controls: You choose whether to link accounts and can unlink them anytime. A financial connection is read-only. A Link purchase shows the amount to Allow or Deny, and every X Money action that moves money needs its own approval. After a bank or brokerage connector returns data, the Bot asks before sharing it anywhere else
+agent_can: Through its Finance integration, answer questions about balances, spending, subscriptions and investments from bank, card and investment accounts linked through Plaid, read-only. Separately, shop from product cards and pay at checkout with Stripe Link or X Money, with an approval step for each purchase. From version 1.3.0, a single-product card on iPhone and Android shows Buy now when the chat can buy it
+user_controls: You choose whether to link accounts and can unlink them anytime. A financial connection is read-only. A Link purchase shows the amount to Allow or Deny, and every X Money action that moves money needs its own approval. After a bank or brokerage connector returns data, the Bot asks before sharing it anywhere else. A purchase that needs approval shows an approval card. If a bank refuses a saved card, Vault marks it Needs an update and the Bot asks for the refused detail first
 mcp_server: 'yes'
 endpoint: https://connectors-gateway.grok.com/gateway/v1/finance/mcp
 availability: The Finance integration was announced on 2026-09-26 and needs Grok Bot 0.49 or newer. Plans and regions for it are unknown
@@ -19,10 +19,12 @@ field_sources:
   - gb-01
   - gb-02
   - gb-05
+  - gb-06
   user_controls:
   - gb-01
   - gb-02
   - gb-05
+  - gb-06
   mcp_server:
   - gb-02
   endpoint:
@@ -36,7 +38,7 @@ field_sources:
 
 Context: [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving), [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments), and [investing and brokerage](../glossary.md#investing-and-brokerage)
 
-Grok Bot can read your balances, spending and investments from accounts you link through Plaid, and it can pay at checkout with Stripe Link or X Money. Reading accounts is read-only, and each purchase waits for your approval.[^gb-01][^gb-02][^gb-05]
+Grok Bot can read your balances, spending and investments from accounts you link through Plaid, and it can shop from product cards and pay at checkout with Stripe Link or X Money. Reading accounts is read-only, and each purchase waits for your approval.[^gb-01][^gb-02][^gb-05][^gb-06]
 
 ## How does Grok Bot connect to your accounts?
 
@@ -53,6 +55,14 @@ Grok Bot can read your balances, spending and investments from accounts you link
 - **Pay.** Grok Bot's changelog says that from v0.30.0 (2026-08-28) a Bot that wants to buy something shows a card with the amount to Allow or Deny, and Link then completes the payment. From v0.70.2 (2026-10-11), Bots can pay with X Money or Stripe Link.[^gb-05] See [Link wallet for agents](../payments/link-wallet-for-agents.md) and [X Money](x-money.md).
 - **How much agents spend through Link.** Stripe's chief economist, writing on a personal account on 2026-11-20, says Link's agent wallet powers payments for personal agents including Muse, Instinct, and Grok, and that daily spend on Link Agent Wallet was nearly 80-fold higher in mid-November than at the start of September, measured as a [seven-day rolling average](../glossary.md#seven-day-rolling-average). The figures are for Link agent spend as a whole, not for Grok Bot alone.[^sp-04] See [How much are agents spending?](../payments/link-wallet-for-agents.md#how-much-are-agents-spending).
 - **Wallets in settings.** Grok Bot's Vault page lists payment accounts, which are wallets you can connect such as Link, X Money or Shop Pay, and a default payment method that the Bot pays with first.[^gb-03]
+
+## How does shopping checkout work?
+
+- **Product cards and Buy now.** From v0.78.1 (2026-10-27), shopping results appear as cards with a photo, rating, price and store. On a product page, in-stock options come first, options no store has are disabled, and Buy now starts an order you approve.[^gb-06]
+- **Deals and promo codes.** In the 1.1.0 notes, listed under the 2026-11-18 heading, product results can show the percent off the list price, and a promo code the Bot finds is entered at checkout. Deal Watcher checks other stores for a lower price before you pay and names every store it checked.[^gb-06]
+- **Buy now on your phone.** From v1.3.0 (2026-11-24), a single-product card on iPhone and Android shows Buy now whenever the chat can buy it. On an order with several products, clicking an item opens that product page with the options you ordered already selected.[^gb-06]
+- **A refused card is flagged.** If a bank refuses a saved card, Vault marks it Needs an update, and the Bot asks for the detail the bank refused before it reports the failure.[^gb-06]
+- **You approve the purchase.** A purchase that needs your approval shows an approval card that settles to Approved, Declined, or Expired to match the answer you gave.[^gb-06]
 
 ## What do you control?
 
@@ -77,6 +87,8 @@ Yes. Coinbase lists Grok Bot as a supported app for its remote [MCP](../glossary
 - Which banks and card issuers can be linked. xAI's pages do not list them.
 - Whether Plaid's access token is held by xAI or by another party inside the connector. The sources do not say.
 - Whether Grok Bot's own pages describe the Finance integration in the docs. The three Grok Bot docs pages read for this record do not have a Finance section.
+- Who processes a payment made with a card saved in Vault, whether the Bot uses network tokens or virtual cards, and who is liable if a purchase goes wrong. The changelog does not say.
+- Whether the Bot compares shipping or stock across stores when it shops. The changelog does not say that. Under the 2026-11-06 heading, the 0.79.2 notes say it rechecks the shipping and total you already approved before placing an order.
 
 All pages: [Personal money agents](README.md).
 
@@ -85,6 +97,7 @@ All pages: [Personal money agents](README.md).
 [^gb-01]: [Grok Bot on X: "Grok Bot now connects to your finances" (with follow-up post)](../sources/gb-01.md). Grok Bot (@bot on X), official, retrieved 2026-11-18.
 [^gb-02]: [Finance plugin README (cursor/plugins, third_party/finance)](../sources/gb-02.md). cursor/plugins (GitHub), official, retrieved 2026-11-18.
 [^gb-05]: [Grok Bot changelog](../sources/gb-05.md). xAI, official, retrieved 2026-11-18.
+[^gb-06]: [Grok Bot changelog](../sources/gb-06.md). xAI, official, retrieved 2026-11-30.
 [^sp-04]: [Ernie Tedeschi on X: "The agentic story on the eve of the 2026 holiday season"](../sources/sp-04.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-22.
 [^gb-03]: [Vault and secure sign-in (Grok Bot docs)](../sources/gb-03.md). xAI Docs, official, retrieved 2026-11-18.
 [^gb-04]: [Approvals, security, and privacy (Grok Bot docs)](../sources/gb-04.md). xAI Docs, official, retrieved 2026-11-18.

@@ -75,7 +75,7 @@ Every page in the wiki, generated from page headers.
 - [Claude Personal Finance](personal-money/claude-personal-finance.md) (current): Claude's Personal Finance feature reads your balances and transactions from banks you link through Plaid, read-only. It cannot move, manage or invest money. It is in beta on paid US plans.
 - [Gemini with Google Wallet](personal-money/gemini-google-wallet.md) (current): Google's Gemini app can read your spending from Google Wallet and linked bank and card accounts to answer money questions. It is read-only and cannot move money.
 - [Tasks in Gemini](personal-money/gemini-tasks.md) (current): Google's Tasks in Gemini can shop and check out with Google Pay, using the Agent Payments Protocol. You can set a hard spending cap, and it is designed to ask before buying, unless you set a routine action to Always allow.
-- [Grok Bot](personal-money/grok-bot.md) (current): Grok Bot can read balances, spending and investments from accounts you link through Plaid, read-only. It can also pay with a Link one-time card or X Money, with a prompt to approve each purchase.
+- [Grok Bot](personal-money/grok-bot.md) (current): Grok Bot can read balances, spending and investments from accounts you link through Plaid, read-only. It can also shop from product cards and pay with a Link one-time card or X Money, with a prompt to approve each purchase.
 - [Instinct](personal-money/instinct.md) (current): Instinct is a personal assistant that works in iMessage and WhatsApp. Plaid says it powers read-only account connections for US users, and Stripe says Link helps power its payments.
 - [JPMorgan Smart Cash](personal-money/jpmorgan-smart-cash.md) (current): A JPMorgan Chase AI tool in a targeted pilot. Per a news report, it aims to predict a user's cash flow and move funds to maximize yield. Only a news source is cited.
 - [Meta Muse](personal-money/meta-muse.md) (current): Meta's personal AI agent. Its finance features use Plaid so people can connect bank, card, investment and mortgage accounts for personalized money guidance.
@@ -149,7 +149,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (286)
+## Sources (287)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -239,6 +239,7 @@ Every page in the wiki, generated from page headers.
 | [gb-03](sources/gb-03.md): Vault and secure sign-in (Grok Bot docs) | Grok Bot | xAI Docs | official | 2026-11-18 |
 | [gb-04](sources/gb-04.md): Approvals, security, and privacy (Grok Bot docs) | Grok Bot | xAI Docs | official | 2026-11-18 |
 | [gb-05](sources/gb-05.md): Grok Bot changelog | Grok Bot | xAI | official | 2026-11-18 |
+| [gb-06](sources/gb-06.md): Grok Bot changelog | Grok Bot | xAI | official | 2026-11-30 |
 | [gc-01](sources/gc-01.md): Take payments through AI agents | GoCardless | GoCardless | official | 2026-11-27 |
 | [gc-02](sources/gc-02.md): What we learned building the UK’s first agentic bank payment | GoCardless | GoCardless | official | 2026-11-27 |
 | [gc-03](sources/gc-03.md): How we collected the UK’s first agentic account-to-account payment with Trussell | GoCardless | GoCardless | official | 2026-11-27 |

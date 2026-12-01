@@ -2484,11 +2484,11 @@
       "kind": "personal-agent",
       "page": "personal-money/grok-bot.md",
       "page_status": "current",
-      "last_verified": "2026-11-22",
-      "summary": "Grok Bot can read balances, spending and investments from accounts you link through Plaid, read-only. It can also pay with a Link one-time card or X Money, with a prompt to approve each purchase.",
+      "last_verified": "2026-11-30",
+      "summary": "Grok Bot can read balances, spending and investments from accounts you link through Plaid, read-only. It can also shop from product cards and pay with a Link one-time card or X Money, with a prompt to approve each purchase.",
       "operator": "xAI",
-      "agent_can": "Through its Finance integration, answer questions about balances, spending, subscriptions and investments from bank, card and investment accounts linked through Plaid, read-only. Separately, pay at checkout with Stripe Link or X Money, with an approval step for each purchase",
-      "user_controls": "You choose whether to link accounts and can unlink them anytime. A financial connection is read-only. A Link purchase shows the amount to Allow or Deny, and every X Money action that moves money needs its own approval. After a bank or brokerage connector returns data, the Bot asks before sharing it anywhere else",
+      "agent_can": "Through its Finance integration, answer questions about balances, spending, subscriptions and investments from bank, card and investment accounts linked through Plaid, read-only. Separately, shop from product cards and pay at checkout with Stripe Link or X Money, with an approval step for each purchase. From version 1.3.0, a single-product card on iPhone and Android shows Buy now when the chat can buy it",
+      "user_controls": "You choose whether to link accounts and can unlink them anytime. A financial connection is read-only. A Link purchase shows the amount to Allow or Deny, and every X Money action that moves money needs its own approval. After a bank or brokerage connector returns data, the Bot asks before sharing it anywhere else. A purchase that needs approval shows an approval card. If a bank refuses a saved card, Vault marks it Needs an update and the Bot asks for the refused detail first",
       "mcp_server": "yes",
       "endpoint": "https://connectors-gateway.grok.com/gateway/v1/finance/mcp",
       "availability": "The Finance integration was announced on 2026-09-26 and needs Grok Bot 0.49 or newer. Plans and regions for it are unknown",
@@ -2516,6 +2516,11 @@
             "id": "gb-05",
             "url": "https://x.ai/changelog/bot",
             "authority": "official"
+          },
+          {
+            "id": "gb-06",
+            "url": "https://grok.com/product/bot/changelog",
+            "authority": "official"
           }
         ],
         "user_controls": [
@@ -2532,6 +2537,11 @@
           {
             "id": "gb-05",
             "url": "https://x.ai/changelog/bot",
+            "authority": "official"
+          },
+          {
+            "id": "gb-06",
+            "url": "https://grok.com/product/bot/changelog",
             "authority": "official"
           }
         ],
@@ -2597,6 +2607,11 @@
           "id": "gb-05",
           "url": "https://x.ai/changelog/bot",
           "card": "sources/gb-05.md"
+        },
+        {
+          "id": "gb-06",
+          "url": "https://grok.com/product/bot/changelog",
+          "card": "sources/gb-06.md"
         },
         {
           "id": "sp-04",

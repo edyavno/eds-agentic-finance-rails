@@ -231,6 +231,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Vault and secure sign-in (Grok Bot docs)](gb-03.md) | xAI Docs | official | 2026-11-18 |
 | [Approvals, security, and privacy (Grok Bot docs)](gb-04.md) | xAI Docs | official | 2026-11-18 |
 | [Grok Bot changelog](gb-05.md) | xAI | official | 2026-11-18 |
+| [Grok Bot changelog](gb-06.md) | xAI | official | 2026-11-30 |
 | [Instinct gets the full financial picture with Plaid](pb-09.md) | Plaid | official | 2026-11-18 |
 | [JPMorganChase and Plaid announce an extension to their data access agreement](jp-01.md) | JPMorganChase | official | 2026-11-18 |
 | [Now Muse Can Do the Grocery Run, With Gopuff Delivering in Minutes](gp-01.md) | Gopuff | official | 2026-11-25 |
