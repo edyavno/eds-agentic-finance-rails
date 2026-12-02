@@ -147,6 +147,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [How we collected the UK’s first agentic account-to-account payment with Trussell](gc-03.md) | GoCardless | official | 2026-11-27 |
 | [Adobe Digital Insights: spending on key dates, 2026](ad-01.md) | Adobe | official | 2026-11-30 |
 | [Adobe Digital Insights 2026 holiday shopping report](ad-02.md) | Adobe | official | 2026-11-30 |
+| [Adobe: U.S. Cyber Monday Hits Record $15.6 Billion Online with AI Traffic to Retail Sites Up 91% YoY](ad-03.md) | Adobe | official | 2026-12-02 |
 | [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](pm-29.md) | Klarna and Adyen (Business Wire release on Klarna's investor site) | official | 2026-11-23 |
 | [Lianlian DigiTech Launches LianLian XCard](ll-01.md) | Lianlian DigiTech (PR Newswire) | official | 2026-11-27 |
 | [Lightspark Launches Agent Accounts for AI Agents to Make and Receive Payments](ls-01.md) | Lightspark (via GlobeNewswire) | official | 2026-11-20 |
@@ -156,11 +157,13 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Helping personal agents shop more intelligently and reliably with Link (Stripe)](sp-03.md) | Stripe | official | 2026-11-18 |
 | [Ernie Tedeschi on X: "The agentic story on the eve of the 2026 holiday season"](sp-04.md) | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-11-22 |
 | [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest agentic day so far"](sp-05.md) | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-11-30 |
+| [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest day yet for agentic shopping; Cyber Monday was 2nd"](sp-06.md) | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-12-02 |
 | [Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (Ant International page)](an-01.md) | Mastercard (posted by Ant International) | official | 2026-11-20 |
 | [Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (PR Newswire)](an-02.md) | Mastercard (via PR Newswire) | official | 2026-11-20 |
 | [Mastercard Agent Pay: secure, scalable and trusted agentic AI](pm-05.md) | Mastercard | official | 2026-11-12 |
 | [Agentic token framework: Driving trusted AI transactions](pm-06.md) | Mastercard | official | 2026-11-12 |
 | [Travelport, Booked AI, Basis Theory, and Mastercard complete live end-to-end agentic flight purchase](pm-17.md) | Mastercard | official | 2026-11-18 |
+| [Mastercard and Krungthai Bank expand agentic commerce with bank account payments](pm-35.md) | Mastercard (via PR Newswire) | official | 2026-12-02 |
 | [What happens when AI agents start paying each other? Watch Mastercard Agent Pay for Machines in action](pm-23.md) | Mastercard | official | 2026-11-19 |
 | [Mastercard Developers Agent Toolkit](pm-19.md) | Mastercard Developers | official | 2026-11-19 |
 | [Use the MCP SDK (Mastercard Developers Agent Toolkit FAQ)](pm-20.md) | Mastercard Developers | official | 2026-11-19 |
@@ -239,6 +242,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [How Muse works with payments (Meta Help Center)](mm-01.md) | Meta | official | 2026-11-18 |
 | [How Muse works with Connectors (Meta Help Center)](mm-02.md) | Meta | official | 2026-11-18 |
 | [Introducing Muse (Meta newsroom)](mm-03.md) | Meta | official | 2026-11-18 |
+| [Introducing Muse in the UK: A Personal AI Agent You Control](mm-04.md) | Meta (Newsroom) | official | 2026-12-02 |
 | [Meta's Muse is attacking one of economy's most profitable weak spots](pb-03.md) | CNBC | third-party | 2026-11-12 |
 | [Plaid powers Meta's new AI agent, Muse \| Plaid](pb-01.md) | Plaid | official | 2026-11-12 |
 | [Frequently asked questions \| Nous](ns-01.md) | Nous | official | 2026-11-15 |
@@ -328,6 +332,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | Source card | Publisher | Official or third-party | Retrieved |
 |---|---|---|---|
 | [Federal Register](pb-05.md) | Federal Register | official | 2026-11-12 |
+| [As AI Agents act on our behalf, whose interests do they serve?](cn-01.md) | Consumers International | official | 2026-12-02 |
+| [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](cn-02.md) | Consumers International | official | 2026-12-02 |
 | [Emerging Trend in GenAI: Observations on AI Agents](id-05.md) | FINRA | official | 2026-11-12 |
 | [GenAI: Continuing and Emerging Trends (FINRA 2026 oversight report)](id-06.md) | FINRA | official | 2026-11-12 |
 | [Keynote address by the Managing Director of the Monetary Authority of Singapore at the Singapore FinTech Festival 2026](ma-01.md) | Monetary Authority of Singapore | official | 2026-11-20 |
@@ -362,6 +368,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Our approach to Agentic AI](fc-01.md) | Financial Conduct Authority | official | 2026-11-25 |
 | [Using AI agents](fc-02.md) | Financial Conduct Authority | official | 2026-11-25 |
 | [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](ft-01.md) | Forter | official | 2026-11-27 |
+| [Cyber Week 2026: What AI Shopping Agents Did at Checkout](ft-05.md) | Forter | official | 2026-12-02 |
+| [How AI Agents Shopped on Black Friday and Cyber Monday](hu-01.md) | HUMAN Security | official | 2026-12-02 |
 | [Personal agents are shopping this holiday season](ra-01.md) | Cloudflare | official | 2026-11-27 |
 | [Cloudflare Radar BFCM 2026 official data feed](ra-02.md) | Cloudflare | official | 2026-11-30 |
 | [Cloudflare Radar BFCM 2026 page text: which personal agents appear](ra-03.md) | Cloudflare | official | 2026-11-30 |

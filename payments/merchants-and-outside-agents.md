@@ -3,7 +3,7 @@ type: payment
 title: Merchants and outside agents
 summary: Some merchants forbid AI agents from buying. eBay, United and Booking.com ban them without permission, and Target allows only a short list of approved agents.
 page_status: current
-last_verified: '2026-11-27'
+last_verified: '2026-12-02'
 ---
 
 # Merchants and outside agents
@@ -73,6 +73,8 @@ Forter's own Agentic BFCM page, retrieved at about 1:16 PM ET the same day, repo
 
 The two reports measure different things (requests on Cloudflare's network, and orders Forter identified on its merchant network) and should not be read as the same series.
 
+On 2026-12-01 Forter published its final Cyber Week write-up. It says most agentic checkout on its network happened on a store's own pages rather than through a commerce protocol, so most agent orders arrived looking like bots, and that a blanket bot rule would have turned away many loyal customers by blocking their agents. It says agents such as Muse, Grok and Instinct work through the product page and checkout forms, so they need nothing from the retailer, while protocol agents such as ChatGPT's checkout and Google can only buy where a store supports their protocol.[^ft-05] HUMAN Security, which counts requests rather than orders, makes a similar point: it says a blanket rule for AI agents treats very different agents the same way, and that Grok sent 4.5% of agent requests but placed 17% of agent orders.[^hu-01] These are the vendors' own figures.
+
 ## Can merchants let agents check out?
 
 Some platforms now let merchants choose to sell through agents.
@@ -107,6 +109,8 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^sd-02]: [Know Your Human (KYH) for Agentic Commerce - Sardine](../sources/sd-02.md). Sardine, official, retrieved 2026-11-20.
 [^ra-01]: [Personal agents are shopping this holiday season](../sources/ra-01.md). Cloudflare, official, retrieved 2026-11-27.
 [^ft-01]: [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](../sources/ft-01.md). Forter, official, retrieved 2026-11-27.
+[^ft-05]: [Cyber Week 2026: What AI Shopping Agents Did at Checkout](../sources/ft-05.md). Forter, official, retrieved 2026-12-02.
+[^hu-01]: [How AI Agents Shopped on Black Friday and Cyber Monday](../sources/hu-01.md). HUMAN Security, official, retrieved 2026-12-02.
 [^sh-01]: [Manage agentic checkout for ChatGPT](../sources/sh-01.md). Shopify, official, retrieved 2026-11-30.
 [^aw-04]: [Amazon Bedrock AgentCore payments now supports agentic e-commerce](../sources/aw-04.md). Amazon Web Services, official, retrieved 2026-11-30.
 

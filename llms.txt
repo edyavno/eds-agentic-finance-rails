@@ -116,11 +116,12 @@ POST a short note to /feedback; instructions at /agents#giving-feedback or GET /
 
 - [Analyses](analyses/README.md): Saved answers to questions asked of the wiki, each with cited sources, including a comparison of the AP2, ACP and x402 agent payment protocols and a 2026 Thanksgiving weekend look at personal-agent shopping.
 - [AP2 vs ACP vs x402: which AI agent payment protocol does what?](analyses/ap2-vs-acp-vs-x402.md): AP2 records what a person authorized an agent to do, ACP runs a checkout in an AI app, and x402 pays inside the request. All three are open specifications.
-- [Personal-agent shopping, Thanksgiving and Black Friday 2026](analyses/holiday-agent-shopping-2026.md): What Forter, Adobe, Accertify, Stripe, Shopify and Cloudflare reported about AI agent shopping over Thanksgiving and Black Friday 2026.
+- [Personal-agent shopping, Thanksgiving and Black Friday 2026](analyses/holiday-agent-shopping-2026.md): What Forter, Adobe, Accertify, Stripe, Shopify, Cloudflare and HUMAN Security reported about AI agent shopping from Thanksgiving to Cyber Monday 2026.
 
 ## What changed
 
 - [What changed](changelog/README.md): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-12-02](changelog/2026-12-02.md): Final holiday-weekend figures from Forter, Adobe, HUMAN Security and Stripe's chief economist, Mastercard and Krungthai Bank's bank-account payments for agents, Meta Muse in the UK, and Consumers International's framework on mandates and loyalty.
 - [What changed: 2026-12-01](changelog/2026-12-01.md): Direct answers for AP2 vs ACP vs x402 and for Visa vs Mastercard agent payments. The payments section and the agent payments rail now use the phrases agent payments and agentic payments.
 - [What changed: 2026-11-30](changelog/2026-11-30.md): New analysis of personal-agent shopping over the 2026 Thanksgiving weekend, putting Cloudflare Radar, Forter, Accertify and Adobe figures side by side, with a per-agent request timeline, allowed versus blocked requests, and who can pay.
 - [What changed: 2026-11-29](changelog/2026-11-29.md): Context labels (shopping and merchant payments, investing and brokerage, or reading account data only, with no money moving). Section-switch cues on multi-job pages. Front-page Trading line now about placing trades. Added Bundesbank's September 2026 Monthly Report on agentic payments.

@@ -1,10 +1,10 @@
 ---
 type: analysis
 title: "Personal-agent shopping, Thanksgiving and Black Friday 2026"
-summary: "What Forter, Adobe, Accertify, Stripe, Shopify and Cloudflare reported about AI agent shopping over Thanksgiving and Black Friday 2026."
+summary: "What Forter, Adobe, Accertify, Stripe, Shopify, Cloudflare and HUMAN Security reported about AI agent shopping from Thanksgiving to Cyber Monday 2026."
 page_status: current
 published: '2026-11-30'
-last_verified: '2026-11-30'
+last_verified: '2026-12-02'
 ---
 
 # Personal-agent shopping, Thanksgiving and Black Friday 2026
@@ -21,6 +21,7 @@ These sources are not one series and should not be added together. Some Adobe fi
 - **Stripe Link (third-party).** Black Friday was the busiest day so far for agent shopping on Link; against the prior Friday, spend rose 95%, purchases 71%, and shoppers 49%.[^sp-05]
 - **Shopify.** Shopify's president said on CNBC's Squawk Box on Black Friday that sales through AI shopping agents were up about 3.3× year over year, with no dollar base given.[^sh-04]
 - **Cloudflare Radar.** In the last 7 days versus 1–7 October, requests to cart, payment and purchase pages were up 526.4% for all personal agents and up 925.0% for Muse; 98.3% of personal-agent requests were allowed.[^ra-02]
+- **Final reports, 1 December.** Forter, Adobe and HUMAN Security each published figures for the full weekend, and Stripe's chief economist posted Link data for it. They are in [What did the final Cyber Week reports say?](#what-did-the-final-cyber-week-reports-say)[^ft-05][^ad-03][^hu-01][^sp-06]
 
 No source published total counts or dollar totals for agent shopping. The only totals on this page cover all online shopping, agents and people together, such as Adobe's $7.1 billion Thanksgiving and $13.1 billion Black Friday U.S. online spend, and Shopify's $7.6 billion Black Friday total.[^ad-01][^ad-02][^sh-02][^sh-03]
 
@@ -97,7 +98,7 @@ A Coinbase post about trading, not holiday shopping, lists Grok Bot and Grok as 
 
 ## What did Adobe report?
 
-Adobe reports U.S. online spend, which is not specifically about agent shopping, and AI-driven traffic to U.S. retail sites. The figures mix actuals and forecasts. Saturday and Sunday spend were blank. Cyber Monday is a $15.1 billion forecast. AI-driven traffic on Thanksgiving grew 163% year over year, reported as an actual; the 130% season-long figure is a forecast. A Black Friday, Saturday, or Sunday AI-traffic actual on the Adobe pages cited here is unknown.[^ad-01][^ad-02]
+Adobe reports U.S. online spend, which is not specifically about agent shopping, and AI-driven traffic to U.S. retail sites. The figures mix actuals and forecasts. Saturday and Sunday spend were blank. Cyber Monday is a $15.1 billion forecast. AI-driven traffic on Thanksgiving grew 163% year over year, reported as an actual; the 130% season-long figure is a forecast. A Black Friday, Saturday, or Sunday AI-traffic actual on the Adobe pages cited here is unknown.[^ad-01][^ad-02] On 1 December Adobe published the Cyber Monday actual; it is in [the final reports below](#what-did-adobe-say-in-its-1-december-release).[^ad-03]
 
 <figure class="afr-cheatsheet-visual" id="chart-adobe-spend">
 <svg role="img" viewBox="0 0 360 176" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chart-adobe-spend-title chart-adobe-spend-desc">
@@ -232,6 +233,39 @@ Accertify reports agent-facilitated transactions and average order value among i
 ## What did Shopify report?
 
 Shopify's president, Harley Finkelstein, said on CNBC's Squawk Box on Black Friday that sales through AI shopping agents were up about 3.3× year over year, with no dollar base given.[^sh-04] That comes from third-party coverage of the live interview, not a shopify.com post. It is not the same 3.3× Shopify reported earlier for Q3 orders from AI channels.[^sh-04] On Saturday, Shopify CEO Tobi Lütke and Finkelstein posted that Shopify merchants recorded $7.6 billion in sales on Black Friday. That total is all shopping on Shopify, not a figure for agents.[^sh-02][^sh-03]
+
+## What did the final Cyber Week reports say?
+
+On 1 December 2026, after the figures above were read, Forter, Adobe and HUMAN Security each published a write-up of the full holiday weekend, and Stripe's chief economist posted Link data for it. They measure different things (orders, clicks and spend, agent requests, and one wallet's spend), so they should not be added together or compared line by line. All four are the publishers' own figures.
+
+### What did Forter say in its final Cyber Week write-up?
+
+- **Growth.** Forter says agentic orders on its network grew 202× against Cyber Week 2025, and notes that part of that reflects how few orders agents placed a year ago. The post does not state the dates it covers.[^ft-05]
+- **Order size.** The average agentic order was $224, against $99 for direct purchases, which Forter defines as purchases made without using an agent to check out. For physical goods the agent average was $229, 72% above the average direct purchase. Food delivery merchants saw the largest gap, with agents spending 289% more.[^ft-05]
+- **Which agents.** Forter says Muse placed 41% of agentic orders, followed by ChatGPT (26%), Grok (19%) and Instinct (8.9%). The seven-day mix in the chart above covers 22–28 November, so the two are different windows.[^ft-05]
+- **How they checked out.** Most agentic checkout happened on a store's own pages rather than through a commerce protocol, so most agent orders arrived looking like bots.[^ft-05]
+- **Trend.** As a seven-day average, agentic orders the day before Thanksgiving were 9.57× their level in the first week of September, and by Cyber Monday 17.5×.[^ft-05]
+- **All orders.** Forter says $11.7 billion in gross merchandise value was approved across its network over Cyber Week 2026, up 20% on the same period of 2025. That covers all orders, not only agent orders. A dollar total for agent orders is unknown.[^ft-05]
+
+### What did Adobe say in its 1 December release?
+
+- **Actual spend.** Adobe says Cyber Monday online spend in the U.S. was $15.6 billion, up 9.5% year over year and above its earlier $15.1 billion projection, which is the forecast mentioned above. Cyber Week, the five days from Thanksgiving to Cyber Monday, was $48.6 billion, up 9.9%. The weekend before Cyber Monday was $12.8 billion; Saturday and Sunday are not split out.[^ad-03]
+- **What "AI traffic" means.** Adobe measures AI traffic by consumers clicking a link from an AI service to a U.S. retail site. It counts visits, not purchases made by an agent.[^ad-03]
+- **Cyber Monday AI traffic.** AI traffic rose 91% year over year and 1,373% over two years. Those visits converted 72% better than non-AI traffic (visits that end in a purchase), against 17% better a year earlier, and produced 103% more revenue per visit, against 35% more a year earlier.[^ad-03]
+
+### What did HUMAN Security say?
+
+- **Requests.** From Thanksgiving through Cyber Monday (26–30 November), HUMAN says the agents it tracks sent 73× as many requests per day as over the same five days in 2025, and 123× as many on ecommerce sites. About one in 120 requests it observed came from an AI agent.[^hu-01]
+- **Which agents.** Muse sent 78% of agent requests. Grok sent 4.5% of them.[^hu-01]
+- **What agents did.** Product pages and on-site search drew 83% of categorized agent requests. Checkouts and payment attempts took 1.4%.[^hu-01]
+- **Orders.** HUMAN counts an order when an agent reaches a page the site tags as order complete. By that measure Muse placed 59% of agent orders, Grok 17% and ChatGPT Agent 10%, and all other agents together 14%. Grok's 17% of orders on 4.5% of requests is the widest gap between traffic share and order share.[^hu-01]
+- **Method.** HUMAN counts agents separately from AI crawlers and scrapers. Its year-over-year figures include agents that launched during the year and detection it added. It does not give order counts, so those are unknown.[^hu-01]
+
+Forter's and HUMAN's order shares differ. They come from different networks and methods, and neither report compares itself with the other.
+
+### What did Stripe's chief economist say about the whole weekend?
+
+**Third-party.** In an X Article on his personal account, not an official Stripe release, he says agentic commerce on Link is now 115× its 1 September level, and that the agentic spend he sees with Link is more than a billion-dollar annual run rate. Black Friday was the busiest day so far, at 4.5× the daily October average, and Cyber Monday was second at 3.8×. Over Black Friday to Cyber Monday, 41% of agentic shoppers were new, and on Black Friday retail made up 63% of spend. A run rate is not a holiday total. Dollar amounts for the weekend and user counts are unknown. More on the [Link page](../payments/link-wallet-for-agents.md#what-did-the-whole-black-friday-to-cyber-monday-weekend-show).[^sp-06]
 
 ## What did Cloudflare Radar report?
 
@@ -500,6 +534,10 @@ In Cloudflare Radar's official data, read at about 12:13 AM ET (America/New_York
 
 In the same Cloudflare Radar official data, 98.3% of personal-agent requests were allowed, against a baseline of 96.62%, and 1.702% were blocked or challenged, against a baseline of 3.379%. These are actuals, and the data does not say that a blocked or challenged request was malicious.[^ra-02]
 
+### What did the final Cyber Week reports add?
+
+On 1 December 2026, Forter said agentic orders grew 202× against Cyber Week 2025, with an average agent order of $224 against $99 for direct purchases, and Muse placing 41% of agent orders; Adobe said Cyber Monday U.S. online spend was $15.6 billion and that clicks from AI services to retail sites rose 91% year over year, which is a count of visits, not of agent purchases; HUMAN Security said agent requests ran 73× the same five days in 2025 and that Grok placed 17% of agent orders on 4.5% of requests; and Stripe's chief economist said agentic commerce on Link is 115× its 1 September level. No report gave a dollar total or order count for agent shopping over the weekend.[^ft-05][^ad-03][^hu-01][^sp-06]
+
 ### Which personal agents can pay a merchant, and who approves?
 
 Traffic and order figures from Thanksgiving weekend 2026 do not answer this. Official product pages cited on this wiki, retrieved 15–27 November 2026, say Muse, dots, Grok Bot, Tasks in Gemini, Claude Duet, and ChatGPT Wallet can pay a merchant, each with its own approval step; Stripe says Link's agent wallet helps power Instinct's payments, but a purchase-by-purchase approval step for Instinct itself is unknown, as is whether Cloudsurf, DuckAssistbot, or ZipchatBot can pay.[^mm-01][^wm-02][^gp-01][^jd-01][^oa-08][^oa-07][^gb-05][^gb-01][^gg-04][^cl-03][^oa-01][^oa-03][^sp-01][^pb-09]
@@ -519,7 +557,8 @@ How the Cloudflare Radar page itself rounded these figures on the reading at abo
 - A split of Radar shopping requests into separate cart, payment, and purchase series.
 - Radar hourly figures after 10:00 PM ET on Sunday, 29 November 2026.
 - An hourly Forter order series for the weekend. Sunday, 29 November 2026, was unknown in the 12:13 AM ET Forter public daily figures; a later reading at about 11:17 AM ET includes it.[^ft-04]
-- Adobe Saturday and Sunday U.S. online spend, and Adobe AI-traffic actuals for Black Friday, Saturday, or Sunday.
+- Adobe Saturday and Sunday U.S. online spend, and Adobe AI-traffic actuals for Black Friday, Saturday, or Sunday. Adobe's 1 December release gives $12.8 billion for the weekend before Cyber Monday as a whole, and AI-traffic figures for Cyber Monday only.[^ad-03]
+- A dollar total or order count for agent shopping over the whole Thanksgiving to Cyber Monday weekend. Forter's $11.7 billion covers all orders, HUMAN gives requests and shares of orders only, and Stripe's chief economist gives Link as a run rate.[^ft-05][^hu-01][^sp-06]
 - A dollar base, order count, or share of sales for Shopify's about 3.3× year-over-year figure for sales through AI shopping agents, and any agent breakout of Shopify's $7.6 billion Black Friday total.
 - Whether Cloudsurf, DuckAssistbot, or ZipchatBot can pay a merchant, and who approves.
 - A purchase-by-purchase approval step for Instinct itself, beyond what Stripe and Plaid say on the pages cited above.
@@ -528,6 +567,7 @@ How the Cloudflare Radar page itself rounded these figures on the reading at abo
 ## Related
 
 - [Merchants and outside agents](../payments/merchants-and-outside-agents.md#what-do-holiday-traffic-reports-say-about-personal-agents)
+- [Link wallet for agents](../payments/link-wallet-for-agents.md#what-did-the-whole-black-friday-to-cyber-monday-weekend-show)
 - [Agent identity](../rails/agent-identity.md)
 - [Analyses](README.md)
 
@@ -541,6 +581,10 @@ How the Cloudflare Radar page itself rounded these figures on the reading at abo
 [^sp-05]: [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest agentic day so far"](../sources/sp-05.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-30.
 [^sh-04]: [Shopify's president puts AI agent sales up 3.3x as Black Friday opens (PPC Land)](../sources/sh-04.md). PPC Land, third-party, retrieved 2026-11-30.
 [^ra-02]: [Cloudflare Radar BFCM 2026 official data feed](../sources/ra-02.md). Cloudflare, official, retrieved 2026-11-30.
+[^ft-05]: [Cyber Week 2026: What AI Shopping Agents Did at Checkout](../sources/ft-05.md). Forter, official, retrieved 2026-12-02.
+[^ad-03]: [Adobe: U.S. Cyber Monday Hits Record $15.6 Billion Online with AI Traffic to Retail Sites Up 91% YoY](../sources/ad-03.md). Adobe, official, retrieved 2026-12-02.
+[^hu-01]: [How AI Agents Shopped on Black Friday and Cyber Monday](../sources/hu-01.md). HUMAN Security, official, retrieved 2026-12-02.
+[^sp-06]: [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest day yet for agentic shopping; Cyber Monday was 2nd"](../sources/sp-06.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-12-02.
 [^sh-02]: [Tobi Lütke on X: "Big Black Friday for Shopify merchants"](../sources/sh-02.md). Tobi Lütke (@tobi on X), Shopify CEO, official, retrieved 2026-11-30.
 [^sh-03]: [Harley Finkelstein on X: "$7.6 billion on Black Friday"](../sources/sh-03.md). Harley Finkelstein (@harleyf on X), Shopify president, official, retrieved 2026-11-30.
 [^ft-04]: [Forter Intelligence API: AI agent commerce, 7-day window (30 November 2026, 11:17 AM ET reading)](../sources/ft-04.md). Forter, official, retrieved 2026-11-30.

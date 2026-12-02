@@ -3,7 +3,7 @@ type: guide
 title: Glossary
 summary: Short, plain-English definitions of recurring terms in this wiki, including MCP, OAuth, paper trading, payment tokens, open banking, and related agent-finance vocabulary.
 page_status: current
-last_verified: '2026-11-29'
+last_verified: '2026-12-02'
 ---
 
 # Glossary
@@ -138,6 +138,10 @@ A timer that cancels all open orders automatically unless the program that set i
 
 A bank payment instruction that lets a business collect money from a customer's account, often on a recurring schedule. [GoCardless](payments/gocardless.md) lets an agent set up a Direct Debit mandate through a hosted MCP server, with the payer confirming in a secure form.[^gc-02]
 
+## Duty of loyalty
+
+A proposed rule that an agent must put the person who appointed it first. Consumers International's "Baseline Duty of Loyalty for AI Agents" says commissions, referral fees, paid placements and other payments from sellers to an agent's provider could not move an option up the agent's ranking, and that any such fee must be disclosed. It is a proposal. Whether anyone has adopted it is unknown.[^cn-02] See [Mandates and data access](rails/mandates-and-data-access.md#what-does-consumers-international-say-about-mandates-and-loyalty).
+
 ## Dynamic Client Registration
 
 A way for an app to register itself with an [OAuth](#oauth) server as part of connecting, instead of being set up in advance by a person.
@@ -200,7 +204,7 @@ Bitcoin's network for fast payments, settled with invoices rather than on-chain 
 
 ## Mandates
 
-A record of what a person authorized an agent to do, used so later actions can be checked against that authorization.
+A record of what a person authorized an agent to do, used so later actions can be checked against that authorization. Consumers International defines a mandate as what the consumer has allowed the agent to do, within which limits and for how long.[^cn-02]
 
 ## MCP
 
@@ -274,6 +278,10 @@ Plaid's tool for people to see which apps they connected through Plaid, disconne
 
 A preview of an order, including estimated cost or risk, shown before the order is sent.
 
+## PromptPay
+
+Thailand's national real-time interbank payment system. Mastercard and Krungthai Bank say a proof of concept for agent purchases may use it, where applicable, so a shopper can pay from a linked bank account.[^pm-35] See [Mastercard Agent Pay](payments/mastercard-agent-pay.md#what-did-mastercard-and-krungthai-bank-announce).
+
 ## Protected-resource metadata
 
 A published description of how a server expects a client to sign in, including the sign-in address and the [scopes](#scopes) it offers.
@@ -289,6 +297,10 @@ When an AI agent reads information such as balances and transactions, and does n
 ## Refresh token
 
 A credential an app can use to get a new access token without asking the person to sign in again.
+
+## Request to Pay
+
+A PromptPay service in which a payee asks for a payment and the payer approves it from their bank account. National ITMX says a Mastercard and Krungthai Bank proof of concept is the first agentic commerce real-time payments transaction via PromptPay's Request to Pay service.[^pm-35] How the shopper approves the request is unknown.
 
 ## SAFR
 
@@ -377,6 +389,7 @@ A protocol for paying for a resource as part of a web request, often used so an 
 [^pv-01]: [AI Payments](sources/pv-01.md). paymove, official, retrieved 2026-11-27.
 [^xf-01]: [Scheme: exact on Bitcoin Lightning (lnbtc)](sources/xf-01.md). x402 Foundation, official, retrieved 2026-11-27.
 [^cr-01]: [A Consumer-First Standard for AI Payments (Affirm and Consumer Reports case study)](sources/cr-01.md). Affirm and Consumer Reports, official, retrieved 2026-11-23.
+[^cn-02]: [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](sources/cn-02.md). Consumers International, official, retrieved 2026-12-02.
 [^aa-01]: [Aave MCP](sources/aa-01.md). Aave, official, retrieved 2026-11-23.
 [^ma-01]: [Keynote address by the Managing Director of the Monetary Authority of Singapore at the Singapore FinTech Festival 2026](sources/ma-01.md). Monetary Authority of Singapore, official, retrieved 2026-11-20.
 [^sd-01]: [Know Your Human (KYH): Fraud prevention for agentic commerce](sources/sd-01.md). Sardine, official, retrieved 2026-11-20.
@@ -384,6 +397,7 @@ A protocol for paying for a resource as part of a web request, often used so an 
 [^pm-27]: [Visa CLI docs: Introduction](sources/pm-27.md). Visa CLI docs (Visa Crypto Labs), official, retrieved 2026-11-23.
 [^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.
 [^pm-29]: [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](sources/pm-29.md). Klarna and Adyen (Business Wire release on Klarna's investor site), official, retrieved 2026-11-23.
+[^pm-35]: [Mastercard and Krungthai Bank expand agentic commerce with bank account payments](sources/pm-35.md). Mastercard (via PR Newswire), official, retrieved 2026-12-02.
 [^pm-03]: [GitHub - visa/trusted-agent-protocol: Establishing a universal standard of trust between AI agents and merchants for the next phase of agentic commerc](sources/pm-03.md). Visa (GitHub), official, retrieved 2026-11-12.
 [^pm-28]: [Visa CLI docs: What's live today](sources/pm-28.md). Visa CLI docs (Visa Crypto Labs), official, retrieved 2026-11-23.
 

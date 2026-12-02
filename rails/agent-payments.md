@@ -3,7 +3,7 @@ type: rail
 title: Agent payments
 summary: 'How agent payments work: card-network programs, scoped payment tokens, open commerce protocols and HTTP 402 payments. Also called agentic payments.'
 page_status: current
-last_verified: '2026-11-27'
+last_verified: '2026-12-02'
 ---
 
 # Agent payments
@@ -19,6 +19,7 @@ Agent payments, also called [agentic payments](../glossary.md#agentic-payments),
 | [Visa CLI](../payments/visa-cli.md) | After a US Visa card check, an agent gets a signing key, is listed in the [Visa Agent Directory](../glossary.md#visa-agent-directory), and can pay HTTP 402 requests in [OUSD](../glossary.md#ousd) within owner-set limits | [^pm-27][^pm-28] |
 | [Mastercard Agent Pay](../payments/mastercard-agent-pay.md) | Registered, verified agents and agentic tokens | [^pm-05][^pm-06] |
 | [Mastercard Agent Pay for Machines](../payments/mastercard-agent-pay.md#what-is-agent-pay-for-machines) | Agents pay digital services within a business-set spending limit, signing a payment voucher; builds on x402; Early Access for developers | [^pm-23] |
+| [Mastercard and Krungthai Bank (Thailand)](../payments/mastercard-agent-pay.md#what-did-mastercard-and-krungthai-bank-announce) | A proof of concept for paying for agent purchases from a linked bank account, possibly over PromptPay, rather than with a card | [^pm-35] |
 | [Mastercard Developers MCP](../payments/mastercard-agent-pay.md#does-mastercard-have-an-mcp-server) | Official MCP server for Mastercard's developer documentation; not a way to pay | [^pm-19][^pm-20] |
 | [Agentic Commerce Protocol (ACP)](../payments/agentic-commerce-protocol.md) | Open standard for buyers, their agents and businesses; the spec is maintained by OpenAI and Stripe | [^pm-07] |
 | [Stripe Shared Payment Tokens](../payments/stripe.md) | A scoped, expiring payment credential with usage limits for agent purchases | [^pm-08] |
@@ -38,7 +39,7 @@ Agent payments, also called [agentic payments](../glossary.md#agentic-payments),
 
 ## How do Visa and Mastercard agent payments compare?
 
-[Visa Intelligent Commerce](../payments/visa-intelligent-commerce.md) lets approved agent builders pay with tokenized Visa credentials, under purchase instructions the consumer approved.[^pm-01] [Mastercard Agent Pay](../payments/mastercard-agent-pay.md) lets only registered, verified agents pay, using agentic tokens, and Mastercard says each transaction is checked against authenticated user intent and explicit consent.[^pm-05][^pm-06] Both use tokenized credentials instead of the raw card number.[^pm-01][^pm-06] Fees, merchant coverage, and how widely each program is live in production are unknown.
+[Visa Intelligent Commerce](../payments/visa-intelligent-commerce.md) lets approved agent builders pay with tokenized Visa credentials, under purchase instructions the consumer approved.[^pm-01] [Mastercard Agent Pay](../payments/mastercard-agent-pay.md) lets only registered, verified agents pay, using agentic tokens, and Mastercard says each transaction is checked against authenticated user intent and explicit consent.[^pm-05][^pm-06] Both use tokenized credentials instead of the raw card number.[^pm-01][^pm-06] Mastercard has also announced a proof of concept with Krungthai Bank in Thailand that would let shoppers pay for agent purchases from a linked bank account, possibly over [PromptPay](../glossary.md#promptpay), not only with a card.[^pm-35] Fees, merchant coverage, and how widely each program is live in production are unknown.
 
 ## Which brokers also let agents pay?
 
@@ -93,6 +94,7 @@ The Agentic Mobile Protocol ([AMP](../glossary.md#agentic-mobile-protocol-amp)) 
 [^pm-28]: [Visa CLI docs: What's live today](../sources/pm-28.md). Visa CLI docs (Visa Crypto Labs), official, retrieved 2026-11-23.
 [^pm-06]: [Agentic token framework: Driving trusted AI transactions](../sources/pm-06.md). Mastercard, official, retrieved 2026-11-12.
 [^pm-23]: [What happens when AI agents start paying each other? Watch Mastercard Agent Pay for Machines in action](../sources/pm-23.md). Mastercard, official, retrieved 2026-11-19.
+[^pm-35]: [Mastercard and Krungthai Bank expand agentic commerce with bank account payments](../sources/pm-35.md). Mastercard (via PR Newswire), official, retrieved 2026-12-02.
 [^pm-19]: [Mastercard Developers Agent Toolkit](../sources/pm-19.md). Mastercard Developers, official, retrieved 2026-11-19.
 [^pm-20]: [Use the MCP SDK (Mastercard Developers Agent Toolkit FAQ)](../sources/pm-20.md). Mastercard Developers, official, retrieved 2026-11-19.
 [^pm-30]: [Give your agents controlled access to analyze your data and move funds](../sources/pm-30.md). Stripe, official, retrieved 2026-11-23.

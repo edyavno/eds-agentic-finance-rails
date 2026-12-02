@@ -4,14 +4,14 @@ id: meta-muse
 title: Meta Muse
 summary: Meta's personal AI agent. Its finance features use Plaid so people can connect bank, card, investment and mortgage accounts for personalized money guidance.
 page_status: current
-last_verified: '2026-11-27'
+last_verified: '2026-12-02'
 kind: personal-agent
 operator: Meta
-agent_can: Give personalized money guidance from accounts you connect through Plaid, such as balances, transactions, investment holdings and mortgage information. Separately, with your approval each time, buy online using Link by Stripe or a card saved in its Secure Credential Store. From 2026-11-24, shop Walmart through the Walmart Agent Gateway, shop Gopuff once you approve the order, and shop JD Sports in the UK
+agent_can: Give personalized money guidance from accounts you connect through Plaid, such as balances, transactions, investment holdings and mortgage information. Separately, with your approval each time, buy online using Link by Stripe or a card saved in its Secure Credential Store. From 2026-11-24, shop Walmart through the Walmart Agent Gateway, shop Gopuff once you approve the order, and shop JD Sports in the UK. In the UK, from 2026-11-24, check out with Onelink built by Stripe or with Shop Pay at supported stores
 user_controls: You choose whether to connect accounts, and you can manage Plaid-powered connections in Plaid Portal. Muse always asks for your approval before completing a purchase, and you can disconnect a Connector at any time in Settings. On Walmart, you set an Agent Profile spending limit and approve purchases
 mcp_server: unknown
 endpoint: unknown
-availability: Launched 2026-09-08 with Plaid-powered account connections in its finance features. From 2026-11-24 it can shop Walmart through the Walmart Agent Gateway, and JD Sports says Muse launched in the UK that day for people aged 18 or over
+availability: Launched 2026-09-08 with Plaid-powered account connections in its finance features. From 2026-11-24 it can shop Walmart through the Walmart Agent Gateway, and JD Sports says Muse launched in the UK that day for people aged 18 or over. Meta's UK announcement says Muse is free for most uses, with subscription plans, on iOS, Android, muse.ai and WhatsApp
 field_sources:
   operator:
   - pb-01
@@ -22,6 +22,7 @@ field_sources:
   - wm-01
   - gp-01
   - jd-01
+  - mm-04
   user_controls:
   - pb-01
   - mm-01
@@ -30,10 +31,12 @@ field_sources:
   - wm-02
   - gp-01
   - jd-01
+  - mm-04
   availability:
   - pb-01
   - wm-01
   - jd-01
+  - mm-04
 ---
 
 # Meta Muse
@@ -55,6 +58,7 @@ The points above are about reading account data. This section is about paying a 
 - **With your approval.** Meta says Muse can help you make purchases online and always asks for your approval before completing one.[^mm-01]
 - **Link by Stripe.** Meta recommends paying with Link by Stripe, which issues a one-time card number for each purchase so your real card number stays private.[^mm-01] Stripe says Meta integrated Link's wallet for agents with Muse for US consumers, and that you approve the transaction total in the chat.[^sp-01] See [Link wallet for agents](../payments/link-wallet-for-agents.md). Stripe's chief economist, writing on a personal account on 2026-11-20, says Link's agent wallet powers payments for personal agents including Muse, Instinct, and Grok, and that daily spend on Link Agent Wallet was nearly 80-fold higher in mid-November than at the start of September, measured as a [seven-day rolling average](../glossary.md#seven-day-rolling-average). The figures are for Link agent spend as a whole, not for Muse alone.[^sp-04] See [How much are agents spending?](../payments/link-wallet-for-agents.md#how-much-are-agents-spending).
 - **A saved card.** Muse can also log in with credentials saved in its Secure Credential Store and pay with a saved credit card. Meta says you are responsible for all transactions Muse makes on your behalf.[^mm-01]
+- **In the UK.** Meta's UK announcement of 2026-11-24 says Muse can check out with "Onelink built by Stripe", a wallet for agents that Meta says generates a unique digital version of your card that only agents using Onelink can access. It also says Muse can check out with Shop Pay from Shopify at supported stores, using the payment and shipping details you already saved with Shop Pay. Meta says PayPal is "coming soon".[^mm-04]
 - **Bank accounts.** Meta's payments help page names only Link by Stripe and a saved credit card. It does not say Muse can pay from a bank account.[^mm-01]
 
 ## Where can Muse shop?
@@ -63,6 +67,7 @@ The points above are about reading account data. This section is about paying a 
 - Walmart's 2026-10-21 announcement of the Agent Gateway said customers must approve agent purchases by default, that Walmart may require additional approvals even for purchases within the spending limit, that you can delete an Agent Profile at any time, and that agents do not receive payment-card information and cannot add or change a customer's payment methods. Those are the published control rules from October. The 2026-11-24 article is the source for Muse being live.[^wm-02][^wm-01]
 - **Gopuff.** Gopuff said on 2026-11-24 that Muse can find items at the nearest Gopuff, build an order, and check out once you approve. Before anything is purchased, Muse shows what is in stock and when it will arrive, then asks for approval.[^gp-01]
 - **JD Sports.** JD Sports Fashion plc said on 2026-11-24 that it is a UK launch connector partner for Muse. Through the connector, customers can discover, compare and purchase JD products in Muse. JD says users are in full control, with Muse checking before it spends, sends or shares. It says Muse is available to anyone aged 18 and over in the UK from that day on iOS, Android and muse.ai, and is coming to Meta's AI glasses in the months ahead.[^jd-01]
+- **UK launch.** Meta says Muse is available to anyone aged 18 and over in the UK from 2026-11-24 on iOS, Android, muse.ai and WhatsApp, and is coming to Meta's AI glasses in the months ahead. It is free to use for most of what people need, with subscription plans for those who want to do more. Meta names UK partners including Marks & Spencer, Debenhams Group, ASOS, Currys, easyJet and Jet2, and says Muse asks for your go-ahead before important actions such as making a purchase.[^mm-04]
 
 ## What you control
 
@@ -80,7 +85,7 @@ More on this: [Banks and outside agents](banks-and-outside-agents.md).
 
 ## Unknown
 
-Whether Muse can pay bills or send money from a bank account (Meta's payments page names only Link by Stripe and a saved credit card), and whether it has an official MCP server or other developer access. No cited source confirms it, so the wiki says unknown. Meta's Connectors help page does not name a financial or Plaid connector, so how Muse's Plaid connection appears in Settings is also unknown. Which other agents can use the Walmart Agent Gateway, and the default spending-limit figures, are also unknown.
+Whether Muse can pay bills or send money from a bank account (Meta's payments page names only Link by Stripe and a saved credit card), and whether it has an official MCP server or other developer access. No cited source confirms it, so the wiki says unknown. Meta's Connectors help page does not name a financial or Plaid connector, so how Muse's Plaid connection appears in Settings is also unknown. Which other agents can use the Walmart Agent Gateway, and the default spending-limit figures, are also unknown. Whether "Onelink built by Stripe", the name Meta uses in its UK announcement, is the same wallet as Link by Stripe in the US is not stated, so it is unknown. Muse's UK spending limits and the date PayPal arrives are also unknown.
 
 Cloudflare Radar's Black Friday / Cyber Monday 2026 Spotlight, when read at about 1:17 PM ET (America/New_York) on 27 November 2026, showed requests from Muse to cart, payment and purchase pages at +919% in the last 7 days versus the 1–7 October baseline. The figures are updated hourly.[^ra-01]
 
@@ -93,6 +98,7 @@ All pages: [Personal money agents](README.md).
 [^mm-01]: [How Muse works with payments (Meta Help Center)](../sources/mm-01.md). Meta, official, retrieved 2026-11-18.
 [^sp-01]: [Stripe helps Meta Muse shop with Link](../sources/sp-01.md). Stripe, official, retrieved 2026-11-18.
 [^sp-04]: [Ernie Tedeschi on X: "The agentic story on the eve of the 2026 holiday season"](../sources/sp-04.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-22.
+[^mm-04]: [Introducing Muse in the UK: A Personal AI Agent You Control](../sources/mm-04.md). Meta (Newsroom), official, retrieved 2026-12-02.
 [^wm-01]: [Walmart’s Black Friday Deals Continue. Meta’s Muse Can Now Shop Them, Too.](../sources/wm-01.md). Walmart, official, retrieved 2026-11-25.
 [^wm-02]: [Making It Possible for Agents to Shop on Behalf of Customers](../sources/wm-02.md). Walmart, official, retrieved 2026-11-25.
 [^gp-01]: [Now Muse Can Do the Grocery Run, With Gopuff Delivering in Minutes](../sources/gp-01.md). Gopuff, official, retrieved 2026-11-25.

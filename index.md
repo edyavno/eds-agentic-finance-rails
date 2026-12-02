@@ -121,11 +121,12 @@ Every page in the wiki, generated from page headers.
 
 - [Analyses](analyses/README.md) (current): Saved answers to questions asked of the wiki, each with cited sources, including a comparison of the AP2, ACP and x402 agent payment protocols and a 2026 Thanksgiving weekend look at personal-agent shopping.
 - [AP2 vs ACP vs x402: which AI agent payment protocol does what?](analyses/ap2-vs-acp-vs-x402.md) (current): AP2 records what a person authorized an agent to do, ACP runs a checkout in an AI app, and x402 pays inside the request. All three are open specifications.
-- [Personal-agent shopping, Thanksgiving and Black Friday 2026](analyses/holiday-agent-shopping-2026.md) (current): What Forter, Adobe, Accertify, Stripe, Shopify and Cloudflare reported about AI agent shopping over Thanksgiving and Black Friday 2026.
+- [Personal-agent shopping, Thanksgiving and Black Friday 2026](analyses/holiday-agent-shopping-2026.md) (current): What Forter, Adobe, Accertify, Stripe, Shopify, Cloudflare and HUMAN Security reported about AI agent shopping from Thanksgiving to Cyber Monday 2026.
 
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-12-02](changelog/2026-12-02.md) (current): Final holiday-weekend figures from Forter, Adobe, HUMAN Security and Stripe's chief economist, Mastercard and Krungthai Bank's bank-account payments for agents, Meta Muse in the UK, and Consumers International's framework on mandates and loyalty.
 - [What changed: 2026-12-01](changelog/2026-12-01.md) (current): Direct answers for AP2 vs ACP vs x402 and for Visa vs Mastercard agent payments. The payments section and the agent payments rail now use the phrases agent payments and agentic payments.
 - [What changed: 2026-11-30](changelog/2026-11-30.md) (current): New analysis of personal-agent shopping over the 2026 Thanksgiving weekend, putting Cloudflare Radar, Forter, Accertify and Adobe figures side by side, with a per-agent request timeline, allowed versus blocked requests, and who can pay.
 - [What changed: 2026-11-29](changelog/2026-11-29.md) (current): Context labels (shopping and merchant payments, investing and brokerage, or reading account data only, with no money moving). Section-switch cues on multi-job pages. Front-page Trading line now about placing trades. Added Bundesbank's September 2026 Monthly Report on agentic payments.
@@ -150,7 +151,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (287)
+## Sources (295)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -164,6 +165,7 @@ Every page in the wiki, generated from page headers.
 | [ac-01](sources/ac-01.md): Accertify Black Friday Data Shows Dollar Volume Up 24.3% as Agentic Commerce Emerges | personal agents | Accertify | official | 2026-11-30 |
 | [ad-01](sources/ad-01.md): Adobe Digital Insights: spending on key dates, 2026 | holiday shopping | Adobe | official | 2026-11-30 |
 | [ad-02](sources/ad-02.md): Adobe Digital Insights 2026 holiday shopping report | holiday shopping | Adobe | official | 2026-11-30 |
+| [ad-03](sources/ad-03.md): Adobe: U.S. Cyber Monday Hits Record $15.6 Billion Online with AI Traffic to Retail Sites Up 91% YoY | holiday shopping | Adobe | official | 2026-12-02 |
 | [ag-01](sources/ag-01.md): Connect your AI agent to real-world money \| AgentBank | AgentBank | AgentBank | official | 2026-11-19 |
 | [ag-02](sources/ag-02.md): Security and wallet control \| AgentBank | AgentBank | AgentBank | official | 2026-11-15 |
 | [ag-03](sources/ag-03.md): AgentBank FAQ: banking for AI agents \| AgentBank | AgentBank | AgentBank | official | 2026-11-15 |
@@ -224,6 +226,8 @@ Every page in the wiki, generated from page headers.
 | [cl-02](sources/cl-02.md): Introducing Personal Finance in Claude | Claude Personal Finance | Anthropic | official | 2026-11-18 |
 | [cl-03](sources/cl-03.md): Claude Duet safety, privacy and security | Claude Duet | Anthropic | official | 2026-11-18 |
 | [cl-04](sources/cl-04.md): Introducing Claude Duet | Claude Duet | Anthropic | official | 2026-11-18 |
+| [cn-01](sources/cn-01.md): As AI Agents act on our behalf, whose interests do they serve? | consumer protection and agent mandates | Consumers International | official | 2026-12-02 |
+| [cn-02](sources/cn-02.md): Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF) | consumer protection and agent mandates | Consumers International | official | 2026-12-02 |
 | [cr-01](sources/cr-01.md): A Consumer-First Standard for AI Payments (Affirm and Consumer Reports case study) | Payment Choice Framework | Affirm and Consumer Reports | official | 2026-11-23 |
 | [cr-02](sources/cr-02.md): GitHub - consumer-reports-innovation-lab/payment-choice-framework | Payment Choice Framework | Consumer Reports Innovation Lab (GitHub), with Affirm | official | 2026-11-23 |
 | [eb-01](sources/eb-01.md): User Agreement \| eBay | eBay | eBay | official | 2026-11-15 |
@@ -235,6 +239,7 @@ Every page in the wiki, generated from page headers.
 | [ft-02](sources/ft-02.md): Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026 | personal agents | Forter | official | 2026-11-30 |
 | [ft-03](sources/ft-03.md): Forter Intelligence API: AI agent commerce, 7-day window | personal agents | Forter | official | 2026-11-30 |
 | [ft-04](sources/ft-04.md): Forter Intelligence API: AI agent commerce, 7-day window (30 November 2026, 11:17 AM ET reading) | personal agents | Forter | official | 2026-11-30 |
+| [ft-05](sources/ft-05.md): Cyber Week 2026: What AI Shopping Agents Did at Checkout | agentic commerce | Forter | official | 2026-12-02 |
 | [gb-01](sources/gb-01.md): Grok Bot on X: "Grok Bot now connects to your finances" (with follow-up post) | Grok Bot | Grok Bot (@bot on X) | official | 2026-11-18 |
 | [gb-02](sources/gb-02.md): Finance plugin README (cursor/plugins, third_party/finance) | Grok Bot | cursor/plugins (GitHub) | official | 2026-11-18 |
 | [gb-03](sources/gb-03.md): Vault and secure sign-in (Grok Bot docs) | Grok Bot | xAI Docs | official | 2026-11-18 |
@@ -249,6 +254,7 @@ Every page in the wiki, generated from page headers.
 | [gg-03](sources/gg-03.md): A more tailored Google Search that’s uniquely yours | Gemini with Google Wallet | Google | official | 2026-11-25 |
 | [gg-04](sources/gg-04.md): Put Gemini to work for you | Tasks in Gemini | Google | official | 2026-11-27 |
 | [gp-01](sources/gp-01.md): Now Muse Can Do the Grocery Run, With Gopuff Delivering in Minutes | Meta Muse | Gopuff | official | 2026-11-25 |
+| [hu-01](sources/hu-01.md): How AI Agents Shopped on Black Friday and Cyber Monday | agentic commerce | HUMAN Security | official | 2026-12-02 |
 | [ib-01](sources/ib-01.md): Interactive Brokers AI Hub | Interactive Brokers | Interactive Brokers | official | 2026-11-12 |
 | [ib-02](sources/ib-02.md): Interactive Brokers Introduces Autonomous Trading | Interactive Brokers | Interactive Brokers | official | 2026-11-12 |
 | [ib-03](sources/ib-03.md): IBKR Autonomous Trading: What the AI Partition Lets an AI Trade Without Asking, Read Off IBKR's Pages — DeskTested | Interactive Brokers | DeskTested | third-party | 2026-11-12 |
@@ -278,6 +284,7 @@ Every page in the wiki, generated from page headers.
 | [mm-01](sources/mm-01.md): How Muse works with payments (Meta Help Center) | Meta Muse | Meta | official | 2026-11-18 |
 | [mm-02](sources/mm-02.md): How Muse works with Connectors (Meta Help Center) | Meta Muse | Meta | official | 2026-11-18 |
 | [mm-03](sources/mm-03.md): Introducing Muse (Meta newsroom) | Meta Muse | Meta | official | 2026-11-18 |
+| [mm-04](sources/mm-04.md): Introducing Muse in the UK: A Personal AI Agent You Control | Meta Muse | Meta (Newsroom) | official | 2026-12-02 |
 | [np-02](sources/np-02.md): PrimeXBT Launches AI-Assisted Trading with MCP Integration, Connecting ChatGPT and Claude to Trading Accounts | PrimeXBT | GlobeNewswire | official | 2026-11-12 |
 | [ns-01](sources/ns-01.md): Frequently asked questions \| Nous | Nous | Nous | official | 2026-11-15 |
 | [ns-02](sources/ns-02.md): Terms of use \| Nous | Nous | Nous | official | 2026-11-15 |
@@ -357,6 +364,7 @@ Every page in the wiki, generated from page headers.
 | [pm-32](sources/pm-32.md): Agent Ready overview \| PayPal Developer | PayPal | PayPal Developer | official | 2026-11-23 |
 | [pm-33](sources/pm-33.md): pay.sh | pay.sh | pay.sh | official | 2026-11-23 |
 | [pm-34](sources/pm-34.md): PayPal Agentic Commerce Merchant Virtual Card Terms | PayPal | PayPal | official | 2026-11-25 |
+| [pm-35](sources/pm-35.md): Mastercard and Krungthai Bank expand agentic commerce with bank account payments | Mastercard Agent Pay | Mastercard (via PR Newswire) | official | 2026-12-02 |
 | [pu-01](sources/pu-01.md): Public MCP Server for trading on AI platforms | Public | Public.com | official | 2026-11-19 |
 | [pu-02](sources/pu-02.md): Connect the Public Hosted MCP Server to Claude, ChatGPT, Codex, Muse, Perplexity, and Grok \| AI Trading Setup | Public | Public.com API docs | official | 2026-11-19 |
 | [pu-03](sources/pu-03.md): Public Trading API Changelog \| Latest Updates & Release Notes | Public | Public.com API docs | official | 2026-11-12 |
@@ -409,6 +417,7 @@ Every page in the wiki, generated from page headers.
 | [sp-03](sources/sp-03.md): Helping personal agents shop more intelligently and reliably with Link (Stripe) | Link wallet for agents | Stripe | official | 2026-11-18 |
 | [sp-04](sources/sp-04.md): Ernie Tedeschi on X: "The agentic story on the eve of the 2026 holiday season" | Link wallet for agents | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-11-22 |
 | [sp-05](sources/sp-05.md): Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest agentic day so far" | Link wallet for agents | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-11-30 |
+| [sp-06](sources/sp-06.md): Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest day yet for agentic shopping; Cyber Monday was 2nd" | Link wallet for agents | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-12-02 |
 | [st-01](sources/st-01.md): 'Talk to transact': Starling customers can use their voice to send money | Starling Bank | Starling Bank | official | 2026-11-18 |
 | [tc-01](sources/tc-01.md): More banks say customers using AI agents are on their own — even if they get hacked (TechCrunch) | Banks (Citi, JPMorgan, Bank of America, PNC, Citizens) | TechCrunch | third-party | 2026-11-20 |
 | [tg-01](sources/tg-01.md): Terms & Conditions : Target | Target | Target | official | 2026-11-18 |

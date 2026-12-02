@@ -30,6 +30,8 @@ The items below are not brokerage trades. They cover agents paying merchants, to
 - **Fees** for agent payments: none of the cited [payments](payments/README.md) sources give them.
 - **Production MCP addresses** for Visa Intelligent Commerce and Mastercard Agent Pay. Mastercard does have an official MCP server, but it serves developer documentation only, so whether Agent Pay has an MCP for payments is still unknown.[^pm-19][^pm-20] See [Mastercard Agent Pay](payments/mastercard-agent-pay.md#does-mastercard-have-an-mcp-server).
 - **Agent Pay for Machines.** Price, countries and how to join Early Access are not stated on Mastercard's announcement page.[^pm-23]
+- **Mastercard and Krungthai Bank (Thailand).** Go-live date, how the shopper approves a payment, limits, fees and merchants for the bank-account proof of concept, and whether it uses Agent Pay's agentic tokens, are not stated in Mastercard's release.[^pm-35]
+- **Duty of loyalty.** Whether any payment network, agent provider or standards body has adopted Consumers International's proposed Baseline Duty of Loyalty.[^cn-02]
 - **Mastercard Open Finance US.** Whether an AI agent can use it on a consumer's behalf. Mastercard's developer page does not say.[^pm-24]
 - **Who approves what** under ACP and x402. It depends on the agent or wallet, and the cited specs do not say.
 - **Primary sources** for [JPMorgan Smart Cash](personal-money/jpmorgan-smart-cash.md), which rests on one news report, and for most bank positions on [Banks and outside agents](personal-money/banks-and-outside-agents.md).
@@ -72,6 +74,7 @@ The items below are not brokerage trades. They cover agents paying merchants, to
 - **GoCardless agentic payments.** Fees, the MCP endpoint, and whether the product is generally available are not in the pages cited.[^gc-01] See [GoCardless agentic payments](payments/gocardless.md).
 - **LianLian XCard.** The countries, fees, and the Visa Intelligent Commerce Connect claim are from Lianlian DigiTech's own press release, not a Visa page.[^ll-01] See [Visa Intelligent Commerce](payments/visa-intelligent-commerce.md).
 - **Holiday-traffic figures.** Cloudflare Radar and Forter numbers change (Radar hourly; Forter says peak-season figures refresh every hour and others daily). Forter's figures are its own vendor-reported numbers from its merchant network.[^ra-01][^ft-01]
+- **Final Cyber Week figures.** Forter, Adobe and HUMAN Security each measure something different (orders, U.S. online spend and clicks from AI services, and agent requests). None of them gives a total in dollars or an order count for agent shopping across the weekend, and Stripe's chief economist gives Link only as a run rate.[^ft-05][^ad-03][^hu-01][^sp-06]
 - **x402 Lightning scheme.** The `lnbtc` scheme describes a machine-to-machine invoice and preimage flow. It does not describe a person approving a payment.[^xf-01] See [x402](payments/x402.md).
 - **Liability for agent payments.** Deutsche Bundesbank's September 2026 Monthly Report names payments without a mandate, unwanted purchases and fraudulent merchants as cases that need clear liability agreements, and says that rules governing the consent, authorisation and authentication of payments are used to regulate liability.[^bb-01]
 
@@ -104,6 +107,8 @@ These cards are prior art or competing directories. They are leads only: use the
 [^pm-19]: [Mastercard Developers Agent Toolkit](sources/pm-19.md). Mastercard Developers, official, retrieved 2026-11-19.
 [^pm-20]: [Use the MCP SDK (Mastercard Developers Agent Toolkit FAQ)](sources/pm-20.md). Mastercard Developers, official, retrieved 2026-11-19.
 [^pm-23]: [What happens when AI agents start paying each other? Watch Mastercard Agent Pay for Machines in action](sources/pm-23.md). Mastercard, official, retrieved 2026-11-19.
+[^pm-35]: [Mastercard and Krungthai Bank expand agentic commerce with bank account payments](sources/pm-35.md). Mastercard (via PR Newswire), official, retrieved 2026-12-02.
+[^cn-02]: [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](sources/cn-02.md). Consumers International, official, retrieved 2026-12-02.
 [^pm-24]: [Mastercard Open Finance US (Mastercard Developers documentation)](sources/pm-24.md). Mastercard Developers, official, retrieved 2026-11-19.
 [^bl-12]: [AI bots are using credit cards. Banks are racing to keep up. (The Wall Street Journal, via Mint)](sources/bl-12.md). The Wall Street Journal (syndicated on Mint), third-party, retrieved 2026-11-19.
 [^oa-02]: [Making purchases with ChatGPT Wallet](sources/oa-02.md). OpenAI Help Center, official, retrieved 2026-11-19.
@@ -152,6 +157,10 @@ These cards are prior art or competing directories. They are leads only: use the
 [^ll-01]: [Lianlian DigiTech Launches LianLian XCard](sources/ll-01.md). Lianlian DigiTech (PR Newswire), official, retrieved 2026-11-27.
 [^ra-01]: [Personal agents are shopping this holiday season](sources/ra-01.md). Cloudflare, official, retrieved 2026-11-27.
 [^ft-01]: [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](sources/ft-01.md). Forter, official, retrieved 2026-11-27.
+[^ft-05]: [Cyber Week 2026: What AI Shopping Agents Did at Checkout](sources/ft-05.md). Forter, official, retrieved 2026-12-02.
+[^ad-03]: [Adobe: U.S. Cyber Monday Hits Record $15.6 Billion Online with AI Traffic to Retail Sites Up 91% YoY](sources/ad-03.md). Adobe, official, retrieved 2026-12-02.
+[^hu-01]: [How AI Agents Shopped on Black Friday and Cyber Monday](sources/hu-01.md). HUMAN Security, official, retrieved 2026-12-02.
+[^sp-06]: [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest day yet for agentic shopping; Cyber Monday was 2nd"](sources/sp-06.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-12-02.
 [^xf-01]: [Scheme: exact on Bitcoin Lightning (lnbtc)](sources/xf-01.md). x402 Foundation, official, retrieved 2026-11-27.
 [^bb-01]: [Agentic payments: when payments learn to think](sources/bb-01.md). Deutsche Bundesbank, official, retrieved 2026-11-29.
 [^pa-01]: [GitHub - mphinance/awesome-broker-mcp: Which brokers can an AI actually trade through? A verified directory of broker MCP servers — official vs commun](sources/pa-01.md). mphinance (GitHub), third-party, retrieved 2026-11-12.

@@ -4,7 +4,7 @@ id: mastercard-agent-pay
 title: Mastercard Agent Pay
 summary: Mastercard's program for agent payments. Agents are registered and verified before they can pay, and they pay with agentic tokens. Merchants can verify agents with Web Bot Auth.
 page_status: current
-last_verified: '2026-11-20'
+last_verified: '2026-12-02'
 kind: card-network-program
 operator: Mastercard
 agent_can: Pay with agentic tokens once registered and verified, including through a merchant's normal card checkout form
@@ -87,17 +87,29 @@ Price, countries and how to join Early Access are unknown. The page does not say
 
 Mastercard's developer documentation describes Open Finance US as API-based services for secure financial data sharing in consumer and small business applications, which can power payments, money management and lending. In the United States it is provided by Finicity, a Mastercard company.[^pm-24] The same page lists the Agent Toolkit under "For AI coding agents".[^pm-24] It is a tool for developers. Whether an AI agent can use it on a consumer's behalf is unknown, because the page does not say.
 
+## What did Mastercard and Krungthai Bank announce?
+
+On 2026-12-01 Mastercard and Krungthai Bank, a bank in Thailand, announced that they are bringing real-time payments to agentic commerce. Mastercard says shoppers in Thailand could pay for purchases made through an AI agent straight from a linked bank account, while merchants support those purchases through their existing set-up.[^pm-35]
+
+- **How the payment could work.** The proposed solution may use existing payment infrastructure, including [PromptPay](../glossary.md#promptpay), Thailand's national real-time interbank payment system, "where applicable", to authorize an account-based payment.[^pm-35]
+- **A proof of concept.** National ITMX's managing director is quoted calling it the first agentic commerce real-time payments transaction via PromptPay's [Request to Pay](../glossary.md#request-to-pay) service, and describing the work as a proof of concept.[^pm-35]
+- **What merchants would see.** Mastercard's Joyce Bo says merchants will know when they are transacting with an agent, what it is authorized to do and by whom.[^pm-35]
+- **How it relates to Agent Pay.** The release describes Agent Pay as bringing together agent identification, tokenized credentials and authentication, and says the Krungthai collaboration "builds on this momentum" by bringing bank account payments into agentic commerce. Whether the bank-account payment itself uses Agent Pay's agentic tokens is unknown.[^pm-35]
+
+This is the first Agent Pay item on this wiki that involves a bank account rather than a card. A related bank-account case is [TrueLayer's Pay by Bank pilot](truelayer.md). The release gives no go-live date, approval step for the shopper, spending limits, fees or list of merchants, so those are unknown.
+
 ## Who says they work with it
 
 - OpenAI says it built [ChatGPT Wallet](chatgpt-wallet.md) in partnership with American Express, Mastercard and Visa. It does not say whether Wallet uses Agent Pay.[^oa-01]
 - Rain says its [Agent Vaults](rain-agent-vaults.md) support Mastercard Agent Pay.[^rn-01]
+- Mastercard says it supports OpenAI's ChatGPT Wallet, where every purchase requires a security check and consumers keep their existing card rewards and dispute protections.[^pm-35]
 - Travelport, Booked AI and Basis Theory took part in the live flight purchase above.[^pm-17]
 - Antom, Ant International's merchant payment platform, took part in the coffee purchase and the Agent Pay for Machines pilot above.[^an-01]
 - AXS, a Singapore bill payment network, says Mastercard is working with it to bring agentic bill payment capabilities into Mastercard's ecosystem, and that Mastercard will show its AI agents connecting to the AXS MCP server at the Singapore FinTech Festival 2026.[^ax-01] See [Agent payments](../rails/agent-payments.md#can-an-agent-pay-bills).
 
 ## Unknown
 
-Whether Agent Pay itself has an MCP server, any public endpoint, availability by country, and fees. Price, countries and how to join Agent Pay for Machines Early Access are also unknown. The date, amount, merchant and country of the Antom coffee purchase are unknown too. No cited source confirms them, so the wiki says unknown.
+Whether Agent Pay itself has an MCP server, any public endpoint, availability by country, and fees. Price, countries and how to join Agent Pay for Machines Early Access are also unknown. The date, amount, merchant and country of the Antom coffee purchase are unknown too. For the Krungthai Bank proof of concept in Thailand, the go-live date, how the shopper approves a payment, limits and fees are unknown. No cited source confirms them, so the wiki says unknown.
 
 All programs: [Payments](README.md).
 
@@ -114,6 +126,7 @@ All programs: [Payments](README.md).
 [^pm-22]: [Mastercard unveils new tools and collaborations to power smarter, safer agentic commerce](../sources/pm-22.md). Mastercard, official, retrieved 2026-11-19.
 [^pm-23]: [What happens when AI agents start paying each other? Watch Mastercard Agent Pay for Machines in action](../sources/pm-23.md). Mastercard, official, retrieved 2026-11-19.
 [^pm-24]: [Mastercard Open Finance US (Mastercard Developers documentation)](../sources/pm-24.md). Mastercard Developers, official, retrieved 2026-11-19.
+[^pm-35]: [Mastercard and Krungthai Bank expand agentic commerce with bank account payments](../sources/pm-35.md). Mastercard (via PR Newswire), official, retrieved 2026-12-02.
 [^oa-01]: [Introducing ChatGPT Wallet](../sources/oa-01.md). OpenAI, official, retrieved 2026-11-15.
 [^rn-01]: [Rain Agent Vaults bring embedded payments to AI agents](../sources/rn-01.md). Rain, official, retrieved 2026-11-15.
 [^ax-01]: [AXS Pioneers Agentic Bill Payments in South-East Asia, Opening Its Bill Payment Network to AI-Powered Partners](../sources/ax-01.md). AXS, official, retrieved 2026-11-20.

@@ -269,10 +269,22 @@ On 2026-11-28 Stripe's chief economist, again on his personal X account rather t
 
 Dollar amounts and user counts are unknown.
 
+## What did the whole Black Friday to Cyber Monday weekend show?
+
+On 2026-12-01 Stripe's chief economist posted a longer X Article on his personal account, again not an official Stripe release, with what he saw in "@link agentic data" for the holiday weekend.[^sp-06]
+
+- **Growth.** Agentic commerce is now 115 times its 1 September level, and retail is the majority of volume. He says the agentic spend he sees with Link is more than a billion-dollar annual run rate, covering only purchases people asked their agents to complete.[^sp-06]
+- **Peak days.** Black Friday was the busiest day so far, at 4.5 times the daily October average, and Cyber Monday was second, at 3.8 times. Compared with the Monday before, Cyber Monday had 65% more total volume and 55% more transactions.[^sp-06]
+- **New shoppers.** Over Black Friday to Cyber Monday, 41% of all agentic shoppers were new. From Black Friday through Cyber Monday, 31% of shoppers who bought with Link's wallet for agents made at least two purchases.[^sp-06]
+- **What they bought.** Airfare and travel was the largest category from October to early November, about a third of spend. On Black Friday retail became the largest, with 63% of the share, and it stayed above half after Friday.[^sp-06]
+- **Where.** New Hampshire, Louisiana, Indiana and Kansas saw the highest growth in agentic spend over the weekend, compared with the weekend before.[^sp-06]
+
+Dollar amounts for the weekend, other than the run-rate statement, and user counts are unknown.
+
 ## Unknown
 
 - Whether Link's agent wallet has an official MCP server or a public endpoint for consumer agents. The cited posts describe a command-line tool and APIs but no MCP address.
-- Which countries beyond the US can connect Link to agents.
+- Which countries beyond the US can connect Link to agents. Whether "Onelink built by Stripe", the wallet Meta names in its UK announcement of Muse, is the same wallet as Link is not stated.[^mm-04]
 - How much more the virtual card costs merchants, and which other issuers' cards depend on it. The cited reports give no figure.
 - When spending limits that skip per-purchase approval will launch. Stripe gives no date.
 - Replit Agent's price, which countries beyond the US it will reach, and whether Link's purchase protections apply to its purchases. The Replit post does not say.[^rp-01]
@@ -291,6 +303,8 @@ More on payments: [Payments](README.md).
 [^sp-03]: [Helping personal agents shop more intelligently and reliably with Link (Stripe)](../sources/sp-03.md). Stripe, official, retrieved 2026-11-18.
 [^sp-04]: [Ernie Tedeschi on X: "The agentic story on the eve of the 2026 holiday season"](../sources/sp-04.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-22.
 [^sp-05]: [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest agentic day so far"](../sources/sp-05.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-30.
+[^sp-06]: [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest day yet for agentic shopping; Cyber Monday was 2nd"](../sources/sp-06.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-12-02.
+[^mm-04]: [Introducing Muse in the UK: A Personal AI Agent You Control](../sources/mm-04.md). Meta (Newsroom), official, retrieved 2026-12-02.
 
 ---
 

@@ -1012,6 +1012,11 @@
           "card": "sources/gb-05.md"
         },
         {
+          "id": "mm-04",
+          "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+          "card": "sources/mm-04.md"
+        },
+        {
           "id": "rp-01",
           "url": "https://replit.com/blog/replit-agent-ads-commerce",
           "card": "sources/rp-01.md"
@@ -1040,6 +1045,11 @@
           "id": "sp-05",
           "url": "https://x.com/ernietedeschi/status/2126761033972727947",
           "card": "sources/sp-05.md"
+        },
+        {
+          "id": "sp-06",
+          "url": "https://x.com/ernietedeschi/status/2127898876992462854",
+          "card": "sources/sp-06.md"
         }
       ],
       "unknown_fields": [
@@ -1054,7 +1064,7 @@
       "kind": "card-network-program",
       "page": "payments/mastercard-agent-pay.md",
       "page_status": "current",
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-12-02",
       "summary": "Mastercard's program for agent payments. Agents are registered and verified before they can pay, and they pay with agentic tokens. Merchants can verify agents with Web Bot Auth.",
       "operator": "Mastercard",
       "agent_can": "Pay with agentic tokens once registered and verified, including through a merchant's normal card checkout form",
@@ -1161,6 +1171,11 @@
           "id": "pm-24",
           "url": "https://developer.mastercard.com/open-finance-us/documentation/",
           "card": "sources/pm-24.md"
+        },
+        {
+          "id": "pm-35",
+          "url": "https://www.prnewswire.com/apac/news-releases/mastercard-and-krungthai-bank-expand-agentic-commerce-with-bank-account-payments-302952620.html",
+          "card": "sources/pm-35.md"
         },
         {
           "id": "rn-01",
@@ -2763,14 +2778,14 @@
       "kind": "personal-agent",
       "page": "personal-money/meta-muse.md",
       "page_status": "current",
-      "last_verified": "2026-11-27",
+      "last_verified": "2026-12-02",
       "summary": "Meta's personal AI agent. Its finance features use Plaid so people can connect bank, card, investment and mortgage accounts for personalized money guidance.",
       "operator": "Meta",
-      "agent_can": "Give personalized money guidance from accounts you connect through Plaid, such as balances, transactions, investment holdings and mortgage information. Separately, with your approval each time, buy online using Link by Stripe or a card saved in its Secure Credential Store. From 2026-11-24, shop Walmart through the Walmart Agent Gateway, shop Gopuff once you approve the order, and shop JD Sports in the UK",
+      "agent_can": "Give personalized money guidance from accounts you connect through Plaid, such as balances, transactions, investment holdings and mortgage information. Separately, with your approval each time, buy online using Link by Stripe or a card saved in its Secure Credential Store. From 2026-11-24, shop Walmart through the Walmart Agent Gateway, shop Gopuff once you approve the order, and shop JD Sports in the UK. In the UK, from 2026-11-24, check out with Onelink built by Stripe or with Shop Pay at supported stores",
       "user_controls": "You choose whether to connect accounts, and you can manage Plaid-powered connections in Plaid Portal. Muse always asks for your approval before completing a purchase, and you can disconnect a Connector at any time in Settings. On Walmart, you set an Agent Profile spending limit and approve purchases",
       "mcp_server": "unknown",
       "endpoint": "unknown",
-      "availability": "Launched 2026-09-08 with Plaid-powered account connections in its finance features. From 2026-11-24 it can shop Walmart through the Walmart Agent Gateway, and JD Sports says Muse launched in the UK that day for people aged 18 or over",
+      "availability": "Launched 2026-09-08 with Plaid-powered account connections in its finance features. From 2026-11-24 it can shop Walmart through the Walmart Agent Gateway, and JD Sports says Muse launched in the UK that day for people aged 18 or over. Meta's UK announcement says Muse is free for most uses, with subscription plans, on iOS, Android, muse.ai and WhatsApp",
       "notes": "",
       "field_sources": {
         "operator": [
@@ -2810,6 +2825,11 @@
             "id": "jd-01",
             "url": "https://www.jdplc.com/jd-partners-with-meta-as-it-launches-muse-in-uk/",
             "authority": "official"
+          },
+          {
+            "id": "mm-04",
+            "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+            "authority": "official"
           }
         ],
         "user_controls": [
@@ -2847,6 +2867,11 @@
             "id": "jd-01",
             "url": "https://www.jdplc.com/jd-partners-with-meta-as-it-launches-muse-in-uk/",
             "authority": "official"
+          },
+          {
+            "id": "mm-04",
+            "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+            "authority": "official"
           }
         ],
         "availability": [
@@ -2863,6 +2888,11 @@
           {
             "id": "jd-01",
             "url": "https://www.jdplc.com/jd-partners-with-meta-as-it-launches-muse-in-uk/",
+            "authority": "official"
+          },
+          {
+            "id": "mm-04",
+            "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
             "authority": "official"
           }
         ]
@@ -2897,6 +2927,11 @@
           "id": "mm-03",
           "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
           "card": "sources/mm-03.md"
+        },
+        {
+          "id": "mm-04",
+          "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+          "card": "sources/mm-04.md"
         },
         {
           "id": "pb-01",

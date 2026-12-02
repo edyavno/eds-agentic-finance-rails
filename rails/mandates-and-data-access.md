@@ -3,7 +3,7 @@ type: rail
 title: Mandates and data access
 summary: Protocols that record what a user authorized an agent to do, and the US data-rights rule that may shape agent access to bank data.
 page_status: current
-last_verified: '2026-11-29'
+last_verified: '2026-12-02'
 ---
 
 # Mandates and data access
@@ -61,6 +61,17 @@ On 2026-11-19 the Monetary Authority of Singapore (MAS) spoke about who is respo
 
 Rules and risk are background here, not a focus. A January 27, 2026 FINRA blog, "Emerging Trend in [GenAI](../glossary.md#genai): Observations on AI Agents," discusses member firms' use of AI agents.[^id-05] FINRA's 2026 Annual Regulatory Oversight Report has a GenAI section on emerging agent trends, describing AI agents as systems that can autonomously perform and complete tasks on behalf of a user.[^id-06]
 
+## What does Consumers International say about mandates and loyalty?
+
+On 2026-11-25 Consumers International published "Whose Side is the Agent On? A Consumer Framework for Agentic Commerce", built on evidence from consumer advocates in 33 countries.[^cn-01]
+
+- **What a mandate is.** The report's key terms define a [mandate](../glossary.md#mandates) as what the consumer has allowed the agent to do, within which limits and for how long.[^cn-02]
+- **The gap it names.** Most of the infrastructure being built confirms who an agent is and what it may do, but not whose side the agent is on. A fully identified and authorised agent can still steer a consumer to the product that earns the most for the company behind the agent.[^cn-02]
+- **Its main proposal.** A Baseline [Duty of Loyalty](../glossary.md#duty-of-loyalty) for agents that consumers appoint. Commissions, referral fees, paid placements and other payments from sellers to an agent's provider could not move an option up the agent's ranking, and fee-based recommendations without disclosure would be prohibited. The commitment would be carried in the agent's credentials and checked independently, and the report says it can be adopted without waiting for legislation.[^cn-02]
+- **Loyalty is not the same as identity.** The report says a [Know Your Agent](../glossary.md#know-your-agent-kya) check can confirm that an agent is genuine, authorised and within its mandate while the consumer is still steered to the product that pays the highest referral fee. It also says loyalty does not stop agents earning money: consumer-paid subscriptions and disclosed seller fees can fit, if the fee does not influence ranking.[^cn-02]
+
+This is a proposal from a consumer organisation, not a rule. Whether any payment network, agent provider or standards body has adopted it is unknown.
+
 ## How does a bank-set limit work for an agent payment?
 
 In a UK pilot with Papa Johns, TrueLayer says an AI agent paid by [Pay by Bank](../glossary.md#pay-by-bank) using Lloyds' and NatWest's [variable recurring payment](../glossary.md#variable-recurring-payments-vrp) APIs. The customer sets up the mandate once, with limits per merchant or over set periods; the bank checks every payment and declines anything above the limit, and the customer can cancel at any time.[^tl-01] It ran in the FCA's Supercharged Sandbox.[^fc-03] See [TrueLayer agentic Pay by Bank](../payments/truelayer.md).
@@ -85,6 +96,8 @@ In a UK pilot with Papa Johns, TrueLayer says an AI agent paid by [Pay by Bank](
 [^jp-02]: [Digital Services Agreement (J.P. Morgan Chase)](../sources/jp-02.md). JPMorgan Chase, official, retrieved 2026-11-20.
 [^id-05]: [Emerging Trend in GenAI: Observations on AI Agents](../sources/id-05.md). FINRA, official, retrieved 2026-11-12.
 [^id-06]: [GenAI: Continuing and Emerging Trends (FINRA 2026 oversight report)](../sources/id-06.md). FINRA, official, retrieved 2026-11-12.
+[^cn-01]: [As AI Agents act on our behalf, whose interests do they serve?](../sources/cn-01.md). Consumers International, official, retrieved 2026-12-02.
+[^cn-02]: [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](../sources/cn-02.md). Consumers International, official, retrieved 2026-12-02.
 [^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](../sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.
 [^fc-03]: [Supercharged Sandbox](../sources/fc-03.md). Financial Conduct Authority, official, retrieved 2026-11-30.
 
