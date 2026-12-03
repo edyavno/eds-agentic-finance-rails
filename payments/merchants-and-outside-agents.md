@@ -86,6 +86,7 @@ Some platforms now let merchants choose to sell through agents.
 
 - [Banks and outside agents](../personal-money/banks-and-outside-agents.md): the same question for bank accounts.
 - [Agent identity](../rails/agent-identity.md): how a merchant can tell which agent is calling.
+- [Personal-agent shopping, Thanksgiving and Black Friday 2026](../analyses/holiday-agent-shopping-2026.md): published holiday-weekend figures for personal agents at checkout.
 - All programs: [Payments](README.md).
 
 ## Unknown

@@ -128,7 +128,7 @@ Every page in the wiki, generated from page headers.
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
-- [What changed: 2026-12-03](changelog/2026-12-03.md) (current): A broker comparison that answers who lets AI agents trade and who approves each order, a new answer on whether ChatGPT, Grok or Claude can buy things for you, and a side-by-side of Visa and Mastercard agent payments.
+- [What changed: 2026-12-03](changelog/2026-12-03.md) (current): A broker comparison that answers who lets AI agents trade and who approves each order, a new answer on whether ChatGPT, Grok or Claude can buy things for you, a side-by-side of Visa and Mastercard agent payments, and an overview line for Grok Bot.
 - [What changed: 2026-12-02](changelog/2026-12-02.md) (current): Final holiday-weekend figures from Forter, Adobe, HUMAN Security and Stripe's chief economist, Mastercard and Krungthai Bank's bank-account payments for agents, Meta Muse in the UK, and Consumers International's framework on mandates and loyalty.
 - [What changed: 2026-12-01](changelog/2026-12-01.md) (current): Direct answers for AP2 vs ACP vs x402 and for Visa vs Mastercard agent payments. The payments section and the agent payments rail now use the phrases agent payments and agentic payments.
 - [What changed: 2026-11-30](changelog/2026-11-30.md) (current): New analysis of personal-agent shopping over the 2026 Thanksgiving weekend, putting Cloudflare Radar, Forter, Accertify and Adobe figures side by side, with a per-agent request timeline, allowed versus blocked requests, and who can pay.

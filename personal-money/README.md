@@ -357,6 +357,8 @@ Some of these agents also pay a merchant at checkout, which is different from re
 - [Robinhood Agentic Credit Card](../payments/robinhood-agentic-credit-card.md): a card your agent can spend with, with limits you set.
 - [Merchants and outside agents](../payments/merchants-and-outside-agents.md): merchants whose terms forbid AI agents.
 - [Mandates and data access](../rails/mandates-and-data-access.md): the US data-rights rule (often called 1033) in the background.
+- [Can ChatGPT, Grok or Claude buy things for me?](../analyses/can-chatgpt-grok-or-claude-buy-things-for-me.md): which personal agents can pay a merchant, and what you approve.
+- [Personal-agent shopping, Thanksgiving and Black Friday 2026](../analyses/holiday-agent-shopping-2026.md): what published holiday-weekend figures show about personal agents at checkout.
 - [Payments](../payments/README.md): how agents pay.
 
 Not investment advice.

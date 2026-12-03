@@ -3,7 +3,7 @@ type: overview
 title: Overview - the race to be agent-friendly
 summary: Which financial providers let AI agents read accounts, trade or pay, which keep them out, and what changed in 2026. Every fact links to its source.
 page_status: current
-last_verified: '2026-11-30'
+last_verified: '2026-12-03'
 ---
 
 # Overview: the race to be agent-friendly
@@ -16,11 +16,11 @@ In 2026, several brokers started publishing official ways for AI agents to read 
 
 All five launch brokers document an official MCP server:
 
-- **Robinhood** opened Agentic Trading on 2026-05-27, in beta with equities only at launch.[^rh-10]
-- **Coinbase** launched Coinbase for Agents on 2026-06-11.[^cb-07] On 2026-11-11 it added Agent Controls, limits Coinbase enforces itself: a maximum trade size, a 24-hour volume limit and an auto-stop after a set percentage loss.[^cb-10]
-- **Webull** announced its MCP server on 2026-06-11[^wb-06] and widened its hosted Cloud MCP to trade preparation on 2026-09-29.[^wb-07]
-- **Interactive Brokers** added a custom connector for any MCP client on 2026-07-17[^ib-08] and announced Autonomous Trading on 2026-10-21.[^ib-02]
-- **Alpaca** documents hosted and local Trading MCP servers.[^al-03][^al-02]
+- **[Robinhood](providers/robinhood.md)** opened Agentic Trading on 2026-05-27, in beta with equities only at launch.[^rh-10]
+- **[Coinbase](providers/coinbase.md)** launched Coinbase for Agents on 2026-06-11.[^cb-07] On 2026-11-11 it added Agent Controls, limits Coinbase enforces itself: a maximum trade size, a 24-hour volume limit and an auto-stop after a set percentage loss.[^cb-10]
+- **[Webull](providers/webull.md)** announced its MCP server on 2026-06-11[^wb-06] and widened its hosted Cloud MCP to trade preparation on 2026-09-29.[^wb-07]
+- **[Interactive Brokers](providers/interactive-brokers.md)** added a custom connector for any MCP client on 2026-07-17[^ib-08] and announced Autonomous Trading on 2026-10-21.[^ib-02]
+- **[Alpaca](providers/alpaca.md)** documents hosted and local Trading MCP servers.[^al-03][^al-02]
 
 **[Public](providers/public.md)**, profiled here since 2026-11-19, documents a hosted MCP at `https://mcp.public.com/mcp` with a [preflight](glossary.md#preflight) before you confirm and no [paper mode](glossary.md#paper-trading).[^pu-02][^pu-06] Public's product page lists stocks and ETFs, options, crypto, and bonds, describes dedicated brokerage accounts for MCP connections, and documents [OAuth](glossary.md#oauth) for some clients and an [API key](glossary.md#api-key) for others.[^pu-01] An official changelog entry covers Grok MCP connector setup with OAuth.[^pu-03] Public's official GitHub repository is `publicdotcom-mcp-server`; release 0.1.0 on 2026-03-11 is described as the "initial release of the Official Public API MCP Server," and the repo documents tools including `place_order` and `preflight_order`.[^pu-08][^pu-04] Public also publishes a Claude and Claude Code connector guide and a site-wide [llms.txt](glossary.md#llmstxt) index.[^pu-09][^pu-07] Release 0.11.0 of the self-hosted server, on 2026-11-17, puts the checks in the server: optional per-order quantity and value limits, a preflight of the exact order, and user confirmation through [MCP elicitation](glossary.md#elicitation), which is on by default. Whether Public's hosted server has the same changes is unknown.[^pu-10][^pu-11]
 
@@ -64,6 +64,7 @@ This section is about everyday money in bank and card accounts. Some tools only 
 Personal AI agents now read people's bank and card data. Banks are pushing back. See [Personal money agents](personal-money/README.md).
 
 - [Meta Muse](personal-money/meta-muse.md) connects to bank accounts through Plaid.[^pb-01]
+- [Grok Bot](personal-money/grok-bot.md) reads Plaid-linked accounts read-only and pays with Link or X Money after you approve.[^gb-01][^gb-05]
 - [Plaid's MCP servers](personal-money/plaid.md) are developer tools, not end-user account access.[^pb-02] Plaid also launched [Agent Detection](glossary.md#agent-detection) on 2026-11-16, which lets banks see whether a session is a person or an AI agent.[^pb-06]
 - [Gemini with Google Wallet](personal-money/gemini-google-wallet.md) lets US Gemini users connect Wallet, and accounts linked through Plaid, for read-only spending answers.[^gg-01]
 - [Starling Assistant](personal-money/starling-assistant.md) is a UK bank's in-app agent that will set up payments from voice or text, with a tap to approve each one.[^st-01]
@@ -73,7 +74,7 @@ Personal AI agents now read people's bank and card data. Banks are pushing back.
 
 - [Trading](trading.md) is the one-table view of launch brokers. Payments and personal money each have their own section page: [payments](payments/README.md) and [personal money agents](personal-money/README.md). Short answers are in the [FAQ](faq.md).
 - The [glossary](glossary.md) defines recurring terms.
-- [Providers](providers/README.md) lists the brokers covered, [comparisons](comparisons/README.md) put them side by side, and [sources](sources/README.md) lists every outside page the wiki cites.
+- [Providers](providers/README.md) lists the brokers covered, [comparisons](comparisons/README.md) put them side by side, [analyses](analyses/README.md) answer single questions, and [sources](sources/README.md) lists every outside page the wiki cites.
 - [Approval models](approval-models/README.md) explain who approves an agent's order.
 - [Build it](build/README.md) is for engineers and coding agents.
 - [What changed](changelog/README.md) (latest: [2026-12-03](changelog/2026-12-03.md); earlier: [2026-12-02](changelog/2026-12-02.md), [2026-12-01](changelog/2026-12-01.md), [2026-11-30](changelog/2026-11-30.md), [2026-11-29](changelog/2026-11-29.md), [2026-11-27](changelog/2026-11-27.md), [2026-11-25](changelog/2026-11-25.md), [2026-11-23](changelog/2026-11-23.md), [2026-11-22](changelog/2026-11-22.md), [2026-11-21](changelog/2026-11-21.md), [2026-11-20](changelog/2026-11-20.md), [2026-11-19](changelog/2026-11-19.md), [2026-11-18](changelog/2026-11-18.md), [2026-11-17](changelog/2026-11-17.md), [2026-11-15](changelog/2026-11-15.md), [2026-11-14](changelog/2026-11-14.md), [2026-11-13](changelog/2026-11-13.md), [2026-11-12](changelog/2026-11-12.md)) and [gaps](gaps.md) show what is new and what is still unknown.
@@ -132,6 +133,8 @@ Personal AI agents now read people's bank and card data. Banks are pushing back.
 [^aw-02]: [Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments](sources/aw-02.md). Amazon Web Services (AWS Machine Learning Blog), official, retrieved 2026-11-20.
 [^ls-01]: [Lightspark Launches Agent Accounts for AI Agents to Make and Receive Payments](sources/ls-01.md). Lightspark (via GlobeNewswire), official, retrieved 2026-11-20.
 [^pb-01]: [Plaid powers Meta's new AI agent, Muse - Plaid](sources/pb-01.md). Plaid, official, retrieved 2026-11-12.
+[^gb-01]: [Grok Bot on X: "Grok Bot now connects to your finances" (with follow-up post)](sources/gb-01.md). Grok Bot (@bot on X), official, retrieved 2026-11-18.
+[^gb-05]: [Grok Bot changelog](sources/gb-05.md). xAI, official, retrieved 2026-11-18.
 [^pb-02]: [Resources - MCP Server - Plaid Docs](sources/pb-02.md). Plaid Docs, official, retrieved 2026-11-12.
 [^pb-06]: [Introducing Agent Detection: building trust in the age of agentic finance](sources/pb-06.md). Plaid, official, retrieved 2026-11-18.
 [^gg-01]: [Connect Google Wallet to Gemini for personal finance insights](sources/gg-01.md). Google, official, retrieved 2026-11-18.

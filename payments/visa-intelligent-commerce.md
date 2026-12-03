@@ -84,6 +84,7 @@ On 2026-11-18 Visa announced the expansion of Agentic Ready to the acceptance ec
 - [Visa CLI](visa-cli.md), a separate Visa Crypto Labs product that lists new agents in the [Visa Agent Directory](../glossary.md#visa-agent-directory) and pays HTTP 402 requests in [OUSD](../glossary.md#ousd).[^pm-27][^pm-28]
 - Visa's Trusted Agent Protocol, on [agent identity](../rails/agent-identity.md).[^pm-03]
 - [Agentic Commerce Protocol (ACP)](agentic-commerce-protocol.md).
+- [How do Visa and Mastercard agent payments compare?](../analyses/visa-vs-mastercard-agent-payments.md).
 - All programs: [Payments](README.md).
 
 ## Unknown

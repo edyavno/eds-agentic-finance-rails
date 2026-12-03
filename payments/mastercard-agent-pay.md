@@ -111,7 +111,7 @@ This is the first Agent Pay item on this wiki that involves a bank account rathe
 
 Whether Agent Pay itself has an MCP server, any public endpoint, availability by country, and fees. Price, countries and how to join Agent Pay for Machines Early Access are also unknown. The date, amount, merchant and country of the Antom coffee purchase are unknown too. For the Krungthai Bank proof of concept in Thailand, the go-live date, how the shopper approves a payment, limits and fees are unknown. No cited source confirms them, so the wiki says unknown.
 
-All programs: [Payments](README.md).
+See the [side-by-side comparison](../analyses/visa-vs-mastercard-agent-payments.md) of Visa and Mastercard agent payments. All programs: [Payments](README.md).
 
 ## Sources
 
