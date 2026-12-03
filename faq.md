@@ -10,11 +10,11 @@ last_verified: '2026-11-12'
 
 Context: [shopping and merchant payments](glossary.md#shopping-and-merchant-payments), [investing and brokerage](glossary.md#investing-and-brokerage), and [reading account data only, no money moving](glossary.md#reading-account-data-only-no-money-moving)
 
-AI agents can already trade at five launch brokers and pay through card-network programs, payment tokens and wallets, but each sets its own approval rules. Every answer below is short, cited and links to the page with the details; anything the sources do not confirm stays "unknown". Not investment advice.
+AI agents can already trade at eight brokers and pay through card-network programs, payment tokens and wallets, but each sets its own approval rules. Every answer below is short, cited and links to the page with the details; anything the sources do not confirm stays "unknown". Not investment advice.
 
 ## Which brokers let AI agents trade?
 
-All five launch brokers publish an official [MCP](glossary.md#mcp) server for AI agents: Alpaca, Coinbase, Interactive Brokers, Robinhood and Webull.[^al-02][^cb-01][^ib-01][^rh-01][^wb-02] They differ on who approves each order. Details: [Trading](trading.md).
+Eight brokers publish an official [MCP](glossary.md#mcp) server for AI agents: the five launch brokers (Alpaca, Coinbase, Interactive Brokers, Robinhood and Webull) plus Kraken, Public and Scalable Capital.[^al-02][^cb-01][^ib-01][^kr-01][^pu-01][^rh-01][^sc-01][^wb-02] They differ on who approves each order. Details: [Which brokers let AI agents trade, and who approves each order?](comparisons/launch-brokers.md) and [Trading](trading.md).
 
 ## Who approves an AI agent's trades?
 
@@ -22,13 +22,13 @@ It depends on the broker. Robinhood limits the agent to a separate account you f
 
 ## Can I test a trading agent without real money?
 
-Sometimes. Alpaca has a separate [paper trading](glossary.md#paper-trading) endpoint with a $100K simulated balance.[^al-01][^al-03] Webull's local OpenAPI MCP defaults to the UAT [sandbox](glossary.md#sandbox); a sandbox for its Cloud MCP is unknown.[^wb-03] For Robinhood, Coinbase and Interactive Brokers, a paper option for agents is unknown. See the [launch-broker comparison](comparisons/launch-brokers.md).
+Sometimes. Alpaca has a separate [paper trading](glossary.md#paper-trading) endpoint with a $100K simulated balance,[^al-01][^al-03] and Kraken's paper services run against live prices with no authentication.[^kr-01][^kr-02] Webull's local OpenAPI MCP defaults to the UAT [sandbox](glossary.md#sandbox); a sandbox for its Cloud MCP is unknown.[^wb-03] Public has no paper mode.[^pu-06] For Robinhood, Coinbase, Interactive Brokers and Scalable Capital, a paper option for agents is unknown. See the [broker comparison](comparisons/launch-brokers.md).
 
 ## Can an AI agent pay for things for me?
 
 This is about paying a merchant or checking out, not about placing a trade.
 
-Yes, through several programs, each with limits. Visa lets approved agent builders pay with tokenized Visa credentials, under purchase instructions the consumer approved.[^pm-01] Mastercard lets only registered agents pay, using agentic tokens.[^pm-05][^pm-06] Stripe's shared [payment tokens](glossary.md#payment-token) carry usage and expiry limits.[^pm-08] Robinhood's Agentic Credit Card asks you to approve each purchase or set a monthly limit.[^rh-09] OpenAI's ChatGPT Wallet asks for a biometric check before each purchase, for ChatGPT Pro users in the US.[^oa-01] See [Payments](payments/README.md).
+Yes, through several programs, each with limits. Visa lets approved agent builders pay with tokenized Visa credentials, under purchase instructions the consumer approved.[^pm-01] Mastercard lets only registered agents pay, using agentic tokens.[^pm-05][^pm-06] Stripe's shared [payment tokens](glossary.md#payment-token) carry usage and expiry limits.[^pm-08] Robinhood's Agentic Credit Card asks you to approve each purchase or set a monthly limit.[^rh-09] OpenAI's ChatGPT Wallet asks for a biometric check before each purchase, for ChatGPT Pro users in the US.[^oa-01] See [Payments](payments/README.md). For named AI apps, see [Can ChatGPT, Grok or Claude buy things for me?](analyses/can-chatgpt-grok-or-claude-buy-things-for-me.md), and for the two card networks, [How do Visa and Mastercard agent payments compare?](analyses/visa-vs-mastercard-agent-payments.md)
 
 ## Can my AI agent buy from any website?
 
@@ -45,7 +45,10 @@ Often not fully, according to news reports. They say several big US banks block 
 [^al-02]: [GitHub - alpacahq/alpaca-mcp-server: Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strat](sources/al-02.md). Alpaca (GitHub), official, retrieved 2026-11-19.
 [^cb-01]: [Coinbase MCP - Coinbase Developer Documentation](sources/cb-01.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
 [^ib-01]: [Interactive Brokers AI Hub](sources/ib-01.md). Interactive Brokers, official, retrieved 2026-11-12.
+[^kr-01]: [MCP server - Kraken docs](sources/kr-01.md). Kraken, official, retrieved 2026-11-19.
+[^pu-01]: [Public MCP Server for trading on AI platforms](sources/pu-01.md). Public.com, official, retrieved 2026-11-19.
 [^rh-01]: [Onboarding an external agent - Robinhood](sources/rh-01.md). Robinhood, official, retrieved 2026-11-19.
+[^sc-01]: [How do I connect to Scalable MCP? - Scalable Capital Help Center](sources/sc-01.md). Scalable Capital Help Center, official, retrieved 2026-11-19.
 [^wb-02]: [Webull Cloud MCP Server - Webull API](sources/wb-02.md). Webull Developer, official, retrieved 2026-11-19.
 [^rh-04]: [Trading with your agent - Robinhood](sources/rh-04.md). Robinhood, official, retrieved 2026-11-19.
 [^wb-07]: [Webull Expands Cloud MCP to Enable AI-Powered Trading Without Coding or Installation](sources/wb-07.md). Webull / PR Newswire, official, retrieved 2026-11-12.
@@ -53,7 +56,9 @@ Often not fully, according to news reports. They say several big US banks block 
 [^al-05]: [GitHub - alpacahq/cli: CLI for Trading API · GitHub](sources/al-05.md). Alpaca (GitHub), official, retrieved 2026-11-12.
 [^al-03]: [GitHub - alpacahq/agentic: Multi-platform plugin marketplace for Alpaca APIs · GitHub](sources/al-03.md). Alpaca (GitHub), official, retrieved 2026-11-19.
 [^al-01]: [Alpaca - Trade with AI Using Alpaca's MCP Server](sources/al-01.md). Alpaca, official, retrieved 2026-11-19.
+[^kr-02]: [kraken-cli - Kraken docs](sources/kr-02.md). Kraken, official, retrieved 2026-11-19.
 [^wb-03]: [GitHub - webull-inc/webull-openapi-mcp: Webull OpenAPI MCP · GitHub](sources/wb-03.md). Webull (GitHub), official, retrieved 2026-11-19.
+[^pu-06]: [How to Trade Stocks, Options & Crypto Using Claude](sources/pu-06.md). Public.com, official, retrieved 2026-11-12.
 [^pm-01]: [Visa Developer Center](sources/pm-01.md). Visa Developer, official, retrieved 2026-11-12.
 [^pm-05]: [Mastercard Agent Pay: secure, scalable and trusted agentic AI](sources/pm-05.md). Mastercard, official, retrieved 2026-11-12.
 [^pm-06]: [Agentic token framework: Driving trusted AI transactions](sources/pm-06.md). Mastercard, official, retrieved 2026-11-12.

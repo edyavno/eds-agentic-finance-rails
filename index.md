@@ -115,17 +115,20 @@ Every page in the wiki, generated from page headers.
 ## Comparisons
 
 - [Comparisons](comparisons/README.md) (current): Side-by-side views of how providers handle approval, read access and safety for AI agents. Every value is sourced or says unknown.
-- [Launch brokers compared: approval and safety posture](comparisons/launch-brokers.md) (current): Side-by-side view of how the five launch brokers let agents trade, who approves orders, and where the guardrails are enforced.
+- [Which brokers let AI agents trade, and who approves each order?](comparisons/launch-brokers.md) (current): Eight brokers and exchanges publish an official MCP server for AI agents. Side by side, they differ on who approves an order, who enforces the guardrail, and whether paper trading exists.
 
 ## Analyses
 
-- [Analyses](analyses/README.md) (current): Saved answers to questions asked of the wiki, each with cited sources, including a comparison of the AP2, ACP and x402 agent payment protocols and a 2026 Thanksgiving weekend look at personal-agent shopping.
+- [Analyses](analyses/README.md) (current): Saved answers to questions asked of the wiki, each with cited sources, on agent payment protocols, Visa and Mastercard agent payments, which AI agents can buy things, and Thanksgiving weekend shopping.
 - [AP2 vs ACP vs x402: which AI agent payment protocol does what?](analyses/ap2-vs-acp-vs-x402.md) (current): AP2 records what a person authorized an agent to do, ACP runs a checkout in an AI app, and x402 pays inside the request. All three are open specifications.
+- [Can ChatGPT, Grok or Claude buy things for me?](analyses/can-chatgpt-grok-or-claude-buy-things-for-me.md) (current): Sometimes, and always with an approval step. ChatGPT's dots, Grok Bot and Claude Duet can pay a merchant, while Finances in ChatGPT and Claude Personal Finance only read your accounts.
 - [Personal-agent shopping, Thanksgiving and Black Friday 2026](analyses/holiday-agent-shopping-2026.md) (current): What Forter, Adobe, Accertify, Stripe, Shopify, Cloudflare and HUMAN Security reported about AI agent shopping from Thanksgiving to Cyber Monday 2026.
+- [How do Visa and Mastercard agent payments compare?](analyses/visa-vs-mastercard-agent-payments.md) (current): Both let an AI agent pay with a tokenized card credential. Visa lets approved agent builders pay under consumer-approved instructions, and Mastercard lets only registered agents pay.
 
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-12-03](changelog/2026-12-03.md) (current): A broker comparison that answers who lets AI agents trade and who approves each order, a new answer on whether ChatGPT, Grok or Claude can buy things for you, and a side-by-side of Visa and Mastercard agent payments.
 - [What changed: 2026-12-02](changelog/2026-12-02.md) (current): Final holiday-weekend figures from Forter, Adobe, HUMAN Security and Stripe's chief economist, Mastercard and Krungthai Bank's bank-account payments for agents, Meta Muse in the UK, and Consumers International's framework on mandates and loyalty.
 - [What changed: 2026-12-01](changelog/2026-12-01.md) (current): Direct answers for AP2 vs ACP vs x402 and for Visa vs Mastercard agent payments. The payments section and the agent payments rail now use the phrases agent payments and agentic payments.
 - [What changed: 2026-11-30](changelog/2026-11-30.md) (current): New analysis of personal-agent shopping over the 2026 Thanksgiving weekend, putting Cloudflare Radar, Forter, Accertify and Adobe figures side by side, with a per-agent request timeline, allowed versus blocked requests, and who can pay.

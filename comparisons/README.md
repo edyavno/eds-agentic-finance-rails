@@ -16,12 +16,12 @@ A comparison puts several providers next to each other on the same questions, so
 
 | Comparison | What it covers |
 |---|---|
-| [Launch brokers compared](launch-brokers.md) | How the five launch brokers let agents trade, who approves orders, and where the guardrails are enforced. |
+| [Which brokers let AI agents trade, and who approves each order?](launch-brokers.md) | How eight brokers let agents trade, who approves orders, where the guardrails are enforced, what the agent can see at the five launch brokers, and whether paper trading exists. |
 
 ## Where else are things compared?
 
 - [Trading](../trading.md) lists every broker's key fields in one table.
-- [AP2 vs ACP vs x402](../analyses/ap2-vs-acp-vs-x402.md) compares three agent payment protocols, and the rest of the [analyses](../analyses/README.md) are written answers to single questions.
+- [AP2 vs ACP vs x402](../analyses/ap2-vs-acp-vs-x402.md) compares three agent payment protocols, [Visa and Mastercard agent payments](../analyses/visa-vs-mastercard-agent-payments.md) puts the two card-network programs side by side, and the rest of the [analyses](../analyses/README.md) are written answers to single questions.
 - [Approval models](../approval-models/README.md) explains the ways a broker decides who approves an agent's order.
 
 ---

@@ -35,7 +35,7 @@ This section covers AI agents that help a person manage everyday money: seeing b
 
 ## Read, pay or move money?
 
-What each tool can do, and how it connects. [Banks and outside agents](banks-and-outside-agents.md) is a topic page, not a tool, so it is not in the diagram.
+What each tool can do, and how it connects. For which agents can pay a merchant and what you approve, see [Can ChatGPT, Grok or Claude buy things for me?](../analyses/can-chatgpt-grok-or-claude-buy-things-for-me.md). [Banks and outside agents](banks-and-outside-agents.md) is a topic page, not a tool, so it is not in the diagram.
 
 <figure class="afr-cheatsheet-visual afr-cheatsheet-visual--desktop">
 <svg role="img" viewBox="0 0 800 560" xmlns="http://www.w3.org/2000/svg" aria-labelledby="pm-d-title pm-d-desc">
