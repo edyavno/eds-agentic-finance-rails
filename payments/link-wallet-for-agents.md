@@ -4,7 +4,7 @@ id: link-wallet-for-agents
 title: Link wallet for agents
 summary: Stripe's Link wallet for agents lets a person approve each purchase an agent makes, with a one-time card or shared payment token. Muse, Grok Bot, Instinct and Claude Duet use Link or a wallet like it.
 page_status: current
-last_verified: '2026-11-22'
+last_verified: '2026-12-04'
 kind: payment-credential
 operator: Stripe
 agent_can: Create a spend request in a person's Link wallet to get a one-time-use card or a shared payment token for a purchase, scoped by amount, currency and merchant. Stripe says Link can also tell an agent how to continue, such as a 3D Secure link, and an agent can ask for a higher approved amount
@@ -153,6 +153,7 @@ Stripe says Link's wallet for agents is built on its Issuing primitives, and it 
 - **Grok Bot and Instinct.** Stripe says the Link agent wallet helps power payments for Grok Bot and Instinct.[^sp-01] Grok Bot's changelog says Link completes the payment after the person taps Allow on a purchase card.[^gb-05] See [Grok Bot](../personal-money/grok-bot.md) and [Instinct](../personal-money/instinct.md).
 - **Claude Duet.** Anthropic says Duet pays with a one-time card from a wallet like Link from Stripe, limited to the merchant and amount, and the person approves in the Link app.[^cl-03] See [Claude Duet](../personal-money/claude-duet.md).
 - **Replit Agent.** On 2026-11-12 Replit said its Agent can buy supplies for a business, such as shipping boxes, with Link and Visa.[^rp-01] See [Replit Agent](#how-does-replit-agent-buy-with-link) below.
+- **Tasklet.** On 2026-12-03 Tasklet said its agents can pay with Link: you approve each purchase in the Link app, and the agent gets a one-time card for that order, up to $500.[^tk-01] See [Tasklet](#how-does-tasklet-buy-with-link) below.
 
 ## Does Link work with Chase cards?
 
@@ -170,6 +171,15 @@ Replit says its Agent finds options and prepares the merchant's checkout, then w
 - **Limits.** Replit says the browser session is isolated and the Agent stops at the checkout for approval. It says the Agent never gets open-ended permission to spend, shell access and general browsing are disabled during payment, and approval checks are enforced in code, not left to the model.[^rp-01]
 - **Who can use it.** Replit says it is available for Core and Pro users, starting in the US and limited to one-time purchases.[^rp-01]
 - **Visa.** Replit says Visa provides trusted payment infrastructure and capabilities designed to support secure agent-initiated transactions. See [Visa Intelligent Commerce](visa-intelligent-commerce.md).[^rp-01]
+
+## How does Tasklet buy with Link?
+
+Tasklet, which makes AI agents for work and personal tasks, gave its agents two ways to pay on 2026-12-03.[^tk-01]
+
+- **With Link.** You approve each purchase in the Link app, and the agent gets a one-time card for that order, up to $500.[^tk-01]
+- **With a saved card.** You enter a card once in a secure form and save it to one agent. Tasklet says cards are stored encrypted and the agent fills them in at checkout without seeing the full number or security code.[^tk-01]
+- **Approvals for saved cards.** Tasklet says you approve the item and the total, and that an agent can either check with you every time or have standing permission for recurring purchases.[^tk-01]
+- **Shared agents.** Anyone who can use the agent can use its saved cards, and the agent's managers can edit or remove them.[^tk-01]
 
 ## What else did Stripe add?
 
@@ -288,6 +298,7 @@ Dollar amounts for the weekend, other than the run-rate statement, and user coun
 - How much more the virtual card costs merchants, and which other issuers' cards depend on it. The cited reports give no figure.
 - When spending limits that skip per-purchase approval will launch. Stripe gives no date.
 - Replit Agent's price, which countries beyond the US it will reach, and whether Link's purchase protections apply to its purchases. The Replit post does not say.[^rp-01]
+- Tasklet's countries and fees, and whether Link's purchase protections apply to its orders. The Tasklet post does not say.[^tk-01]
 
 More on payments: [Payments](README.md).
 
@@ -298,6 +309,7 @@ More on payments: [Payments](README.md).
 [^gb-05]: [Grok Bot changelog](../sources/gb-05.md). xAI, official, retrieved 2026-11-18.
 [^cl-03]: [Claude Duet safety, privacy and security](../sources/cl-03.md). Anthropic, official, retrieved 2026-11-18.
 [^rp-01]: [Replit Agent can now buy for your business and help you reach customers](../sources/rp-01.md). Replit, official, retrieved 2026-11-20.
+[^tk-01]: [Give your agent a wallet](../sources/tk-01.md). Tasklet, official, retrieved 2026-12-04.
 [^bl-12]: [AI bots are using credit cards. Banks are racing to keep up. (The Wall Street Journal, via Mint)](../sources/bl-12.md). The Wall Street Journal (syndicated on Mint), third-party, retrieved 2026-11-19.
 [^bl-13]: [JPMorgan Stops AI Agents From Using Customer Credit Cards (PYMNTS)](../sources/bl-13.md). PYMNTS, third-party, retrieved 2026-11-19.
 [^sp-03]: [Helping personal agents shop more intelligently and reliably with Link (Stripe)](../sources/sp-03.md). Stripe, official, retrieved 2026-11-18.

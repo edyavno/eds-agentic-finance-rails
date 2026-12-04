@@ -226,7 +226,7 @@
       "provider": "Coinbase",
       "page": "providers/coinbase.md",
       "page_status": "current",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-04",
       "summary": "Coinbase for Agents: a remote MCP with OAuth for allowlisted clients, or a local CLI with an API key. Coinbase enforces trade limits, and a dedicated portfolio is optional.",
       "status": "official-mcp",
       "can_place_orders": [
@@ -403,6 +403,16 @@
           "id": "cb-13",
           "url": "https://x.com/coinbase/status/2124150603584844208",
           "card": "sources/cb-13.md"
+        },
+        {
+          "id": "cb-14",
+          "url": "https://www.coinbase.com/blog/wallet-mcp",
+          "card": "sources/cb-14.md"
+        },
+        {
+          "id": "cb-15",
+          "url": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp",
+          "card": "sources/cb-15.md"
         }
       ],
       "unknown_fields": [
@@ -767,7 +777,7 @@
       "provider": "Public.com",
       "page": "providers/public.md",
       "page_status": "current",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-12-04",
       "summary": "Public runs a hosted MCP server at mcp.public.com/mcp for Claude, ChatGPT, Codex, Meta Muse, Perplexity and Grok. Most apps sign in with OAuth; Muse uses a Public API key. Every trade is a real order, with no paper mode.",
       "status": "official-mcp",
       "can_place_orders": [
@@ -990,6 +1000,16 @@
           "id": "pu-16",
           "url": "https://public.com/api/docs/templates",
           "card": "sources/pu-16.md"
+        },
+        {
+          "id": "pu-17",
+          "url": "https://x.com/public/status/2128596875683025148",
+          "card": "sources/pu-17.md"
+        },
+        {
+          "id": "pu-18",
+          "url": "https://help.public.com/en/articles/16311408-24-5-the-basics",
+          "card": "sources/pu-18.md"
         }
       ],
       "unknown_fields": [

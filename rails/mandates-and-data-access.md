@@ -1,9 +1,9 @@
 ---
 type: rail
 title: Mandates and data access
-summary: Protocols that record what a user authorized an agent to do, and the US data-rights rule that may shape agent access to bank data.
+summary: Protocols that record what a user authorized an agent to do, the US data-rights rule that may shape agent access to bank data, and what regulators in the UK, New York and Washington are asking.
 page_status: current
-last_verified: '2026-12-02'
+last_verified: '2026-12-04'
 ---
 
 # Mandates and data access
@@ -29,7 +29,7 @@ This section is about reading or sharing account data, not about paying a mercha
 
 ## What have a regulator and two banks said about agent authority?
 
-On 2026-11-19 the Monetary Authority of Singapore (MAS) spoke about who is responsible when an agent acts for a customer. The UK's Financial Conduct Authority published firm and consumer pages on 2026-11-24. Citi and Chase put their answer in their user agreements.
+On 2026-11-19 the Monetary Authority of Singapore (MAS) spoke about who is responsible when an agent acts for a customer. The UK's Financial Conduct Authority published firm and consumer pages on 2026-11-24, and good-practice examples on 2026-11-30. Citi and Chase put their answer in their user agreements.
 
 **MAS**, in a keynote at the Singapore FinTech Festival:
 
@@ -53,6 +53,14 @@ On 2026-11-19 the Monetary Authority of Singapore (MAS) spoke about who is respo
 - It tells regulated firms to consider how they know they are dealing with an agent, what consents are in place, what the agent may do, and whether it is appropriate to accept payments instructed by an AI agent, or from a digital wallet controlled by an AI agent.[^fc-01]
 - The consumer page says that before allowing a tool to make transactions, people should understand how it works and what protections (if any) they might have if something goes wrong, and should consider how much responsibility they are comfortable giving away, including whether to consent to every transaction, set limits, or let decisions be made for them. It also warns of scams and of the risks of providing bank account details to AI agents.[^fc-02]
 
+**Financial Conduct Authority (UK)**, in good-practice examples published 2026-11-30. The FCA says these are illustrative and do not create new requirements.[^fc-04]
+
+- **For agent providers.** Check whether what the agent does with a customer's bank account could amount to a [payment initiation service](../glossary.md#payment-initiation-service) or an [account information service](../glossary.md#account-information-service), or to regulated advice, and be authorised where required.[^fc-04]
+- **Consent and limits.** Use explicit, easily revocable consent with transaction limits, and make clear how to stop the agent. Get the consumer's consent before a payment or purchase, confirming key details such as the amount and payee.[^fc-04]
+- **Data.** Use regulated routes such as [open banking](../glossary.md#open-banking) providers, rather than asking consumers for login details or passwords.[^fc-04]
+- **For banks and other firms.** Check that the consumer has consented to what the agent is trying to do, for example through time-limited permissions, limits on actions or transactions, and active approval for specified actions. Where possible, record the agent's identity, authority and actions.[^fc-04]
+- **Liability.** Providers should make clear who is liable if the agent acts incorrectly or takes an action the consumer didn't request, and firms should be clear on where liability sits. The FCA lists unclear liability, redress and dispute arrangements as an area for improvement.[^fc-04]
+
 **Citi and Chase**, in their own user agreements:
 
 - Citi says that if a customer gives an outside AI agent their Online Credentials, Citi will consider the agent's access and actions authorized by the customer.[^ci-01]
@@ -60,6 +68,25 @@ On 2026-11-19 the Monetary Authority of Singapore (MAS) spoke about who is respo
 - The details and what is unknown are on [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-do-the-citi-and-chase-user-agreements-say).
 
 Rules and risk are background here, not a focus. A January 27, 2026 FINRA blog, "Emerging Trend in [GenAI](../glossary.md#genai): Observations on AI Agents," discusses member firms' use of AI agents.[^id-05] FINRA's 2026 Annual Regulatory Oversight Report has a GenAI section on emerging agent trends, describing AI agents as systems that can autonomously perform and complete tasks on behalf of a user.[^id-06]
+
+## What are New York's regulator and a US senator asking?
+
+Two US requests for answers came out in the same week. Neither is a rule.
+
+**New York State Department of Financial Services (DFS)**, in a [request for information](../glossary.md#request-for-information-rfi) dated 3 December 2026:
+
+- It is about consumers using AI agents for financial purposes, including shopping, trading and paying, whether the consumer picks the agent or a financial firm provides it.[^nd-01]
+- It names harms such as missed payments, incorrect financial advice and unwanted purchases, and risks such as prompt injection, steering toward sponsored products, and not being able to tell whether a person or an agent acted.[^nd-01]
+- Its 23 questions include how a consumer's authorization to an agent is documented, sent and kept as evidence of permission, how agents are kept to authorized actions, and who can stop an unauthorized action.[^nd-01]
+- DFS seeks responses by 16 February 2027 and says it will use them to inform potential supervisory and regulatory actions.[^nd-01] What, if anything, follows is unknown.
+
+**Senator Ruben Gallego**, in a 2 December 2026 letter to the CFPB, OCC, FDIC and Federal Reserve:
+
+- He says banks may not be able to tell whether account activity comes from the customer, an agent within the customer's instructions, or an agent acting without authorization, and that recognizing an agent is not enough if the bank cannot tell what the consumer permitted.[^rg-01]
+- He asks how consumers can limit an agent, for example to viewing only, what rules govern liability when an agent goes beyond its authorization (including Regulations E, Z and CC), and how agents fit the CFPB's Section 1033 data rights rule.[^rg-01]
+- He asked for answers by 15 December 2026.[^rg-01] Whether the agencies replied is unknown.
+
+In South Korea, a news report says 17 organizations, including KB Kookmin Bank and the national payments clearing institute, plan to verify agents' identities and the scope of authority customers delegate to them. See [Agent identity](agent-identity.md#what-is-know-your-agent).[^kb-01]
 
 ## What does Consumers International say about mandates and loyalty?
 
@@ -92,10 +119,14 @@ In a UK pilot with Papa Johns, TrueLayer says an AI agent paid by [Pay by Bank](
 [^fr-01]: [Speech by Governor Barr: Some Potential Financial Stability Implications of Artificial Intelligence](../sources/fr-01.md). Board of Governors of the Federal Reserve System, official, retrieved 2026-11-23.
 [^fc-01]: [Our approach to Agentic AI](../sources/fc-01.md). Financial Conduct Authority, official, retrieved 2026-11-25.
 [^fc-02]: [Using AI agents](../sources/fc-02.md). Financial Conduct Authority, official, retrieved 2026-11-25.
+[^fc-04]: [Personal AI agents: good practice and areas for improvement](../sources/fc-04.md). Financial Conduct Authority, official, retrieved 2026-12-04.
 [^ci-01]: [Citi Online User Agreement (Section H: Use of Third-party AI Agents)](../sources/ci-01.md). Citi, official, retrieved 2026-11-20.
 [^jp-02]: [Digital Services Agreement (J.P. Morgan Chase)](../sources/jp-02.md). JPMorgan Chase, official, retrieved 2026-11-20.
 [^id-05]: [Emerging Trend in GenAI: Observations on AI Agents](../sources/id-05.md). FINRA, official, retrieved 2026-11-12.
 [^id-06]: [GenAI: Continuing and Emerging Trends (FINRA 2026 oversight report)](../sources/id-06.md). FINRA, official, retrieved 2026-11-12.
+[^nd-01]: [Industry Letter: Request for Information Regarding Consumer-Facing Agentic AI](../sources/nd-01.md). New York State Department of Financial Services, official, retrieved 2026-12-04.
+[^rg-01]: [Letter to the CFPB, OCC, FDIC and Federal Reserve on AI agent access to financial accounts](../sources/rg-01.md). Office of US Senator Ruben Gallego, official, retrieved 2026-12-04.
+[^kb-01]: [KB Kookmin Bank Signs Agreement With KFTC to Build AI Agent Payment Ecosystem](../sources/kb-01.md). Financial News (Korea), English edition, third-party, retrieved 2026-12-04.
 [^cn-01]: [As AI Agents act on our behalf, whose interests do they serve?](../sources/cn-01.md). Consumers International, official, retrieved 2026-12-02.
 [^cn-02]: [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](../sources/cn-02.md). Consumers International, official, retrieved 2026-12-02.
 [^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](../sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.

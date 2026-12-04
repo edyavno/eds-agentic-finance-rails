@@ -3,7 +3,7 @@ type: guide
 title: Glossary
 summary: Short, plain-English definitions of recurring terms in this wiki, including MCP, OAuth, paper trading, payment tokens, open banking, and related agent-finance vocabulary.
 page_status: current
-last_verified: '2026-12-02'
+last_verified: '2026-12-04'
 ---
 
 # Glossary
@@ -12,6 +12,10 @@ Context: [shopping and merchant payments](#shopping-and-merchant-payments), [inv
 
 Short, plain-English definitions of recurring terms in this wiki. These entries describe general concepts, not a particular product. Provider-specific meanings stay on the provider pages.
 
+## 24/5 trading
+
+Trading that runs around the clock on weekdays, including overnight, instead of only during regular and extended market hours. At Public, the 24/5 session runs from 8:00 p.m. ET on Sunday to 8:00 p.m. ET on Friday, and is less liquid than regular hours.[^pu-18] See [Public](providers/public.md#can-an-agent-trade-outside-market-hours).
+
 ## 2FA
 
 Two-factor authentication. A second check, besides a password, that a person is who they say they are.
@@ -19,6 +23,10 @@ Two-factor authentication. A second check, besides a password, that a person is 
 ## A2A
 
 Agent2Agent. An open protocol for AI agents to talk to and hand tasks to other agents. AP2 is offered as an extension to it.
+
+## Account information service
+
+In the UK and EU, a regulated service that reads a person's payment account data, such as balances and transactions, with their consent, usually through [open banking](#open-banking). The UK's Financial Conduct Authority says an AI agent's activities with a customer's bank account could amount to one, which would need authorisation.[^fc-04] See [Mandates and data access](rails/mandates-and-data-access.md).
 
 ## Account-to-account payment
 
@@ -258,6 +266,10 @@ Paying straight from a bank account through [open banking](#open-banking), inste
 
 A published way for a payment provider to plug into an agent checkout. Adyen built its Klarna integration on Klarna's open payment-handler specification. The announcement does not link that specification, so its URL is unknown.[^pm-29]
 
+## Payment initiation service
+
+In the UK and EU, a regulated service that starts a payment from a person's bank account on their instruction, usually through [open banking](#open-banking). The UK's Financial Conduct Authority says an AI agent's activities with a customer's bank account could amount to one, which would need authorisation.[^fc-04] See [Mandates and data access](rails/mandates-and-data-access.md).
+
 ## Payment token
 
 A stand-in for a card number or payment method that works only within set limits, such as one seller, a maximum amount or an expiry date. The real card number stays hidden.
@@ -277,6 +289,10 @@ Plaid's tool for people to see which apps they connected through Plaid, disconne
 ## Preflight
 
 A preview of an order, including estimated cost or risk, shown before the order is sent.
+
+## Preprint
+
+A research paper posted publicly before, or without, review by independent experts (peer review). Its findings are the authors' own until others check them. See [AP2 vs ACP vs x402](analyses/ap2-vs-acp-vs-x402.md#does-the-approved-payee-reach-the-wallet).
 
 ## PromptPay
 
@@ -298,6 +314,10 @@ When an AI agent reads information such as balances and transactions, and does n
 
 A credential an app can use to get a new access token without asking the person to sign in again.
 
+## Request for information (RFI)
+
+A formal call from a regulator or other body asking companies and the public to answer questions on a topic. It is not a rule. New York's Department of Financial Services issued one on consumer-facing AI agents on 3 December 2026.[^nd-01] See [Mandates and data access](rails/mandates-and-data-access.md#what-are-new-yorks-regulator-and-a-us-senator-asking).
+
 ## Request to Pay
 
 A PromptPay service in which a payee asks for a payment and the payer approves it from their bank account. National ITMX says a Mastercard and Krungthai Bank proof of concept is the first agentic commerce real-time payments transaction via PromptPay's Request to Pay service.[^pm-35] How the shopper approves the request is unknown.
@@ -313,6 +333,10 @@ A test environment that is not the live production system.
 ## Scopes
 
 Named permissions in an [OAuth](#oauth) sign-in request, which limit what the app is allowed to do.
+
+## Self-custody wallet
+
+A crypto wallet where you hold the keys that sign transactions, instead of a company holding the assets for you in an account. Coinbase Wallet is one; Coinbase's Wallet MCP connects agents to it.[^cb-14] See [Coinbase](providers/coinbase.md#what-is-coinbase-wallet-mcp).
 
 ## Seven-day rolling average
 
@@ -376,6 +400,8 @@ A protocol for paying for a resource as part of a web request, often used so an 
 
 ## Sources
 
+[^pu-18]: [24/5: The basics](sources/pu-18.md). Public.com Help Center, official, retrieved 2026-12-04.
+[^fc-04]: [Personal AI agents: good practice and areas for improvement](sources/fc-04.md). Financial Conduct Authority, official, retrieved 2026-12-04.
 [^gc-02]: [What we learned building the UK’s first agentic bank payment](sources/gc-02.md). GoCardless, official, retrieved 2026-11-27.
 [^gc-03]: [How we collected the UK’s first agentic account-to-account payment with Trussell](sources/gc-03.md). GoCardless, official, retrieved 2026-11-27.
 [^wm-01]: [Walmart’s Black Friday Deals Continue. Meta’s Muse Can Now Shop Them, Too.](sources/wm-01.md). Walmart, official, retrieved 2026-11-25.
@@ -398,6 +424,8 @@ A protocol for paying for a resource as part of a web request, often used so an 
 [^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.
 [^pm-29]: [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](sources/pm-29.md). Klarna and Adyen (Business Wire release on Klarna's investor site), official, retrieved 2026-11-23.
 [^pm-35]: [Mastercard and Krungthai Bank expand agentic commerce with bank account payments](sources/pm-35.md). Mastercard (via PR Newswire), official, retrieved 2026-12-02.
+[^nd-01]: [Industry Letter: Request for Information Regarding Consumer-Facing Agentic AI](sources/nd-01.md). New York State Department of Financial Services, official, retrieved 2026-12-04.
+[^cb-14]: [Coinbase for Agents adds support for self-custody wallets](sources/cb-14.md). Coinbase, official, retrieved 2026-12-04.
 [^pm-03]: [GitHub - visa/trusted-agent-protocol: Establishing a universal standard of trust between AI agents and merchants for the next phase of agentic commerc](sources/pm-03.md). Visa (GitHub), official, retrieved 2026-11-12.
 [^pm-28]: [Visa CLI docs: What's live today](sources/pm-28.md). Visa CLI docs (Visa Crypto Labs), official, retrieved 2026-11-23.
 

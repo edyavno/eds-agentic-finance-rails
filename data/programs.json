@@ -646,14 +646,14 @@
       "kind": "payment-credential",
       "page": "payments/chatgpt-wallet.md",
       "page_status": "current",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-04",
       "summary": "OpenAI's wallet that lets an agent in ChatGPT pay for you. You approve each purchase with a biometric check, and the card network supplies a payment token so the agent and merchant never see your real card number.",
       "operator": "OpenAI, built with American Express, Mastercard and Visa",
       "agent_can": "Complete a purchase at a merchant's normal checkout with a one-purchase payment token, after you approve it",
       "user_controls": "You review the items, total and card, then approve each purchase with a biometric check such as Face ID. The terms also allow granting ChatGPT authority to approve purchases in advance",
       "mcp_server": "unknown",
       "endpoint": "unknown",
-      "availability": "Rolling out from 2026-11-13 in dots, to ChatGPT Pro users in the US aged 18 or older with eligible US-issued American Express, Chase, Mastercard and Visa cards",
+      "availability": "In dots, for ChatGPT Plus and Pro users in the US since 2026-12-02, with eligible US-issued American Express, Chase, Mastercard and Visa cards. It first rolled out from 2026-11-13 to US Pro users aged 18 or older",
       "notes": "",
       "field_sources": {
         "operator": [
@@ -693,6 +693,11 @@
           }
         ],
         "availability": [
+          {
+            "id": "oa-10",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+            "authority": "official"
+          },
           {
             "id": "oa-01",
             "url": "https://openai.com/index/introducing-chatgpt-wallet/",
@@ -735,6 +740,11 @@
           "id": "oa-07",
           "url": "https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs",
           "card": "sources/oa-07.md"
+        },
+        {
+          "id": "oa-10",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "card": "sources/oa-10.md"
         },
         {
           "id": "pm-29",
@@ -931,7 +941,7 @@
       "kind": "payment-credential",
       "page": "payments/link-wallet-for-agents.md",
       "page_status": "current",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-04",
       "summary": "Stripe's Link wallet for agents lets a person approve each purchase an agent makes, with a one-time card or shared payment token. Muse, Grok Bot, Instinct and Claude Duet use Link or a wallet like it.",
       "operator": "Stripe",
       "agent_can": "Create a spend request in a person's Link wallet to get a one-time-use card or a shared payment token for a purchase, scoped by amount, currency and merchant. Stripe says Link can also tell an agent how to continue, such as a 3D Secure link, and an agent can ask for a higher approved amount",
@@ -1050,6 +1060,11 @@
           "id": "sp-06",
           "url": "https://x.com/ernietedeschi/status/2127898876992462854",
           "card": "sources/sp-06.md"
+        },
+        {
+          "id": "tk-01",
+          "url": "https://tasklet.ai/blog/2026-12-03-agent-wallet",
+          "card": "sources/tk-01.md"
         }
       ],
       "unknown_fields": [
@@ -3059,14 +3074,14 @@
       "kind": "personal-agent",
       "page": "personal-money/openai-dots.md",
       "page_status": "current",
-      "last_verified": "2026-11-27",
-      "summary": "OpenAI's dots are always-on agents with their own cloud computer. They can buy with a card saved on a merchant site after approval. Whether a dot can read your Finances data is unknown.",
+      "last_verified": "2026-12-04",
+      "summary": "OpenAI's dots are always-on agents with their own cloud computer, now on ChatGPT Plus, Pro and Business plans worldwide. They can buy with a card saved on a merchant site, or with ChatGPT Wallet, after approval. Whether a dot can read your Finances data is unknown.",
       "operator": "OpenAI",
       "agent_can": "Work as an always-on agent on its own cloud computer, using plugins to connect to apps. A dot can buy with a card you saved on a merchant's website, with your approval, which may be given in advance when it specifically covers the purchase",
       "user_controls": "Dots start with built-in rules for which actions need approval each time, which can be approved in advance and which need none. Custom Rules let you allow, require approval for, or block specific actions, and auto-review checks actions that could affect your accounts. Sensitive tasks such as changing a password stay with you, and you can pause a dot at any time",
       "mcp_server": "unknown",
       "endpoint": "unknown",
-      "availability": "Announced 2026-09-29 and rolling out to Pro users aged 18 and over outside the EEA, Switzerland and the UK, and to Business Premium users in supported regions. Enterprise, Edu and Healthcare workspaces get it by default from 2026-11-18 unless an admin opts out",
+      "availability": "Since 2026-12-02, available globally on ChatGPT Plus, Pro, Business Standard and Business Premium plans, including the EEA, the UK and Switzerland, and on by default in Enterprise workspaces. First announced 2026-09-29 for Pro and Business Premium; Enterprise, Edu and Healthcare workspaces got it by default from 2026-11-18 unless an admin opted out",
       "notes": "",
       "field_sources": {
         "operator": [
@@ -3107,6 +3122,11 @@
         ],
         "availability": [
           {
+            "id": "oa-10",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+            "authority": "official"
+          },
+          {
             "id": "oa-08",
             "url": "https://openai.com/index/introducing-dots/",
             "authority": "official"
@@ -3119,6 +3139,11 @@
         ]
       },
       "sources": [
+        {
+          "id": "gm-01",
+          "url": "https://www.shinsegaegroupnewsroom.com/gmarket-launches-shopping-service-featuring-ai-agent-dots/",
+          "card": "sources/gm-01.md"
+        },
         {
           "id": "oa-01",
           "url": "https://openai.com/index/introducing-chatgpt-wallet/",
@@ -3138,6 +3163,11 @@
           "id": "oa-09",
           "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
           "card": "sources/oa-09.md"
+        },
+        {
+          "id": "oa-10",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "card": "sources/oa-10.md"
         },
         {
           "id": "ra-01",

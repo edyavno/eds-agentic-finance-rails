@@ -4,14 +4,14 @@ id: chatgpt-wallet
 title: ChatGPT Wallet
 summary: OpenAI's wallet that lets an agent in ChatGPT pay for you. You approve each purchase with a biometric check, and the card network supplies a payment token so the agent and merchant never see your real card number.
 page_status: current
-last_verified: '2026-11-23'
+last_verified: '2026-12-04'
 kind: payment-credential
 operator: OpenAI, built with American Express, Mastercard and Visa
 agent_can: Complete a purchase at a merchant's normal checkout with a one-purchase payment token, after you approve it
 user_controls: You review the items, total and card, then approve each purchase with a biometric check such as Face ID. The terms also allow granting ChatGPT authority to approve purchases in advance
 mcp_server: unknown
 endpoint: unknown
-availability: Rolling out from 2026-11-13 in dots, to ChatGPT Pro users in the US aged 18 or older with eligible US-issued American Express, Chase, Mastercard and Visa cards
+availability: In dots, for ChatGPT Plus and Pro users in the US since 2026-12-02, with eligible US-issued American Express, Chase, Mastercard and Visa cards. It first rolled out from 2026-11-13 to US Pro users aged 18 or older
 field_sources:
   operator:
   - oa-01
@@ -23,6 +23,7 @@ field_sources:
   - oa-02
   - oa-03
   availability:
+  - oa-10
   - oa-01
   - oa-02
 ---
@@ -58,6 +59,8 @@ Wallet does not hold a balance, extend credit or move funds.[^oa-03] OpenAI says
 
 Wallet started rolling out on 2026-11-13 in dots, OpenAI's agents, for ChatGPT Pro subscribers in the US aged 18 or older.[^oa-01] It works with eligible US-issued American Express, Chase, Mastercard and Visa cards. It is not available in Chat, Work or standalone Codex threads.[^oa-02]
 
+On 2026-12-02, when dots came to ChatGPT Plus, OpenAI said Wallet is available to ChatGPT Plus and Pro users in the US, and that you review and approve every purchase.[^oa-10]
+
 ## How do I add a Chase card?
 
 OpenAI's help page gives these steps for an eligible Chase card:[^oa-02]
@@ -79,7 +82,7 @@ Shopify says its agentic checkout is now available for ChatGPT, letting AI agent
 
 ## Unknown
 
-Whether there is an official MCP server or a public endpoint, fees, and when Wallet will reach more users or countries. No cited source confirms it, so the wiki says unknown.
+Whether there is an official MCP server or a public endpoint, fees, and when Wallet will reach countries outside the US. Dots now reach more countries than Wallet does.[^oa-10] No cited source confirms it, so the wiki says unknown.
 
 All programs: [Payments](README.md).
 
@@ -90,6 +93,7 @@ All programs: [Payments](README.md).
 [^oa-04]: [Accept payments - OpenAI Commerce](../sources/oa-04.md). OpenAI Developers, official, retrieved 2026-11-15.
 [^oa-03]: [ChatGPT Wallet terms](../sources/oa-03.md). OpenAI, official, retrieved 2026-11-15.
 [^pm-29]: [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](../sources/pm-29.md). Klarna and Adyen (Business Wire release on Klarna's investor site), official, retrieved 2026-11-23.
+[^oa-10]: [Bringing dots to more people in ChatGPT](../sources/oa-10.md). OpenAI, official, retrieved 2026-12-04.
 [^sh-01]: [Manage agentic checkout for ChatGPT](../sources/sh-01.md). Shopify, official, retrieved 2026-11-30.
 [^oa-05]: [Finances in ChatGPT (OpenAI Help Center)](../sources/oa-05.md). OpenAI, official, retrieved 2026-11-18.
 [^oa-07]: [Dots privacy, security, and safety FAQs (OpenAI Help Center)](../sources/oa-07.md). OpenAI, official, retrieved 2026-11-18.

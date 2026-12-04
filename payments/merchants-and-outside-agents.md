@@ -1,9 +1,9 @@
 ---
 type: payment
 title: Merchants and outside agents
-summary: Some merchants forbid AI agents from buying. eBay, United and Booking.com ban them without permission, and Target allows only a short list of approved agents.
+summary: Some merchants forbid AI agents from buying. eBay, United and Booking.com ban them without permission, while Target and Gmarket let in only agents they have approved.
 page_status: current
-last_verified: '2026-12-02'
+last_verified: '2026-12-04'
 ---
 
 # Merchants and outside agents
@@ -19,6 +19,7 @@ An agent that can pay still needs the merchant to accept it. Some merchants now 
 - **Target** allows only agents on its Approved Agents list, currently its own AI Shopping Assistant, OAI, Google and Microsoft, and prohibits all other agentic commerce tools.[^tg-01]
 - **Booking.com** bars automated assistants, including AI-powered assistants, from its platform without its prior express written permission, and does not authorize them to make bookings.[^bk-01]
 - **Walmart** runs its own [Agent Gateway](../glossary.md#agent-gateway-walmart). From 2026-11-24, Meta's [Muse](../personal-money/meta-muse.md) can shop Walmart through it, under an [Agent Profile](../glossary.md#agent-profile) the shopper sets in their Walmart account, including a spending limit and purchase approvals.[^wm-01][^wm-02]
+- **Gmarket**, a Korean marketplace, lets OpenAI's [dots](../personal-money/openai-dots.md) shop and pay on its site, and allows only pre-approved AI agents, within an agreed scope.[^gm-01]
 - Payment programs are trying to make agents easier to accept. OpenAI warns that some sites may block agent purchases by accident, and asks merchants to recognize signed agent requests with [Web Bot Auth](../glossary.md#web-bot-auth).[^oa-01]
 - Sardine, a fraud-prevention company, says merchants decline legitimate agent purchases because agents look like bots, and proposes Know Your Human to fix it. These are Sardine's own claims.[^sd-01] See [Sardine below](#what-does-sardine-say-about-agent-checkouts).
 - Holiday-traffic reports from Cloudflare Radar and Forter describe how much personal-agent shopping they are seeing. The figures change, and Forter's are its own vendor-reported numbers. See [holiday traffic](#what-do-holiday-traffic-reports-say-about-personal-agents).
@@ -37,6 +38,7 @@ An agent that can pay still needs the merchant to accept it. Some merchants now 
   - Target can suspend or revoke a third-party agent's access, for example for suspected fraud, misuse or security concerns, and you can revoke access in your Target profile settings.[^tg-01]
 - **Booking.com.** Its Customer terms of service, which the page marks as updated 2025-08-25, bar anyone from accessing or scraping the platform with robots or other automated means, "or automated assistants", including AI-powered assistants that work through your browser, without Booking.com's prior, express written permission. Booking.com says it does not authorize automated assistants to make bookings or reservations. It also says it will block anyone it suspects of using automated assistants, including AI-powered assistants, without express permission.[^bk-01]
 - **Walmart.** From 2026-11-24, [Muse](../personal-money/meta-muse.md) can shop Walmart through the [Walmart Agent Gateway](../glossary.md#agent-gateway-walmart). The shopper sets up an [Agent Profile](../glossary.md#agent-profile) in their Walmart account, including a spending limit, and can approve purchases and check which purchases the agent made. Checkout uses a card saved in the Walmart account. Walmart's 2026-10-21 announcement said customers must approve agent purchases by default, that Walmart may require additional approvals even within the spending limit, that an Agent Profile can be deleted at any time, and that agents do not receive payment-card information. Which other agents can use the Gateway, and the default spending-limit figures, are unknown.[^wm-01][^wm-02]
+- **Gmarket.** In a 3 December 2026 press release (in Korean), Gmarket says it set up its website so OpenAI's dots can carry out shopping tasks there. After the customer logs in, a dot can fill the cart, compare the customer's coupons and show the final amount, and when the customer asks to buy it proceeds through payment with the saved delivery address and payment method. Gmarket says it allows pre-approved AI agents to access the site within an agreed scope, and can limit excessive access requests that could affect the service.[^gm-01] Which other agents are approved, and the terms of that scope, are unknown.
 
 ## Why merchants say they restrict agents
 
@@ -80,6 +82,7 @@ On 2026-12-01 Forter published its final Cyber Week write-up. It says most agent
 Some platforms now let merchants choose to sell through agents.
 
 - **Shopify.** Since 2026-11-23, Shopify's agentic checkout, formerly called direct checkout, lets AI agents buy a store's products for shoppers through its Shopify checkout, now including ChatGPT. For eligible stores it is on by default when Manage for me or Automatically enable new channels is on, and existing opt-outs still apply. Merchants can turn it off in ChatGPT settings in Agentic Storefronts.[^sh-01] Which protocol it uses and which stores are eligible are unknown.
+- **Gmarket.** On 2026-12-03 Gmarket said it lets OpenAI's dots check out on its site with the customer's saved address and payment method, when the customer asks. It admits only pre-approved agents.[^gm-01]
 - **AWS.** Since 2026-11-29, AgentCore payments lets developers add checkout to shopping agents through Stripe, PayPal and Amazon Pay, with merchants staying the merchant of record. See [AgentCore payments](agentcore-payments.md).[^aw-04]
 
 ## Related
@@ -91,7 +94,7 @@ Some platforms now let merchants choose to sell through agents.
 
 ## Unknown
 
-How these merchants detect agents, whether eBay, United or Booking.com grant permission to any agent today, how Target decides who joins its list, and which other large merchants have similar rules. No cited source confirms it, so the wiki says unknown.
+How these merchants detect agents, whether eBay, United or Booking.com grant permission to any agent today, how Target and Gmarket decide which agents to approve, and which other large merchants have similar rules. No cited source confirms it, so the wiki says unknown.
 
 ## Sources
 
@@ -102,6 +105,7 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^bk-01]: [Booking.com: Terms and Conditions (Customer terms of service)](../sources/bk-01.md). Booking.com, official, retrieved 2026-11-18.
 [^wm-01]: [Walmart’s Black Friday Deals Continue. Meta’s Muse Can Now Shop Them, Too.](../sources/wm-01.md). Walmart, official, retrieved 2026-11-25.
 [^wm-02]: [Making It Possible for Agents to Shop on Behalf of Customers](../sources/wm-02.md). Walmart, official, retrieved 2026-11-25.
+[^gm-01]: [“쇼핑비서로 더 편하게” G마켓, 챗GPT 기반 AI에이전트 ‘Dots’ 쇼핑 서비스 제공 (Gmarket offers shopping with ChatGPT-based AI agent Dots)](../sources/gm-01.md). Shinsegae Group Newsroom (Gmarket), official, retrieved 2026-12-04.
 [^oa-01]: [Introducing ChatGPT Wallet](../sources/oa-01.md). OpenAI, official, retrieved 2026-11-15.
 [^sd-01]: [Know Your Human (KYH): Fraud prevention for agentic commerce](../sources/sd-01.md). Sardine, official, retrieved 2026-11-20.
 [^bl-12]: [AI bots are using credit cards. Banks are racing to keep up. (The Wall Street Journal, via Mint)](../sources/bl-12.md). The Wall Street Journal (syndicated on Mint), third-party, retrieved 2026-11-19.

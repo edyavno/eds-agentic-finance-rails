@@ -3,7 +3,7 @@ type: rail
 title: Agent identity
 summary: How agents can prove who they are to websites and merchants - signed HTTP requests, network-run trust protocols and proof-of-human delegation.
 page_status: current
-last_verified: '2026-12-02'
+last_verified: '2026-12-04'
 ---
 
 # Agent identity
@@ -26,6 +26,7 @@ Agents can prove who they are to websites and merchants by signing their web req
 | ERC-8004 (Trustless Agents) | Draft Ethereum ERC for on-chain identity, reputation, and validation registries, so agents can be discovered and trusted across organizational boundaries without pre-existing trust. Status on the official page: Draft. | [^id-07] |
 | Know Your Agent protocol (Monetary Authority of Singapore) | Planned. MAS says it will facilitate a protocol for banks and customer agents to exchange who the agent is, what authority and mandate it has, and what assurance exists about it. Text and date unknown | [^ma-01] |
 | Agentic Negotiation Protocol (BNY) | BNY's framework for authorized agents from different firms to negotiate. BNY says it verifies participants and lets agents connect securely. Used in a Treasury bill pilot | [^bn-01] |
+| Agent payment framework (South Korea) | Planned. A news report says 17 organizations, including the Korea Financial Telecommunications and Clearings Institute and KB Kookmin Bank, agreed to build a way to verify an agent's identity and the authority customers delegate to it, then run pilots. News report only | [^kb-01] |
 | Know Your Human (Sardine) | Sardine's method to tie the customer's own device to an agent's session with a short-lived link and a one-time code. Sardine's own claims | [^sd-01][^sd-02] |
 
 ## Why does agent identity matter for finance?
@@ -36,13 +37,20 @@ Banks in our sources say they block agents that log in with customer credentials
 
 [Agent Detection](../glossary.md#agent-detection) is the other side of the same problem. Plaid launched it on 2026-11-16 so that banks and fintechs can see whether a session is a person or an AI agent, and which AI provider the agent is linked to, even when the agent does not announce itself.[^pb-06]
 
+Regulators are now asking the same question.
+
+- **UK.** The Financial Conduct Authority's 30 November 2026 good-practice page says firms should decide which AI agents they will deal with, how to identify them and how to confirm their authority. Where possible, firms should record an agent's identity, authority and actions. It lists letting an agent hide or disguise its identity when it uses other websites as an area for improvement.[^fc-04]
+- **New York.** The Department of Financial Services' 3 December 2026 [request for information](../glossary.md#request-for-information-rfi) asks how far it is possible to tell an action taken by a person from one taken by an agent, and what checks confirm it.[^nd-01]
+- **US Congress.** In a 2 December 2026 letter to US bank regulators, Senator Ruben Gallego says that when an agent logs in with a customer's real credentials, a bank may not be able to tell whether the customer, an agent within its instructions or an agent acting without permission is at work. He says recognizing an agent is not enough if the bank cannot tell what the customer permitted.[^rg-01]
+- **EU.** The European Banking Authority's 2026 factsheet says payments that agents start and complete without direct human involvement are likely to raise challenges around agent identity, authentication and transaction security.[^ea-01]
+
 ERC-8004 says payments are orthogonal to the protocol and not covered here, but it gives examples of how x402 payments can enrich feedback signals.[^id-07]
 
 ## What is Know Your Agent?
 
 This term is used for both shopping and access to a financial account.
 
-[Know Your Agent](../glossary.md#know-your-agent-kya) is a term for a bank or merchant learning who an agent is and what it may do. Two sources describe plans for it.
+[Know Your Agent](../glossary.md#know-your-agent-kya) is a term for a bank or merchant learning who an agent is and what it may do. Several sources describe plans for it.
 
 - The Monetary Authority of Singapore (MAS) says a bank does not know whether an agent acts on the customer's full authorisation and control, or within its mandate.[^ma-01]
 - In the new phase of its [SAFR](../glossary.md#safr) work, MAS says it will facilitate the development of a Know Your Agent protocol for trusted information exchange between customer agents and financial institutions.[^ma-01]
@@ -51,6 +59,7 @@ This term is used for both shopping and access to a financial account.
 - MAS says it will work with industry on these common approaches and protocols.[^ma-01]
 - In a separate release, NETS and Ant International say they will explore interoperability between Know-Your-Agent frameworks, to make onboarding more efficient and strengthen trust, accountability and risk visibility across both ecosystems.[^nt-01] See [Agent payments](agent-payments.md#is-there-an-agent-payment-protocol-for-mobile-wallets).
 - The protocol's text, date and participants are unknown.
+- In South Korea, a 2 December 2026 news report says 17 organizations, including the Korea Financial Telecommunications and Clearings Institute (KFTC), KB Kookmin Bank and KB Kookmin Card, signed an agreement on 1 December to build a framework that verifies AI agents' identities and the scope of authority customers delegate to them, then run pilot tests. The chair of Korea's Financial Services Commission attended.[^kb-01] This comes from a news report only; KB Kookmin Bank's own release was not found. The framework's details and timing are unknown.
 
 ## How do merchants tell a person's agent from a bot?
 
@@ -86,10 +95,15 @@ BNY says its [Agentic Negotiation Protocol](../glossary.md#agentic-negotiation-p
 [^oa-01]: [Introducing ChatGPT Wallet](../sources/oa-01.md). OpenAI, official, retrieved 2026-11-15.
 [^ma-01]: [Keynote address by the Managing Director of the Monetary Authority of Singapore at the Singapore FinTech Festival 2026](../sources/ma-01.md). Monetary Authority of Singapore, official, retrieved 2026-11-20.
 [^bn-01]: [BNY and Microsoft Complete First Agentic Negotiation of a U.S. Treasury Trade](../sources/bn-01.md). BNY, official, retrieved 2026-11-20.
+[^kb-01]: [KB Kookmin Bank Signs Agreement With KFTC to Build AI Agent Payment Ecosystem](../sources/kb-01.md). Financial News (Korea), English edition, third-party, retrieved 2026-12-04.
 [^sd-01]: [Know Your Human (KYH): Fraud prevention for agentic commerce](../sources/sd-01.md). Sardine, official, retrieved 2026-11-20.
 [^sd-02]: [Know Your Human (KYH) for Agentic Commerce - Sardine](../sources/sd-02.md). Sardine, official, retrieved 2026-11-20.
 [^bl-04]: [Schwab CEO says firm is blocking rogue AI agents from client accounts  - InvestmentNews](../sources/bl-04.md). InvestmentNews, third-party, retrieved 2026-11-12.
 [^bl-08]: [Five Major Banks Are Blocking AI Agents From Logging Into Customer Accounts](../sources/bl-08.md). Yahoo Finance, third-party, retrieved 2026-11-12.
+[^fc-04]: [Personal AI agents: good practice and areas for improvement](../sources/fc-04.md). Financial Conduct Authority, official, retrieved 2026-12-04.
+[^nd-01]: [Industry Letter: Request for Information Regarding Consumer-Facing Agentic AI](../sources/nd-01.md). New York State Department of Financial Services, official, retrieved 2026-12-04.
+[^rg-01]: [Letter to the CFPB, OCC, FDIC and Federal Reserve on AI agent access to financial accounts](../sources/rg-01.md). Office of US Senator Ruben Gallego, official, retrieved 2026-12-04.
+[^ea-01]: [EBA Innovation Trends Factsheet 2026](../sources/ea-01.md). European Banking Authority, official, retrieved 2026-12-04.
 [^nt-01]: [NETS and Ant International Deepen Partnership to Empower Singapore’s Businesses for a Future in Agentic Commerce with Agentic Mobile Protocol](../sources/nt-01.md). NETS (Network for Electronic Transfers), official, retrieved 2026-11-20.
 [^hu-01]: [How AI Agents Shopped on Black Friday and Cyber Monday](../sources/hu-01.md). HUMAN Security, official, retrieved 2026-12-02.
 [^ra-01]: [Personal agents are shopping this holiday season](../sources/ra-01.md). Cloudflare, official, retrieved 2026-11-27.

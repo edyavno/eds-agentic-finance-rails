@@ -3,14 +3,14 @@ type: analysis
 title: "Can ChatGPT, Grok or Claude buy things for me?"
 summary: Sometimes, and always with an approval step. ChatGPT's dots, Grok Bot and Claude Duet can pay a merchant, while Finances in ChatGPT and Claude Personal Finance only read your accounts.
 page_status: current
-last_verified: '2026-12-02'
+last_verified: '2026-12-04'
 ---
 
 # Can ChatGPT, Grok or Claude buy things for me?
 
 Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
 
-Sometimes, and always with an approval step. OpenAI's dots can pay a merchant through ChatGPT Wallet for eligible US ChatGPT Pro users,[^oa-01][^oa-02] Grok Bot can shop from product cards and pay with Stripe Link or X Money after you approve,[^gb-05][^gb-06] and Claude Duet can pay with a one-time card after you approve in your Link app.[^cl-03] Finances in ChatGPT and Claude Personal Finance only read your accounts and cannot pay.[^oa-05][^cl-01]
+Sometimes, and always with an approval step. OpenAI's dots can pay a merchant through ChatGPT Wallet for eligible US ChatGPT Plus and Pro users,[^oa-01][^oa-02][^oa-10] Grok Bot can shop from product cards and pay with Stripe Link or X Money after you approve,[^gb-05][^gb-06] and Claude Duet can pay with a one-time card after you approve in your Link app.[^cl-03] Finances in ChatGPT and Claude Personal Finance only read your accounts and cannot pay.[^oa-05][^cl-01]
 
 This page is about paying a merchant. It is not about trading, which is covered on [which brokers let AI agents trade](../comparisons/launch-brokers.md).
 
@@ -20,7 +20,7 @@ Each row stands on its own. "Unknown" means no cited source confirms the value.
 
 | Agent | Can it pay a merchant? | How it pays | What you approve | Who can use it | Sources |
 |---|---|---|---|---|---|
-| [ChatGPT dots with ChatGPT Wallet](../payments/chatgpt-wallet.md) | Yes, at a merchant's normal checkout | A [network token](../glossary.md#network-token) from the card network, so the agent and merchant do not see your real card number | You review the items, total and card, then approve each purchase with a biometric check such as Face ID. The terms also allow granting ChatGPT authority to approve purchases in advance | Rolling out from 2026-11-13 in dots, to ChatGPT Pro users in the US aged 18 or older with eligible US-issued American Express, Chase, Mastercard and Visa cards. Not available in Chat, Work or standalone Codex threads | [^oa-01][^oa-02][^oa-03][^oa-04] |
+| [ChatGPT dots with ChatGPT Wallet](../payments/chatgpt-wallet.md) | Yes, at a merchant's normal checkout | A [network token](../glossary.md#network-token) from the card network, so the agent and merchant do not see your real card number | You review the items, total and card, then approve each purchase with a biometric check such as Face ID. The terms also allow granting ChatGPT authority to approve purchases in advance | In dots, for ChatGPT Plus and Pro users in the US since 2026-12-02 (first rolled out from 2026-11-13 to US Pro users aged 18 or older), with eligible US-issued American Express, Chase, Mastercard and Visa cards. Not available in Chat, Work or standalone Codex threads | [^oa-01][^oa-02][^oa-03][^oa-04][^oa-10] |
 | [Grok Bot](../personal-money/grok-bot.md) | Yes | Stripe Link or X Money; the Bot pays with your default payment method first | A card shows the amount to Allow or Deny, and a purchase that needs approval shows an approval card | Plans and countries: unknown | [^gb-05][^gb-06][^gb-03] |
 | [Claude Duet](../personal-money/claude-duet.md) | Yes | A one-time card from a wallet like Link from Stripe, limited to that merchant and amount | You see the item and the total and approve in your Link app. Paying cannot be covered by a "don't ask me again" rule | Research preview in Pro, Max and Ultra plans, starting in the US, through a waitlist | [^cl-03][^cl-04] |
 | [Meta Muse](../personal-money/meta-muse.md) | Yes | Link by Stripe, which issues a one-time card number for each purchase, or a saved credit card. In the UK, "Onelink built by Stripe" or Shop Pay | Meta says Muse always asks for your approval before completing a purchase | Link for US consumers; the UK checkout options were announced on 2026-11-24 | [^mm-01][^sp-01][^mm-04] |
@@ -30,7 +30,7 @@ Each row stands on its own. "Unknown" means no cited source confirms the value.
 
 ## Can ChatGPT buy things for me?
 
-Yes, through OpenAI's dots and ChatGPT Wallet, for eligible US ChatGPT Pro users.[^oa-01][^oa-02] A dot is an always-on OpenAI agent with its own cloud computer, and it can also buy with a card you saved on a merchant's website, after you approve.[^oa-07] Wallet is not available in Chat, Work or standalone Codex threads.[^oa-02] Shopify says its agentic checkout is now available for ChatGPT, and whether those purchases use Wallet is unknown.[^sh-01] Finances in ChatGPT is separate: it reads your accounts and cannot move money, pay bills or trade.[^oa-05]
+Yes, through OpenAI's dots and ChatGPT Wallet, for eligible US ChatGPT Plus and Pro users.[^oa-01][^oa-02][^oa-10] A dot is an always-on OpenAI agent with its own cloud computer, and it can also buy with a card you saved on a merchant's website, after you approve.[^oa-07] Wallet is not available in Chat, Work or standalone Codex threads.[^oa-02] Shopify says its agentic checkout is now available for ChatGPT, and whether those purchases use Wallet is unknown.[^sh-01] Finances in ChatGPT is separate: it reads your accounts and cannot move money, pay bills or trade.[^oa-05]
 
 ## Can Grok buy things for me?
 
@@ -74,6 +74,7 @@ Sometimes. OpenAI's terms allow granting ChatGPT authority to approve purchases 
 
 [^oa-01]: [Introducing ChatGPT Wallet](../sources/oa-01.md). OpenAI, official, retrieved 2026-11-15.
 [^oa-02]: [Making purchases with ChatGPT Wallet](../sources/oa-02.md). OpenAI Help Center, official, retrieved 2026-11-19.
+[^oa-10]: [Bringing dots to more people in ChatGPT](../sources/oa-10.md). OpenAI, official, retrieved 2026-12-04.
 [^gb-05]: [Grok Bot changelog](../sources/gb-05.md). xAI, official, retrieved 2026-11-18.
 [^gb-06]: [Grok Bot changelog](../sources/gb-06.md). xAI, official, retrieved 2026-11-30.
 [^cl-03]: [Claude Duet safety, privacy and security](../sources/cl-03.md). Anthropic, official, retrieved 2026-11-18.

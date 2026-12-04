@@ -3,7 +3,7 @@ type: rail
 title: Agent payments
 summary: 'How agent payments work: card-network programs, scoped payment tokens, open commerce protocols and HTTP 402 payments. Also called agentic payments.'
 page_status: current
-last_verified: '2026-12-02'
+last_verified: '2026-12-04'
 ---
 
 # Agent payments
@@ -46,6 +46,7 @@ Agent payments, also called [agentic payments](../glossary.md#agentic-payments),
 The rest of this page is about paying merchants or services. A few brokers also offer a payment feature, which is separate from placing a trade.
 
 - Coinbase for Agents lets an agent pay for data and research with x402 from a USDC balance.[^cb-01]
+- Coinbase's Wallet MCP, announced 2026-11-28, lets an agent find and pay for x402 services from a self-custody Coinbase Wallet, either with your signature each time or from a separate agent wallet within a daily limit you set.[^cb-14][^cb-15] See [Coinbase](../providers/coinbase.md#what-is-coinbase-wallet-mcp).
 - Robinhood's Agentic Credit Card gives an agent a dedicated virtual card through Robinhood Banking's MCP server, with a spending limit you set and a choice of manual approvals.[^rh-10][^rh-09] Details: [Robinhood Agentic Credit Card](../payments/robinhood-agentic-credit-card.md).
 
 For the three open protocols side by side, see [AP2 vs ACP vs x402](../analyses/ap2-vs-acp-vs-x402.md).
@@ -79,6 +80,18 @@ The Agentic Mobile Protocol ([AMP](../glossary.md#agentic-mobile-protocol-amp)) 
 - The two say they will explore letting NETS App wallet users give trusted authorisation for AI agents to start and complete payments through AMP, and NETS deploying AMP in its merchant acquiring infrastructure.[^nt-01]
 - They also say they will explore interoperability between [Know Your Agent](../glossary.md#know-your-agent-kya) frameworks.[^nt-01]
 - The agreement is to explore, not a launch. The release gives no dates and links no documentation, so those are unknown.
+
+## How many EU banks are working on agent payments?
+
+The European Banking Authority's Innovation Trends Factsheet, published 3 December 2026, says 14% of EU and EEA banks are working on agentic AI in payments: 5% use it, 8% are pilot testing and 1% are developing it. The figures come from the EBA's own autumn 2026 survey of banks.[^ea-01]
+
+- The EBA says payments that agents start and complete without direct human involvement are likely to raise challenges around agent identity, authentication and transaction security.[^ea-01]
+- It says that without safeguards, handing payments to agents could bring new risks to consumers, such as unintended payments and fraud.[^ea-01]
+- The factsheet names no bank or product, so which banks these are is unknown.
+
+## Is the approved payee protected all the way to payment?
+
+Not always, according to an independent study of AP2, ACP, Visa's Trusted Agent Protocol and x402 when a crypto wallet pays. It is a preprint and has not been peer reviewed. The authors found that none of the protocol combinations they studied that carry a payee address keeps it protected through to the wallet's signature.[^sk-01] Details: [AP2 vs ACP vs x402](../analyses/ap2-vs-acp-vs-x402.md#does-the-approved-payee-reach-the-wallet).
 
 ## Sources
 
@@ -120,11 +133,15 @@ The Agentic Mobile Protocol ([AMP](../glossary.md#agentic-mobile-protocol-amp)) 
 [^aw-03]: [Amazon Bedrock AgentCore payments: Enable secure microtransaction payments for AI agents](../sources/aw-03.md). Amazon Web Services (AgentCore Developer Guide), official, retrieved 2026-11-20.
 [^ls-01]: [Lightspark Launches Agent Accounts for AI Agents to Make and Receive Payments](../sources/ls-01.md). Lightspark (via GlobeNewswire), official, retrieved 2026-11-20.
 [^cb-01]: [Coinbase MCP - Coinbase Developer Documentation](../sources/cb-01.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
+[^cb-14]: [Coinbase for Agents adds support for self-custody wallets](../sources/cb-14.md). Coinbase, official, retrieved 2026-12-04.
+[^cb-15]: [Wallet MCP (Coinbase Developer Documentation)](../sources/cb-15.md). Coinbase Developer Platform, official, retrieved 2026-12-04.
 [^rh-10]: [Robinhood is Now Open to Agents](../sources/rh-10.md). Robinhood, official, retrieved 2026-11-19.
 [^rh-09]: [Agentic Credit Card - Robinhood](../sources/rh-09.md). Robinhood, official, retrieved 2026-11-19.
 [^ax-01]: [AXS Pioneers Agentic Bill Payments in South-East Asia, Opening Its Bill Payment Network to AI-Powered Partners](../sources/ax-01.md). AXS, official, retrieved 2026-11-20.
 [^ma-01]: [Keynote address by the Managing Director of the Monetary Authority of Singapore at the Singapore FinTech Festival 2026](../sources/ma-01.md). Monetary Authority of Singapore, official, retrieved 2026-11-20.
 [^nt-01]: [NETS and Ant International Deepen Partnership to Empower Singapore’s Businesses for a Future in Agentic Commerce with Agentic Mobile Protocol](../sources/nt-01.md). NETS (Network for Electronic Transfers), official, retrieved 2026-11-20.
+[^ea-01]: [EBA Innovation Trends Factsheet 2026](../sources/ea-01.md). European Banking Authority, official, retrieved 2026-12-04.
+[^sk-01]: [SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets (arXiv preprint)](../sources/sk-01.md). Shengwei You, Aditya Joshi, Andrey Kuehlkamp and Jarek Nabrzyski (University of Notre Dame), on arXiv, third-party, retrieved 2026-12-04.
 
 ---
 

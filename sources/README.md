@@ -46,6 +46,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Coinbase Advisor](cb-11.md) | Coinbase | official | 2026-11-20 |
 | [System Update: Take control of your money with Coinbase](cb-12.md) | Coinbase | official | 2026-11-20 |
 | [Coinbase on X: "Which AI agent is the most popular on Coinbase?" (with video chart)](cb-13.md) | Coinbase (@coinbase on X) | official | 2026-11-21 |
+| [Coinbase for Agents adds support for self-custody wallets](cb-14.md) | Coinbase | official | 2026-12-04 |
+| [Wallet MCP (Coinbase Developer Documentation)](cb-15.md) | Coinbase Developer Platform | official | 2026-12-04 |
 | [Interactive Brokers AI Hub](ib-01.md) | Interactive Brokers | official | 2026-11-12 |
 | [Interactive Brokers Introduces Autonomous Trading](ib-02.md) | Interactive Brokers | official | 2026-11-12 |
 | [IBKR Autonomous Trading: What the AI Partition Lets an AI Trade Without Asking, Read Off IBKR's Pages — DeskTested](ib-03.md) | DeskTested | third-party | 2026-11-12 |
@@ -69,6 +71,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Meta Muse Connector for Stock & Options Trading on Public MCP](pu-14.md) | Public.com API docs | official | 2026-11-19 |
 | [Perplexity Connector for Stock & Options Trading on Public MCP](pu-15.md) | Public.com API docs | official | 2026-11-19 |
 | [Guides (Public.com API docs index)](pu-16.md) | Public.com API docs | official | 2026-11-19 |
+| [Public on X: "Update: AI Agents on Public can now trade 24/5."](pu-17.md) | Public (@public on X) | official | 2026-12-04 |
+| [24/5: The basics](pu-18.md) | Public.com Help Center | official | 2026-12-04 |
 | [Onboarding an external agent \| Robinhood](rh-01.md) | Robinhood | official | 2026-11-19 |
 | [Robinhood MCP Server: What 73 Tools and an OAuth Handshake Look Like Up Close — DeskTested](rh-02.md) | DeskTested | third-party | 2026-11-12 |
 | [Trading with your agent \| Robinhood](rh-04.md) | Robinhood | official | 2026-11-19 |
@@ -115,6 +119,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Aave MCP Tools](aa-05.md) | Aave | official | 2026-11-23 |
 | [GitHub - aave/skills](aa-06.md) | Aave (GitHub) | official | 2026-11-23 |
 | [@aave/mcp](aa-07.md) | npm (package published by Aave) | official | 2026-11-23 |
+| [SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets (arXiv preprint)](sk-01.md) | Shengwei You, Aditya Joshi, Andrey Kuehlkamp and Jarek Nabrzyski (University of Notre Dame), on arXiv | third-party | 2026-12-04 |
 | [Connect your AI agent to real-world money \| AgentBank](ag-01.md) | AgentBank | official | 2026-11-19 |
 | [Security and wallet control \| AgentBank](ag-02.md) | AgentBank | official | 2026-11-15 |
 | [AgentBank FAQ: banking for AI agents \| AgentBank](ag-03.md) | AgentBank | official | 2026-11-15 |
@@ -128,6 +133,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [GitHub - agentic-commerce-protocol/agentic-commerce-protocol: The Agentic Commerce Protocol (ACP) is an interaction model and open standard for connec](pm-07.md) | ACP (GitHub) | official | 2026-11-12 |
 | [NETS and Ant International Deepen Partnership to Empower Singapore’s Businesses for a Future in Agentic Commerce with Agentic Mobile Protocol](nt-01.md) | NETS (Network for Electronic Transfers) | official | 2026-11-20 |
 | [Agentic payments: when payments learn to think](bb-01.md) | Deutsche Bundesbank | official | 2026-11-29 |
+| [EBA Innovation Trends Factsheet 2026](ea-01.md) | European Banking Authority | official | 2026-12-04 |
 | [AWS Marketplace now supports agentic payments with AgentCore](aw-01.md) | Amazon Web Services | official | 2026-11-20 |
 | [Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments](aw-02.md) | Amazon Web Services (AWS Machine Learning Blog) | official | 2026-11-20 |
 | [Amazon Bedrock AgentCore payments: Enable secure microtransaction payments for AI agents](aw-03.md) | Amazon Web Services (AgentCore Developer Guide) | official | 2026-11-20 |
@@ -158,6 +164,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Ernie Tedeschi on X: "The agentic story on the eve of the 2026 holiday season"](sp-04.md) | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-11-22 |
 | [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest agentic day so far"](sp-05.md) | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-11-30 |
 | [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest day yet for agentic shopping; Cyber Monday was 2nd"](sp-06.md) | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-12-02 |
+| [Give your agent a wallet](tk-01.md) | Tasklet | official | 2026-12-04 |
 | [Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (Ant International page)](an-01.md) | Mastercard (posted by Ant International) | official | 2026-11-20 |
 | [Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (PR Newswire)](an-02.md) | Mastercard (via PR Newswire) | official | 2026-11-20 |
 | [Mastercard Agent Pay: secure, scalable and trusted agentic AI](pm-05.md) | Mastercard | official | 2026-11-12 |
@@ -170,6 +177,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [GitHub - Mastercard/developers-agent-toolkit](pm-21.md) | Mastercard (GitHub) | official | 2026-11-19 |
 | [Mastercard unveils new tools and collaborations to power smarter, safer agentic commerce](pm-22.md) | Mastercard | official | 2026-11-19 |
 | [Mastercard Open Finance US (Mastercard Developers documentation)](pm-24.md) | Mastercard Developers | official | 2026-11-19 |
+| [“쇼핑비서로 더 편하게” G마켓, 챗GPT 기반 AI에이전트 ‘Dots’ 쇼핑 서비스 제공 (Gmarket offers shopping with ChatGPT-based AI agent Dots)](gm-01.md) | Shinsegae Group Newsroom (Gmarket) | official | 2026-12-04 |
 | [Manage agentic checkout for ChatGPT](sh-01.md) | Shopify | official | 2026-11-30 |
 | [pay.sh](pm-33.md) | pay.sh | official | 2026-11-23 |
 | [Solana Foundation Launches Pay.sh in Collaboration with Google Cloud](so-01.md) | Solana Foundation | official | 2026-11-23 |
@@ -251,6 +259,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Dots privacy, security, and safety FAQs (OpenAI Help Center)](oa-07.md) | OpenAI | official | 2026-11-18 |
 | [Introducing dots (OpenAI)](oa-08.md) | OpenAI | official | 2026-11-18 |
 | [Getting started with your dot (OpenAI Help Center)](oa-09.md) | OpenAI | official | 2026-11-18 |
+| [Bringing dots to more people in ChatGPT](oa-10.md) | OpenAI | official | 2026-12-04 |
 | [A Consumer-First Standard for AI Payments (Affirm and Consumer Reports case study)](cr-01.md) | Affirm and Consumer Reports | official | 2026-11-23 |
 | [GitHub - consumer-reports-innovation-lab/payment-choice-framework](cr-02.md) | Consumer Reports Innovation Lab (GitHub), with Affirm | official | 2026-11-23 |
 | [Plaid and Perplexity expand integration to power personalized financial insights](pb-12.md) | Plaid | official | 2026-11-18 |
@@ -365,8 +374,12 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 
 | Source card | Publisher | Official or third-party | Retrieved |
 |---|---|---|---|
+| [KB Kookmin Bank Signs Agreement With KFTC to Build AI Agent Payment Ecosystem](kb-01.md) | Financial News (Korea), English edition | third-party | 2026-12-04 |
 | [Our approach to Agentic AI](fc-01.md) | Financial Conduct Authority | official | 2026-11-25 |
 | [Using AI agents](fc-02.md) | Financial Conduct Authority | official | 2026-11-25 |
+| [Personal AI agents: good practice and areas for improvement](fc-04.md) | Financial Conduct Authority | official | 2026-12-04 |
+| [Industry Letter: Request for Information Regarding Consumer-Facing Agentic AI](nd-01.md) | New York State Department of Financial Services | official | 2026-12-04 |
+| [Letter to the CFPB, OCC, FDIC and Federal Reserve on AI agent access to financial accounts](rg-01.md) | Office of US Senator Ruben Gallego | official | 2026-12-04 |
 | [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](ft-01.md) | Forter | official | 2026-11-27 |
 | [Cyber Week 2026: What AI Shopping Agents Did at Checkout](ft-05.md) | Forter | official | 2026-12-02 |
 | [How AI Agents Shopped on Black Friday and Cyber Monday](hu-01.md) | HUMAN Security | official | 2026-12-02 |

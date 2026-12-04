@@ -3,7 +3,7 @@ type: analysis
 title: 'AP2 vs ACP vs x402: which AI agent payment protocol does what?'
 summary: AP2 records what a person authorized an agent to do, ACP runs a checkout in an AI app, and x402 pays inside the request. All three are open specifications.
 page_status: current
-last_verified: '2026-11-17'
+last_verified: '2026-12-04'
 ---
 
 # AP2 vs ACP vs x402: which AI agent payment protocol does what?
@@ -71,6 +71,17 @@ More detail: [x402](../payments/x402.md), including the [request flow](../paymen
 
 AP2 and x402 can. AP2's documentation includes a sample in which an agent pays with x402 while the person is not present, so AP2 records the consent and x402 makes the payment.[^pm-13] Whether ACP is combined with AP2 or x402 in production is unknown.
 
+## Does the approved payee reach the wallet?
+
+An independent study says often not, when the payment is a stablecoin transfer. It is a [preprint](../glossary.md#preprint) by four University of Notre Dame researchers, posted to arXiv on 2 December 2026, and has not been peer reviewed.[^sk-01]
+
+- **The question.** AP2, ACP, Visa's [Trusted Agent Protocol](../glossary.md#trusted-agent-protocol-tap) and x402 carry the purchase approval, which names a merchant and a price. A crypto wallet then signs a transfer, which names an address and a token amount. The authors ask whether anyone checks that the two match before money moves.[^sk-01]
+- **The finding.** Across 6 protocol combinations, built from 41 specification and code files, only 4 of 29 fact classifications were "bound", meaning stated by a party with authority and preserved or checked at every hand-off. None of the four combinations that carry a payee address binds it.[^sk-01]
+- **AP2 with x402.** In the AP2 x402 sample, the authors say the code library drops the merchant's payee address from the person's mandate.[^sk-01]
+- **What helps.** In the authors' local tests, a plain comparison of the approved recipient against the signed one rejected mismatches, while AI models asked to judge still missed some swapped recipients. They propose eleven checks.[^sk-01]
+
+These are the authors' findings from specifications and sample code at fixed versions, not tests of live payments. Whether the protocol maintainers agree, or have changed anything since, is unknown.
+
 ## How do you choose between AP2, ACP and x402?
 
 Choose by the job, not by the company behind it. Each protocol answers a different question, and one purchase can involve more than one.
@@ -119,6 +130,7 @@ OpenAI and Stripe were the first to implement ACP,[^pm-07] and Visa lists ACP am
 [^pm-12]: [GitHub - google-agentic-commerce/AP2: Building a Secure and Interoperable Future for AI-Driven Payments. · GitHub](../sources/pm-12.md). Google (GitHub), official, retrieved 2026-11-12.
 [^pm-14]: [GitHub - x402-foundation/x402: A payments protocol for the internet. Built on HTTP. · GitHub](../sources/pm-14.md). x402 Foundation (GitHub), official, retrieved 2026-11-12.
 [^pm-08]: [Shared payment tokens - Stripe Documentation](../sources/pm-08.md). Stripe Docs, official, retrieved 2026-11-12.
+[^sk-01]: [SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets (arXiv preprint)](../sources/sk-01.md). Shengwei You, Aditya Joshi, Andrey Kuehlkamp and Jarek Nabrzyski (University of Notre Dame), on arXiv, third-party, retrieved 2026-12-04.
 [^ag-01]: [Connect your AI agent to real-world money - AgentBank](../sources/ag-01.md). AgentBank, official, retrieved 2026-11-19.
 [^pm-04]: [Visa Opens the Door to AI-Driven Shopping for Businesses Worldwide - Visa](../sources/pm-04.md). Visa, official, retrieved 2026-11-12.
 [^cb-01]: [Coinbase MCP - Coinbase Developer Documentation](../sources/cb-01.md). Coinbase Developer Platform, official, retrieved 2026-11-12.

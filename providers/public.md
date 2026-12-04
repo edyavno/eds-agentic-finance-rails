@@ -5,7 +5,7 @@ title: Public
 summary: 'Public runs a hosted MCP server at mcp.public.com/mcp for Claude, ChatGPT, Codex, Meta Muse, Perplexity and Grok. Most apps sign in with OAuth; Muse uses a Public API key. Every trade is a real order, with no paper mode.'
 provider: Public.com
 page_status: current
-last_verified: '2026-11-19'
+last_verified: '2026-12-04'
 status: official-mcp
 can_place_orders: ['yes']
 approval_model: [separate-account, per-order-confirm]
@@ -58,6 +58,13 @@ The FAQ on Public's MCP page says it works with Claude, Perplexity and ChatGPT t
 | Notifications | Trade confirmations in real time | [^pu-01] |
 | Paper or sandbox | No. All orders are live | [^pu-06] |
 
+## Can an agent trade outside market hours?
+
+Public says so. On 2026-12-03 Public posted on X: "AI Agents on Public can now trade 24/5."[^pu-17] Public's help page says its [24/5 trading](../glossary.md#245-trading) runs from 8:00 p.m. ET on Sunday until 8:00 p.m. ET on Friday.[^pu-18]
+
+- Public's help page says the 24/5 sessions are less liquid than regular and extended hours, so prices can be jumpier, especially for smaller stocks, and some stocks have no trading at all in the 24/5 session yet.[^pu-18]
+- The post does not say whether it means Public's own agents, outside apps connected through its MCP server, or both. It also does not say which assets or order types are covered, or whether any limits change overnight.[^pu-17] Those details are unknown.
+
 ## How does Public's agent connection work?
 
 - **Endpoint:** `https://mcp.public.com/mcp`. You need a Public.com brokerage account and an account with the AI app you connect.[^pu-02]
@@ -102,11 +109,13 @@ Public's docs give step-by-step setup for each app.[^pu-02] Before you start, yo
 - Whether the hosted server confirms each order or enforces limits the way self-hosted release 0.11.0 does: unknown.[^pu-11]
 - Order types accepted through the hosted MCP: unknown.
 - Agent terms of use: not yet reviewed here.
+- Which agents, assets and order types the 24/5 agent trading covers: unknown.[^pu-17]
 
 Every fact on this page links to a source card; "unknown" means no source we cite confirms it.
 
 ## What changed on this page?
 
+- 2026-12-04: Added Public's 2026-12-03 post that AI agents can now trade 24/5, with the session hours from Public's help page.[^pu-17][^pu-18]
 - 2026-11-19: First version of this page.
 
 ## Sources
@@ -117,6 +126,8 @@ Every fact on this page links to a source card; "unknown" means no source we cit
 [^pu-09]: [Claude & Claude Code Connector for Stock & Options Trading on Public MCP](../sources/pu-09.md). Public.com API docs, official, retrieved 2026-11-19.
 [^pu-16]: [Guides (Public.com API docs index)](../sources/pu-16.md). Public.com API docs, official, retrieved 2026-11-19.
 [^pu-11]: [Enforce preflight and user confirmation on every order — 0.11.0 (pull request 19)](../sources/pu-11.md). Public.com (GitHub), official, retrieved 2026-11-18.
+[^pu-17]: [Public on X: "Update: AI Agents on Public can now trade 24/5."](../sources/pu-17.md). Public (@public on X), official, retrieved 2026-12-04.
+[^pu-18]: [24/5: The basics](../sources/pu-18.md). Public.com Help Center, official, retrieved 2026-12-04.
 [^pu-05]: [Public MCP: OAuth protected-resource metadata](../sources/pu-05.md). Public.com (endpoint metadata), official, retrieved 2026-11-12.
 [^pu-04]: [GitHub - PublicDotCom/publicdotcom-mcp-server · GitHub](../sources/pu-04.md). Public.com (GitHub), official, retrieved 2026-11-12.
 [^pu-08]: [Release 0.1.0 · PublicDotCom/publicdotcom-mcp-server · GitHub](../sources/pu-08.md). Public.com (GitHub), official, retrieved 2026-11-12.

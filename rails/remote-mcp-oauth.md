@@ -3,7 +3,7 @@ type: rail
 title: Remote MCP with OAuth
 summary: How hosted broker MCP servers advertise their OAuth setup, how AI clients register with them, and why a broker's allowlist of clients still matters.
 page_status: current
-last_verified: '2026-11-14'
+last_verified: '2026-12-04'
 ---
 
 # Remote MCP with OAuth
@@ -33,6 +33,7 @@ Public also documents a Claude and Claude Code connector for its MCP, and an off
 - Robinhood: an independent test found a dynamic client registration endpoint and PKCE.[^rh-02]
 - Coinbase: supports Dynamic Client Registration and Client ID Metadata Documents, but still allowlists clients; registration does not grant every scope or tool.[^cb-01]
 - Alpaca: hosted MCP setups ship fixed OAuth client IDs per client app.[^al-03]
+- Coinbase Wallet MCP, a separate server at `https://wallet-mcp.coinbase.com` for self-custody wallets: you add it as a custom connector with OAuth sign-in, then allow the connection in Coinbase Wallet. Its setup guide covers Claude, ChatGPT, Perplexity, Claude Code, Codex, Cursor and Hermes.[^cb-15] See [Coinbase](../providers/coinbase.md#what-is-coinbase-wallet-mcp).
 
 ## What should builders check before connecting?
 
@@ -51,6 +52,7 @@ Public also documents a Claude and Claude Code connector for its MCP, and an off
 [^rh-02]: [Robinhood MCP Server: What 73 Tools and an OAuth Handshake Look Like Up Close — DeskTested](../sources/rh-02.md). DeskTested, third-party, retrieved 2026-11-12.
 [^cb-01]: [Coinbase MCP - Coinbase Developer Documentation](../sources/cb-01.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
 [^al-03]: [GitHub - alpacahq/agentic: Multi-platform plugin marketplace for Alpaca APIs · GitHub](../sources/al-03.md). Alpaca (GitHub), official, retrieved 2026-11-19.
+[^cb-15]: [Wallet MCP (Coinbase Developer Documentation)](../sources/cb-15.md). Coinbase Developer Platform, official, retrieved 2026-12-04.
 
 ---
 

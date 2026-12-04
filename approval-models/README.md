@@ -3,7 +3,7 @@ type: approval-model
 title: Approval models
 summary: The five ways brokers decide who approves an agent's order, from a walled-off account to no broker-side approval at all.
 page_status: current
-last_verified: '2026-11-29'
+last_verified: '2026-12-04'
 ---
 
 # Approval models
@@ -331,6 +331,8 @@ The chart above is about trades at a broker. Paying a merchant uses a different 
 
 Two newer shopping examples put the approval outside the agent. With TrueLayer's Pay by Bank pilot, the customer's bank enforces the spending limit and the customer authorises in the bank app.[^tl-01] With AWS AgentCore checkout, every charge needs the buyer's approval of the exact items and total, kept as a signed record the agent can't change.[^aw-04]
 
+Coinbase's Wallet MCP offers both styles for a crypto wallet. Connect your main wallet and you sign every transaction yourself through an approval link. Turn on a separate agent wallet instead and the agent can act on its own within a daily US-dollar limit you save, with no access to your main wallet.[^cb-15] See [Coinbase](../providers/coinbase.md#what-is-coinbase-wallet-mcp). The UK's Financial Conduct Authority says agents should get consent before a payment, confirming key details such as the amount and payee, and lists letting an agent complete higher-risk transactions without active approval as an area for improvement.[^fc-04]
+
 ## Sources
 
 [^rh-04]: [Trading with your agent - Robinhood](../sources/rh-04.md). Robinhood, official, retrieved 2026-11-19.
@@ -353,6 +355,8 @@ Two newer shopping examples put the approval outside the agent. With TrueLayer's
 [^bb-01]: [Agentic payments: when payments learn to think](../sources/bb-01.md). Deutsche Bundesbank, official, retrieved 2026-11-29.
 [^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](../sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.
 [^aw-04]: [Amazon Bedrock AgentCore payments now supports agentic e-commerce](../sources/aw-04.md). Amazon Web Services, official, retrieved 2026-11-30.
+[^cb-15]: [Wallet MCP (Coinbase Developer Documentation)](../sources/cb-15.md). Coinbase Developer Platform, official, retrieved 2026-12-04.
+[^fc-04]: [Personal AI agents: good practice and areas for improvement](../sources/fc-04.md). Financial Conduct Authority, official, retrieved 2026-12-04.
 
 ---
 

@@ -5,7 +5,7 @@ title: Coinbase
 summary: 'Coinbase for Agents: a remote MCP with OAuth for allowlisted clients, or a local CLI with an API key. Coinbase enforces trade limits, and a dedicated portfolio is optional.'
 provider: Coinbase
 page_status: current
-last_verified: '2026-11-21'
+last_verified: '2026-12-04'
 status: official-mcp
 can_place_orders: ['yes']
 approval_model: [separate-account]
@@ -146,6 +146,19 @@ Coinbase has two separate AI products. This page's other sections are about outs
 
 The launch post is dated 2026-06-16.[^cb-12] The Advisor page itself is undated. The wiki has not read Advisor's terms or how it handles the account permissions that outside agents use, so those are unknown.
 
+## What is Coinbase Wallet MCP?
+
+Wallet MCP is a second, separate way in. It connects an agent to a [self-custody wallet](../glossary.md#self-custody-wallet) (Coinbase Wallet) instead of a Coinbase account. Coinbase announced it on 2026-11-28.[^cb-14]
+
+- **What an agent can do.** Check balances and recent activity, trade and send tokens (plus perps and prediction markets in eligible regions), find and pay for [x402](../glossary.md#x402) services such as data providers, and use onchain apps through extensions, but only from your main balance.[^cb-14]
+- **Two ways to approve.** In approval mode, the agent prepares an action for your main wallet, and you review and sign it through an approval link. In agent-wallet mode, a separate wallet with its own balance and an expiring signing grant lets the agent act within spending limits you save, without control of your main wallet.[^cb-15] The blog says you can set daily limits and disconnect the agent at any time.[^cb-14]
+- **Limits.** You must save a spending limit before the agent can spend on its own; there is no starter allowance. The limit is in US dollars over a rolling 24-hour window and is shared across tools, apps and supported chains. Sends, token approvals, swaps and x402 payments count against it.[^cb-15]
+- **Topping up.** Moving USDC or ETH on Base from your main wallet to the agent wallet needs your signature through an approval link. The default cap is $100 equivalent per request.[^cb-15]
+- **Connecting.** The server is `https://wallet-mcp.coinbase.com`, added as a custom connector with OAuth sign-in. Coinbase's setup guide covers Claude, ChatGPT, Perplexity, Claude Code, Codex, Cursor and Hermes.[^cb-15][^cb-14]
+- **Responsibility.** Coinbase's legal note says AI agents may fail and that you assume full responsibility for your agent's trades.[^cb-14]
+
+Fees and the regions where the agent wallet is available are unknown.
+
 ## Which AI apps trade the most on Coinbase?
 
 On 2026-11-21 Coinbase posted its own chart of where Coinbase for Agents trading comes from, in a 15-second video.[^cb-13] It is Coinbase's own figure; the wiki has not checked it against any other data.[^cb-13] Shares are of [notional trading volume](../glossary.md#notional-volume) by [LLM client](../glossary.md#llm-client). Labels are as Coinbase shows them. The table is ordered by share.[^cb-13]
@@ -187,6 +200,7 @@ Every fact on this page links to a source card; "unknown" means no source we cit
 
 ## What changed on this page?
 
+- 2026-12-04: Added Wallet MCP, which connects an agent to a self-custody Coinbase Wallet, with per-transaction approval or a separate agent wallet with spending limits.[^cb-14][^cb-15]
 - 2026-11-21: Added Coinbase's own chart of which AI apps trade the most on Coinbase for Agents, 11/09 - 11/15.[^cb-13]
 - 2026-11-20: Added how Coinbase Advisor, Coinbase's own AI, differs from outside agents.[^cb-11][^cb-12]
 - 2026-11-19: Added how to connect Coinbase from each of the ten listed AI apps, how to revoke access, and the limits on a CLI API key.[^cb-09]
@@ -207,6 +221,8 @@ Every fact on this page links to a source card; "unknown" means no source we cit
 [^cb-06]: [Coinbase Developer Platform docs llms.txt](../sources/cb-06.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
 [^cb-12]: [System Update: Take control of your money with Coinbase](../sources/cb-12.md). Coinbase, official, retrieved 2026-11-20.
 [^cb-11]: [Coinbase Advisor](../sources/cb-11.md). Coinbase, official, retrieved 2026-11-20.
+[^cb-14]: [Coinbase for Agents adds support for self-custody wallets](../sources/cb-14.md). Coinbase, official, retrieved 2026-12-04.
+[^cb-15]: [Wallet MCP (Coinbase Developer Documentation)](../sources/cb-15.md). Coinbase Developer Platform, official, retrieved 2026-12-04.
 [^cb-13]: [Coinbase on X: "Which AI agent is the most popular on Coinbase?" (with video chart)](../sources/cb-13.md). Coinbase (@coinbase on X), official, retrieved 2026-11-21.
 [^cb-08]: [Coinbase’s new tool can help agents trade and pay for premium research - TechCrunch](../sources/cb-08.md). TechCrunch, third-party, retrieved 2026-11-12.
 

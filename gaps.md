@@ -3,7 +3,7 @@ type: gaps
 title: Gaps - what we do not know yet
 summary: 'Open questions the wiki cannot answer yet, ranked: missing agent terms, order limits, paper trading and more, from unknown fields and reader feedback.'
 page_status: current
-last_verified: '2026-11-29'
+last_verified: '2026-12-04'
 ---
 
 # Gaps
@@ -18,6 +18,7 @@ The biggest open questions are the brokers' agent terms and agreements, none of 
 2. **Limits.** IBKR AI Partition funding limits ("limits apply"),[^ib-02] Coinbase trade-size and spend rules (announced as coming soon at launch,[^cb-07] since documented as available with the amounts set by each user,[^cb-10] while whether auto-stop cancels open orders is unknown), Public's hosted server (whether it has the 0.11.0 order gate with limits and confirmation),[^pu-11] Scalable Capital order size and spend limits, and order rate limits for every provider.
 3. **Paper trading for agents** at Robinhood, Coinbase, IBKR, Webull Cloud MCP and Scalable Capital.
 4. **Order types** for Coinbase, Webull, IBKR, Public and Scalable Capital agent orders. Alpaca's are now documented for its Trading MCP server.[^al-09]
+   - **Public's 24/5 agent trading.** Which agents, assets and order types it covers, and whether agent limits differ outside regular hours, are not in Public's post.[^pu-17] See [Public](providers/public.md#can-an-ai-agent-trade-at-public).
 5. **IBKR Autonomous Trading asset list.** An independent review found IBKR's descriptions inconsistent.[^ib-03]
 6. **Primary statements from blockers.** The JPMorgan and Morgan Stanley evidence is from news reports.[^bl-01][^bl-02]
    - Citi's and Chase's own user agreements are now cited on [Banks and outside agents](personal-money/banks-and-outside-agents.md#what-do-the-citi-and-chase-user-agreements-say).[^ci-01][^jp-02] The day each changed is unknown. Bank of America, Citizens and PNC are known only from a TechCrunch report, and PNC's wording is unknown.[^tc-01]
@@ -43,7 +44,7 @@ The items below are not brokerage trades. They cover agents paying merchants, to
 - **Whether Chase's card block applies to agents that use ChatGPT Wallet.** The Wall Street Journal report on the block does not mention Wallet, and OpenAI's help page does not mention the block.[^bl-12][^oa-02]
 - **Whether ChatGPT Wallet runs on** Visa Intelligent Commerce or Mastercard Agent Pay. OpenAI names the networks as partners but not the programs.[^oa-01]
 - **Nous's own FCA status.** Nous names its FCA-regulated open banking provider, but no cited source says whether Nous itself is authorised or an appointed representative.[^ns-02]
-- **Merchant rules beyond eBay, United, Target and Booking.com**, and whether eBay, United or Booking.com grant permission to any agent today.[^eb-01][^ua-02][^tg-01][^bk-01]
+- **Merchant rules beyond eBay, United, Target, Booking.com and Gmarket**, and whether eBay, United or Booking.com grant permission to any agent today.[^eb-01][^ua-02][^tg-01][^bk-01]
 - **The airline, date and volume** in the live Mastercard Agent Pay flight purchase. The announcement names none of them.[^pm-17]
 - **Know Your Agent protocol.** The Monetary Authority of Singapore says it will facilitate one. Its speech gives no protocol text, date or participants, and no start date for its agentic money sandbox.[^ma-01]
 - **Amazon Bedrock AgentCore payments.** The list of AWS Regions and the prices are not in the pages read. The pages do not describe a per-purchase approval step beyond the session budget.[^aw-01][^aw-02][^aw-03] See [AgentCore payments](payments/agentcore-payments.md).
@@ -77,6 +78,14 @@ The items below are not brokerage trades. They cover agents paying merchants, to
 - **Final Cyber Week figures.** Forter, Adobe and HUMAN Security each measure something different (orders, U.S. online spend and clicks from AI services, and agent requests). None of them gives a total in dollars or an order count for agent shopping across the weekend, and Stripe's chief economist gives Link only as a run rate.[^ft-05][^ad-03][^hu-01][^sp-06]
 - **x402 Lightning scheme.** The `lnbtc` scheme describes a machine-to-machine invoice and preimage flow. It does not describe a person approving a payment.[^xf-01] See [x402](payments/x402.md).
 - **Liability for agent payments.** Deutsche Bundesbank's September 2026 Monthly Report names payments without a mandate, unwanted purchases and fraudulent merchants as cases that need clear liability agreements, and says that rules governing the consent, authorisation and authentication of payments are used to regulate liability.[^bb-01]
+- **New York's request for information on consumer agents.** Responses are due 16 February 2027. Whether any rule or guidance follows is unknown.[^nd-01] See [Mandates and data access](rails/mandates-and-data-access.md#what-are-new-yorks-regulator-and-a-us-senator-asking).
+- **Senator Gallego's questions to US bank regulators.** He asked for answers by 15 December 2026. Whether the agencies replied, and what they said, is unknown.[^rg-01]
+- **Whether agent payment protocols keep the payee intact.** A University of Notre Dame preprint, not peer reviewed, finds that none of the AP2, ACP, Visa TAP or x402 combinations it studied that carry a payee address protects it all the way to the wallet signature. Whether the protocol maintainers agree, or have changed anything, is unknown.[^sk-01] See [AP2 vs ACP vs x402](analyses/ap2-vs-acp-vs-x402.md#does-the-approved-payee-reach-the-wallet).
+- **EU banks and agent payments.** The European Banking Authority gives survey shares (14% working on agentic AI in payments) but names no bank and no product.[^ea-01]
+- **Coinbase Wallet MCP.** Fees, the regions where the agent wallet is available, and the full list of supported AI apps beyond those in the setup guide. The docs say there is no starter spending allowance; you set the limit.[^cb-14][^cb-15] See [Coinbase](providers/coinbase.md#what-is-coinbase-wallet-mcp).
+- **Tasklet agent purchases.** The countries, fees, and whether Link's purchase protections apply to Tasklet orders are not in the post.[^tk-01] See [Link wallet for agents](payments/link-wallet-for-agents.md#how-does-tasklet-buy-with-link).
+- **Gmarket and outside agents.** Which agents besides OpenAI's dots Gmarket has approved, and the agreed scope, are not in the release.[^gm-01]
+- **South Korea's agent payment framework.** The only source read is a machine-translated news report. KB Kookmin Bank's own release was not found, and the framework's details and pilot dates are unknown.[^kb-01]
 
 ## Unknown fields by provider
 
@@ -97,6 +106,7 @@ These cards are prior art or competing directories. They are leads only: use the
 [^cb-10]: [Coinbase for Agents introduces new Agent Controls](sources/cb-10.md). Coinbase, official, retrieved 2026-11-18.
 [^pu-11]: [Enforce preflight and user confirmation on every order — 0.11.0 (pull request 19)](sources/pu-11.md). Public.com (GitHub), official, retrieved 2026-11-18.
 [^al-09]: [Trading API MCP](sources/al-09.md). Alpaca Docs, official, retrieved 2026-11-19.
+[^pu-17]: [Public on X: "Update: AI Agents on Public can now trade 24/5."](sources/pu-17.md). Public (@public on X), official, retrieved 2026-12-04.
 [^ib-03]: [IBKR Autonomous Trading: What the AI Partition Lets an AI Trade Without Asking, Read Off IBKR's Pages — DeskTested](sources/ib-03.md). DeskTested, third-party, retrieved 2026-11-12.
 [^bl-01]: [JPMorgan blocks outside AI agents like Muse, Instinct from account access](sources/bl-01.md). CNBC, third-party, retrieved 2026-11-12.
 [^bl-02]: [Scoop: Unvetted AI agents are accessing U.S. bank accounts](sources/bl-02.md). Axios, third-party, retrieved 2026-11-12.
@@ -163,6 +173,15 @@ These cards are prior art or competing directories. They are leads only: use the
 [^sp-06]: [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest day yet for agentic shopping; Cyber Monday was 2nd"](sources/sp-06.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-12-02.
 [^xf-01]: [Scheme: exact on Bitcoin Lightning (lnbtc)](sources/xf-01.md). x402 Foundation, official, retrieved 2026-11-27.
 [^bb-01]: [Agentic payments: when payments learn to think](sources/bb-01.md). Deutsche Bundesbank, official, retrieved 2026-11-29.
+[^nd-01]: [Industry Letter: Request for Information Regarding Consumer-Facing Agentic AI](sources/nd-01.md). New York State Department of Financial Services, official, retrieved 2026-12-04.
+[^rg-01]: [Letter to the CFPB, OCC, FDIC and Federal Reserve on AI agent access to financial accounts](sources/rg-01.md). Office of US Senator Ruben Gallego, official, retrieved 2026-12-04.
+[^sk-01]: [SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets (arXiv preprint)](sources/sk-01.md). Shengwei You, Aditya Joshi, Andrey Kuehlkamp and Jarek Nabrzyski (University of Notre Dame), on arXiv, third-party, retrieved 2026-12-04.
+[^ea-01]: [EBA Innovation Trends Factsheet 2026](sources/ea-01.md). European Banking Authority, official, retrieved 2026-12-04.
+[^cb-14]: [Coinbase for Agents adds support for self-custody wallets](sources/cb-14.md). Coinbase, official, retrieved 2026-12-04.
+[^cb-15]: [Wallet MCP (Coinbase Developer Documentation)](sources/cb-15.md). Coinbase Developer Platform, official, retrieved 2026-12-04.
+[^tk-01]: [Give your agent a wallet](sources/tk-01.md). Tasklet, official, retrieved 2026-12-04.
+[^gm-01]: [“쇼핑비서로 더 편하게” G마켓, 챗GPT 기반 AI에이전트 ‘Dots’ 쇼핑 서비스 제공 (Gmarket offers shopping with ChatGPT-based AI agent Dots)](sources/gm-01.md). Shinsegae Group Newsroom (Gmarket), official, retrieved 2026-12-04.
+[^kb-01]: [KB Kookmin Bank Signs Agreement With KFTC to Build AI Agent Payment Ecosystem](sources/kb-01.md). Financial News (Korea), English edition, third-party, retrieved 2026-12-04.
 [^pa-01]: [GitHub - mphinance/awesome-broker-mcp: Which brokers can an AI actually trade through? A verified directory of broker MCP servers — official vs commun](sources/pa-01.md). mphinance (GitHub), third-party, retrieved 2026-11-12.
 [^pa-02]: [GitHub - BlockRunAI/awesome-finance-mcp: A curated list of MCP servers for AI finance agents · GitHub](sources/pa-02.md). BlockRunAI (GitHub), third-party, retrieved 2026-11-12.
 [^pa-05]: [GitHub - macoloye/awesome-finance-agent: A curated list of finance agent SDKs, MCP tools, wallet infrastructure, safeguards, simulation systems, and s](sources/pa-05.md). macoloye (GitHub), third-party, retrieved 2026-11-12.
