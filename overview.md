@@ -77,7 +77,7 @@ Personal AI agents now read people's bank and card data. Banks are pushing back.
 - [Providers](providers/README.md) lists the brokers covered, [comparisons](comparisons/README.md) put them side by side, [analyses](analyses/README.md) answer single questions, and [sources](sources/README.md) lists every outside page the wiki cites.
 - [Approval models](approval-models/README.md) explain who approves an agent's order.
 - [Build it](build/README.md) is for engineers and coding agents.
-- [What changed](changelog/README.md) (latest: [2026-12-04](changelog/2026-12-04.md); earlier: [2026-12-03](changelog/2026-12-03.md), [2026-12-02](changelog/2026-12-02.md), [2026-12-01](changelog/2026-12-01.md), [2026-11-30](changelog/2026-11-30.md), [2026-11-29](changelog/2026-11-29.md), [2026-11-27](changelog/2026-11-27.md), [2026-11-25](changelog/2026-11-25.md), [2026-11-23](changelog/2026-11-23.md), [2026-11-22](changelog/2026-11-22.md), [2026-11-21](changelog/2026-11-21.md), [2026-11-20](changelog/2026-11-20.md), [2026-11-19](changelog/2026-11-19.md), [2026-11-18](changelog/2026-11-18.md), [2026-11-17](changelog/2026-11-17.md), [2026-11-15](changelog/2026-11-15.md), [2026-11-14](changelog/2026-11-14.md), [2026-11-13](changelog/2026-11-13.md), [2026-11-12](changelog/2026-11-12.md)) and [gaps](gaps.md) show what is new and what is still unknown.
+- [What changed](changelog/README.md) (latest: [2026-12-06](changelog/2026-12-06.md); earlier: [2026-12-04](changelog/2026-12-04.md), [2026-12-03](changelog/2026-12-03.md), [2026-12-02](changelog/2026-12-02.md), [2026-12-01](changelog/2026-12-01.md), [2026-11-30](changelog/2026-11-30.md), [2026-11-29](changelog/2026-11-29.md), [2026-11-27](changelog/2026-11-27.md), [2026-11-25](changelog/2026-11-25.md), [2026-11-23](changelog/2026-11-23.md), [2026-11-22](changelog/2026-11-22.md), [2026-11-21](changelog/2026-11-21.md), [2026-11-20](changelog/2026-11-20.md), [2026-11-19](changelog/2026-11-19.md), [2026-11-18](changelog/2026-11-18.md), [2026-11-17](changelog/2026-11-17.md), [2026-11-15](changelog/2026-11-15.md), [2026-11-14](changelog/2026-11-14.md), [2026-11-13](changelog/2026-11-13.md), [2026-11-12](changelog/2026-11-12.md)) and [gaps](gaps.md) show what is new and what is still unknown.
 
 ## Sources
 
@@ -127,7 +127,7 @@ Personal AI agents now read people's bank and card data. Banks are pushing back.
 [^pm-08]: [Shared payment tokens - Stripe Documentation](sources/pm-08.md). Stripe Docs, official, retrieved 2026-11-12.
 [^pm-10]: [MCP server quickstart guide - PayPal Developer](sources/pm-10.md). PayPal Developer, official, retrieved 2026-11-12.
 [^pm-07]: [GitHub - agentic-commerce-protocol/agentic-commerce-protocol: The Agentic Commerce Protocol (ACP) is an interaction model and open standard for connec](sources/pm-07.md). ACP (GitHub), official, retrieved 2026-11-12.
-[^pm-15]: [x402 specification v2](sources/pm-15.md). x402 Foundation (GitHub), official, retrieved 2026-11-12.
+[^pm-15]: [x402 specification v2](sources/pm-15.md). x402 Foundation (GitHub), official, retrieved 2026-12-06.
 [^pm-13]: [AP2 - Agent Payments Protocol Documentation](sources/pm-13.md). AP2 Protocol, official, retrieved 2026-11-12.
 [^rh-09]: [Agentic Credit Card - Robinhood](sources/rh-09.md). Robinhood, official, retrieved 2026-11-19.
 [^aw-02]: [Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments](sources/aw-02.md). Amazon Web Services (AWS Machine Learning Blog), official, retrieved 2026-11-20.

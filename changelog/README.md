@@ -15,13 +15,14 @@ Every update to the wiki, newest first.
 |---|---|
 | Brokers | 8 |
 | Payment and money programs | 35 |
-| Source cards | 308 |
-| Official sources | 270 |
+| Source cards | 314 |
+| Official sources | 275 |
 | Broker fields still unknown | 19 of 96 |
 | Latest broker check | 2026-12-04 |
 
 ## Updates
 
+- [What changed: 2026-12-06](2026-12-06.md): A short history note on the x402 page: HTTP 402 in the web standard, who introduced x402 and the x402 Foundation, and what the specification says about retries.
 - [What changed: 2026-12-04](2026-12-04.md): New York's questions and UK good practice on consumer AI agents, a US senator's letter, dots on ChatGPT Plus worldwide and at Gmarket, Coinbase Wallet MCP, Tasklet, EU bank figures, a payee-check preprint, Public 24/5 agents and Korea.
 - [What changed: 2026-12-03](2026-12-03.md): A broker comparison that answers who lets AI agents trade and who approves each order, a new answer on whether ChatGPT, Grok or Claude can buy things for you, a side-by-side of Visa and Mastercard agent payments, and an overview line for Grok Bot.
 - [What changed: 2026-12-02](2026-12-02.md): Final holiday-weekend figures from Forter, Adobe, HUMAN Security and Stripe's chief economist, Mastercard and Krungthai Bank's bank-account payments for agents, Meta Muse in the UK, and Consumers International's framework on mandates and loyalty.

@@ -154,6 +154,9 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Adobe Digital Insights: spending on key dates, 2026](ad-01.md) | Adobe | official | 2026-11-30 |
 | [Adobe Digital Insights 2026 holiday shopping report](ad-02.md) | Adobe | official | 2026-11-30 |
 | [Adobe: U.S. Cyber Monday Hits Record $15.6 Billion Online with AI Traffic to Retail Sites Up 91% YoY](ad-03.md) | Adobe | official | 2026-12-02 |
+| [402 Payment Required](md-01.md) | MDN (Mozilla) | third-party | 2026-12-06 |
+| [RFC 2068, Hypertext Transfer Protocol -- HTTP/1.1 (section 10.4.3)](rf-01.md) | IETF (RFC Editor) | official | 2026-12-06 |
+| [RFC 9110, HTTP Semantics (section 15.5.3)](rf-02.md) | IETF (RFC Editor) | official | 2026-12-06 |
 | [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](pm-29.md) | Klarna and Adyen (Business Wire release on Klarna's investor site) | official | 2026-11-23 |
 | [Lianlian DigiTech Launches LianLian XCard](ll-01.md) | Lianlian DigiTech (PR Newswire) | official | 2026-11-27 |
 | [Lightspark Launches Agent Accounts for AI Agents to Make and Receive Payments](ls-01.md) | Lightspark (via GlobeNewswire) | official | 2026-11-20 |
@@ -216,8 +219,11 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [CORRECTING and REPLACING Visa Expands Agentic Ready to Help Scale Trusted AI Commerce Globally](pm-26.md) | Visa | official | 2026-11-20 |
 | [Walmart’s Black Friday Deals Continue. Meta’s Muse Can Now Shop Them, Too.](wm-01.md) | Walmart | official | 2026-11-25 |
 | [Making It Possible for Agents to Shop on Behalf of Customers](wm-02.md) | Walmart | official | 2026-11-25 |
+| [Introducing x402: a new standard for internet-native payments](cb-16.md) | Coinbase | official | 2026-12-06 |
+| [Linux Foundation is Launching the x402 Foundation and Welcoming the Contribution of the x402 Protocol](lf-01.md) | The Linux Foundation | official | 2026-12-06 |
+| [Linux Foundation Announces Operational Launch of x402 Foundation to Standardize Internet-Native Payments for AI Agents and Applications](lf-02.md) | The Linux Foundation | official | 2026-12-06 |
 | [GitHub - x402-foundation/x402: A payments protocol for the internet. Built on HTTP. · GitHub](pm-14.md) | x402 Foundation (GitHub) | official | 2026-11-12 |
-| [x402 specification v2](pm-15.md) | x402 Foundation (GitHub) | official | 2026-11-12 |
+| [x402 specification v2](pm-15.md) | x402 Foundation (GitHub) | official | 2026-12-06 |
 | [Scheme: exact on Bitcoin Lightning (lnbtc)](xf-01.md) | x402 Foundation | official | 2026-11-27 |
 
 ### Personal money agents

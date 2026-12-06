@@ -128,6 +128,7 @@ Every page in the wiki, generated from page headers.
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-12-06](changelog/2026-12-06.md) (current): A short history note on the x402 page: HTTP 402 in the web standard, who introduced x402 and the x402 Foundation, and what the specification says about retries.
 - [What changed: 2026-12-04](changelog/2026-12-04.md) (current): New York's questions and UK good practice on consumer AI agents, a US senator's letter, dots on ChatGPT Plus worldwide and at Gmarket, Coinbase Wallet MCP, Tasklet, EU bank figures, a payee-check preprint, Public 24/5 agents and Korea.
 - [What changed: 2026-12-03](changelog/2026-12-03.md) (current): A broker comparison that answers who lets AI agents trade and who approves each order, a new answer on whether ChatGPT, Grok or Claude can buy things for you, a side-by-side of Visa and Mastercard agent payments, and an overview line for Grok Bot.
 - [What changed: 2026-12-02](changelog/2026-12-02.md) (current): Final holiday-weekend figures from Forter, Adobe, HUMAN Security and Stripe's chief economist, Mastercard and Krungthai Bank's bank-account payments for agents, Meta Muse in the UK, and Consumers International's framework on mandates and loyalty.
@@ -155,7 +156,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (308)
+## Sources (314)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -224,6 +225,7 @@ Every page in the wiki, generated from page headers.
 | [cb-13](sources/cb-13.md): Coinbase on X: "Which AI agent is the most popular on Coinbase?" (with video chart) | Coinbase | Coinbase (@coinbase on X) | official | 2026-11-21 |
 | [cb-14](sources/cb-14.md): Coinbase for Agents adds support for self-custody wallets | Coinbase | Coinbase | official | 2026-12-04 |
 | [cb-15](sources/cb-15.md): Wallet MCP (Coinbase Developer Documentation) | Coinbase | Coinbase Developer Platform | official | 2026-12-04 |
+| [cb-16](sources/cb-16.md): Introducing x402: a new standard for internet-native payments | x402 | Coinbase | official | 2026-12-06 |
 | [cf-01](sources/cf-01.md): Cashfree Wallet | Cashfree Wallet | Cashfree | official | 2026-11-25 |
 | [cf-02](sources/cf-02.md): AgentPay MCP | Cashfree Wallet | Cashfree | official | 2026-11-25 |
 | [cf-03](sources/cf-03.md): AgentPay MCP Integration Guide | Cashfree Wallet | Cashfree | official | 2026-11-25 |
@@ -285,10 +287,13 @@ Every page in the wiki, generated from page headers.
 | [kr-01](sources/kr-01.md): MCP server - Kraken docs | Kraken | Kraken | official | 2026-11-19 |
 | [kr-02](sources/kr-02.md): kraken-cli - Kraken docs | Kraken | Kraken | official | 2026-11-19 |
 | [kr-03](sources/kr-03.md): GitHub - krakenfx/kraken-cli: Kraken CLI · GitHub | Kraken | Kraken (GitHub) | official | 2026-11-19 |
+| [lf-01](sources/lf-01.md): Linux Foundation is Launching the x402 Foundation and Welcoming the Contribution of the x402 Protocol | x402 | The Linux Foundation | official | 2026-12-06 |
+| [lf-02](sources/lf-02.md): Linux Foundation Announces Operational Launch of x402 Foundation to Standardize Internet-Native Payments for AI Agents and Applications | x402 | The Linux Foundation | official | 2026-12-06 |
 | [ll-01](sources/ll-01.md): Lianlian DigiTech Launches LianLian XCard | LianLian XCard | Lianlian DigiTech (PR Newswire) | official | 2026-11-27 |
 | [ls-01](sources/ls-01.md): Lightspark Launches Agent Accounts for AI Agents to Make and Receive Payments | Lightspark Agent Accounts | Lightspark (via GlobeNewswire) | official | 2026-11-20 |
 | [ls-02](sources/ls-02.md): Agent Accounts (Lightspark documentation) | Lightspark Agent Accounts | Lightspark (documentation) | official | 2026-11-20 |
 | [ma-01](sources/ma-01.md): Keynote address by the Managing Director of the Monetary Authority of Singapore at the Singapore FinTech Festival 2026 | Monetary Authority of Singapore (Know Your Agent) | Monetary Authority of Singapore | official | 2026-11-20 |
+| [md-01](sources/md-01.md): 402 Payment Required | HTTP 402 | MDN (Mozilla) | third-party | 2026-12-06 |
 | [mi-01](sources/mi-01.md): Trusted intelligence in banking, insurance, and capital markets: Six firms show how | BNY and Microsoft Treasury bill negotiation | Microsoft (Microsoft Cloud Blog) | official | 2026-11-20 |
 | [mi-02](sources/mi-02.md): Microsoft Ignite 2026: Empowering human ambition, intelligence and trust | BNY and Microsoft Treasury bill negotiation | Microsoft (Microsoft Source) | official | 2026-11-20 |
 | [mm-01](sources/mm-01.md): How Muse works with payments (Meta Help Center) | Meta Muse | Meta | official | 2026-11-18 |
@@ -356,7 +361,7 @@ Every page in the wiki, generated from page headers.
 | [pm-12](sources/pm-12.md): GitHub - google-agentic-commerce/AP2: Building a Secure and Interoperable Future for AI-Driven Payments. · GitHub | Google AP2 | Google (GitHub) | official | 2026-11-12 |
 | [pm-13](sources/pm-13.md): AP2 - Agent Payments Protocol Documentation | Google AP2 | AP2 Protocol | official | 2026-11-12 |
 | [pm-14](sources/pm-14.md): GitHub - x402-foundation/x402: A payments protocol for the internet. Built on HTTP. · GitHub | x402 | x402 Foundation (GitHub) | official | 2026-11-12 |
-| [pm-15](sources/pm-15.md): x402 specification v2 | x402 | x402 Foundation (GitHub) | official | 2026-11-12 |
+| [pm-15](sources/pm-15.md): x402 specification v2 | x402 | x402 Foundation (GitHub) | official | 2026-12-06 |
 | [pm-16](sources/pm-16.md): Visa Expands Agentic Ready to Help Scale Trusted AI Commerce Globally | Visa Intelligent Commerce | Visa | official | 2026-11-18 |
 | [pm-17](sources/pm-17.md): Travelport, Booked AI, Basis Theory, and Mastercard complete live end-to-end agentic flight purchase | Mastercard Agent Pay | Mastercard | official | 2026-11-18 |
 | [pm-18](sources/pm-18.md): Model Context Protocol (MCP) \| Stripe Documentation (Markdown version) | Stripe | Stripe Docs | official | 2026-11-19 |
@@ -401,6 +406,8 @@ Every page in the wiki, generated from page headers.
 | [ra-02](sources/ra-02.md): Cloudflare Radar BFCM 2026 official data feed | personal agents | Cloudflare | official | 2026-11-30 |
 | [ra-03](sources/ra-03.md): Cloudflare Radar BFCM 2026 page text: which personal agents appear | personal agents | Cloudflare | official | 2026-11-30 |
 | [ra-04](sources/ra-04.md): Cloudflare Radar Bots Directory: Grok Bot | personal agents | Cloudflare | official | 2026-11-30 |
+| [rf-01](sources/rf-01.md): RFC 2068, Hypertext Transfer Protocol -- HTTP/1.1 (section 10.4.3) | HTTP 402 | IETF (RFC Editor) | official | 2026-12-06 |
+| [rf-02](sources/rf-02.md): RFC 9110, HTTP Semantics (section 15.5.3) | HTTP 402 | IETF (RFC Editor) | official | 2026-12-06 |
 | [rg-01](sources/rg-01.md): Letter to the CFPB, OCC, FDIC and Federal Reserve on AI agent access to financial accounts | Agentic AI regulation | Office of US Senator Ruben Gallego | official | 2026-12-04 |
 | [rh-01](sources/rh-01.md): Onboarding an external agent \| Robinhood | Robinhood | Robinhood | official | 2026-11-19 |
 | [rh-02](sources/rh-02.md): Robinhood MCP Server: What 73 Tools and an OAuth Handshake Look Like Up Close — DeskTested | Robinhood | DeskTested | third-party | 2026-11-12 |

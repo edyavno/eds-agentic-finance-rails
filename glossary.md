@@ -3,7 +3,7 @@ type: guide
 title: Glossary
 summary: Short, plain-English definitions of recurring terms in this wiki, including MCP, OAuth, paper trading, payment tokens, open banking, and related agent-finance vocabulary.
 page_status: current
-last_verified: '2026-12-04'
+last_verified: '2026-12-06'
 ---
 
 # Glossary
@@ -177,6 +177,10 @@ Generative AI. Software that produces text, code, or other content in response t
 ## Greeks
 
 Standard measures of how an option's price may change as things such as the underlying price or time to expiration change.
+
+## HTTP 402 Payment Required
+
+An HTTP status code reserved "for future use" since the January 1997 HTTP/1.1 standard. The current HTTP standard still says only that. MDN says it was created for digital cash or micropayment systems and has no standard use convention. [x402](#x402) uses it so a server can ask a client to pay as part of a web request.[^rf-01][^rf-02][^md-01]
 
 ## Human in the loop
 
@@ -417,6 +421,9 @@ A protocol for paying for a resource as part of a web request, often used so an 
 [^cr-01]: [A Consumer-First Standard for AI Payments (Affirm and Consumer Reports case study)](sources/cr-01.md). Affirm and Consumer Reports, official, retrieved 2026-11-23.
 [^cn-02]: [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](sources/cn-02.md). Consumers International, official, retrieved 2026-12-02.
 [^aa-01]: [Aave MCP](sources/aa-01.md). Aave, official, retrieved 2026-11-23.
+[^rf-01]: [RFC 2068, Hypertext Transfer Protocol -- HTTP/1.1 (section 10.4.3)](sources/rf-01.md). IETF (RFC Editor), official, retrieved 2026-12-06.
+[^rf-02]: [RFC 9110, HTTP Semantics (section 15.5.3)](sources/rf-02.md). IETF (RFC Editor), official, retrieved 2026-12-06.
+[^md-01]: [402 Payment Required](sources/md-01.md). MDN (Mozilla), third-party, retrieved 2026-12-06.
 [^ma-01]: [Keynote address by the Managing Director of the Monetary Authority of Singapore at the Singapore FinTech Festival 2026](sources/ma-01.md). Monetary Authority of Singapore, official, retrieved 2026-11-20.
 [^sd-01]: [Know Your Human (KYH): Fraud prevention for agentic commerce](sources/sd-01.md). Sardine, official, retrieved 2026-11-20.
 [^aw-03]: [Amazon Bedrock AgentCore payments: Enable secure microtransaction payments for AI agents](sources/aw-03.md). Amazon Web Services (AgentCore Developer Guide), official, retrieved 2026-11-20.

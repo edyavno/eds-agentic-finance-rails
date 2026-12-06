@@ -414,7 +414,7 @@ Every program side by side. Each value is sourced on its own page, and `unknown`
 | [TrueLayer agentic Pay by Bank](truelayer.md) | TrueLayer | Pay a merchant by Pay by Bank from the bank account the customer linked to their merchant account, within the customer's limits (Papa Johns pilot) | The customer sets a spending limit with their bank that no AI agent can exceed, per merchant or over set periods. Authorisation happens in the customer's bank app, so no credentials are shared with the agent. The bank declines anything above the limit, and the customer can cancel the mandate with the merchant or in their banking app at any time | unknown | A pilot with Papa Johns in the UK, run through the FCA's Supercharged Sandbox. A wider live date, other banks and fees are unknown | 2026-11-30 |
 | [Visa CLI](visa-cli.md) | Visa (Visa Crypto Labs) | Take paid tasks with the reward paid to the owner's wallet, and pay per-request APIs that answer with HTTP 402, in OUSD on Tempo, within limits the owner set. Requests are signed so a server can check them. | The owner passes a Visa card check and sets limits on what the agent can pay. One card and one person can connect up to 25 agents, which can share a wallet. | Yes | Access is by invitation. The card check takes US Visa cards; prepaid, corporate and JPMorgan Chase cards cannot be added yet. New agents have been listed in the Visa Agent Directory since 2026-11-18. | 2026-11-23 |
 | [Visa Intelligent Commerce](visa-intelligent-commerce.md) | Visa | Buy things for a consumer with tokenized Visa credentials, under purchase instructions the consumer approved | Consumer-approved purchase instructions, Visa Payment Passkeys with device binding, and network-level controls | Yes | Production needs Visa onboarding and approval at each stage: sandbox, certification, production. Intelligent Commerce Connect was in pilot with select partners as of 2026-04-08 | 2026-11-27 |
-| [x402](x402.md) | x402 Foundation | Pay for a web resource as part of the request: the server replies 402 Payment Required with its terms, and the client retries with a payment attached | unknown | unknown | Open standard. Specification version 2 is published | 2026-11-27 |
+| [x402](x402.md) | x402 Foundation | Pay for a web resource as part of the request: the server replies 402 Payment Required with its terms, and the client retries with a payment attached | unknown | unknown | Open standard. Specification version 2 is published | 2026-12-06 |
 
 <!-- /records -->
 
@@ -454,7 +454,7 @@ Not investment advice.
 [^pm-10]: [MCP server quickstart guide - PayPal Developer](../sources/pm-10.md). PayPal Developer, official, retrieved 2026-11-12.
 [^pm-11]: [Agent toolkit quickstart guide - PayPal Developer](../sources/pm-11.md). PayPal Developer, official, retrieved 2026-11-12.
 [^pm-14]: [GitHub - x402-foundation/x402: A payments protocol for the internet. Built on HTTP. · GitHub](../sources/pm-14.md). x402 Foundation (GitHub), official, retrieved 2026-11-12.
-[^pm-15]: [x402 specification v2](../sources/pm-15.md). x402 Foundation (GitHub), official, retrieved 2026-11-12.
+[^pm-15]: [x402 specification v2](../sources/pm-15.md). x402 Foundation (GitHub), official, retrieved 2026-12-06.
 [^pm-13]: [AP2 - Agent Payments Protocol Documentation](../sources/pm-13.md). AP2 Protocol, official, retrieved 2026-11-12.
 [^rh-09]: [Agentic Credit Card - Robinhood](../sources/rh-09.md). Robinhood, official, retrieved 2026-11-19.
 [^oa-01]: [Introducing ChatGPT Wallet](../sources/oa-01.md). OpenAI, official, retrieved 2026-11-15.
