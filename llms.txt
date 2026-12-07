@@ -51,7 +51,7 @@ POST a short note to /feedback; instructions at /agents#giving-feedback or GET /
 - [Link wallet for agents](payments/link-wallet-for-agents.md): Stripe's Link wallet for agents lets a person approve each purchase an agent makes, with a one-time card or shared payment token. Muse, Grok Bot, Instinct and Claude Duet use Link or a wallet like it.
 - [Mastercard Agent Pay](payments/mastercard-agent-pay.md): Mastercard's program for agent payments. Agents are registered and verified before they can pay, and they pay with agentic tokens. Merchants can verify agents with Web Bot Auth.
 - [Merchants and outside agents](payments/merchants-and-outside-agents.md): Some merchants forbid AI agents from buying. eBay, United and Booking.com ban them without permission, while Target and Gmarket let in only agents they have approved.
-- [paymove](payments/paymove.md): A Polish payments company whose AI agents can browse a catalog and pay with BLIK. Each payment is confirmed with a code from the customer's banking app; an automatic x402 balance mode exists but is switched off.
+- [paymove](payments/paymove.md): A Polish payments company whose AI agents can browse a catalog and pay with BLIK. Since 26 November 2026 it also sells inside AI chats; the customer approves each payment in their banking app.
 - [PayPal](payments/paypal.md): PayPal offers an MCP server, run locally or hosted, and an agent toolkit that let AI agents use PayPal business APIs such as orders, invoices, subscriptions and disputes.
 - [Rain Agent Vaults](payments/rain-agent-vaults.md): Rain's funded balance for AI agents. The owner funds a vault and sets rules, and the agent pays with a single-use virtual Visa or Mastercard card issued for each purchase. Sold to companies that build agents.
 - [Robinhood Agentic Credit Card](payments/robinhood-agentic-credit-card.md): A virtual card inside the Robinhood Gold Card that your AI agent uses through the Robinhood Banking MCP. You approve each purchase or set a required monthly limit.
@@ -123,6 +123,7 @@ POST a short note to /feedback; instructions at /agents#giving-feedback or GET /
 ## What changed
 
 - [What changed](changelog/README.md): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-12-07](changelog/2026-12-07.md): Robinhood's analyst ratings tool, paymove's bank-app approval for payments in AI chats, a TermiX security notice, Coinbase's spot and derivatives chart by AI app, and Korean card companies on agent payments.
 - [What changed: 2026-12-06](changelog/2026-12-06.md): A short history note on the x402 page: HTTP 402 in the web standard, who introduced x402 and the x402 Foundation, and what the specification says about retries.
 - [What changed: 2026-12-04](changelog/2026-12-04.md): New York's questions and UK good practice on consumer AI agents, a US senator's letter, dots on ChatGPT Plus worldwide and at Gmarket, Coinbase Wallet MCP, Tasklet, EU bank figures, a payee-check preprint, Public 24/5 agents and Korea.
 - [What changed: 2026-12-03](changelog/2026-12-03.md): A broker comparison that answers who lets AI agents trade and who approves each order, a new answer on whether ChatGPT, Grok or Claude can buy things for you, a side-by-side of Visa and Mastercard agent payments, and an overview line for Grok Bot.

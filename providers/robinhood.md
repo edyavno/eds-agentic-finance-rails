@@ -5,7 +5,7 @@ title: Robinhood
 summary: Remote Trading MCP with OAuth. Agents read all Robinhood accounts but trade only in a dedicated agentic (MCP) account; per-order approval is an optional toggle.
 provider: Robinhood
 page_status: current
-last_verified: '2026-11-19'
+last_verified: '2026-12-07'
 status: official-mcp
 can_place_orders: ['yes']
 approval_model: [separate-account, per-order-confirm]
@@ -73,6 +73,7 @@ TechCrunch's launch coverage on 2026-05-27 described a dedicated pre-loaded bala
 - **Endpoint:** `https://agent.robinhood.com/mcp/trading`, added as a remote HTTP MCP server, for example `claude mcp add robinhood-trading --transport http https://agent.robinhood.com/mcp/trading`.[^rh-01]
 - **Auth:** [OAuth](../glossary.md#oauth). The [protected-resource metadata](../glossary.md#protected-resource-metadata) names the same URL as resource and authorization server, uses [bearer tokens](../glossary.md#bearer-token) in the header, and lists one [scope](../glossary.md#scopes), `internal`.[^rh-13] An independent test on 2026-09-05 reported OAuth 2.0 with [PKCE](../glossary.md#pkce), [dynamic client registration](../glossary.md#dynamic-client-registration), and 73 tools on that date.[^rh-02]
 - **Tool list:** Robinhood publishes tool tables per category, including trade-approval tools such as `get_trade_approvals` and `decline_trade_approval`.[^rh-04] The tables now also list scanner, alert, advanced-order and banking tools, such as `place_advanced_order`.[^rh-04]
+- **Analyst ratings tool:** Robinhood announced on 2026-12-04 that your agent can now surface analyst price targets and Buy/Hold/Sell ratings.[^rh-14] The tool table lists a new market-data tool, `get_equity_analyst_ratings`, "Get analyst price targets and Buy/Hold/Sell ratings", marked available to both the built-in agent and external agents.[^rh-04] Robinhood's video says the ratings are informational only and not a recommendation, and that "Buy" counts Buy and Overweight ratings, "Hold" counts Hold ratings and "Sell" counts Sell and Underweight ratings.[^rh-14]
 - **Account boundary:** read access spans all accounts; trading is limited to the agentic account.[^rh-01]
 
 ## What guardrails and risks apply at Robinhood?
@@ -122,11 +123,13 @@ If the connection misbehaves, Robinhood says to disconnect and reconnect the Tra
 - [Paper trading](../glossary.md#paper-trading) or [sandbox](../glossary.md#sandbox) for agents: unknown.
 - Order size and rate limits: unknown.
 - The agentic account agreement and disclosure text: not yet reviewed here.
+- Which company supplies the analyst ratings. Robinhood's video says only that they come from "third party market data providers", and names none.[^rh-14]
 
 Every fact on this page links to a source card; "unknown" means no source we cite confirms it.
 
 ## What changed on this page?
 
+- 2026-12-07: Added the new `get_equity_analyst_ratings` tool, from Robinhood's tool table and its 2026-12-04 post.[^rh-04][^rh-14]
 - 2026-11-19: Added how to connect from each AI app Robinhood lists, the MCP account requirements, where to change Trade approvals, and the crypto account rules.[^rh-01][^rh-04]
 - 2026-11-14: Added official product and support pages on built-in Agents, Agent Apps and Agent Loops, plus TechCrunch launch coverage and the site llms.txt index.[^rh-05][^rh-08][^rh-12][^rh-11][^rh-06]
 - 2026-11-12: First version of this page.
@@ -136,13 +139,14 @@ Every fact on this page links to a source card; "unknown" means no source we cit
 [^rh-01]: [Onboarding an external agent - Robinhood](../sources/rh-01.md). Robinhood, official, retrieved 2026-11-19.
 [^rh-13]: [Robinhood Trading MCP: OAuth protected-resource metadata](../sources/rh-13.md). Robinhood (endpoint metadata), official, retrieved 2026-11-12.
 [^rh-10]: [Robinhood is Now Open to Agents](../sources/rh-10.md). Robinhood, official, retrieved 2026-11-19.
-[^rh-04]: [Trading with your agent - Robinhood](../sources/rh-04.md). Robinhood, official, retrieved 2026-11-19.
+[^rh-04]: [Trading with your agent - Robinhood](../sources/rh-04.md). Robinhood, official, retrieved 2026-12-07.
 [^rh-07]: [Robinhood Agents overview - Robinhood](../sources/rh-07.md). Robinhood, official, retrieved 2026-11-12.
 [^rh-05]: [Robinhood Agents - Build Your AI Trading Agent](../sources/rh-05.md). Robinhood, official, retrieved 2026-11-12.
 [^rh-12]: [Agent apps - Robinhood](../sources/rh-12.md). Robinhood, official, retrieved 2026-11-12.
 [^rh-08]: [Setting up an agent - Robinhood](../sources/rh-08.md). Robinhood, official, retrieved 2026-11-12.
 [^rh-11]: [Robinhood now lets your AI agents trade stocks - TechCrunch](../sources/rh-11.md). TechCrunch, third-party, retrieved 2026-11-12.
 [^rh-02]: [Robinhood MCP Server: What 73 Tools and an OAuth Handshake Look Like Up Close — DeskTested](../sources/rh-02.md). DeskTested, third-party, retrieved 2026-11-12.
+[^rh-14]: [Robinhood on X: "See what the analysts think, without leaving your chat."](../sources/rh-14.md). Robinhood (@RobinhoodApp on X), official, retrieved 2026-12-07.
 [^rh-06]: [robinhood.com llms.txt](../sources/rh-06.md). Robinhood, official, retrieved 2026-11-19.
 [^rh-09]: [Agentic Credit Card - Robinhood](../sources/rh-09.md). Robinhood, official, retrieved 2026-11-19.
 

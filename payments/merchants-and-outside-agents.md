@@ -3,7 +3,7 @@ type: payment
 title: Merchants and outside agents
 summary: Some merchants forbid AI agents from buying. eBay, United and Booking.com ban them without permission, while Target and Gmarket let in only agents they have approved.
 page_status: current
-last_verified: '2026-12-04'
+last_verified: '2026-12-07'
 ---
 
 # Merchants and outside agents
@@ -20,6 +20,7 @@ An agent that can pay still needs the merchant to accept it. Some merchants now 
 - **Booking.com** bars automated assistants, including AI-powered assistants, from its platform without its prior express written permission, and does not authorize them to make bookings.[^bk-01]
 - **Walmart** runs its own [Agent Gateway](../glossary.md#agent-gateway-walmart). From 2026-11-24, Meta's [Muse](../personal-money/meta-muse.md) can shop Walmart through it, under an [Agent Profile](../glossary.md#agent-profile) the shopper sets in their Walmart account, including a spending limit and purchase approvals.[^wm-01][^wm-02]
 - **Gmarket**, a Korean marketplace, lets OpenAI's [dots](../personal-money/openai-dots.md) shop and pay on its site, and allows only pre-approved AI agents, within an agreed scope.[^gm-01]
+- In South Korea, a news report says nine card companies met on 2 December about card payments made through AI agent services, including Pickle, and agreed no countermeasures. See [below](#what-do-card-companies-in-korea-say-about-agent-card-payments).[^et-01]
 - Payment programs are trying to make agents easier to accept. OpenAI warns that some sites may block agent purchases by accident, and asks merchants to recognize signed agent requests with [Web Bot Auth](../glossary.md#web-bot-auth).[^oa-01]
 - Sardine, a fraud-prevention company, says merchants decline legitimate agent purchases because agents look like bots, and proposes Know Your Human to fix it. These are Sardine's own claims.[^sd-01] See [Sardine below](#what-does-sardine-say-about-agent-checkouts).
 - Holiday-traffic reports from Cloudflare Radar and Forter describe how much personal-agent shopping they are seeing. The figures change, and Forter's are its own vendor-reported numbers. See [holiday traffic](#what-do-holiday-traffic-reports-say-about-personal-agents).
@@ -83,7 +84,21 @@ Some platforms now let merchants choose to sell through agents.
 
 - **Shopify.** Since 2026-11-23, Shopify's agentic checkout, formerly called direct checkout, lets AI agents buy a store's products for shoppers through its Shopify checkout, now including ChatGPT. For eligible stores it is on by default when Manage for me or Automatically enable new channels is on, and existing opt-outs still apply. Merchants can turn it off in ChatGPT settings in Agentic Storefronts.[^sh-01] Which protocol it uses and which stores are eligible are unknown.
 - **Gmarket.** On 2026-12-03 Gmarket said it lets OpenAI's dots check out on its site with the customer's saved address and payment method, when the customer asks. It admits only pre-approved agents.[^gm-01]
+- **paymove.** Since 2026-11-26, paymove, a payment company registered in Poland, says businesses can sell and take payments inside an AI assistant's chat. It says the customer approves every payment in their banking app, the payment code never goes into the chat, and a business pays EUR 0 a month and 1.29% per transaction. Which banks, countries and assistants work is unknown. See [paymove](paymove.md#what-did-paymove-launch-on-26-november-2026).[^pv-03]
 - **AWS.** Since 2026-11-29, AgentCore payments lets developers add checkout to shopping agents through Stripe, PayPal and Amazon Pay, with merchants staying the merchant of record. See [AgentCore payments](agentcore-payments.md).[^aw-04]
+
+## What do card companies in Korea say about agent card payments?
+
+A news report from Korea's Electronic Times, published 2026-12-03, says the Credit Finance Association met nine card companies on 2 December about card payments made through AI agent services, including an agent called Pickle.[^et-01] Everything in this section is that report's account. It is not a primary source, and the wiki found no statement from the association or from Pickle.[^et-01]
+
+- The report says Pickle is an AI agent that makes reservations, manages schedules and shops for users. It reportedly "recorded 400,000 monthly users just one month after its launch". The wiki has no other source for that number.[^et-01]
+- The report says participants discussed the chance of payment errors, consumer protection and who bears responsibility for payments. The meeting produced no concrete countermeasures, such as banning card payments through agent services.[^et-01]
+- An industry official is quoted saying the card industry can decide its course of action "once financial authorities issue guidelines".[^et-01]
+- The report says card payments made through agent services conflict with the principle, under the Specialized Credit Finance Business Act, that cardholders must make payments themselves. It says merchants cannot tell whether a person or an AI made a card payment.[^et-01]
+- The report says Pickle enters a password provided by the user to complete a payment, which it says makes it hard to conclude that the cardholder's identity was verified.[^et-01]
+- The report also says e-commerce platforms such as Coupang and Musinsa have moved to block access by AI agents. The wiki has no other source for those moves.[^et-01]
+
+Any guidance from Korean financial authorities, any action by the card companies, and Pickle's own account are unknown.
 
 ## Related
 
@@ -106,6 +121,7 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^wm-01]: [Walmart’s Black Friday Deals Continue. Meta’s Muse Can Now Shop Them, Too.](../sources/wm-01.md). Walmart, official, retrieved 2026-11-25.
 [^wm-02]: [Making It Possible for Agents to Shop on Behalf of Customers](../sources/wm-02.md). Walmart, official, retrieved 2026-11-25.
 [^gm-01]: [“쇼핑비서로 더 편하게” G마켓, 챗GPT 기반 AI에이전트 ‘Dots’ 쇼핑 서비스 제공 (Gmarket offers shopping with ChatGPT-based AI agent Dots)](../sources/gm-01.md). Shinsegae Group Newsroom (Gmarket), official, retrieved 2026-12-04.
+[^et-01]: [Exclusive: Card firms struggle to address AI Pickle payment security concerns](../sources/et-01.md). Electronic Times (Korea), English edition, third-party, retrieved 2026-12-07.
 [^oa-01]: [Introducing ChatGPT Wallet](../sources/oa-01.md). OpenAI, official, retrieved 2026-11-15.
 [^sd-01]: [Know Your Human (KYH): Fraud prevention for agentic commerce](../sources/sd-01.md). Sardine, official, retrieved 2026-11-20.
 [^bl-12]: [AI bots are using credit cards. Banks are racing to keep up. (The Wall Street Journal, via Mint)](../sources/bl-12.md). The Wall Street Journal (syndicated on Mint), third-party, retrieved 2026-11-19.
@@ -117,6 +133,7 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^ft-05]: [Cyber Week 2026: What AI Shopping Agents Did at Checkout](../sources/ft-05.md). Forter, official, retrieved 2026-12-02.
 [^hu-01]: [How AI Agents Shopped on Black Friday and Cyber Monday](../sources/hu-01.md). HUMAN Security, official, retrieved 2026-12-02.
 [^sh-01]: [Manage agentic checkout for ChatGPT](../sources/sh-01.md). Shopify, official, retrieved 2026-11-30.
+[^pv-03]: [Paymove Agentic Commerce launch: what we showed on 26 November 2026](../sources/pv-03.md). Paymove, official, retrieved 2026-12-07.
 [^aw-04]: [Amazon Bedrock AgentCore payments now supports agentic e-commerce](../sources/aw-04.md). Amazon Web Services, official, retrieved 2026-11-30.
 
 ---

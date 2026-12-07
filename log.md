@@ -394,3 +394,12 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 - Added a short history subsection to payments/x402.md, cited from primary sources retrieved on 2026-12-06.
 - New source cards: rf-01 (RFC 2068 section 10.4.3), rf-02 (RFC 9110 section 15.5.3), md-01 (MDN 402 Payment Required), cb-16 (Coinbase introducing x402, 6 May 2025), lf-01 (Linux Foundation launching the x402 Foundation, 2 April 2026), lf-02 (Linux Foundation operational launch, 14 July 2026). Re-retrieved pm-15 (x402 specification v2); fingerprint unchanged; added short quotes.
 - Edited: payments/x402.md, glossary.md (HTTP 402 Payment Required), overview.md (latest changelog link), changelog/2026-12-06.md.
+
+## [2026-12-07] ingest | Monday ingestion: Robinhood analyst ratings, paymove in AI chats, TermiX notice, Coinbase spot and derivatives chart, Korean card companies
+- Edward picked items 1, 2, 3, 4 and 7 from the Monday list. Each source was read in full on 2026-12-07.
+- New source cards: rh-14 (Robinhood's X post, 4 December, with the video's disclosure screen read from the video), pv-03 (paymove launch post), tx-01 and tx-02 (TermiX's own X posts, 6 December), cb-17 (Coinbase Developer Platform's X post with the spot and derivatives chart, read from the image), et-01 (Electronic Times, Korea, English edition, news report). Re-retrieved rh-04 (Robinhood support article); one short quote swapped for the new analyst ratings tool line.
+- paymove already had a page (payments/paymove.md); it was updated rather than a new page created. The endpoint, previously unknown, is now given from paymove's own post.
+- TermiX: one bullet only, from TermiX's own posts; loss and wallet counts quoted by other accounts on X are not used, because TermiX's posts do not state them.
+- Coinbase chart: the image prints no values, so the page gives above or below average only.
+- Korean card companies: everything attributed to the news report, including the 400,000 monthly users.
+- Edited: providers/robinhood.md, providers/coinbase.md, payments/paymove.md, payments/merchants-and-outside-agents.md, approval-models/README.md, rails/mandates-and-data-access.md, rails/local-mcp-and-cli.md, rails/agent-payments.md, gaps.md, glossary.md (derivatives, seed phrase, spot trading), overview.md (latest changelog link), changelog/2026-12-07.md.

@@ -5,7 +5,7 @@ title: Coinbase
 summary: 'Coinbase for Agents: a remote MCP with OAuth for allowlisted clients, or a local CLI with an API key. Coinbase enforces trade limits, and a dedicated portfolio is optional.'
 provider: Coinbase
 page_status: current
-last_verified: '2026-12-04'
+last_verified: '2026-12-07'
 status: official-mcp
 can_place_orders: ['yes']
 approval_model: [separate-account]
@@ -186,6 +186,26 @@ The shares add up to 100%.[^cb-13]
 
 Coinbase's post says Grok Bot is the most popular AI agent on Coinbase "for now", that Claude, ChatGPT and custom setups are catching up fast, and that volume on Coinbase for Agents keeps hitting all-time highs.[^cb-13] The post gives no earlier weeks to compare, so how fast any share is changing is unknown.
 
+## How do Coinbase for Agents users split spot and derivatives trading?
+
+On 2026-12-04 Coinbase's developer account posted a second chart, this one of [spot](../glossary.md#spot-trading) versus [derivatives](../glossary.md#derivatives) trading per user, by AI app.[^cb-17] It is Coinbase's own chart; the wiki has not checked it against any other data.[^cb-17] Coinbase says "Derivatives" here means futures and perps.[^cb-17]
+
+Both axes are multiples of the overall average user on a log scale, so 1x is the average.[^cb-17] The chart prints no number for any app. The table below says only where each app sits against the average, as read from the image; exact multiples are unknown.[^cb-17]
+
+| AI app | Spot trading per user | Derivatives trading per user | Sources |
+|---|---|---|---|
+| Claude Code | Above average | Above average, the highest on the chart | [^cb-17] |
+| Claude | Below average | Above average | [^cb-17] |
+| Codex | Below average | Above average | [^cb-17] |
+| Muse | Below average | Above average | [^cb-17] |
+| Grok Bot | A little above average | About average | [^cb-17] |
+| Grok | Above average | Below average | [^cb-17] |
+| Custom CLI | Above average | Below average | [^cb-17] |
+| ChatGPT | Below average | Below average | [^cb-17] |
+| Perplexity | Below average | Below average | [^cb-17] |
+
+Coinbase's post says Claude Code users trade everything, and a lot of it; Claude, Codex and Muse traders go for derivatives; and Grok Bot, Grok and Custom CLI traders lean spot.[^cb-17] The post uses the word "harness" for the AI app.[^cb-17] The chart's data period is 8/24 to 11/30, with no year shown. That is a different period from the 11/09 - 11/15 shares above, so the two charts should not be set side by side as one trend.[^cb-17][^cb-13]
+
 ## What is still unknown about Coinbase?
 
 - Order types: unknown.
@@ -193,6 +213,7 @@ Coinbase's post says Grok Bot is the most popular AI agent on Coinbase "for now"
 - [Paper trading](../glossary.md#paper-trading) for the consumer agent product: unknown. A news report's "separate sandbox" describes running the agent outside the main account, which reads like the isolated portfolio rather than paper trading.[^cb-08]
 - Agent terms of use: not yet reviewed here.
 - Advisor's terms, its price after the beta, and countries beyond the US: unknown.[^cb-11]
+- The exact multiples behind the spot and derivatives chart, the number of users per app, and the year of its 8/24 to 11/30 period (2026 is inferred from the post date).[^cb-17]
 - Dollar totals behind the 11/09 - 11/15 shares, the year shown on the chart (2026 is inferred), and shares for any other week.[^cb-13]
 - Plan, country and workspace availability for most of the ten listed apps: unknown. Coinbase says only that the official ChatGPT plugin is currently for US Coinbase users, and that availability also depends on your ChatGPT account and workspace.[^cb-09]
 
@@ -200,6 +221,7 @@ Every fact on this page links to a source card; "unknown" means no source we cit
 
 ## What changed on this page?
 
+- 2026-12-07: Added Coinbase's 2026-12-04 chart of spot and derivatives trading per user, by AI app, next to the 11/09 - 11/15 shares.[^cb-17]
 - 2026-12-04: Added Wallet MCP, which connects an agent to a self-custody Coinbase Wallet, with per-transaction approval or a separate agent wallet with spending limits.[^cb-14][^cb-15]
 - 2026-11-21: Added Coinbase's own chart of which AI apps trade the most on Coinbase for Agents, 11/09 - 11/15.[^cb-13]
 - 2026-11-20: Added how Coinbase Advisor, Coinbase's own AI, differs from outside agents.[^cb-11][^cb-12]
@@ -224,6 +246,7 @@ Every fact on this page links to a source card; "unknown" means no source we cit
 [^cb-14]: [Coinbase for Agents adds support for self-custody wallets](../sources/cb-14.md). Coinbase, official, retrieved 2026-12-04.
 [^cb-15]: [Wallet MCP (Coinbase Developer Documentation)](../sources/cb-15.md). Coinbase Developer Platform, official, retrieved 2026-12-04.
 [^cb-13]: [Coinbase on X: "Which AI agent is the most popular on Coinbase?" (with video chart)](../sources/cb-13.md). Coinbase (@coinbase on X), official, retrieved 2026-11-21.
+[^cb-17]: [Coinbase Developer Platform on X: "Agentic trading varies by harness." (spot vs. derivatives chart)](../sources/cb-17.md). Coinbase Developer Platform (@CoinbaseDev on X), official, retrieved 2026-12-07.
 [^cb-08]: [Coinbase’s new tool can help agents trade and pay for premium research - TechCrunch](../sources/cb-08.md). TechCrunch, third-party, retrieved 2026-11-12.
 
 ---

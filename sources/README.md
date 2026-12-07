@@ -48,6 +48,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Coinbase on X: "Which AI agent is the most popular on Coinbase?" (with video chart)](cb-13.md) | Coinbase (@coinbase on X) | official | 2026-11-21 |
 | [Coinbase for Agents adds support for self-custody wallets](cb-14.md) | Coinbase | official | 2026-12-04 |
 | [Wallet MCP (Coinbase Developer Documentation)](cb-15.md) | Coinbase Developer Platform | official | 2026-12-04 |
+| [Coinbase Developer Platform on X: "Agentic trading varies by harness." (spot vs. derivatives chart)](cb-17.md) | Coinbase Developer Platform (@CoinbaseDev on X) | official | 2026-12-07 |
 | [Interactive Brokers AI Hub](ib-01.md) | Interactive Brokers | official | 2026-11-12 |
 | [Interactive Brokers Introduces Autonomous Trading](ib-02.md) | Interactive Brokers | official | 2026-11-12 |
 | [IBKR Autonomous Trading: What the AI Partition Lets an AI Trade Without Asking, Read Off IBKR's Pages — DeskTested](ib-03.md) | DeskTested | third-party | 2026-11-12 |
@@ -75,7 +76,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [24/5: The basics](pu-18.md) | Public.com Help Center | official | 2026-12-04 |
 | [Onboarding an external agent \| Robinhood](rh-01.md) | Robinhood | official | 2026-11-19 |
 | [Robinhood MCP Server: What 73 Tools and an OAuth Handshake Look Like Up Close — DeskTested](rh-02.md) | DeskTested | third-party | 2026-11-12 |
-| [Trading with your agent \| Robinhood](rh-04.md) | Robinhood | official | 2026-11-19 |
+| [Trading with your agent \| Robinhood](rh-04.md) | Robinhood | official | 2026-12-07 |
 | [Robinhood Agents \| Build Your AI Trading Agent](rh-05.md) | Robinhood | official | 2026-11-12 |
 | [robinhood.com llms.txt](rh-06.md) | Robinhood | official | 2026-11-19 |
 | [Robinhood Agents overview \| Robinhood](rh-07.md) | Robinhood | official | 2026-11-12 |
@@ -84,6 +85,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Robinhood now lets your AI agents trade stocks \| TechCrunch](rh-11.md) | TechCrunch | third-party | 2026-11-12 |
 | [Agent apps \| Robinhood](rh-12.md) | Robinhood | official | 2026-11-12 |
 | [Robinhood Trading MCP: OAuth protected-resource metadata](rh-13.md) | Robinhood (endpoint metadata) | official | 2026-11-12 |
+| [Robinhood on X: "See what the analysts think, without leaving your chat."](rh-14.md) | Robinhood (@RobinhoodApp on X) | official | 2026-12-07 |
 | [How do I connect to Scalable MCP? \| Scalable Capital Help Center](sc-01.md) | Scalable Capital Help Center | official | 2026-11-19 |
 | [What can my AI assistant do with the Scalable MCP? \| Scalable Capital Help Center](sc-02.md) | Scalable Capital Help Center | official | 2026-11-19 |
 | [How are orders approved and protected when using Scalable MCP? \| Scalable Capital Help Center](sc-03.md) | Scalable Capital Help Center | official | 2026-11-19 |
@@ -186,6 +188,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Solana Foundation Launches Pay.sh in Collaboration with Google Cloud](so-01.md) | Solana Foundation | official | 2026-11-23 |
 | [AI Payments](pv-01.md) | paymove | official | 2026-11-27 |
 | [paymove for agents](pv-02.md) | paymove | official | 2026-11-27 |
+| [Paymove Agentic Commerce launch: what we showed on 26 November 2026](pv-03.md) | Paymove | official | 2026-12-07 |
 | [MCP server quickstart guide \| PayPal Developer](pm-10.md) | PayPal Developer | official | 2026-11-12 |
 | [Agent toolkit quickstart guide \| PayPal Developer](pm-11.md) | PayPal Developer | official | 2026-11-12 |
 | [Agent Ready overview \| PayPal Developer](pm-32.md) | PayPal Developer | official | 2026-11-23 |
@@ -389,10 +392,13 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](ft-01.md) | Forter | official | 2026-11-27 |
 | [Cyber Week 2026: What AI Shopping Agents Did at Checkout](ft-05.md) | Forter | official | 2026-12-02 |
 | [How AI Agents Shopped on Black Friday and Cyber Monday](hu-01.md) | HUMAN Security | official | 2026-12-02 |
+| [Exclusive: Card firms struggle to address AI Pickle payment security concerns](et-01.md) | Electronic Times (Korea), English edition | third-party | 2026-12-07 |
 | [Personal agents are shopping this holiday season](ra-01.md) | Cloudflare | official | 2026-11-27 |
 | [Cloudflare Radar BFCM 2026 official data feed](ra-02.md) | Cloudflare | official | 2026-11-30 |
 | [Cloudflare Radar BFCM 2026 page text: which personal agents appear](ra-03.md) | Cloudflare | official | 2026-11-30 |
 | [Cloudflare Radar Bots Directory: Grok Bot](ra-04.md) | Cloudflare | official | 2026-11-30 |
+| [TermiX on X: "TermiX Security Update — Quant Services Paused"](tx-01.md) | TermiX (@termix_ai on X) | official | 2026-12-07 |
+| [TermiX on X: "TermiX Skills Security Alert"](tx-02.md) | TermiX (@termix_ai on X) | official | 2026-12-07 |
 | [Make Holiday Shopping Agent-Ready with Visa TAP](ak-01.md) | Akamai | official | 2026-11-25 |
 
 ### Trading

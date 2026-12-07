@@ -88,6 +88,8 @@ Two US requests for answers came out in the same week. Neither is a rule.
 
 In South Korea, a news report says 17 organizations, including KB Kookmin Bank and the national payments clearing institute, plan to verify agents' identities and the scope of authority customers delegate to them. See [Agent identity](agent-identity.md#what-is-know-your-agent).[^kb-01]
 
+A second Korean news report, from 2026-12-03, says the Credit Finance Association met nine card companies on 2 December about card payments made through AI agent services, including an agent called Pickle. It says they discussed payment errors, consumer protection and who bears responsibility, agreed no countermeasures, and want financial authorities to issue guidelines first. It also says agent card payments conflict with the principle, under the Specialized Credit Finance Business Act, that cardholders must make payments themselves. This is a news report only; no statement from the association was found. See [Merchants and outside agents](../payments/merchants-and-outside-agents.md#what-do-card-companies-in-korea-say-about-agent-card-payments).[^et-01]
+
 ## What does Consumers International say about mandates and loyalty?
 
 On 2026-11-25 Consumers International published "Whose Side is the Agent On? A Consumer Framework for Agentic Commerce", built on evidence from consumer advocates in 33 countries.[^cn-01]
@@ -127,6 +129,7 @@ In a UK pilot with Papa Johns, TrueLayer says an AI agent paid by [Pay by Bank](
 [^nd-01]: [Industry Letter: Request for Information Regarding Consumer-Facing Agentic AI](../sources/nd-01.md). New York State Department of Financial Services, official, retrieved 2026-12-04.
 [^rg-01]: [Letter to the CFPB, OCC, FDIC and Federal Reserve on AI agent access to financial accounts](../sources/rg-01.md). Office of US Senator Ruben Gallego, official, retrieved 2026-12-04.
 [^kb-01]: [KB Kookmin Bank Signs Agreement With KFTC to Build AI Agent Payment Ecosystem](../sources/kb-01.md). Financial News (Korea), English edition, third-party, retrieved 2026-12-04.
+[^et-01]: [Exclusive: Card firms struggle to address AI Pickle payment security concerns](../sources/et-01.md). Electronic Times (Korea), English edition, third-party, retrieved 2026-12-07.
 [^cn-01]: [As AI Agents act on our behalf, whose interests do they serve?](../sources/cn-01.md). Consumers International, official, retrieved 2026-12-02.
 [^cn-02]: [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](../sources/cn-02.md). Consumers International, official, retrieved 2026-12-02.
 [^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](../sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.

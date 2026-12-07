@@ -27,6 +27,7 @@ A newsroom post describes real-time quotes, option chains with [Greeks](../gloss
 - Never expose a local server to the internet. Alpaca warns its package has no remote auth.[^al-02]
 - Check the default environment. Webull defaults to sandbox;[^wb-03] tastytrade defaults to production.[^tt-03] Webull publishes OpenAPI agent skills for its CLI, with configurable risk controls.[^wb-04]
 - Limits set in [environment variables](../glossary.md#environment-variables) can be changed by anything that can edit that environment. Public's 0.11.0 limits work this way: the model cannot change them from the chat, but they are only as strong as your local setup.[^pu-11]
+- Keep agent add-ons up to date, and keep wallet keys away from the agent. TermiX, which offers a "Skills" add-on for agents ([agent skill](../glossary.md#agent-skill)) and on-chain Quant strategy services, said on 2026-12-06 that it found a security vulnerability in an older version of TermiX Skills and told users to have their agent uninstall it unless it is the latest version. In a separate post it said an attack primarily affected its Quant services, which it paused, and told users to move assets from affected wallets to a secure wallet with a new [seed phrase](../glossary.md#seed-phrase). These are TermiX's own statements. Losses, how the attackers got in, whether the two are linked, and reimbursement are unknown.[^tx-01][^tx-02]
 - Public's confirmation mode `off` never prompts, and a client that does not support elicitation under `auto` gets the preflight and limits but no prompt from the server. Public's pull request says nothing had yet run against a real API when it was written.[^pu-11]
 
 ## Sources
@@ -41,6 +42,8 @@ A newsroom post describes real-time quotes, option chains with [Greeks](../gloss
 [^tt-04]: [OAuth2 authentication · tastytrade Developer Docs](../sources/tt-04.md). tastytrade Developer Docs, official, retrieved 2026-11-12.
 [^tt-02]: [Open API MCP Brings AI to Your tastytrade Account](../sources/tt-02.md). tastytrade, official, retrieved 2026-11-12.
 [^wb-04]: [GitHub - webull-inc/webull-openapi-skills · GitHub](../sources/wb-04.md). Webull (GitHub), official, retrieved 2026-11-12.
+[^tx-01]: [TermiX on X: "TermiX Security Update — Quant Services Paused"](../sources/tx-01.md). TermiX (@termix_ai on X), official, retrieved 2026-12-07.
+[^tx-02]: [TermiX on X: "TermiX Skills Security Alert"](../sources/tx-02.md). TermiX (@termix_ai on X), official, retrieved 2026-12-07.
 
 ---
 

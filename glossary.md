@@ -142,6 +142,10 @@ A step in Plaid's Link screen that tells a person which types of data an app is 
 
 A timer that cancels all open orders automatically unless the program that set it keeps checking in. If the agent or its computer stops, the orders do not stay live.
 
+## Derivatives
+
+Contracts whose value depends on the price of something else, such as futures and perpetual contracts, often called "perps". Coinbase's chart of how agent users trade counts futures and perps as derivatives.[^cb-17] See [Spot trading](#spot-trading).
+
 ## Direct Debit
 
 A bank payment instruction that lets a business collect money from a customer's account, often on a recurring schedule. [GoCardless](payments/gocardless.md) lets an agent set up a Direct Debit mandate through a hosted MCP server, with the payer confirming in a secure form.[^gc-02]
@@ -338,6 +342,10 @@ A test environment that is not the live production system.
 
 Named permissions in an [OAuth](#oauth) sign-in request, which limit what the app is allowed to do.
 
+## Seed phrase
+
+A list of words that can restore a crypto wallet. Anyone who has it can move everything in the wallet, so it should never be given to an agent.[^tx-02]
+
 ## Self-custody wallet
 
 A crypto wallet where you hold the keys that sign transactions, instead of a company holding the assets for you in an account. Coinbase Wallet is one; Coinbase's Wallet MCP connects agents to it.[^cb-14] See [Coinbase](providers/coinbase.md#what-is-coinbase-wallet-mcp).
@@ -349,6 +357,10 @@ A way of smoothing a daily series by taking the average of the last seven days a
 ## Shopping and merchant payments
 
 When an AI agent pays a merchant or checks out on a person's behalf. This wiki also calls that [agentic commerce](#agentic-commerce). It is a different job from [investing and brokerage](#investing-and-brokerage) or [reading account data only, no money moving](#reading-account-data-only-no-money-moving).
+
+## Spot trading
+
+Buying or selling the asset itself at today's price, as opposed to a contract based on its price. See [Derivatives](#derivatives).[^cb-17]
 
 ## Stablecoin
 
@@ -419,6 +431,7 @@ A protocol for paying for a resource as part of a web request, often used so an 
 [^pv-01]: [AI Payments](sources/pv-01.md). paymove, official, retrieved 2026-11-27.
 [^xf-01]: [Scheme: exact on Bitcoin Lightning (lnbtc)](sources/xf-01.md). x402 Foundation, official, retrieved 2026-11-27.
 [^cr-01]: [A Consumer-First Standard for AI Payments (Affirm and Consumer Reports case study)](sources/cr-01.md). Affirm and Consumer Reports, official, retrieved 2026-11-23.
+[^cb-17]: [Coinbase Developer Platform on X: "Agentic trading varies by harness." (spot vs. derivatives chart)](sources/cb-17.md). Coinbase Developer Platform (@CoinbaseDev on X), official, retrieved 2026-12-07.
 [^cn-02]: [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](sources/cn-02.md). Consumers International, official, retrieved 2026-12-02.
 [^aa-01]: [Aave MCP](sources/aa-01.md). Aave, official, retrieved 2026-11-23.
 [^rf-01]: [RFC 2068, Hypertext Transfer Protocol -- HTTP/1.1 (section 10.4.3)](sources/rf-01.md). IETF (RFC Editor), official, retrieved 2026-12-06.
@@ -432,6 +445,7 @@ A protocol for paying for a resource as part of a web request, often used so an 
 [^pm-29]: [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](sources/pm-29.md). Klarna and Adyen (Business Wire release on Klarna's investor site), official, retrieved 2026-11-23.
 [^pm-35]: [Mastercard and Krungthai Bank expand agentic commerce with bank account payments](sources/pm-35.md). Mastercard (via PR Newswire), official, retrieved 2026-12-02.
 [^nd-01]: [Industry Letter: Request for Information Regarding Consumer-Facing Agentic AI](sources/nd-01.md). New York State Department of Financial Services, official, retrieved 2026-12-04.
+[^tx-02]: [TermiX on X: "TermiX Skills Security Alert"](sources/tx-02.md). TermiX (@termix_ai on X), official, retrieved 2026-12-07.
 [^cb-14]: [Coinbase for Agents adds support for self-custody wallets](sources/cb-14.md). Coinbase, official, retrieved 2026-12-04.
 [^pm-03]: [GitHub - visa/trusted-agent-protocol: Establishing a universal standard of trust between AI agents and merchants for the next phase of agentic commerc](sources/pm-03.md). Visa (GitHub), official, retrieved 2026-11-12.
 [^pm-28]: [Visa CLI docs: What's live today](sources/pm-28.md). Visa CLI docs (Visa Crypto Labs), official, retrieved 2026-11-23.

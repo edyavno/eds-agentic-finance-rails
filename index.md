@@ -56,7 +56,7 @@ Every page in the wiki, generated from page headers.
 - [Link wallet for agents](payments/link-wallet-for-agents.md) (current): Stripe's Link wallet for agents lets a person approve each purchase an agent makes, with a one-time card or shared payment token. Muse, Grok Bot, Instinct and Claude Duet use Link or a wallet like it.
 - [Mastercard Agent Pay](payments/mastercard-agent-pay.md) (current): Mastercard's program for agent payments. Agents are registered and verified before they can pay, and they pay with agentic tokens. Merchants can verify agents with Web Bot Auth.
 - [Merchants and outside agents](payments/merchants-and-outside-agents.md) (current): Some merchants forbid AI agents from buying. eBay, United and Booking.com ban them without permission, while Target and Gmarket let in only agents they have approved.
-- [paymove](payments/paymove.md) (current): A Polish payments company whose AI agents can browse a catalog and pay with BLIK. Each payment is confirmed with a code from the customer's banking app; an automatic x402 balance mode exists but is switched off.
+- [paymove](payments/paymove.md) (current): A Polish payments company whose AI agents can browse a catalog and pay with BLIK. Since 26 November 2026 it also sells inside AI chats; the customer approves each payment in their banking app.
 - [PayPal](payments/paypal.md) (current): PayPal offers an MCP server, run locally or hosted, and an agent toolkit that let AI agents use PayPal business APIs such as orders, invoices, subscriptions and disputes.
 - [Rain Agent Vaults](payments/rain-agent-vaults.md) (current): Rain's funded balance for AI agents. The owner funds a vault and sets rules, and the agent pays with a single-use virtual Visa or Mastercard card issued for each purchase. Sold to companies that build agents.
 - [Robinhood Agentic Credit Card](payments/robinhood-agentic-credit-card.md) (current): A virtual card inside the Robinhood Gold Card that your AI agent uses through the Robinhood Banking MCP. You approve each purchase or set a required monthly limit.
@@ -128,6 +128,7 @@ Every page in the wiki, generated from page headers.
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-12-07](changelog/2026-12-07.md) (current): Robinhood's analyst ratings tool, paymove's bank-app approval for payments in AI chats, a TermiX security notice, Coinbase's spot and derivatives chart by AI app, and Korean card companies on agent payments.
 - [What changed: 2026-12-06](changelog/2026-12-06.md) (current): A short history note on the x402 page: HTTP 402 in the web standard, who introduced x402 and the x402 Foundation, and what the specification says about retries.
 - [What changed: 2026-12-04](changelog/2026-12-04.md) (current): New York's questions and UK good practice on consumer AI agents, a US senator's letter, dots on ChatGPT Plus worldwide and at Gmarket, Coinbase Wallet MCP, Tasklet, EU bank figures, a payee-check preprint, Public 24/5 agents and Korea.
 - [What changed: 2026-12-03](changelog/2026-12-03.md) (current): A broker comparison that answers who lets AI agents trade and who approves each order, a new answer on whether ChatGPT, Grok or Claude can buy things for you, a side-by-side of Visa and Mastercard agent payments, and an overview line for Grok Bot.
@@ -156,7 +157,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (314)
+## Sources (320)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -226,6 +227,7 @@ Every page in the wiki, generated from page headers.
 | [cb-14](sources/cb-14.md): Coinbase for Agents adds support for self-custody wallets | Coinbase | Coinbase | official | 2026-12-04 |
 | [cb-15](sources/cb-15.md): Wallet MCP (Coinbase Developer Documentation) | Coinbase | Coinbase Developer Platform | official | 2026-12-04 |
 | [cb-16](sources/cb-16.md): Introducing x402: a new standard for internet-native payments | x402 | Coinbase | official | 2026-12-06 |
+| [cb-17](sources/cb-17.md): Coinbase Developer Platform on X: "Agentic trading varies by harness." (spot vs. derivatives chart) | Coinbase | Coinbase Developer Platform (@CoinbaseDev on X) | official | 2026-12-07 |
 | [cf-01](sources/cf-01.md): Cashfree Wallet | Cashfree Wallet | Cashfree | official | 2026-11-25 |
 | [cf-02](sources/cf-02.md): AgentPay MCP | Cashfree Wallet | Cashfree | official | 2026-11-25 |
 | [cf-03](sources/cf-03.md): AgentPay MCP Integration Guide | Cashfree Wallet | Cashfree | official | 2026-11-25 |
@@ -240,6 +242,7 @@ Every page in the wiki, generated from page headers.
 | [cr-02](sources/cr-02.md): GitHub - consumer-reports-innovation-lab/payment-choice-framework | Payment Choice Framework | Consumer Reports Innovation Lab (GitHub), with Affirm | official | 2026-11-23 |
 | [ea-01](sources/ea-01.md): EBA Innovation Trends Factsheet 2026 | Agentic payments | European Banking Authority | official | 2026-12-04 |
 | [eb-01](sources/eb-01.md): User Agreement \| eBay | eBay | eBay | official | 2026-11-15 |
+| [et-01](sources/et-01.md): Exclusive: Card firms struggle to address AI Pickle payment security concerns | AI agent card payments in Korea | Electronic Times (Korea), English edition | third-party | 2026-12-07 |
 | [fc-01](sources/fc-01.md): Our approach to Agentic AI | Agentic AI regulation | Financial Conduct Authority | official | 2026-11-25 |
 | [fc-02](sources/fc-02.md): Using AI agents | Agentic AI regulation | Financial Conduct Authority | official | 2026-11-25 |
 | [fc-03](sources/fc-03.md): Supercharged Sandbox | TrueLayer | Financial Conduct Authority | official | 2026-11-30 |
@@ -402,6 +405,7 @@ Every page in the wiki, generated from page headers.
 | [pu-18](sources/pu-18.md): 24/5: The basics | Public | Public.com Help Center | official | 2026-12-04 |
 | [pv-01](sources/pv-01.md): AI Payments | paymove | paymove | official | 2026-11-27 |
 | [pv-02](sources/pv-02.md): paymove for agents | paymove | paymove | official | 2026-11-27 |
+| [pv-03](sources/pv-03.md): Paymove Agentic Commerce launch: what we showed on 26 November 2026 | paymove | Paymove | official | 2026-12-07 |
 | [ra-01](sources/ra-01.md): Personal agents are shopping this holiday season | personal agents | Cloudflare | official | 2026-11-27 |
 | [ra-02](sources/ra-02.md): Cloudflare Radar BFCM 2026 official data feed | personal agents | Cloudflare | official | 2026-11-30 |
 | [ra-03](sources/ra-03.md): Cloudflare Radar BFCM 2026 page text: which personal agents appear | personal agents | Cloudflare | official | 2026-11-30 |
@@ -411,7 +415,7 @@ Every page in the wiki, generated from page headers.
 | [rg-01](sources/rg-01.md): Letter to the CFPB, OCC, FDIC and Federal Reserve on AI agent access to financial accounts | Agentic AI regulation | Office of US Senator Ruben Gallego | official | 2026-12-04 |
 | [rh-01](sources/rh-01.md): Onboarding an external agent \| Robinhood | Robinhood | Robinhood | official | 2026-11-19 |
 | [rh-02](sources/rh-02.md): Robinhood MCP Server: What 73 Tools and an OAuth Handshake Look Like Up Close — DeskTested | Robinhood | DeskTested | third-party | 2026-11-12 |
-| [rh-04](sources/rh-04.md): Trading with your agent \| Robinhood | Robinhood | Robinhood | official | 2026-11-19 |
+| [rh-04](sources/rh-04.md): Trading with your agent \| Robinhood | Robinhood | Robinhood | official | 2026-12-07 |
 | [rh-05](sources/rh-05.md): Robinhood Agents \| Build Your AI Trading Agent | Robinhood | Robinhood | official | 2026-11-12 |
 | [rh-06](sources/rh-06.md): robinhood.com llms.txt | Robinhood | Robinhood | official | 2026-11-19 |
 | [rh-07](sources/rh-07.md): Robinhood Agents overview \| Robinhood | Robinhood | Robinhood | official | 2026-11-12 |
@@ -421,6 +425,7 @@ Every page in the wiki, generated from page headers.
 | [rh-11](sources/rh-11.md): Robinhood now lets your AI agents trade stocks \| TechCrunch | Robinhood | TechCrunch | third-party | 2026-11-12 |
 | [rh-12](sources/rh-12.md): Agent apps \| Robinhood | Robinhood | Robinhood | official | 2026-11-12 |
 | [rh-13](sources/rh-13.md): Robinhood Trading MCP: OAuth protected-resource metadata | Robinhood | Robinhood (endpoint metadata) | official | 2026-11-12 |
+| [rh-14](sources/rh-14.md): Robinhood on X: "See what the analysts think, without leaving your chat." | Robinhood | Robinhood (@RobinhoodApp on X) | official | 2026-12-07 |
 | [rn-01](sources/rn-01.md): Rain Agent Vaults bring embedded payments to AI agents | Rain Agent Vaults | Rain | official | 2026-11-15 |
 | [rn-02](sources/rn-02.md): Rain Agent Vaults \| Embedded payments for AI agents | Rain Agent Vaults | Rain | official | 2026-11-15 |
 | [rp-01](sources/rp-01.md): Replit Agent can now buy for your business and help you reach customers | Replit Agent with Link | Replit | official | 2026-11-20 |
@@ -450,6 +455,8 @@ Every page in the wiki, generated from page headers.
 | [tt-02](sources/tt-02.md): Open API MCP Brings AI to Your tastytrade Account | tastytrade | tastytrade | official | 2026-11-12 |
 | [tt-03](sources/tt-03.md): MCP Server · tastytrade Developer Docs | tastytrade | tastytrade Developer Docs | official | 2026-11-12 |
 | [tt-04](sources/tt-04.md): OAuth2 authentication · tastytrade Developer Docs | tastytrade | tastytrade Developer Docs | official | 2026-11-12 |
+| [tx-01](sources/tx-01.md): TermiX on X: "TermiX Security Update — Quant Services Paused" | TermiX | TermiX (@termix_ai on X) | official | 2026-12-07 |
+| [tx-02](sources/tx-02.md): TermiX on X: "TermiX Skills Security Alert" | TermiX | TermiX (@termix_ai on X) | official | 2026-12-07 |
 | [ua-01](sources/ua-01.md): Contract of Carriage Document \| United Airlines | United Airlines | United Airlines | official | 2026-11-15 |
 | [ua-02](sources/ua-02.md): Unauthorized third-party AI agents or assistants \| United Airlines | United Airlines | United Airlines | official | 2026-11-15 |
 | [wb-01](sources/wb-01.md): Webull Agentic Trading — Let your AI agent trade the markets | Webull | Webull | official | 2026-11-19 |

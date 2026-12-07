@@ -29,7 +29,7 @@ Agent payments, also called [agentic payments](../glossary.md#agentic-payments),
 | [PayPal MCP server and Agent Toolkit](../payments/paypal.md) | MCP server that runs locally or remotely | [^pm-10][^pm-11] |
 | [Aave MCP](../payments/aave-mcp.md) | Official MCP for Aave V3 and V4 markets and positions; the agent prepares unsigned transactions, and the user's wallet signs every state change | [^aa-01][^aa-03][^aa-04] |
 | [Cashfree Wallet](../payments/cashfree-wallet.md) | A wallet in India whose AgentPay MCP server pays everyday bills through [BBPS](../glossary.md#bbps), within a budget or mandate the user approved | [^cf-01][^cf-02][^cf-03] |
-| [paymove](../payments/paymove.md) | Agents in Poland can browse a catalog and pay with [BLIK](../glossary.md#blik); each payment is confirmed in the customer's banking app. An x402 balance mode exists but is switched off | [^pv-01] |
+| [paymove](../payments/paymove.md) | Agents in Poland can browse a catalog and pay with [BLIK](../glossary.md#blik); each payment is confirmed in the customer's banking app. An x402 balance mode exists but is switched off. Since 2026-11-26 paymove also says businesses can sell inside AI chats, at EUR 0 a month and 1.29% per transaction | [^pv-01][^pv-03] |
 | [GoCardless agentic payments](../payments/gocardless.md) | A GoCardless-hosted MCP server can set up a Direct Debit mandate or take a one-off bank payment, with a secure form and final approval. Early access in the UK, in the FCA AI Live Testing programme | [^gc-01][^gc-02] |
 | [TrueLayer agentic Pay by Bank](../payments/truelayer.md) | In a UK pilot with Papa Johns, an AI agent paid by Pay by Bank over Lloyds' and NatWest's variable recurring payment APIs, within a limit the customer set with their bank. Run in the FCA's Supercharged Sandbox | [^tl-01][^fc-03] |
 | [x402](../payments/x402.md) | Open, HTTP-native payment standard built on HTTP 402 | [^pm-14][^pm-15] |
@@ -122,6 +122,7 @@ Not always, according to an independent study of AP2, ACP, Visa's Trusted Agent 
 [^cf-02]: [AgentPay MCP](../sources/cf-02.md). Cashfree, official, retrieved 2026-11-25.
 [^cf-03]: [AgentPay MCP Integration Guide](../sources/cf-03.md). Cashfree, official, retrieved 2026-11-25.
 [^pv-01]: [AI Payments](../sources/pv-01.md). paymove, official, retrieved 2026-11-27.
+[^pv-03]: [Paymove Agentic Commerce launch: what we showed on 26 November 2026](../sources/pv-03.md). Paymove, official, retrieved 2026-12-07.
 [^gc-01]: [Take payments through AI agents](../sources/gc-01.md). GoCardless, official, retrieved 2026-11-27.
 [^gc-02]: [What we learned building the UK’s first agentic bank payment](../sources/gc-02.md). GoCardless, official, retrieved 2026-11-27.
 [^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](../sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.

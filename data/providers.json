@@ -226,7 +226,7 @@
       "provider": "Coinbase",
       "page": "providers/coinbase.md",
       "page_status": "current",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-07",
       "summary": "Coinbase for Agents: a remote MCP with OAuth for allowlisted clients, or a local CLI with an API key. Coinbase enforces trade limits, and a dedicated portfolio is optional.",
       "status": "official-mcp",
       "can_place_orders": [
@@ -413,6 +413,11 @@
           "id": "cb-15",
           "url": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp",
           "card": "sources/cb-15.md"
+        },
+        {
+          "id": "cb-17",
+          "url": "https://x.com/CoinbaseDev/status/2128923884489732258",
+          "card": "sources/cb-17.md"
         }
       ],
       "unknown_fields": [
@@ -1022,7 +1027,7 @@
       "provider": "Robinhood",
       "page": "providers/robinhood.md",
       "page_status": "current",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-12-07",
       "summary": "Remote Trading MCP with OAuth. Agents read all Robinhood accounts but trade only in a dedicated agentic (MCP) account; per-order approval is an optional toggle.",
       "status": "official-mcp",
       "can_place_orders": [
@@ -1221,6 +1226,11 @@
           "id": "rh-13",
           "url": "https://agent.robinhood.com/.well-known/oauth-protected-resource",
           "card": "sources/rh-13.md"
+        },
+        {
+          "id": "rh-14",
+          "url": "https://x.com/RobinhoodApp/status/2128888319958515830",
+          "card": "sources/rh-14.md"
         }
       ],
       "unknown_fields": [

@@ -1211,20 +1211,27 @@
       "kind": "payment-mcp",
       "page": "payments/paymove.md",
       "page_status": "current",
-      "last_verified": "2026-11-27",
-      "summary": "A Polish payments company whose AI agents can browse a catalog and pay with BLIK. Each payment is confirmed with a code from the customer's banking app; an automatic x402 balance mode exists but is switched off.",
+      "last_verified": "2026-12-07",
+      "summary": "A Polish payments company whose AI agents can browse a catalog and pay with BLIK. Since 26 November 2026 it also sells inside AI chats; the customer approves each payment in their banking app.",
       "operator": "paymove",
       "agent_can": "Browse a merchant catalog and pay with BLIK on the user's behalf, after the user confirms each payment in their banking app",
-      "user_controls": "Each BLIK payment is a fresh transaction confirmed with a code from the customer's banking app. The docs say the agent never pays automatically, without a person taking part in that transaction. Amount limits configured in the Agent Panel are not enforced on BLIK payments today",
+      "user_controls": "Each BLIK payment is a fresh transaction confirmed with a code from the customer's banking app. The docs say the agent never pays automatically, without a person taking part in that transaction. Amount limits configured in the Agent Panel are not enforced on BLIK payments today. Paymove's launch post says the payment code never reaches the AI model and the customer approves every payment in their banking app",
       "mcp_server": "yes",
-      "endpoint": "unknown",
-      "availability": "BLIK payments in Poland. A marketing page lists ChatGPT, Claude and Grok from November 2026; whether each of those apps is live is unknown. The x402 prepaid-balance mode is switched off",
+      "endpoint": "https://ai.paymove.io/mcp",
+      "availability": "BLIK payments in Poland. A marketing page lists ChatGPT, Claude and Grok from November 2026; whether each of those apps is live is unknown. The x402 prepaid-balance mode is switched off. Paymove's 1 December post says it operates internationally but names no countries, banks or AI assistants",
       "notes": "",
       "field_sources": {
         "operator": [
           {
             "id": "pv-01",
             "url": "https://docs.paymove.io/products/ai-payments",
+            "authority": "official"
+          }
+        ],
+        "endpoint": [
+          {
+            "id": "pv-03",
+            "url": "https://www.paymove.io/en/blog/paymove-agentic-commerce-launch",
             "authority": "official"
           }
         ],
@@ -1239,6 +1246,11 @@
           {
             "id": "pv-01",
             "url": "https://docs.paymove.io/products/ai-payments",
+            "authority": "official"
+          },
+          {
+            "id": "pv-03",
+            "url": "https://www.paymove.io/en/blog/paymove-agentic-commerce-launch",
             "authority": "official"
           }
         ],
@@ -1259,6 +1271,11 @@
             "id": "pv-02",
             "url": "https://www.paymove.io/agents",
             "authority": "official"
+          },
+          {
+            "id": "pv-03",
+            "url": "https://www.paymove.io/en/blog/paymove-agentic-commerce-launch",
+            "authority": "official"
           }
         ]
       },
@@ -1272,11 +1289,14 @@
           "id": "pv-02",
           "url": "https://www.paymove.io/agents",
           "card": "sources/pv-02.md"
+        },
+        {
+          "id": "pv-03",
+          "url": "https://www.paymove.io/en/blog/paymove-agentic-commerce-launch",
+          "card": "sources/pv-03.md"
         }
       ],
-      "unknown_fields": [
-        "endpoint"
-      ]
+      "unknown_fields": []
     },
     {
       "id": "paypal",

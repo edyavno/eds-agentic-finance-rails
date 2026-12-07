@@ -3,7 +3,7 @@ type: gaps
 title: Gaps - what we do not know yet
 summary: 'Open questions the wiki cannot answer yet, ranked: missing agent terms, order limits, paper trading and more, from unknown fields and reader feedback.'
 page_status: current
-last_verified: '2026-12-04'
+last_verified: '2026-12-07'
 ---
 
 # Gaps
@@ -71,7 +71,7 @@ The items below are not brokerage trades. They cover agents paying merchants, to
 - **FCA agentic AI pages.** A linked Digital Regulation Cooperation Forum joint statement PDF was not opened for this wiki.[^fc-01]
 - **Akamai and Visa TAP.** The account of edge verification is Akamai's own blog, not a Visa source.[^ak-01] See [Agent identity](rails/agent-identity.md).
 - **Tasks in Gemini.** Default cap amounts, which merchants it can check out with, and whether Google Pay checkout works outside the United States are not in the post cited.[^gg-04] See [Tasks in Gemini](personal-money/gemini-tasks.md).
-- **paymove.** Fees, the MCP endpoint, and whether the listed ChatGPT, Claude and Grok connections are live are not in the pages cited.[^pv-01] See [paymove](payments/paymove.md).
+- **paymove.** Whether the listed ChatGPT, Claude and Grok connections are live is not in the pages cited.[^pv-01] The 26 November launch post names no bank, country or AI assistant, and does not say whether its live payment used BLIK.[^pv-03] Fees for customers are unknown. See [paymove](payments/paymove.md).
 - **GoCardless agentic payments.** Fees, the MCP endpoint, and whether the product is generally available are not in the pages cited.[^gc-01] See [GoCardless agentic payments](payments/gocardless.md).
 - **LianLian XCard.** The countries, fees, and the Visa Intelligent Commerce Connect claim are from Lianlian DigiTech's own press release, not a Visa page.[^ll-01] See [Visa Intelligent Commerce](payments/visa-intelligent-commerce.md).
 - **Holiday-traffic figures.** Cloudflare Radar and Forter numbers change (Radar hourly; Forter says peak-season figures refresh every hour and others daily). Forter's figures are its own vendor-reported numbers from its merchant network.[^ra-01][^ft-01]
@@ -85,6 +85,9 @@ The items below are not brokerage trades. They cover agents paying merchants, to
 - **Coinbase Wallet MCP.** Fees, the regions where the agent wallet is available, and the full list of supported AI apps beyond those in the setup guide. The docs say there is no starter spending allowance; you set the limit.[^cb-14][^cb-15] See [Coinbase](providers/coinbase.md#what-is-coinbase-wallet-mcp).
 - **Tasklet agent purchases.** The countries, fees, and whether Link's purchase protections apply to Tasklet orders are not in the post.[^tk-01] See [Link wallet for agents](payments/link-wallet-for-agents.md#how-does-tasklet-buy-with-link).
 - **Gmarket and outside agents.** Which agents besides OpenAI's dots Gmarket has approved, and the agreed scope, are not in the release.[^gm-01]
+- **TermiX security incident.** TermiX's own posts do not give losses, the number of wallets or users affected, how the attackers got in, whether the Skills vulnerability and the attack on its Quant services are linked, or whether users will be reimbursed.[^tx-01][^tx-02] See [Local MCP servers and CLIs](rails/local-mcp-and-cli.md#what-should-builders-watch-for-with-local-servers).
+- **Korean card companies and AI agent payments.** The only source is a machine-translated news report on a 2 December meeting. It names no measures, and no statement from the Credit Finance Association or from Pickle was found. Any guidance from Korean financial authorities is unknown.[^et-01] See [Merchants and outside agents](payments/merchants-and-outside-agents.md#what-do-card-companies-in-korea-say-about-agent-card-payments).
+- **Robinhood's analyst ratings tool.** Which company supplies the ratings is not named; Robinhood's video says only "third party market data providers".[^rh-14] See [Robinhood](providers/robinhood.md).
 - **South Korea's agent payment framework.** The only source read is a machine-translated news report. KB Kookmin Bank's own release was not found, and the framework's details and pilot dates are unknown.[^kb-01]
 
 ## Unknown fields by provider
@@ -163,6 +166,7 @@ These cards are prior art or competing directories. They are leads only: use the
 [^ak-01]: [Make Holiday Shopping Agent-Ready with Visa TAP](sources/ak-01.md). Akamai, official, retrieved 2026-11-25.
 [^gg-04]: [Put Gemini to work for you](sources/gg-04.md). Google, official, retrieved 2026-11-27.
 [^pv-01]: [AI Payments](sources/pv-01.md). paymove, official, retrieved 2026-11-27.
+[^pv-03]: [Paymove Agentic Commerce launch: what we showed on 26 November 2026](sources/pv-03.md). Paymove, official, retrieved 2026-12-07.
 [^gc-01]: [Take payments through AI agents](sources/gc-01.md). GoCardless, official, retrieved 2026-11-27.
 [^ll-01]: [Lianlian DigiTech Launches LianLian XCard](sources/ll-01.md). Lianlian DigiTech (PR Newswire), official, retrieved 2026-11-27.
 [^ra-01]: [Personal agents are shopping this holiday season](sources/ra-01.md). Cloudflare, official, retrieved 2026-11-27.
@@ -181,6 +185,10 @@ These cards are prior art or competing directories. They are leads only: use the
 [^cb-15]: [Wallet MCP (Coinbase Developer Documentation)](sources/cb-15.md). Coinbase Developer Platform, official, retrieved 2026-12-04.
 [^tk-01]: [Give your agent a wallet](sources/tk-01.md). Tasklet, official, retrieved 2026-12-04.
 [^gm-01]: [“쇼핑비서로 더 편하게” G마켓, 챗GPT 기반 AI에이전트 ‘Dots’ 쇼핑 서비스 제공 (Gmarket offers shopping with ChatGPT-based AI agent Dots)](sources/gm-01.md). Shinsegae Group Newsroom (Gmarket), official, retrieved 2026-12-04.
+[^tx-01]: [TermiX on X: "TermiX Security Update — Quant Services Paused"](sources/tx-01.md). TermiX (@termix_ai on X), official, retrieved 2026-12-07.
+[^tx-02]: [TermiX on X: "TermiX Skills Security Alert"](sources/tx-02.md). TermiX (@termix_ai on X), official, retrieved 2026-12-07.
+[^et-01]: [Exclusive: Card firms struggle to address AI Pickle payment security concerns](sources/et-01.md). Electronic Times (Korea), English edition, third-party, retrieved 2026-12-07.
+[^rh-14]: [Robinhood on X: "See what the analysts think, without leaving your chat."](sources/rh-14.md). Robinhood (@RobinhoodApp on X), official, retrieved 2026-12-07.
 [^kb-01]: [KB Kookmin Bank Signs Agreement With KFTC to Build AI Agent Payment Ecosystem](sources/kb-01.md). Financial News (Korea), English edition, third-party, retrieved 2026-12-04.
 [^pa-01]: [GitHub - mphinance/awesome-broker-mcp: Which brokers can an AI actually trade through? A verified directory of broker MCP servers — official vs commun](sources/pa-01.md). mphinance (GitHub), third-party, retrieved 2026-11-12.
 [^pa-02]: [GitHub - BlockRunAI/awesome-finance-mcp: A curated list of MCP servers for AI finance agents · GitHub](sources/pa-02.md). BlockRunAI (GitHub), third-party, retrieved 2026-11-12.

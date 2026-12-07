@@ -93,7 +93,7 @@ Sometimes. Alpaca has a separate paper endpoint with a $100K simulated balance,[
 [^kr-02]: [kraken-cli - Kraken docs](../sources/kr-02.md). Kraken, official, retrieved 2026-11-19.
 [^pu-02]: [Connect the Public Hosted MCP Server to Claude, ChatGPT, Codex, Muse, Perplexity, and Grok - AI Trading Setup](../sources/pu-02.md). Public.com API docs, official, retrieved 2026-11-19.
 [^pu-06]: [How to Trade Stocks, Options & Crypto Using Claude](../sources/pu-06.md). Public.com, official, retrieved 2026-11-12.
-[^rh-04]: [Trading with your agent - Robinhood](../sources/rh-04.md). Robinhood, official, retrieved 2026-11-19.
+[^rh-04]: [Trading with your agent - Robinhood](../sources/rh-04.md). Robinhood, official, retrieved 2026-12-07.
 [^sc-02]: [What can my AI assistant do with the Scalable MCP? - Scalable Capital Help Center](../sources/sc-02.md). Scalable Capital Help Center, official, retrieved 2026-11-19.
 [^sc-03]: [How are orders approved and protected when using Scalable MCP? - Scalable Capital Help Center](../sources/sc-03.md). Scalable Capital Help Center, official, retrieved 2026-11-19.
 [^wb-07]: [Webull Expands Cloud MCP to Enable AI-Powered Trading Without Coding or Installation](../sources/wb-07.md). Webull / PR Newswire, official, retrieved 2026-11-12.
