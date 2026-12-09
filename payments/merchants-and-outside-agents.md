@@ -3,7 +3,7 @@ type: payment
 title: Merchants and outside agents
 summary: Some merchants forbid AI agents from buying. eBay, United and Booking.com ban them without permission, while Target and Gmarket let in only agents they have approved.
 page_status: current
-last_verified: '2026-12-07'
+last_verified: '2026-12-09'
 ---
 
 # Merchants and outside agents
@@ -85,6 +85,8 @@ Some platforms now let merchants choose to sell through agents.
 - **Shopify.** Since 2026-11-23, Shopify's agentic checkout, formerly called direct checkout, lets AI agents buy a store's products for shoppers through its Shopify checkout, now including ChatGPT. For eligible stores it is on by default when Manage for me or Automatically enable new channels is on, and existing opt-outs still apply. Merchants can turn it off in ChatGPT settings in Agentic Storefronts.[^sh-01] Which protocol it uses and which stores are eligible are unknown.
 - **Gmarket.** On 2026-12-03 Gmarket said it lets OpenAI's dots check out on its site with the customer's saved address and payment method, when the customer asks. It admits only pre-approved agents.[^gm-01]
 - **paymove.** Since 2026-11-26, paymove, a payment company registered in Poland, says businesses can sell and take payments inside an AI assistant's chat. It says the customer approves every payment in their banking app, the payment code never goes into the chat, and a business pays EUR 0 a month and 1.29% per transaction. Which banks, countries and assistants work is unknown. See [paymove](paymove.md#what-did-paymove-launch-on-26-november-2026).[^pv-03]
+- **Stripe Checkout.** Stripe says all its Checkout pages expose [WebMCP](../glossary.md#webmcp) tools, so browser agents can check out without working out the page, and that merchants get this without changing their integration. In Stripe's own tests agents used 42% fewer tokens and finished 39% faster. See [Stripe](stripe.md#checkout-pages-that-agents-can-use-webmcp).[^sp-10][^sp-11]
+- **Meta Muse in Germany.** Meta says it works with trivago, idealo, SIXT, GetYourGuide, MediaMarktSaturn, Flix, Kleinanzeigen, ahead and Le Petit Chef so that Muse can find its way around their websites from its German launch on 2026-12-07, and that shoppers can pay with PayPal across Germany. See [Meta Muse](../personal-money/meta-muse.md#is-muse-available-in-the-eu).[^mm-05]
 - **AWS.** Since 2026-11-29, AgentCore payments lets developers add checkout to shopping agents through Stripe, PayPal and Amazon Pay, with merchants staying the merchant of record. See [AgentCore payments](agentcore-payments.md).[^aw-04]
 
 ## What do card companies in Korea say about agent card payments?
@@ -134,6 +136,9 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^hu-01]: [How AI Agents Shopped on Black Friday and Cyber Monday](../sources/hu-01.md). HUMAN Security, official, retrieved 2026-12-02.
 [^sh-01]: [Manage agentic checkout for ChatGPT](../sources/sh-01.md). Shopify, official, retrieved 2026-11-30.
 [^pv-03]: [Paymove Agentic Commerce launch: what we showed on 26 November 2026](../sources/pv-03.md). Paymove, official, retrieved 2026-12-07.
+[^sp-10]: [How Stripe is designing Checkout for AI agents](../sources/sp-10.md). Stripe (stripe.dev blog), official, retrieved 2026-12-09.
+[^sp-11]: [Use WebMCP to complete Stripe payments in a browser - Stripe Documentation](../sources/sp-11.md). Stripe Docs, official, retrieved 2026-12-09.
+[^mm-05]: [Muse startet in Deutschland: der persönliche KI-Agent, den du steuerst](../sources/mm-05.md). Meta (German newsroom), official, retrieved 2026-12-09.
 [^aw-04]: [Amazon Bedrock AgentCore payments now supports agentic e-commerce](../sources/aw-04.md). Amazon Web Services, official, retrieved 2026-11-30.
 
 ---

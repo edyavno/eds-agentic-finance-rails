@@ -3,7 +3,7 @@ type: rail
 title: Agent identity
 summary: How agents can prove who they are to websites and merchants - signed HTTP requests, network-run trust protocols and proof-of-human delegation.
 page_status: current
-last_verified: '2026-12-04'
+last_verified: '2026-12-09'
 ---
 
 # Agent identity
@@ -27,6 +27,7 @@ Agents can prove who they are to websites and merchants by signing their web req
 | Know Your Agent protocol (Monetary Authority of Singapore) | Planned. MAS says it will facilitate a protocol for banks and customer agents to exchange who the agent is, what authority and mandate it has, and what assurance exists about it. Text and date unknown | [^ma-01] |
 | Agentic Negotiation Protocol (BNY) | BNY's framework for authorized agents from different firms to negotiate. BNY says it verifies participants and lets agents connect securely. Used in a Treasury bill pilot | [^bn-01] |
 | Agent payment framework (South Korea) | Planned. A news report says 17 organizations, including the Korea Financial Telecommunications and Clearings Institute and KB Kookmin Bank, agreed to build a way to verify an agent's identity and the authority customers delegate to it, then run pilots. News report only | [^kb-01] |
+| [Workload Authorization Grant (WAG)](../glossary.md#workload-authorization-grant-wag) | An open standard built on OAuth, from Anthropic and others, that gives each agent its own short-lived credential to sign in to tools such as MCP servers, instead of a shared key. Proposed as an IETF draft; in beta in Claude Tag and Claude Managed Agents. No finance company is named as using it | [^cl-05][^cl-06] |
 | Know Your Human (Sardine) | Sardine's method to tie the customer's own device to an agent's session with a short-lived link and a one-time code. Sardine's own claims | [^sd-01][^sd-02] |
 
 ## Why does agent identity matter for finance?
@@ -45,6 +46,8 @@ Regulators are now asking the same question.
 - **EU.** The European Banking Authority's 2026 factsheet says payments that agents start and complete without direct human involvement are likely to raise challenges around agent identity, authentication and transaction security.[^ea-01]
 
 ERC-8004 says payments are orthogonal to the protocol and not covered here, but it gives examples of how x402 payments can enrich feedback signals.[^id-07]
+
+On 2026-12-08 Anthropic introduced support for Workload Authorization Grant (WAG). Each agent gets its own short-lived credential from the platform it runs on, and presents it to a system's sign-in server, which checks that it came from a trusted platform and returns an access token. Anthropic says this means no shared keys, access limited to what the agent is allowed, and the option to cut off one agent without affecting others.[^cl-05] The IETF draft lists authors from Anthropic, Defakto, Okta, OpenAI and Ping Identity, according to Anthropic.[^cl-05] The IETF's own page says the draft is not endorsed by the IETF and has no formal standing in its standards process.[^cl-06] Anthropic names Datadog and PostHog as supporting it, but no bank, broker or payment company, so finance use is unknown.[^cl-05]
 
 ## What is Know Your Agent?
 
@@ -96,6 +99,8 @@ BNY says its [Agentic Negotiation Protocol](../glossary.md#agentic-negotiation-p
 [^ma-01]: [Keynote address by the Managing Director of the Monetary Authority of Singapore at the Singapore FinTech Festival 2026](../sources/ma-01.md). Monetary Authority of Singapore, official, retrieved 2026-11-20.
 [^bn-01]: [BNY and Microsoft Complete First Agentic Negotiation of a U.S. Treasury Trade](../sources/bn-01.md). BNY, official, retrieved 2026-11-20.
 [^kb-01]: [KB Kookmin Bank Signs Agreement With KFTC to Build AI Agent Payment Ecosystem](../sources/kb-01.md). Financial News (Korea), English edition, third-party, retrieved 2026-12-04.
+[^cl-05]: [Workload Authorization Grant (Claude by Anthropic)](../sources/cl-05.md). Anthropic, official, retrieved 2026-12-09.
+[^cl-06]: [Workload Authorization Grant (draft-carleton-workload-authz-grant)](../sources/cl-06.md). IETF Datatracker, official, retrieved 2026-12-09.
 [^sd-01]: [Know Your Human (KYH): Fraud prevention for agentic commerce](../sources/sd-01.md). Sardine, official, retrieved 2026-11-20.
 [^sd-02]: [Know Your Human (KYH) for Agentic Commerce - Sardine](../sources/sd-02.md). Sardine, official, retrieved 2026-11-20.
 [^bl-04]: [Schwab CEO says firm is blocking rogue AI agents from client accounts  - InvestmentNews](../sources/bl-04.md). InvestmentNews, third-party, retrieved 2026-11-12.

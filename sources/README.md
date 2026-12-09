@@ -136,6 +136,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [NETS and Ant International Deepen Partnership to Empower Singapore’s Businesses for a Future in Agentic Commerce with Agentic Mobile Protocol](nt-01.md) | NETS (Network for Electronic Transfers) | official | 2026-11-20 |
 | [Agentic payments: when payments learn to think](bb-01.md) | Deutsche Bundesbank | official | 2026-11-29 |
 | [EBA Innovation Trends Factsheet 2026](ea-01.md) | European Banking Authority | official | 2026-12-04 |
+| [AllUnity brings agentic payments to European businesses as an alternative to US tech infrastructure](au-01.md) | AllUnity | official | 2026-12-09 |
 | [AWS Marketplace now supports agentic payments with AgentCore](aw-01.md) | Amazon Web Services | official | 2026-11-20 |
 | [Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments](aw-02.md) | Amazon Web Services (AWS Machine Learning Blog) | official | 2026-11-20 |
 | [Amazon Bedrock AgentCore payments: Enable secure microtransaction payments for AI agents](aw-03.md) | Amazon Web Services (AgentCore Developer Guide) | official | 2026-11-20 |
@@ -153,6 +154,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Take payments through AI agents](gc-01.md) | GoCardless | official | 2026-11-27 |
 | [What we learned building the UK’s first agentic bank payment](gc-02.md) | GoCardless | official | 2026-11-27 |
 | [How we collected the UK’s first agentic account-to-account payment with Trussell](gc-03.md) | GoCardless | official | 2026-11-27 |
+| [GoCardless brings agentic payments to UK household bills in partnership with AI startup helloBill](gc-04.md) | GoCardless | official | 2026-12-09 |
 | [Adobe Digital Insights: spending on key dates, 2026](ad-01.md) | Adobe | official | 2026-11-30 |
 | [Adobe Digital Insights 2026 holiday shopping report](ad-02.md) | Adobe | official | 2026-11-30 |
 | [Adobe: U.S. Cyber Monday Hits Record $15.6 Billion Online with AI Traffic to Retail Sites Up 91% YoY](ad-03.md) | Adobe | official | 2026-12-02 |
@@ -169,7 +171,10 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Ernie Tedeschi on X: "The agentic story on the eve of the 2026 holiday season"](sp-04.md) | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-11-22 |
 | [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest agentic day so far"](sp-05.md) | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-11-30 |
 | [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest day yet for agentic shopping; Cyber Monday was 2nd"](sp-06.md) | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-12-02 |
+| [Pay with a Link balance - Stripe Documentation](sp-09.md) | Stripe Docs | official | 2026-12-09 |
 | [Give your agent a wallet](tk-01.md) | Tasklet | official | 2026-12-04 |
+| [Meet Lithic Strata: Layered Controls for Agent Payments](li-01.md) | Lithic | official | 2026-12-09 |
+| [Lithic Enables AI Agent Payments Powered by Visa Intelligent Commerce (Business Wire, via Yahoo Finance)](li-02.md) | Lithic (Business Wire release, syndicated on Yahoo Finance) | official | 2026-12-09 |
 | [Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (Ant International page)](an-01.md) | Mastercard (posted by Ant International) | official | 2026-11-20 |
 | [Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (PR Newswire)](an-02.md) | Mastercard (via PR Newswire) | official | 2026-11-20 |
 | [Mastercard Agent Pay: secure, scalable and trusted agentic AI](pm-05.md) | Mastercard | official | 2026-11-12 |
@@ -210,6 +215,10 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Model Context Protocol (MCP) \| Stripe Documentation (Markdown version)](pm-18.md) | Stripe Docs | official | 2026-11-19 |
 | [Give your agents controlled access to analyze your data and move funds](pm-30.md) | Stripe | official | 2026-11-23 |
 | [Issuing for agents - Stripe Documentation](pm-31.md) | Stripe Docs | official | 2026-11-23 |
+| [Agentic tokens - Stripe Documentation](sp-07.md) | Stripe Docs | official | 2026-12-09 |
+| [Dan Hill on X: "Today we’re introducing Vault for agents."](sp-08.md) | Dan Hill (@danhilltech on X), head of consumer product for Link at Stripe, personal account | third-party | 2026-12-09 |
+| [How Stripe is designing Checkout for AI agents](sp-10.md) | Stripe (stripe.dev blog) | official | 2026-12-09 |
+| [Use WebMCP to complete Stripe payments in a browser - Stripe Documentation](sp-11.md) | Stripe Docs | official | 2026-12-09 |
 | [Supercharged Sandbox](fc-03.md) | Financial Conduct Authority | official | 2026-11-30 |
 | [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](tl-01.md) | TrueLayer | official | 2026-11-30 |
 | [Visa CLI docs: Introduction](pm-27.md) | Visa CLI docs (Visa Crypto Labs) | official | 2026-11-23 |
@@ -260,6 +269,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [How Muse works with Connectors (Meta Help Center)](mm-02.md) | Meta | official | 2026-11-18 |
 | [Introducing Muse (Meta newsroom)](mm-03.md) | Meta | official | 2026-11-18 |
 | [Introducing Muse in the UK: A Personal AI Agent You Control](mm-04.md) | Meta (Newsroom) | official | 2026-12-02 |
+| [Muse startet in Deutschland: der persönliche KI-Agent, den du steuerst](mm-05.md) | Meta (German newsroom) | official | 2026-12-09 |
+| [Meet Muse, Your Personal AI Agent, Now in the EU](mm-06.md) | Meta (Newsroom) | official | 2026-12-09 |
 | [Meta's Muse is attacking one of economy's most profitable weak spots](pb-03.md) | CNBC | third-party | 2026-11-12 |
 | [Plaid powers Meta's new AI agent, Muse \| Plaid](pb-01.md) | Plaid | official | 2026-11-12 |
 | [Frequently asked questions \| Nous](ns-01.md) | Nous | official | 2026-11-15 |
@@ -305,6 +316,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [draft-ietf-webbotauth-httpsig-protocol-01 - HTTP Message Signatures for automated traffic](id-01.md) | IETF | official | 2026-11-12 |
 | [Web Bot Auth · Cloudflare bot solutions docs](id-02.md) | Cloudflare Docs | official | 2026-11-12 |
 | [The age of agents: cryptographically recognizing agent traffic \| Cloudflare Blog](id-03.md) | Cloudflare Blog | official | 2026-11-12 |
+| [Workload Authorization Grant (Claude by Anthropic)](cl-05.md) | Anthropic | official | 2026-12-09 |
+| [Workload Authorization Grant (draft-carleton-workload-authz-grant)](cl-06.md) | IETF Datatracker | official | 2026-12-09 |
 | [Now available: AgentKit, Proof of Human for the agentic web](id-04.md) | World | official | 2026-11-12 |
 
 ### Mandates
@@ -340,6 +353,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [JPMorgan CEO Dimon warns customers of 'liability transfer' with AI](bl-07.md) | Banking Dive | third-party | 2026-11-12 |
 | [AI bots are using credit cards. Banks are racing to keep up. (The Wall Street Journal, via Mint)](bl-12.md) | The Wall Street Journal (syndicated on Mint) | third-party | 2026-11-19 |
 | [JPMorgan Stops AI Agents From Using Customer Credit Cards (PYMNTS)](bl-13.md) | PYMNTS | third-party | 2026-11-19 |
+| [JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents (The Information)](bl-14.md) | The Information | third-party | 2026-12-09 |
 | [Digital Services Agreement (J.P. Morgan Chase)](jp-02.md) | JPMorgan Chase | official | 2026-11-20 |
 | [Terms & Conditions : Target](tg-01.md) | Target | official | 2026-11-18 |
 | [Contract of Carriage Document \| United Airlines](ua-01.md) | United Airlines | official | 2026-11-15 |
@@ -349,6 +363,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 
 | Source card | Publisher | Official or third-party | Retrieved |
 |---|---|---|---|
+| [Agentic Commerce Payments (Review of Payments System Regulation, Issues Prioritisation)](rb-01.md) | Reserve Bank of Australia | official | 2026-12-09 |
+| [Review of Payments System Regulation – Issues Prioritisation Paper (Media Release 2026-34)](rb-02.md) | Reserve Bank of Australia | official | 2026-12-09 |
 | [Federal Register](pb-05.md) | Federal Register | official | 2026-11-12 |
 | [As AI Agents act on our behalf, whose interests do they serve?](cn-01.md) | Consumers International | official | 2026-12-02 |
 | [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](cn-02.md) | Consumers International | official | 2026-12-02 |

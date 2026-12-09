@@ -646,7 +646,7 @@
       "kind": "payment-credential",
       "page": "payments/chatgpt-wallet.md",
       "page_status": "current",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-09",
       "summary": "OpenAI's wallet that lets an agent in ChatGPT pay for you. You approve each purchase with a biometric check, and the card network supplies a payment token so the agent and merchant never see your real card number.",
       "operator": "OpenAI, built with American Express, Mastercard and Visa",
       "agent_can": "Complete a purchase at a merchant's normal checkout with a one-purchase payment token, after you approve it",
@@ -712,6 +712,11 @@
       },
       "sources": [
         {
+          "id": "bl-14",
+          "url": "https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents",
+          "card": "sources/bl-14.md"
+        },
+        {
           "id": "oa-01",
           "url": "https://openai.com/index/introducing-chatgpt-wallet/",
           "card": "sources/oa-01.md"
@@ -769,14 +774,14 @@
       "kind": "payment-mcp",
       "page": "payments/gocardless.md",
       "page_status": "current",
-      "last_verified": "2026-11-27",
+      "last_verified": "2026-12-09",
       "summary": "A GoCardless-hosted MCP server lets a business's AI agent set up a Direct Debit mandate or take a one-off bank payment. A secure form opens in the chat, and the agent does not get the payer's bank details. It is in early access for UK merchants, built in the FCA AI Live Testing programme.",
       "operator": "GoCardless",
       "agent_can": "Set up a Direct Debit mandate or take a one-off bank payment on a payer's behalf, through a GoCardless-hosted MCP server",
       "user_controls": "A secure GoCardless form opens in the chat for the payer's account details. The agent does not get those details, only status updates such as payer confirmed. Customers remain in control, with final approval. Recurring Pay by Bank, GoCardless says, lets payers set limits or revoke permissions at any time",
       "mcp_server": "yes",
       "endpoint": "unknown",
-      "availability": "Early access for UK merchants taking payments in GBP. Speak to the GoCardless team to get it enabled. Built under the FCA's AI Live Testing programme",
+      "availability": "Early access for UK merchants taking payments in GBP. Speak to the GoCardless team to get it enabled. Built under the FCA's AI Live Testing programme. On 2026-12-08 GoCardless said helloBill is the first business to build it into its own consumer service, for UK household bills",
       "notes": "",
       "field_sources": {
         "operator": [
@@ -832,6 +837,11 @@
             "id": "gc-02",
             "url": "https://gocardless.com/blog/engineering-learnings-first-agentic-payment",
             "authority": "official"
+          },
+          {
+            "id": "gc-04",
+            "url": "https://gocardless.com/blog/gocardless-hellobill-agentic-payments-uk-bills",
+            "authority": "official"
           }
         ]
       },
@@ -850,6 +860,11 @@
           "id": "gc-03",
           "url": "https://gocardless.com/blog/uk-first-agentic-payment-trussell",
           "card": "sources/gc-03.md"
+        },
+        {
+          "id": "gc-04",
+          "url": "https://gocardless.com/blog/gocardless-hellobill-agentic-payments-uk-bills",
+          "card": "sources/gc-04.md"
         }
       ],
       "unknown_fields": [
@@ -941,11 +956,11 @@
       "kind": "payment-credential",
       "page": "payments/link-wallet-for-agents.md",
       "page_status": "current",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-09",
       "summary": "Stripe's Link wallet for agents lets a person approve each purchase an agent makes, with a one-time card or shared payment token. Muse, Grok Bot, Instinct and Claude Duet use Link or a wallet like it.",
       "operator": "Stripe",
       "agent_can": "Create a spend request in a person's Link wallet to get a one-time-use card or a shared payment token for a purchase, scoped by amount, currency and merchant. Stripe says Link can also tell an agent how to continue, such as a 3D Secure link, and an agent can ask for a higher approved amount",
-      "user_controls": "The person grants wallet access through OAuth and approves each spend request in Link on web, iOS or Android. They can track agent spending and manage connected agents in Link. Stripe plans spending limits and a way to let agents act without approving each purchase, with no date given",
+      "user_controls": "The person grants wallet access through OAuth and approves each spend request in Link on web, iOS or Android. They can track agent spending and manage connected agents in Link. Stripe had planned spending limits and a way to let agents act without approving each purchase. Since 2026-12-08, when paying from a Link balance, the person can set an amount threshold for each agent, below which the agent spends without asking; larger purchases still need approval in Link. Link balance is not available in New York",
       "mcp_server": "unknown",
       "endpoint": "unknown",
       "availability": "Stripe announced Link's wallet for agents on 2026-04-29. Its 2026-09-08 release says US consumers can connect Link to Muse, and its 2026-09-29 post says Muse is the first agent to offer Link purchase protections",
@@ -980,6 +995,11 @@
             "id": "sp-03",
             "url": "https://stripe.com/blog/helping-personal-agents-shop-more-intelligently-and-reliably-with-link",
             "authority": "official"
+          },
+          {
+            "id": "sp-09",
+            "url": "https://docs.stripe.com/agentic-commerce/agents/link-agent-wallet/balance-and-approval-policies",
+            "authority": "official"
           }
         ],
         "availability": [
@@ -1010,6 +1030,11 @@
           "id": "bl-13",
           "url": "https://www.pymnts.com/news/2026/jpmorgan-stops-ai-agents-from-using-customer-credit-cards/",
           "card": "sources/bl-13.md"
+        },
+        {
+          "id": "bl-14",
+          "url": "https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents",
+          "card": "sources/bl-14.md"
         },
         {
           "id": "cl-03",
@@ -1060,6 +1085,21 @@
           "id": "sp-06",
           "url": "https://x.com/ernietedeschi/status/2127898876992462854",
           "card": "sources/sp-06.md"
+        },
+        {
+          "id": "sp-07",
+          "url": "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens",
+          "card": "sources/sp-07.md"
+        },
+        {
+          "id": "sp-08",
+          "url": "https://x.com/danhilltech/status/2130302583176581159",
+          "card": "sources/sp-08.md"
+        },
+        {
+          "id": "sp-09",
+          "url": "https://docs.stripe.com/agentic-commerce/agents/link-agent-wallet/balance-and-approval-policies",
+          "card": "sources/sp-09.md"
         },
         {
           "id": "tk-01",
@@ -1561,7 +1601,7 @@
       "kind": "payment-credential",
       "page": "payments/stripe.md",
       "page_status": "current",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-09",
       "summary": "Stripe offers shared payment tokens, which give a seller scoped, time-limited use of a customer's payment method for agent purchases, plus an official MCP server at mcp.stripe.com.",
       "operator": "Stripe",
       "agent_can": "Grant a seller a shared payment token for a purchase. Separately, call the Stripe API and search Stripe's docs through the Stripe MCP server",
@@ -1689,6 +1729,31 @@
           "id": "sp-02",
           "url": "https://stripe.com/blog/giving-agents-the-ability-to-pay",
           "card": "sources/sp-02.md"
+        },
+        {
+          "id": "sp-07",
+          "url": "https://docs.stripe.com/agentic-commerce/concepts/agentic-tokens",
+          "card": "sources/sp-07.md"
+        },
+        {
+          "id": "sp-08",
+          "url": "https://x.com/danhilltech/status/2130302583176581159",
+          "card": "sources/sp-08.md"
+        },
+        {
+          "id": "sp-09",
+          "url": "https://docs.stripe.com/agentic-commerce/agents/link-agent-wallet/balance-and-approval-policies",
+          "card": "sources/sp-09.md"
+        },
+        {
+          "id": "sp-10",
+          "url": "https://stripe.dev/blog/how-stripe-is-designing-checkout-for-ai-agents",
+          "card": "sources/sp-10.md"
+        },
+        {
+          "id": "sp-11",
+          "url": "https://docs.stripe.com/agentic-commerce/agents/webmcp",
+          "card": "sources/sp-11.md"
         }
       ],
       "unknown_fields": []
@@ -1852,7 +1917,7 @@
       "kind": "card-network-program",
       "page": "payments/visa-intelligent-commerce.md",
       "page_status": "current",
-      "last_verified": "2026-11-27",
+      "last_verified": "2026-12-09",
       "summary": "Visa's agent payments program: approved agent builders get tokenized Visa credentials, network-level controls and consumer-approved purchase instructions.",
       "operator": "Visa",
       "agent_can": "Buy things for a consumer with tokenized Visa credentials, under purchase instructions the consumer approved",
@@ -1918,6 +1983,16 @@
           "id": "ax-01",
           "url": "https://www.axs.com.sg/axs-enables-agentic-bill-payments-opening-its-bill-payment-network-to-ai-powered-partners/",
           "card": "sources/ax-01.md"
+        },
+        {
+          "id": "li-01",
+          "url": "https://www.lithic.com/blog/lithic-strata-layered-controls-for-agent-payments",
+          "card": "sources/li-01.md"
+        },
+        {
+          "id": "li-02",
+          "url": "https://finance.yahoo.com/technology/ai/articles/lithic-enables-ai-agent-payments-150000166.html",
+          "card": "sources/li-02.md"
         },
         {
           "id": "ll-01",
@@ -2853,14 +2928,14 @@
       "kind": "personal-agent",
       "page": "personal-money/meta-muse.md",
       "page_status": "current",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-09",
       "summary": "Meta's personal AI agent. Its finance features use Plaid so people can connect bank, card, investment and mortgage accounts for personalized money guidance.",
       "operator": "Meta",
-      "agent_can": "Give personalized money guidance from accounts you connect through Plaid, such as balances, transactions, investment holdings and mortgage information. Separately, with your approval each time, buy online using Link by Stripe or a card saved in its Secure Credential Store. From 2026-11-24, shop Walmart through the Walmart Agent Gateway, shop Gopuff once you approve the order, and shop JD Sports in the UK. In the UK, from 2026-11-24, check out with Onelink built by Stripe or with Shop Pay at supported stores",
+      "agent_can": "Give personalized money guidance from accounts you connect through Plaid, such as balances, transactions, investment holdings and mortgage information. Separately, with your approval each time, buy online using Link by Stripe or a card saved in its Secure Credential Store. From 2026-11-24, shop Walmart through the Walmart Agent Gateway, shop Gopuff once you approve the order, and shop JD Sports in the UK. In the UK, from 2026-11-24, check out with Onelink built by Stripe or with Shop Pay at supported stores. In Germany, from 2026-12-07, pay with Link or with PayPal from a PayPal balance or a linked bank account",
       "user_controls": "You choose whether to connect accounts, and you can manage Plaid-powered connections in Plaid Portal. Muse always asks for your approval before completing a purchase, and you can disconnect a Connector at any time in Settings. On Walmart, you set an Agent Profile spending limit and approve purchases",
       "mcp_server": "unknown",
       "endpoint": "unknown",
-      "availability": "Launched 2026-09-08 with Plaid-powered account connections in its finance features. From 2026-11-24 it can shop Walmart through the Walmart Agent Gateway, and JD Sports says Muse launched in the UK that day for people aged 18 or over. Meta's UK announcement says Muse is free for most uses, with subscription plans, on iOS, Android, muse.ai and WhatsApp",
+      "availability": "Launched 2026-09-08 with Plaid-powered account connections in its finance features. From 2026-11-24 it can shop Walmart through the Walmart Agent Gateway, and JD Sports says Muse launched in the UK that day for people aged 18 or over. Meta's UK announcement says Muse is free for most uses, with subscription plans, on iOS, Android, muse.ai and WhatsApp. Meta says Muse is available to anyone aged 18 and over in the EU from 2026-12-07",
       "notes": "",
       "field_sources": {
         "operator": [
@@ -2904,6 +2979,11 @@
           {
             "id": "mm-04",
             "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
+            "authority": "official"
+          },
+          {
+            "id": "mm-05",
+            "url": "https://about.fb.com/de/news/2026/12/muse-startet-in-deutschland-der-persoenliche-ki-agent-den-du-steuerst/",
             "authority": "official"
           }
         ],
@@ -2969,6 +3049,11 @@
             "id": "mm-04",
             "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
             "authority": "official"
+          },
+          {
+            "id": "mm-06",
+            "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+            "authority": "official"
           }
         ]
       },
@@ -3007,6 +3092,16 @@
           "id": "mm-04",
           "url": "https://about.fb.com/news/2026/11/introducing-muse-in-the-uk-a-personal-ai-agent-you-control/",
           "card": "sources/mm-04.md"
+        },
+        {
+          "id": "mm-05",
+          "url": "https://about.fb.com/de/news/2026/12/muse-startet-in-deutschland-der-persoenliche-ki-agent-den-du-steuerst/",
+          "card": "sources/mm-05.md"
+        },
+        {
+          "id": "mm-06",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
+          "card": "sources/mm-06.md"
         },
         {
           "id": "pb-01",

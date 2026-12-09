@@ -3,7 +3,7 @@ type: guide
 title: Glossary
 summary: Short, plain-English definitions of recurring terms in this wiki, including MCP, OAuth, paper trading, payment tokens, open banking, and related agent-finance vocabulary.
 page_status: current
-last_verified: '2026-12-06'
+last_verified: '2026-12-09'
 ---
 
 # Glossary
@@ -72,7 +72,7 @@ Visa's program for testing agent-initiated payments. Card issuers joined first, 
 
 ## Agentic token
 
-A [payment token](#payment-token) from Visa or Mastercard made for AI agents. It hides the card number and can carry extra data, such as what the shopper wants bought, a spending limit and whether the agent is trusted.
+A [payment token](#payment-token) from Visa or Mastercard made for AI agents. It hides the card number and can carry extra data, such as what the shopper wants bought, a spending limit and whether the agent is trusted. American Express has one too, called ACE.[^sp-07]
 
 ## Agentic VC
 
@@ -158,6 +158,10 @@ A proposed rule that an agent must put the person who appointed it first. Consum
 
 A way for an app to register itself with an [OAuth](#oauth) server as part of connecting, instead of being set up in advance by a person.
 
+## E-money token
+
+A crypto token that stands for money held by a licensed electronic money company, under the EU's crypto-asset rules (MiCAR). AllUnity's euro, Swiss franc and Swedish krona tokens are examples.[^au-01]
+
 ## EIP-712
 
 A way for an Ethereum wallet to sign a structured message, rather than a raw transaction. [Aave MCP](payments/aave-mcp.md) can return EIP-712 typed data for the user to sign.[^aa-01]
@@ -189,6 +193,10 @@ An HTTP status code reserved "for future use" since the January 1997 HTTP/1.1 st
 ## Human in the loop
 
 A design where a person reviews or approves an agent's action before it takes effect, instead of letting the agent act alone. See [Build it](build/human-in-the-loop.md) for patterns.
+
+## Issuer processor
+
+A company that runs the technology behind cards that other firms issue: creating the cards, approving or declining each purchase, and applying spending rules. Lithic is one.[^li-02]
 
 ## Item
 
@@ -410,6 +418,14 @@ A card number that exists only online, often created for one purpose and with it
 
 A draft web standard for bots and agents to sign their web requests, so a website can check which agent is calling. See [Agent identity](rails/agent-identity.md).
 
+## WebMCP
+
+A browser technology that lets a web page offer an AI agent ready-made tools, such as "fill payment form", instead of the agent reading and clicking through the page. Stripe has turned it on for its Checkout pages.[^sp-10]
+
+## Workload Authorization Grant (WAG)
+
+An open standard built on [OAuth](#oauth) that gives each agent its own short-lived credential to sign in to a tool or MCP server, instead of a shared key. Anthropic supports it, and it is proposed as an IETF draft.[^cl-05][^cl-06]
+
 ## x402
 
 A protocol for paying for a resource as part of a web request, often used so an agent can pay for data or a service.
@@ -425,6 +441,7 @@ A protocol for paying for a resource as part of a web request, often used so an 
 [^bb-01]: [Agentic payments: when payments learn to think](sources/bb-01.md). Deutsche Bundesbank, official, retrieved 2026-11-29.
 [^nt-01]: [NETS and Ant International Deepen Partnership to Empower Singapore’s Businesses for a Future in Agentic Commerce with Agentic Mobile Protocol](sources/nt-01.md). NETS (Network for Electronic Transfers), official, retrieved 2026-11-20.
 [^bn-01]: [BNY and Microsoft Complete First Agentic Negotiation of a U.S. Treasury Trade](sources/bn-01.md). BNY, official, retrieved 2026-11-20.
+[^sp-07]: [Agentic tokens - Stripe Documentation](sources/sp-07.md). Stripe Docs, official, retrieved 2026-12-09.
 [^pm-34]: [PayPal Agentic Commerce Merchant Virtual Card Terms](sources/pm-34.md). PayPal, official, retrieved 2026-11-25.
 [^gg-04]: [Put Gemini to work for you](sources/gg-04.md). Google, official, retrieved 2026-11-27.
 [^cf-02]: [AgentPay MCP](sources/cf-02.md). Cashfree, official, retrieved 2026-11-25.
@@ -433,10 +450,12 @@ A protocol for paying for a resource as part of a web request, often used so an 
 [^cr-01]: [A Consumer-First Standard for AI Payments (Affirm and Consumer Reports case study)](sources/cr-01.md). Affirm and Consumer Reports, official, retrieved 2026-11-23.
 [^cb-17]: [Coinbase Developer Platform on X: "Agentic trading varies by harness." (spot vs. derivatives chart)](sources/cb-17.md). Coinbase Developer Platform (@CoinbaseDev on X), official, retrieved 2026-12-07.
 [^cn-02]: [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](sources/cn-02.md). Consumers International, official, retrieved 2026-12-02.
+[^au-01]: [AllUnity brings agentic payments to European businesses as an alternative to US tech infrastructure](sources/au-01.md). AllUnity, official, retrieved 2026-12-09.
 [^aa-01]: [Aave MCP](sources/aa-01.md). Aave, official, retrieved 2026-11-23.
 [^rf-01]: [RFC 2068, Hypertext Transfer Protocol -- HTTP/1.1 (section 10.4.3)](sources/rf-01.md). IETF (RFC Editor), official, retrieved 2026-12-06.
 [^rf-02]: [RFC 9110, HTTP Semantics (section 15.5.3)](sources/rf-02.md). IETF (RFC Editor), official, retrieved 2026-12-06.
 [^md-01]: [402 Payment Required](sources/md-01.md). MDN (Mozilla), third-party, retrieved 2026-12-06.
+[^li-02]: [Lithic Enables AI Agent Payments Powered by Visa Intelligent Commerce (Business Wire, via Yahoo Finance)](sources/li-02.md). Lithic (Business Wire release, syndicated on Yahoo Finance), official, retrieved 2026-12-09.
 [^ma-01]: [Keynote address by the Managing Director of the Monetary Authority of Singapore at the Singapore FinTech Festival 2026](sources/ma-01.md). Monetary Authority of Singapore, official, retrieved 2026-11-20.
 [^sd-01]: [Know Your Human (KYH): Fraud prevention for agentic commerce](sources/sd-01.md). Sardine, official, retrieved 2026-11-20.
 [^aw-03]: [Amazon Bedrock AgentCore payments: Enable secure microtransaction payments for AI agents](sources/aw-03.md). Amazon Web Services (AgentCore Developer Guide), official, retrieved 2026-11-20.
@@ -449,6 +468,9 @@ A protocol for paying for a resource as part of a web request, often used so an 
 [^cb-14]: [Coinbase for Agents adds support for self-custody wallets](sources/cb-14.md). Coinbase, official, retrieved 2026-12-04.
 [^pm-03]: [GitHub - visa/trusted-agent-protocol: Establishing a universal standard of trust between AI agents and merchants for the next phase of agentic commerc](sources/pm-03.md). Visa (GitHub), official, retrieved 2026-11-12.
 [^pm-28]: [Visa CLI docs: What's live today](sources/pm-28.md). Visa CLI docs (Visa Crypto Labs), official, retrieved 2026-11-23.
+[^sp-10]: [How Stripe is designing Checkout for AI agents](sources/sp-10.md). Stripe (stripe.dev blog), official, retrieved 2026-12-09.
+[^cl-05]: [Workload Authorization Grant (Claude by Anthropic)](sources/cl-05.md). Anthropic, official, retrieved 2026-12-09.
+[^cl-06]: [Workload Authorization Grant (draft-carleton-workload-authz-grant)](sources/cl-06.md). IETF Datatracker, official, retrieved 2026-12-09.
 
 ---
 

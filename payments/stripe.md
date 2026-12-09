@@ -4,7 +4,7 @@ id: stripe
 title: Stripe
 summary: Stripe offers shared payment tokens, which give a seller scoped, time-limited use of a customer's payment method for agent purchases, plus an official MCP server at mcp.stripe.com.
 page_status: current
-last_verified: '2026-11-23'
+last_verified: '2026-12-09'
 kind: payment-credential
 operator: Stripe
 agent_can: Grant a seller a shared payment token for a purchase. Separately, call the Stripe API and search Stripe's docs through the Stripe MCP server
@@ -34,7 +34,7 @@ field_sources:
 
 Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
 
-Stripe has two agent pieces in the cited sources: shared payment tokens for agent purchases, and an official [MCP](../glossary.md#mcp) server. Stripe also co-maintains [ACP](agentic-commerce-protocol.md).[^pm-07]
+Stripe's main agent pieces in the cited sources are shared payment tokens for agent purchases, [agentic tokens](#agentic-tokens-vault-for-agents) for platforms that build their own agent checkout, and an official [MCP](../glossary.md#mcp) server. Stripe also co-maintains [ACP](agentic-commerce-protocol.md).[^pm-07]
 
 ## Shared payment tokens
 
@@ -42,6 +42,20 @@ Stripe has two agent pieces in the cited sources: shared payment tokens for agen
 - The agent grants the token to the seller's Stripe profile. Each token has usage and expiry limits.[^pm-08]
 - In a [sandbox](../glossary.md#sandbox), a test helper simulates limits an agent might set, such as currency, maximum amount and expiry window.[^pm-08]
 - SPTs are in public preview, for agents, customers and sellers in the US, Canada and select European countries.[^pm-08]
+
+## Agentic tokens (Vault for agents)
+
+This is for companies that build their own agent and checkout, not for consumers directly.
+
+On 2026-12-08 Dan Hill, who leads consumer product for Link at Stripe, introduced Vault for agents on his personal X account. He says agent developers can build their own payment experience, with full control over checkout, routing, disputes and refunds, without handling raw card data. Stripe handles card-data security compliance, automatic card updates and getting the card networks' [agentic tokens](../glossary.md#agentic-token). He says it works on its own or alongside Link.[^sp-08] Stripe's docs describe the product as agentic tokens:
+
+- An agentic token is a [network token](../glossary.md#network-token) tied to the agent platform, not to one merchant.[^sp-07]
+- Stripe connects to Visa Intelligent Commerce, Mastercard Agent Pay and American Express ACE for the platform. ACE currently needs a direct contract with American Express.[^sp-07]
+- The first call registers the card and creates a purchase mandate that describes the approved purchase, merchant and spending limits, with a maximum amount and an expiry time. Each purchase then gets the token and a one-time security code (a cryptogram) for that amount, until the maximum is used up.[^sp-07]
+- The first time a card is used with a platform, the card network might ask the customer to verify their identity.[^sp-07]
+- It is in private preview for select users, who contact Stripe for access.[^sp-07]
+
+Price and a general availability date are unknown.
 
 ## Stripe MCP server
 
@@ -72,6 +86,12 @@ Stripe recommends its agent plugins, which set up the MCP server and Stripe's [a
 
 If you have feedback on the MCP server, Stripe asks you to email mcp@stripe.com; the server also has a `send_stripe_feedback` tool.[^pm-09][^pm-18]
 
+## Checkout pages that agents can use (WebMCP)
+
+In a 22 September 2026 engineering post, Stripe says it turned on [WebMCP](../glossary.md#webmcp) on all Stripe Checkout pages. A browser agent can call checkout actions as tools, such as reading the order summary, choosing a payment method or filling in the payment form, instead of working out the page. Stripe says merchants get this without changing their integration.[^sp-10] Stripe's docs list the supported pages as Checkout full page, the embedded form, Elements and the hosted invoice page, and tell agents to fall back to normal browser automation if a tool they need is missing.[^sp-11]
+
+In Stripe's own tests, 60 runs across six models on a made-up store, every agent finished checkout. Agents using WebMCP used 42% fewer tokens, made 38% fewer tool calls and finished 39% faster.[^sp-10] These are Stripe's own figures. Rollout dates by page type are unknown.
+
 ## Treasury for agents
 
 This section is about Stripe businesses, not consumer accounts. Stripe says more than 24,000 businesses already use Stripe Treasury for agents with read access to financial data, such as reviewing transactions, building cash flow models and reconciling payments. On 2026-11-19 Stripe said it was adding write access and customizable controls so agents can transfer funds, convert currencies and pay vendors within limits the business sets. Those money-movement capabilities are in public preview.[^pm-30]
@@ -89,7 +109,7 @@ Agents can pay through programmatic checkout, including a scoped [shared payment
 
 ## Link wallet for agents
 
-Stripe also runs Link, a consumer wallet that gives an agent a one-time-use card or a shared payment token for a purchase the person approves in Link. Muse, Grok Bot and Instinct use it. See [Link wallet for agents](link-wallet-for-agents.md).[^sp-02][^sp-01]
+Stripe also runs Link, a consumer wallet that gives an agent a one-time-use card or a shared payment token for a purchase the person approves in Link. Muse, Grok Bot and Instinct use it. See [Link wallet for agents](link-wallet-for-agents.md).[^sp-02][^sp-01] Since 2026-12-08 an agent can also pay from a Link balance without asking each time, up to a threshold the customer sets.[^sp-09] See [spending without asking each time](link-wallet-for-agents.md#can-an-agent-spend-from-link-without-asking-each-time).
 
 ## Visa Agentic Ready
 
@@ -103,7 +123,7 @@ Since 2026-11-29, AWS's AgentCore payments can connect shopping agents to Stripe
 
 Fees for shared payment tokens. No cited source confirms it, so the wiki says unknown.
 
-Also unknown: spending caps on Treasury sends and transfers made through the MCP server, and the countries where the MCP server is available. Default spend-limit values for Treasury write access, and when Issuing for agents will leave private preview, are also unknown.
+Also unknown: spending caps on Treasury sends and transfers made through the MCP server, and the countries where the MCP server is available. Default spend-limit values for Treasury write access, and when Issuing for agents will leave private preview, are also unknown. So are the price of agentic tokens and when they will leave private preview.
 
 All programs: [Payments](README.md).
 
@@ -111,12 +131,17 @@ All programs: [Payments](README.md).
 
 [^pm-07]: [GitHub - agentic-commerce-protocol/agentic-commerce-protocol: The Agentic Commerce Protocol (ACP) is an interaction model and open standard for connec](../sources/pm-07.md). ACP (GitHub), official, retrieved 2026-11-12.
 [^pm-08]: [Shared payment tokens - Stripe Documentation](../sources/pm-08.md). Stripe Docs, official, retrieved 2026-11-12.
+[^sp-08]: [Dan Hill on X: "Today we’re introducing Vault for agents."](../sources/sp-08.md). Dan Hill (@danhilltech on X), head of consumer product for Link at Stripe, personal account, third-party, retrieved 2026-12-09.
+[^sp-07]: [Agentic tokens - Stripe Documentation](../sources/sp-07.md). Stripe Docs, official, retrieved 2026-12-09.
 [^pm-09]: [Model Context Protocol (MCP) - Stripe Documentation](../sources/pm-09.md). Stripe Docs, official, retrieved 2026-11-19.
 [^pm-18]: [Model Context Protocol (MCP) - Stripe Documentation (Markdown version)](../sources/pm-18.md). Stripe Docs, official, retrieved 2026-11-19.
+[^sp-10]: [How Stripe is designing Checkout for AI agents](../sources/sp-10.md). Stripe (stripe.dev blog), official, retrieved 2026-12-09.
+[^sp-11]: [Use WebMCP to complete Stripe payments in a browser - Stripe Documentation](../sources/sp-11.md). Stripe Docs, official, retrieved 2026-12-09.
 [^pm-30]: [Give your agents controlled access to analyze your data and move funds](../sources/pm-30.md). Stripe, official, retrieved 2026-11-23.
 [^pm-31]: [Issuing for agents - Stripe Documentation](../sources/pm-31.md). Stripe Docs, official, retrieved 2026-11-23.
 [^sp-02]: [Giving agents the ability to pay (Stripe)](../sources/sp-02.md). Stripe, official, retrieved 2026-11-18.
 [^sp-01]: [Stripe helps Meta Muse shop with Link](../sources/sp-01.md). Stripe, official, retrieved 2026-11-18.
+[^sp-09]: [Pay with a Link balance - Stripe Documentation](../sources/sp-09.md). Stripe Docs, official, retrieved 2026-12-09.
 [^pm-26]: [CORRECTING and REPLACING Visa Expands Agentic Ready to Help Scale Trusted AI Commerce Globally](../sources/pm-26.md). Visa, official, retrieved 2026-11-20.
 [^pm-25]: [Visa Expands Agentic Ready to Help Scale Trusted AI Commerce across Europe](../sources/pm-25.md). Visa (Visa UK newsroom), official, retrieved 2026-11-20.
 [^aw-04]: [Amazon Bedrock AgentCore payments now supports agentic e-commerce](../sources/aw-04.md). Amazon Web Services, official, retrieved 2026-11-30.

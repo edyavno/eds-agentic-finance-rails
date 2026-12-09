@@ -4,7 +4,7 @@ id: chatgpt-wallet
 title: ChatGPT Wallet
 summary: OpenAI's wallet that lets an agent in ChatGPT pay for you. You approve each purchase with a biometric check, and the card network supplies a payment token so the agent and merchant never see your real card number.
 page_status: current
-last_verified: '2026-12-04'
+last_verified: '2026-12-09'
 kind: payment-credential
 operator: OpenAI, built with American Express, Mastercard and Visa
 agent_can: Complete a purchase at a merchant's normal checkout with a one-purchase payment token, after you approve it
@@ -71,6 +71,8 @@ OpenAI's help page gives these steps for an eligible Chase card:[^oa-02]
 
 You must be the primary cardholder, not an authorized user.[^oa-02] See also [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-about-shopping-with-a-card) for a news report on Chase and agents that shop with a card number.
 
+The Information reported on 2026-12-07, citing one person familiar with the matter, that ChatGPT Wallet is JPMorgan Chase's first direct card integration with an AI firm, and that JPMorgan is in talks with several other AI firms about similar integrations. JPMorgan declined to comment.[^bl-14] See [the December report](../personal-money/banks-and-outside-agents.md#what-did-the-information-report-in-december).
+
 ## Shopify stores
 
 Shopify says its agentic checkout is now available for ChatGPT, letting AI agents buy a store's products for shoppers through the store's Shopify checkout. Merchants can turn it off in ChatGPT settings in Agentic Storefronts.[^sh-01] Whether those purchases use ChatGPT Wallet is unknown.
@@ -94,6 +96,7 @@ All programs: [Payments](README.md).
 [^oa-03]: [ChatGPT Wallet terms](../sources/oa-03.md). OpenAI, official, retrieved 2026-11-15.
 [^pm-29]: [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](../sources/pm-29.md). Klarna and Adyen (Business Wire release on Klarna's investor site), official, retrieved 2026-11-23.
 [^oa-10]: [Bringing dots to more people in ChatGPT](../sources/oa-10.md). OpenAI, official, retrieved 2026-12-04.
+[^bl-14]: [JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents (The Information)](../sources/bl-14.md). The Information, third-party, retrieved 2026-12-09.
 [^sh-01]: [Manage agentic checkout for ChatGPT](../sources/sh-01.md). Shopify, official, retrieved 2026-11-30.
 [^oa-05]: [Finances in ChatGPT (OpenAI Help Center)](../sources/oa-05.md). OpenAI, official, retrieved 2026-11-18.
 [^oa-07]: [Dots privacy, security, and safety FAQs (OpenAI Help Center)](../sources/oa-07.md). OpenAI, official, retrieved 2026-11-18.

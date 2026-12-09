@@ -3,7 +3,7 @@ type: approval-model
 title: Approval models
 summary: The five ways brokers decide who approves an agent's order, from a walled-off account to no broker-side approval at all.
 page_status: current
-last_verified: '2026-12-04'
+last_verified: '2026-12-09'
 ---
 
 # Approval models
@@ -333,6 +333,13 @@ Two newer shopping examples put the approval outside the agent. With TrueLayer's
 
 Coinbase's Wallet MCP offers both styles for a crypto wallet. Connect your main wallet and you sign every transaction yourself through an approval link. Turn on a separate agent wallet instead and the agent can act on its own within a daily US-dollar limit you save, with no access to your main wallet.[^cb-15] See [Coinbase](../providers/coinbase.md#what-is-coinbase-wallet-mcp). Paymove, a payment company registered in Poland, says that when an AI assistant sells and takes payments in a chat, the customer approves every payment in their banking app and the payment code never goes into the chat.[^pv-03] These are Paymove's own claims, and which banks and countries support it is unknown. See [paymove](../payments/paymove.md#what-did-paymove-launch-on-26-november-2026). The UK's Financial Conduct Authority says agents should get consent before a payment, confirming key details such as the amount and payee, and lists letting an agent complete higher-risk transactions without active approval as an area for improvement.[^fc-04]
 
+Four December examples show how far apart the approaches are:
+
+- **A threshold instead of each purchase.** With a Link balance, the customer sets an amount for each agent. Below it the agent spends without asking; above it the customer approves in Link.[^sp-09] See [Link wallet for agents](../payments/link-wallet-for-agents.md#can-an-agent-spend-from-link-without-asking-each-time).
+- **Approval in the bank.** helloBill's assistant asks before paying a household bill, and the customer approves each payment in their own bank through GoCardless.[^gc-04] See [GoCardless agentic payments](../payments/gocardless.md#can-a-consumer-app-use-it-to-pay-bills).
+- **The card program's own rules.** Lithic, a company that runs card programs for other firms, says Visa checks each agent purchase against the limits set for it, and the card program can add its own rules.[^li-02] Lithic's blog says tokens and mandates record what an agent was told to do but do not stop it, so its rules decline purchases outside policy before they settle.[^li-01] These are Lithic's own claims. See [Visa Intelligent Commerce](../payments/visa-intelligent-commerce.md#who-says-they-work-with-it).
+- **Asking before each purchase.** Meta says Muse, now also in the EU, asks before making a purchase and cannot see card details. In Germany it can pay with PayPal, where PayPal Buyer Protection covers eligible purchases if its conditions are met.[^mm-06][^mm-05] See [Meta Muse](../personal-money/meta-muse.md#how-does-muse-pay-for-things).
+
 ## Sources
 
 [^rh-04]: [Trading with your agent - Robinhood](../sources/rh-04.md). Robinhood, official, retrieved 2026-12-07.
@@ -358,6 +365,12 @@ Coinbase's Wallet MCP offers both styles for a crypto wallet. Connect your main 
 [^cb-15]: [Wallet MCP (Coinbase Developer Documentation)](../sources/cb-15.md). Coinbase Developer Platform, official, retrieved 2026-12-04.
 [^pv-03]: [Paymove Agentic Commerce launch: what we showed on 26 November 2026](../sources/pv-03.md). Paymove, official, retrieved 2026-12-07.
 [^fc-04]: [Personal AI agents: good practice and areas for improvement](../sources/fc-04.md). Financial Conduct Authority, official, retrieved 2026-12-04.
+[^sp-09]: [Pay with a Link balance - Stripe Documentation](../sources/sp-09.md). Stripe Docs, official, retrieved 2026-12-09.
+[^gc-04]: [GoCardless brings agentic payments to UK household bills in partnership with AI startup helloBill](../sources/gc-04.md). GoCardless, official, retrieved 2026-12-09.
+[^li-02]: [Lithic Enables AI Agent Payments Powered by Visa Intelligent Commerce (Business Wire, via Yahoo Finance)](../sources/li-02.md). Lithic (Business Wire release, syndicated on Yahoo Finance), official, retrieved 2026-12-09.
+[^li-01]: [Meet Lithic Strata: Layered Controls for Agent Payments](../sources/li-01.md). Lithic, official, retrieved 2026-12-09.
+[^mm-06]: [Meet Muse, Your Personal AI Agent, Now in the EU](../sources/mm-06.md). Meta (Newsroom), official, retrieved 2026-12-09.
+[^mm-05]: [Muse startet in Deutschland: der persönliche KI-Agent, den du steuerst](../sources/mm-05.md). Meta (German newsroom), official, retrieved 2026-12-09.
 
 ---
 

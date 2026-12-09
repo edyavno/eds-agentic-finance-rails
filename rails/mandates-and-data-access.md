@@ -3,7 +3,7 @@ type: rail
 title: Mandates and data access
 summary: Protocols that record what a user authorized an agent to do, the US data-rights rule that may shape agent access to bank data, and what regulators in the UK, New York and Washington are asking.
 page_status: current
-last_verified: '2026-12-04'
+last_verified: '2026-12-09'
 ---
 
 # Mandates and data access
@@ -90,6 +90,18 @@ In South Korea, a news report says 17 organizations, including KB Kookmin Bank a
 
 A second Korean news report, from 2026-12-03, says the Credit Finance Association met nine card companies on 2 December about card payments made through AI agent services, including an agent called Pickle. It says they discussed payment errors, consumer protection and who bears responsibility, agreed no countermeasures, and want financial authorities to issue guidelines first. It also says agent card payments conflict with the principle, under the Specialized Credit Finance Business Act, that cardholders must make payments themselves. This is a news report only; no statement from the association was found. See [Merchants and outside agents](../payments/merchants-and-outside-agents.md#what-do-card-companies-in-korea-say-about-agent-card-payments).[^et-01]
 
+## What does Australia's central bank say about agent payments?
+
+On 9 December 2026 the Reserve Bank of Australia (RBA) published its position on agent payments, as part of its review of payments regulation.[^rb-01][^rb-02]
+
+- **No rules yet.** The RBA says formal regulation would be premature, because agent payments do not yet operate at scale in Australia and there is limited evidence of harm. It may review the case if public-interest concerns are not addressed.[^rb-01]
+- **What needs standards.** People who responded to the RBA named three areas: reliable ways to identify an agent or check that a payment is within the consumer's instructions; liability when an agent makes a mistaken or unauthorised payment, which current rules may not clearly allocate; and fraud, such as agents being manipulated or impersonated.[^rb-01]
+- **Competition.** The RBA says agent payment protocols that leave out Australia's domestic debit network, or allow only one network's card to be presented, could reinforce barriers to competition. It also says new parties in the payment chain may charge merchants extra fees.[^rb-01]
+- **What it wants.** Competition between payment providers and networks, merchants keeping the choice of how they accept payment, protocols that work across providers, protection against fraudulent and unauthorised payments, and clear accountability and liability when payments go wrong. It will watch the fees charged to merchants.[^rb-01]
+- **Next step.** The RBA's media release says it will assess more evidence on agentic commerce before deciding whether to consider regulatory options.[^rb-02]
+
+No timeline is given, so when or whether the RBA looks at rules again is unknown.
+
 ## What does Consumers International say about mandates and loyalty?
 
 On 2026-11-25 Consumers International published "Whose Side is the Agent On? A Consumer Framework for Agentic Commerce", built on evidence from consumer advocates in 33 countries.[^cn-01]
@@ -130,6 +142,8 @@ In a UK pilot with Papa Johns, TrueLayer says an AI agent paid by [Pay by Bank](
 [^rg-01]: [Letter to the CFPB, OCC, FDIC and Federal Reserve on AI agent access to financial accounts](../sources/rg-01.md). Office of US Senator Ruben Gallego, official, retrieved 2026-12-04.
 [^kb-01]: [KB Kookmin Bank Signs Agreement With KFTC to Build AI Agent Payment Ecosystem](../sources/kb-01.md). Financial News (Korea), English edition, third-party, retrieved 2026-12-04.
 [^et-01]: [Exclusive: Card firms struggle to address AI Pickle payment security concerns](../sources/et-01.md). Electronic Times (Korea), English edition, third-party, retrieved 2026-12-07.
+[^rb-01]: [Agentic Commerce Payments (Review of Payments System Regulation, Issues Prioritisation)](../sources/rb-01.md). Reserve Bank of Australia, official, retrieved 2026-12-09.
+[^rb-02]: [Review of Payments System Regulation – Issues Prioritisation Paper (Media Release 2026-34)](../sources/rb-02.md). Reserve Bank of Australia, official, retrieved 2026-12-09.
 [^cn-01]: [As AI Agents act on our behalf, whose interests do they serve?](../sources/cn-01.md). Consumers International, official, retrieved 2026-12-02.
 [^cn-02]: [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](../sources/cn-02.md). Consumers International, official, retrieved 2026-12-02.
 [^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](../sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.

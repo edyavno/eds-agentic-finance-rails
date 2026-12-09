@@ -3,7 +3,7 @@ type: gaps
 title: Gaps - what we do not know yet
 summary: 'Open questions the wiki cannot answer yet, ranked: missing agent terms, order limits, paper trading and more, from unknown fields and reader feedback.'
 page_status: current
-last_verified: '2026-12-07'
+last_verified: '2026-12-09'
 ---
 
 # Gaps
@@ -36,12 +36,13 @@ The items below are not brokerage trades. They cover agents paying merchants, to
 - **Mastercard Open Finance US.** Whether an AI agent can use it on a consumer's behalf. Mastercard's developer page does not say.[^pm-24]
 - **Who approves what** under ACP and x402. It depends on the agent or wallet, and the cited specs do not say.
 - **Primary sources** for [JPMorgan Smart Cash](personal-money/jpmorgan-smart-cash.md), which rests on one news report, and for most bank positions on [Banks and outside agents](personal-money/banks-and-outside-agents.md).
-- **Whether Meta Muse can pay bills or send money from a bank account.** Meta's payments page names only Link by Stripe and a saved credit card for purchases. Whether it offers developer access is also unknown.
+- **Whether Meta Muse can pay bills or send money from a bank account.** Meta's payments page names only Link by Stripe and a saved credit card for purchases. In Germany, since 2026-12-07, Muse can pay merchants with PayPal from a linked bank account, which is a purchase, not a bill payment or transfer.[^mm-05] Whether PayPal works with Muse in other EU countries, and whether Muse offers developer access, are also unknown.
 - **Whether OpenAI dots can read Finances data.** The dots pages read for this wiki do not mention Finances or Plaid.
 - **Agent access to X Money beyond Grok Bot.** The plugin README describes Grok Bot, X's own help pages do not mention agents, and no source gives the separate agent limits.
 - **Perplexity's own description of Personal CFO.** The wiki relies on Plaid's posts, because Perplexity's page could not be fetched.
 - **The price in the JPMorgan and Plaid data agreement.** The press release says it includes a pricing structure but gives no figure.
-- **Whether Chase's card block applies to agents that use ChatGPT Wallet.** The Wall Street Journal report on the block does not mention Wallet, and OpenAI's help page does not mention the block.[^bl-12][^oa-02]
+- **Whether Chase's card block applies to agents that use ChatGPT Wallet.** The Wall Street Journal report on the block does not mention Wallet, and OpenAI's help page does not mention the block.[^bl-12][^oa-02] The Information's 2026-12-07 report, from one unnamed source, describes Wallet as Chase's first direct integration, set up by verifying in Chase's own app, and describes the declines as applying to card numbers customers give an agent directly. It does not say in so many words whether any Wallet purchase is declined, so this stays open.[^bl-14]
+- **JPMorgan's talks with AI firms.** The only source is one news report with one unnamed source. Which firms are involved, and whether any deal follows, are unknown.[^bl-14] See [Banks and outside agents](personal-money/banks-and-outside-agents.md#what-did-the-information-report-in-december).
 - **Whether ChatGPT Wallet runs on** Visa Intelligent Commerce or Mastercard Agent Pay. OpenAI names the networks as partners but not the programs.[^oa-01]
 - **Nous's own FCA status.** Nous names its FCA-regulated open banking provider, but no cited source says whether Nous itself is authorised or an appointed representative.[^ns-02]
 - **Merchant rules beyond eBay, United, Target, Booking.com and Gmarket**, and whether eBay, United or Booking.com grant permission to any agent today.[^eb-01][^ua-02][^tg-01][^bk-01]
@@ -61,6 +62,8 @@ The items below are not brokerage trades. They cover agents paying merchants, to
 - **Visa CLI.** Invitation terms, fees, default spend limits, the exact MCP path, and whether live HTTP 402 payments use the [x402](payments/x402.md) protocol. The status docs tell merchants to test payment handling with an MPP server.[^pm-27][^pm-28] See [Visa CLI](payments/visa-cli.md).
 - **Klarna in Adyen Agentic checkout.** The URL of Klarna's open payment-handler specification, and the AI platforms where the checkout runs, are not in the announcement.[^pm-29] See [Payments](payments/README.md#klarna-in-adyen-agentic-checkout).
 - **Payment Choice Framework.** Affirm and Consumer Reports published a draft for review only, not for real-world use. Test results do not establish improved consumer outcomes or readiness for consumer use.[^cr-01][^cr-02] See [Personal money agents](personal-money/README.md#how-should-an-agent-choose-a-way-to-pay).
+- **Stripe agentic tokens (Vault for agents).** Price and general availability are not in Stripe's docs, which say the product is in private preview.[^sp-07] See [Stripe](payments/stripe.md#agentic-tokens-vault-for-agents).
+- **Link balance approval thresholds.** Stripe's docs give no default or maximum threshold, and Link balance is not available in New York.[^sp-09] See [Link wallet for agents](payments/link-wallet-for-agents.md#can-an-agent-spend-from-link-without-asking-each-time).
 - **Stripe Issuing for agents.** The product is in private preview. Access is by application or by contacting Stripe, and the pages cited are for business accounts, not consumers.[^pm-31] See [Stripe](payments/stripe.md#issuing-for-agents).
 
 - **Aave MCP.** Fees, numeric rate limits, audits of the MCP server, and usage numbers are not in the pages cited. The docs say clients should handle 401 and 429 responses, but they give no figures.[^aa-02] See [Aave MCP](payments/aave-mcp.md).
@@ -72,12 +75,16 @@ The items below are not brokerage trades. They cover agents paying merchants, to
 - **Akamai and Visa TAP.** The account of edge verification is Akamai's own blog, not a Visa source.[^ak-01] See [Agent identity](rails/agent-identity.md).
 - **Tasks in Gemini.** Default cap amounts, which merchants it can check out with, and whether Google Pay checkout works outside the United States are not in the post cited.[^gg-04] See [Tasks in Gemini](personal-money/gemini-tasks.md).
 - **paymove.** Whether the listed ChatGPT, Claude and Grok connections are live is not in the pages cited.[^pv-01] The 26 November launch post names no bank, country or AI assistant, and does not say whether its live payment used BLIK.[^pv-03] Fees for customers are unknown. See [paymove](payments/paymove.md).
-- **GoCardless agentic payments.** Fees, the MCP endpoint, and whether the product is generally available are not in the pages cited.[^gc-01] See [GoCardless agentic payments](payments/gocardless.md).
+- **GoCardless agentic payments.** Fees, the MCP endpoint, and whether the product is generally available are not in the pages cited.[^gc-01] For helloBill's bill-paying assistant, the date customers can use it and its fees are not in the release.[^gc-04] See [GoCardless agentic payments](payments/gocardless.md).
 - **LianLian XCard.** The countries, fees, and the Visa Intelligent Commerce Connect claim are from Lianlian DigiTech's own press release, not a Visa page.[^ll-01] See [Visa Intelligent Commerce](payments/visa-intelligent-commerce.md).
 - **Holiday-traffic figures.** Cloudflare Radar and Forter numbers change (Radar hourly; Forter says peak-season figures refresh every hour and others daily). Forter's figures are its own vendor-reported numbers from its merchant network.[^ra-01][^ft-01]
-- **Final Cyber Week figures.** Forter, Adobe and HUMAN Security each measure something different (orders, U.S. online spend and clicks from AI services, and agent requests). None of them gives a total in dollars or an order count for agent shopping across the weekend, and Stripe's chief economist gives Link only as a run rate.[^ft-05][^ad-03][^hu-01][^sp-06]
+- **Final Cyber Week figures.** Forter, Adobe and HUMAN Security each measure something different (orders, U.S. online spend and clicks from AI services, and agent requests). None of them gives a total in dollars or an order count for agent shopping across the weekend, and Stripe's chief economist gives Link only as a run rate.[^ft-05][^ad-03][^hu-01][^sp-06] The Information reports $20 million through Link over Black Friday to Cyber Monday, without saying where the figure comes from.[^bl-14]
 - **x402 Lightning scheme.** The `lnbtc` scheme describes a machine-to-machine invoice and preimage flow. It does not describe a person approving a payment.[^xf-01] See [x402](payments/x402.md).
 - **Liability for agent payments.** Deutsche Bundesbank's September 2026 Monthly Report names payments without a mandate, unwanted purchases and fraudulent merchants as cases that need clear liability agreements, and says that rules governing the consent, authorisation and authentication of payments are used to regulate liability.[^bb-01]
+- **Australia's central bank on agent payments.** The RBA says formal regulation is premature and may revisit it, but gives no timeline.[^rb-01][^rb-02] See [Mandates and data access](rails/mandates-and-data-access.md#what-does-australias-central-bank-say-about-agent-payments).
+- **Lithic Strata.** Which card programs use it, and its price, are not in Lithic's release; it is in private beta.[^li-02] See [Visa Intelligent Commerce](payments/visa-intelligent-commerce.md#who-says-they-work-with-it).
+- **AllUnity's x402 facilitator.** Volumes, fees and which agents use it are not in the release.[^au-01] See [Payments](payments/README.md#allunitys-euro-x402-facilitator).
+- **Workload Authorization Grant in finance.** No bank, broker or payment company is named as supporting it.[^cl-05] See [Agent identity](rails/agent-identity.md).
 - **New York's request for information on consumer agents.** Responses are due 16 February 2027. Whether any rule or guidance follows is unknown.[^nd-01] See [Mandates and data access](rails/mandates-and-data-access.md#what-are-new-yorks-regulator-and-a-us-senator-asking).
 - **Senator Gallego's questions to US bank regulators.** He asked for answers by 15 December 2026. Whether the agencies replied, and what they said, is unknown.[^rg-01]
 - **Whether agent payment protocols keep the payee intact.** A University of Notre Dame preprint, not peer reviewed, finds that none of the AP2, ACP, Visa TAP or x402 combinations it studied that carry a payee address protects it all the way to the wallet signature. Whether the protocol maintainers agree, or have changed anything, is unknown.[^sk-01] See [AP2 vs ACP vs x402](analyses/ap2-vs-acp-vs-x402.md#does-the-approved-payee-reach-the-wallet).
@@ -123,8 +130,10 @@ These cards are prior art or competing directories. They are leads only: use the
 [^pm-35]: [Mastercard and Krungthai Bank expand agentic commerce with bank account payments](sources/pm-35.md). Mastercard (via PR Newswire), official, retrieved 2026-12-02.
 [^cn-02]: [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](sources/cn-02.md). Consumers International, official, retrieved 2026-12-02.
 [^pm-24]: [Mastercard Open Finance US (Mastercard Developers documentation)](sources/pm-24.md). Mastercard Developers, official, retrieved 2026-11-19.
+[^mm-05]: [Muse startet in Deutschland: der persönliche KI-Agent, den du steuerst](sources/mm-05.md). Meta (German newsroom), official, retrieved 2026-12-09.
 [^bl-12]: [AI bots are using credit cards. Banks are racing to keep up. (The Wall Street Journal, via Mint)](sources/bl-12.md). The Wall Street Journal (syndicated on Mint), third-party, retrieved 2026-11-19.
 [^oa-02]: [Making purchases with ChatGPT Wallet](sources/oa-02.md). OpenAI Help Center, official, retrieved 2026-11-19.
+[^bl-14]: [JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents (The Information)](sources/bl-14.md). The Information, third-party, retrieved 2026-12-09.
 [^oa-01]: [Introducing ChatGPT Wallet](sources/oa-01.md). OpenAI, official, retrieved 2026-11-15.
 [^ns-02]: [Terms of use - Nous](sources/ns-02.md). Nous, official, retrieved 2026-11-15.
 [^eb-01]: [User Agreement - eBay](sources/eb-01.md). eBay, official, retrieved 2026-11-15.
@@ -154,6 +163,8 @@ These cards are prior art or competing directories. They are leads only: use the
 [^pm-29]: [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](sources/pm-29.md). Klarna and Adyen (Business Wire release on Klarna's investor site), official, retrieved 2026-11-23.
 [^cr-01]: [A Consumer-First Standard for AI Payments (Affirm and Consumer Reports case study)](sources/cr-01.md). Affirm and Consumer Reports, official, retrieved 2026-11-23.
 [^cr-02]: [GitHub - consumer-reports-innovation-lab/payment-choice-framework](sources/cr-02.md). Consumer Reports Innovation Lab (GitHub), with Affirm, official, retrieved 2026-11-23.
+[^sp-07]: [Agentic tokens - Stripe Documentation](sources/sp-07.md). Stripe Docs, official, retrieved 2026-12-09.
+[^sp-09]: [Pay with a Link balance - Stripe Documentation](sources/sp-09.md). Stripe Docs, official, retrieved 2026-12-09.
 [^pm-31]: [Issuing for agents - Stripe Documentation](sources/pm-31.md). Stripe Docs, official, retrieved 2026-11-23.
 [^aa-02]: [Get Started with Aave MCP](sources/aa-02.md). Aave, official, retrieved 2026-11-23.
 [^wm-01]: [Walmart’s Black Friday Deals Continue. Meta’s Muse Can Now Shop Them, Too.](sources/wm-01.md). Walmart, official, retrieved 2026-11-25.
@@ -168,6 +179,7 @@ These cards are prior art or competing directories. They are leads only: use the
 [^pv-01]: [AI Payments](sources/pv-01.md). paymove, official, retrieved 2026-11-27.
 [^pv-03]: [Paymove Agentic Commerce launch: what we showed on 26 November 2026](sources/pv-03.md). Paymove, official, retrieved 2026-12-07.
 [^gc-01]: [Take payments through AI agents](sources/gc-01.md). GoCardless, official, retrieved 2026-11-27.
+[^gc-04]: [GoCardless brings agentic payments to UK household bills in partnership with AI startup helloBill](sources/gc-04.md). GoCardless, official, retrieved 2026-12-09.
 [^ll-01]: [Lianlian DigiTech Launches LianLian XCard](sources/ll-01.md). Lianlian DigiTech (PR Newswire), official, retrieved 2026-11-27.
 [^ra-01]: [Personal agents are shopping this holiday season](sources/ra-01.md). Cloudflare, official, retrieved 2026-11-27.
 [^ft-01]: [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](sources/ft-01.md). Forter, official, retrieved 2026-11-27.
@@ -177,6 +189,11 @@ These cards are prior art or competing directories. They are leads only: use the
 [^sp-06]: [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest day yet for agentic shopping; Cyber Monday was 2nd"](sources/sp-06.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-12-02.
 [^xf-01]: [Scheme: exact on Bitcoin Lightning (lnbtc)](sources/xf-01.md). x402 Foundation, official, retrieved 2026-11-27.
 [^bb-01]: [Agentic payments: when payments learn to think](sources/bb-01.md). Deutsche Bundesbank, official, retrieved 2026-11-29.
+[^rb-01]: [Agentic Commerce Payments (Review of Payments System Regulation, Issues Prioritisation)](sources/rb-01.md). Reserve Bank of Australia, official, retrieved 2026-12-09.
+[^rb-02]: [Review of Payments System Regulation – Issues Prioritisation Paper (Media Release 2026-34)](sources/rb-02.md). Reserve Bank of Australia, official, retrieved 2026-12-09.
+[^li-02]: [Lithic Enables AI Agent Payments Powered by Visa Intelligent Commerce (Business Wire, via Yahoo Finance)](sources/li-02.md). Lithic (Business Wire release, syndicated on Yahoo Finance), official, retrieved 2026-12-09.
+[^au-01]: [AllUnity brings agentic payments to European businesses as an alternative to US tech infrastructure](sources/au-01.md). AllUnity, official, retrieved 2026-12-09.
+[^cl-05]: [Workload Authorization Grant (Claude by Anthropic)](sources/cl-05.md). Anthropic, official, retrieved 2026-12-09.
 [^nd-01]: [Industry Letter: Request for Information Regarding Consumer-Facing Agentic AI](sources/nd-01.md). New York State Department of Financial Services, official, retrieved 2026-12-04.
 [^rg-01]: [Letter to the CFPB, OCC, FDIC and Federal Reserve on AI agent access to financial accounts](sources/rg-01.md). Office of US Senator Ruben Gallego, official, retrieved 2026-12-04.
 [^sk-01]: [SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets (arXiv preprint)](sources/sk-01.md). Shengwei You, Aditya Joshi, Andrey Kuehlkamp and Jarek Nabrzyski (University of Notre Dame), on arXiv, third-party, retrieved 2026-12-04.

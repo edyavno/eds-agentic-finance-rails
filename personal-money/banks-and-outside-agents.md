@@ -3,7 +3,7 @@ type: personal-money
 title: Banks and outside agents
 summary: What news reports say about big US banks blocking or limiting outside AI agents, including Chase's block on agents shopping with a card number, the read-only middle ground, and the US data-rights rule in the background.
 page_status: current
-last_verified: '2026-11-27'
+last_verified: '2026-12-09'
 ---
 
 # Banks and outside agents
@@ -17,6 +17,7 @@ Most of what is known here comes from news reports, not from the banks. Each lin
 - Several big US banks block outside AI agents that log in with a customer's password.[^bl-01][^bl-02][^bl-08]
 - Most allow, or are moving toward, read-only access through approved data connections.[^bl-02] See [open banking](../glossary.md#open-banking).
 - JPMorgan Chase also blocks agents that shop with a card number a customer gives them, according to a Wall Street Journal report.[^bl-12][^bl-13] See [shopping with a card](#what-about-shopping-with-a-card).
+- The Information reported on 2026-12-07, from one unnamed source, that JPMorgan is in talks with several AI firms about letting their agents use Chase cards directly. JPMorgan declined to comment.[^bl-14] See [the December report](#what-did-the-information-report-in-december).
 - Some banks are building their own AI tools, such as [JPMorgan Smart Cash](jpmorgan-smart-cash.md)[^bl-01] and, in the UK, [Starling Assistant](starling-assistant.md).[^st-01]
 - Citi and JPMorgan Chase now say in their own user agreements that if you give an outside AI agent your login, they treat the agent's actions as yours.[^ci-01][^jp-02] See [the Citi and Chase terms](#what-do-the-citi-and-chase-user-agreements-say).
 - The UK's Financial Conduct Authority published pages on 2026-11-24 for firms and for consumers about AI agents in financial services.[^fc-01][^fc-02]
@@ -85,7 +86,20 @@ On 2026-11-13 the Wall Street Journal reported, citing people familiar with the 
 
 - **Other banks.** The report says cards from Bank of America, Capital One and Citigroup are being used by agents when consumers enable them.[^bl-12][^bl-13]
 - **Link and Chase cards.** The report says Stripe's mechanism can be used for Chase cards and other issuers. For those, Stripe's wallet uses a one-time [virtual card](../glossary.md#virtual-card) for the purchase amount, then charges the shopper's own card.[^bl-12] See [Link wallet for agents](../payments/link-wallet-for-agents.md#does-link-work-with-chase-cards).
-- **ChatGPT Wallet and Chase.** OpenAI's help page says that to add a Chase card to [ChatGPT Wallet](../payments/chatgpt-wallet.md#how-do-i-add-a-chase-card), you must be the primary cardholder and approve the connection in the Chase mobile app.[^oa-02] The report above is about agents given a card number, and it does not mention Wallet. No cited source says how the two relate.
+- **ChatGPT Wallet and Chase.** OpenAI's help page says that to add a Chase card to [ChatGPT Wallet](../payments/chatgpt-wallet.md#how-do-i-add-a-chase-card), you must be the primary cardholder and approve the connection in the Chase mobile app.[^oa-02] The report above is about agents given a card number, and it does not mention Wallet. A later report in The Information describes Wallet as Chase's own integration, set up through the Chase app, and describes the declines as applying to card numbers given to an agent directly. It does not say in so many words whether any Wallet purchase is declined.[^bl-14] See [below](#what-did-the-information-report-in-december).
+
+### What did The Information report in December?
+
+On 2026-12-07 The Information reported, citing one person familiar with the matter, that JPMorgan Chase is in talks with several leading AI firms about direct integrations that would let agents use customers' Chase cards to buy for them. JPMorgan declined to comment.[^bl-14] Everything in this section is the report's account.
+
+- **Who leads it.** The report says Saad Khatri, JPMorgan's managing director of payments, leads the effort.[^bl-14]
+- **The first integration.** It describes OpenAI's [ChatGPT Wallet](../payments/chatgpt-wallet.md) as the bank's first such integration, where Chase customers add their cards after verifying their identity in Chase's own app.[^bl-14]
+- **Card numbers given to agents.** It says the bank has been declining transactions when it detects agents using card numbers that customers gave the agent directly.[^bl-14]
+- **Network tokens.** It says JPMorgan has not allowed Visa and Mastercard to turn Chase cards into [agentic tokens](../glossary.md#agentic-token) for agent payments.[^bl-14]
+- **Other agents today.** It says Muse and Instinct users can add Chase cards indirectly through Stripe's Link or Shopify's Shop Pay, where Stripe issues a single-use virtual card, so the charge shows on the customer's card as coming from Stripe.[^bl-14] See [Link wallet for agents](../payments/link-wallet-for-agents.md#does-link-work-with-chase-cards).
+- **Others' responses.** Visa told the publication it works closely with issuers including JPMorgan Chase. Mastercard and Stripe did not comment, and Meta and Instinct declined to comment.[^bl-14]
+
+Which AI firms are in the talks, and whether any deal follows, are unknown.
 
 ## The data-rights rule (background)
 
@@ -93,7 +107,7 @@ Rules are background here, not a focus. The CFPB's personal financial data right
 
 ## Unknown
 
-Primary statements from most of these banks, and the price in the JPMorgan and Plaid agreement. Whether Chase's card block applies to agents that use ChatGPT Wallet is also unknown. The exact days on which Citi's and Chase's terms changed are unknown, and so are Bank of America's, Citizens' and PNC's own wording. This is listed on [gaps](../gaps.md).
+Primary statements from most of these banks, and the price in the JPMorgan and Plaid agreement. Whether Chase's card block applies to agents that use ChatGPT Wallet is also unknown; a December news report describes Wallet as Chase's own integration but does not answer it directly.[^bl-14] Which AI firms JPMorgan is talking to is unknown. The exact days on which Citi's and Chase's terms changed are unknown, and so are Bank of America's, Citizens' and PNC's own wording. This is listed on [gaps](../gaps.md).
 
 All pages: [Personal money agents](README.md).
 
@@ -104,6 +118,7 @@ All pages: [Personal money agents](README.md).
 [^bl-08]: [Five Major Banks Are Blocking AI Agents From Logging Into Customer Accounts](../sources/bl-08.md). Yahoo Finance, third-party, retrieved 2026-11-12.
 [^bl-12]: [AI bots are using credit cards. Banks are racing to keep up. (The Wall Street Journal, via Mint)](../sources/bl-12.md). The Wall Street Journal (syndicated on Mint), third-party, retrieved 2026-11-19.
 [^bl-13]: [JPMorgan Stops AI Agents From Using Customer Credit Cards (PYMNTS)](../sources/bl-13.md). PYMNTS, third-party, retrieved 2026-11-19.
+[^bl-14]: [JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents (The Information)](../sources/bl-14.md). The Information, third-party, retrieved 2026-12-09.
 [^st-01]: ['Talk to transact': Starling customers can use their voice to send money](../sources/st-01.md). Starling Bank, official, retrieved 2026-11-18.
 [^ci-01]: [Citi Online User Agreement (Section H: Use of Third-party AI Agents)](../sources/ci-01.md). Citi, official, retrieved 2026-11-20.
 [^jp-02]: [Digital Services Agreement (J.P. Morgan Chase)](../sources/jp-02.md). JPMorgan Chase, official, retrieved 2026-11-20.

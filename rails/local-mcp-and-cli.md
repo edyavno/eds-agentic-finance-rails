@@ -3,7 +3,7 @@ type: rail
 title: Local MCP servers and CLIs
 summary: Self-run MCP servers and CLIs authenticate with API keys you hold, so their guardrails are only as strong as your local setup.
 page_status: current
-last_verified: '2026-11-18'
+last_verified: '2026-12-09'
 ---
 
 # Local MCP servers and CLIs
@@ -28,6 +28,7 @@ A newsroom post describes real-time quotes, option chains with [Greeks](../gloss
 - Check the default environment. Webull defaults to sandbox;[^wb-03] tastytrade defaults to production.[^tt-03] Webull publishes OpenAPI agent skills for its CLI, with configurable risk controls.[^wb-04]
 - Limits set in [environment variables](../glossary.md#environment-variables) can be changed by anything that can edit that environment. Public's 0.11.0 limits work this way: the model cannot change them from the chat, but they are only as strong as your local setup.[^pu-11]
 - Keep agent add-ons up to date, and keep wallet keys away from the agent. TermiX, which offers a "Skills" add-on for agents ([agent skill](../glossary.md#agent-skill)) and on-chain Quant strategy services, said on 2026-12-06 that it found a security vulnerability in an older version of TermiX Skills and told users to have their agent uninstall it unless it is the latest version. In a separate post it said an attack primarily affected its Quant services, which it paused, and told users to move assets from affected wallets to a secure wallet with a new [seed phrase](../glossary.md#seed-phrase). These are TermiX's own statements. Losses, how the attackers got in, whether the two are linked, and reimbursement are unknown.[^tx-01][^tx-02]
+- Prefer a credential for each agent over one shared key. Anthropic's [Workload Authorization Grant](../glossary.md#workload-authorization-grant-wag), in beta since 2026-12-08, gives each agent its own short-lived credential for MCP servers, so one agent can be cut off without replacing a shared key. No finance provider in this wiki is named as supporting it.[^cl-05] See [Agent identity](agent-identity.md).
 - Public's confirmation mode `off` never prompts, and a client that does not support elicitation under `auto` gets the preflight and limits but no prompt from the server. Public's pull request says nothing had yet run against a real API when it was written.[^pu-11]
 
 ## Sources
@@ -44,6 +45,7 @@ A newsroom post describes real-time quotes, option chains with [Greeks](../gloss
 [^wb-04]: [GitHub - webull-inc/webull-openapi-skills · GitHub](../sources/wb-04.md). Webull (GitHub), official, retrieved 2026-11-12.
 [^tx-01]: [TermiX on X: "TermiX Security Update — Quant Services Paused"](../sources/tx-01.md). TermiX (@termix_ai on X), official, retrieved 2026-12-07.
 [^tx-02]: [TermiX on X: "TermiX Skills Security Alert"](../sources/tx-02.md). TermiX (@termix_ai on X), official, retrieved 2026-12-07.
+[^cl-05]: [Workload Authorization Grant (Claude by Anthropic)](../sources/cl-05.md). Anthropic, official, retrieved 2026-12-09.
 
 ---
 

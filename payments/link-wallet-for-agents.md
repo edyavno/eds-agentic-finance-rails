@@ -4,11 +4,11 @@ id: link-wallet-for-agents
 title: Link wallet for agents
 summary: Stripe's Link wallet for agents lets a person approve each purchase an agent makes, with a one-time card or shared payment token. Muse, Grok Bot, Instinct and Claude Duet use Link or a wallet like it.
 page_status: current
-last_verified: '2026-12-04'
+last_verified: '2026-12-09'
 kind: payment-credential
 operator: Stripe
 agent_can: Create a spend request in a person's Link wallet to get a one-time-use card or a shared payment token for a purchase, scoped by amount, currency and merchant. Stripe says Link can also tell an agent how to continue, such as a 3D Secure link, and an agent can ask for a higher approved amount
-user_controls: The person grants wallet access through OAuth and approves each spend request in Link on web, iOS or Android. They can track agent spending and manage connected agents in Link. Stripe plans spending limits and a way to let agents act without approving each purchase, with no date given
+user_controls: The person grants wallet access through OAuth and approves each spend request in Link on web, iOS or Android. They can track agent spending and manage connected agents in Link. Stripe had planned spending limits and a way to let agents act without approving each purchase. Since 2026-12-08, when paying from a Link balance, the person can set an amount threshold for each agent, below which the agent spends without asking; larger purchases still need approval in Link. Link balance is not available in New York
 mcp_server: unknown
 endpoint: unknown
 availability: Stripe announced Link's wallet for agents on 2026-04-29. Its 2026-09-08 release says US consumers can connect Link to Muse, and its 2026-09-29 post says Muse is the first agent to offer Link purchase protections
@@ -21,6 +21,7 @@ field_sources:
   user_controls:
   - sp-02
   - sp-03
+  - sp-09
   availability:
   - sp-01
   - sp-02
@@ -147,6 +148,17 @@ Link is Stripe's consumer wallet. Its agent wallet lets an agent ask for a one-t
 
 Stripe says Link's wallet for agents is built on its Issuing primitives, and it offers Issuing for agents to businesses that want their own agent wallets and cards.[^sp-02]
 
+## Can an agent spend from Link without asking each time?
+
+Yes, up to a limit, if the person pays from a Link balance. Stripe's docs, announced on 2026-12-08, say a customer can add money to a Link balance and set an approval policy, which is an amount threshold for each agent. The agent can spend from the balance up to that threshold without asking, and the customer still approves larger purchases in Link.[^sp-09]
+
+- Each policy belongs to one agent, so a threshold set for one agent does not apply to another. The account's overall spend limits still apply.[^sp-09]
+- Stripe's examples are paid tools billed per call, purchases that wait for something to happen, such as an item coming back in stock, and scheduled purchases such as a monthly reorder.[^sp-09]
+- Stripe's sample pays for tools through Mercator, which it says gives agents paid services such as web search and image generation without a separate account for each. A call can cost as little as 0.01 USD.[^sp-09]
+- Link balance is available in all US states except New York.[^sp-09]
+
+This is different from the card flow above, where the person approves each spend request. The default and maximum thresholds are unknown. See [Approval models](../approval-models/README.md#approvals-when-an-agent-shops).
+
 ## Which agents use it?
 
 - **Meta Muse.** Stripe says Meta integrated Link's wallet for agents with Muse for US consumers. At more than 1 million businesses that accept Link, Muse can check out with the payment method saved in Link, and elsewhere Link issues a single-use virtual card scoped to the purchase. The person approves the total in the chat and Muse never sees the underlying payment details.[^sp-01] See [Meta Muse](../personal-money/meta-muse.md).
@@ -160,6 +172,7 @@ Stripe says Link's wallet for agents is built on its Issuing primitives, and it 
 A Wall Street Journal report of 2026-11-13, citing people familiar with the matter, says JPMorgan Chase has been blocking agents when consumers give the bots their card information. It says Stripe has a separate mechanism that can be used for Chase cards and other issuers: Stripe's wallet uses a one-time virtual card equal to the purchase amount, then charges the purchase amount to the consumer's actual card.[^bl-12] PYMNTS describes the same flow: the shopper sees one charge on the card they chose, and the merchant is paid by a different card.[^bl-13] Both are third-party reports. See [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-about-shopping-with-a-card).
 
 - **Agentic tokens.** The report says Link also uses [agentic tokens](../glossary.md#agentic-token) from Visa and Mastercard, and that Chase has been slow to implement them.[^bl-12]
+- **A December report.** The Information reported on 2026-12-07, citing one person familiar with the matter, that Muse and Instinct users can add Chase cards indirectly through Link or Shopify's Shop Pay. Stripe then issues a single-use virtual card for the purchase, so the charge shows on the customer's card as coming from Stripe, not from the merchant. JPMorgan declined to comment.[^bl-14] See [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-about-shopping-with-a-card).
 - **Cost to merchants.** Merchants are complaining to Visa and Mastercard that the virtual card costs them higher fees on average than the shopper's own card, because it is classified as a commercial card rather than a consumer card. Some merchant executives also say the temporary cards make returns harder to process.[^bl-12] See [Merchants and outside agents](merchants-and-outside-agents.md#what-do-merchants-say-about-agent-virtual-cards).
 
 ## How does Replit Agent buy with Link?
@@ -186,6 +199,7 @@ Tasklet, which makes AI agents for work and personal tasks, gave its agents two 
 - **Incremental authorization.** An agent can request a higher approved amount when the final price exceeds the original, for example when a checked bag is added to a flight.[^sp-03]
 - **Payment guidance.** When a payment hits an obstacle, Link tells the agent how to proceed, such as a URL for the person to complete a 3D Secure challenge, or a prompt to choose another payment method.[^sp-03]
 - **Purchase protections.** Eligible Link purchases made by an agent may carry free protections for damage, loss, price drops and returns. Stripe says Muse is the first agent to offer them.[^sp-03]
+- **Agentic tokens for other platforms.** On 2026-12-08 Stripe also introduced agentic tokens, which a Stripe product lead calls Vault for agents, for companies that build their own agent checkout. He says it works on its own or alongside Link.[^sp-08][^sp-07] See [Stripe](stripe.md#agentic-tokens-vault-for-agents).
 - **Financial insights.** With a consumer's permission, an agent can use Link's financial insights, which Stripe says come from its Financial Connections open banking product, to recommend purchases. Stripe says Financial Connections covers more than 12,000 institutions and that people can revoke access at any time.[^sp-03]
 
 ## How much are agents spending?
@@ -289,14 +303,16 @@ On 2026-12-01 Stripe's chief economist posted a longer X Article on his personal
 - **What they bought.** Airfare and travel was the largest category from October to early November, about a third of spend. On Black Friday retail became the largest, with 63% of the share, and it stayed above half after Friday.[^sp-06]
 - **Where.** New Hampshire, Louisiana, Indiana and Kansas saw the highest growth in agentic spend over the weekend, compared with the weekend before.[^sp-06]
 
-Dollar amounts for the weekend, other than the run-rate statement, and user counts are unknown.
+Separately, The Information reported on 2026-12-07 that Stripe Link processed $20 million for agentic commerce from Black Friday to Cyber Monday. That figure comes from the news report, which does not say where it got it; Stripe is not quoted confirming it.[^bl-14]
+
+Other dollar amounts for the weekend and user counts are unknown.
 
 ## Unknown
 
 - Whether Link's agent wallet has an official MCP server or a public endpoint for consumer agents. The cited posts describe a command-line tool and APIs but no MCP address.
 - Which countries beyond the US can connect Link to agents. Whether "Onelink built by Stripe", the wallet Meta names in its UK announcement of Muse, is the same wallet as Link is not stated.[^mm-04]
 - How much more the virtual card costs merchants, and which other issuers' cards depend on it. The cited reports give no figure.
-- When spending limits that skip per-purchase approval will launch. Stripe gives no date.
+- The default and maximum approval thresholds for a Link balance. Stripe's earlier posts planned spending limits that skip per-purchase approval with no date; its balance docs now describe one but give no default or maximum.[^sp-09]
 - Replit Agent's price, which countries beyond the US it will reach, and whether Link's purchase protections apply to its purchases. The Replit post does not say.[^rp-01]
 - Tasklet's countries and fees, and whether Link's purchase protections apply to its orders. The Tasklet post does not say.[^tk-01]
 
@@ -305,6 +321,7 @@ More on payments: [Payments](README.md).
 ## Sources
 
 [^sp-02]: [Giving agents the ability to pay (Stripe)](../sources/sp-02.md). Stripe, official, retrieved 2026-11-18.
+[^sp-09]: [Pay with a Link balance - Stripe Documentation](../sources/sp-09.md). Stripe Docs, official, retrieved 2026-12-09.
 [^sp-01]: [Stripe helps Meta Muse shop with Link](../sources/sp-01.md). Stripe, official, retrieved 2026-11-18.
 [^gb-05]: [Grok Bot changelog](../sources/gb-05.md). xAI, official, retrieved 2026-11-18.
 [^cl-03]: [Claude Duet safety, privacy and security](../sources/cl-03.md). Anthropic, official, retrieved 2026-11-18.
@@ -312,7 +329,10 @@ More on payments: [Payments](README.md).
 [^tk-01]: [Give your agent a wallet](../sources/tk-01.md). Tasklet, official, retrieved 2026-12-04.
 [^bl-12]: [AI bots are using credit cards. Banks are racing to keep up. (The Wall Street Journal, via Mint)](../sources/bl-12.md). The Wall Street Journal (syndicated on Mint), third-party, retrieved 2026-11-19.
 [^bl-13]: [JPMorgan Stops AI Agents From Using Customer Credit Cards (PYMNTS)](../sources/bl-13.md). PYMNTS, third-party, retrieved 2026-11-19.
+[^bl-14]: [JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents (The Information)](../sources/bl-14.md). The Information, third-party, retrieved 2026-12-09.
 [^sp-03]: [Helping personal agents shop more intelligently and reliably with Link (Stripe)](../sources/sp-03.md). Stripe, official, retrieved 2026-11-18.
+[^sp-08]: [Dan Hill on X: "Today we’re introducing Vault for agents."](../sources/sp-08.md). Dan Hill (@danhilltech on X), head of consumer product for Link at Stripe, personal account, third-party, retrieved 2026-12-09.
+[^sp-07]: [Agentic tokens - Stripe Documentation](../sources/sp-07.md). Stripe Docs, official, retrieved 2026-12-09.
 [^sp-04]: [Ernie Tedeschi on X: "The agentic story on the eve of the 2026 holiday season"](../sources/sp-04.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-22.
 [^sp-05]: [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest agentic day so far"](../sources/sp-05.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-30.
 [^sp-06]: [Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest day yet for agentic shopping; Cyber Monday was 2nd"](../sources/sp-06.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-12-02.

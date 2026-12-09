@@ -15,13 +15,14 @@ Every update to the wiki, newest first.
 |---|---|
 | Brokers | 8 |
 | Payment and money programs | 35 |
-| Source cards | 320 |
-| Official sources | 280 |
+| Source cards | 336 |
+| Official sources | 294 |
 | Broker fields still unknown | 19 of 96 |
 | Latest broker check | 2026-12-07 |
 
 ## Updates
 
+- [What changed: 2026-12-09](2026-12-09.md): Stripe's agentic tokens and Link balance limits, Muse in the EU with PayPal in Germany, Australia's central bank, Lithic Strata, helloBill bill pay, and a report on JPMorgan and Chase cards.
 - [What changed: 2026-12-07](2026-12-07.md): Robinhood's analyst ratings tool, paymove's bank-app approval for payments in AI chats, a TermiX security notice, Coinbase's spot and derivatives chart by AI app, and Korean card companies on agent payments.
 - [What changed: 2026-12-06](2026-12-06.md): A short history note on the x402 page: HTTP 402 in the web standard, who introduced x402 and the x402 Foundation, and what the specification says about retries.
 - [What changed: 2026-12-04](2026-12-04.md): New York's questions and UK good practice on consumer AI agents, a US senator's letter, dots on ChatGPT Plus worldwide and at Gmarket, Coinbase Wallet MCP, Tasklet, EU bank figures, a payee-check preprint, Public 24/5 agents and Korea.

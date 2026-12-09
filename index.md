@@ -128,6 +128,7 @@ Every page in the wiki, generated from page headers.
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-12-09](changelog/2026-12-09.md) (current): Stripe's agentic tokens and Link balance limits, Muse in the EU with PayPal in Germany, Australia's central bank, Lithic Strata, helloBill bill pay, and a report on JPMorgan and Chase cards.
 - [What changed: 2026-12-07](changelog/2026-12-07.md) (current): Robinhood's analyst ratings tool, paymove's bank-app approval for payments in AI chats, a TermiX security notice, Coinbase's spot and derivatives chart by AI app, and Korean card companies on agent payments.
 - [What changed: 2026-12-06](changelog/2026-12-06.md) (current): A short history note on the x402 page: HTTP 402 in the web standard, who introduced x402 and the x402 Foundation, and what the specification says about retries.
 - [What changed: 2026-12-04](changelog/2026-12-04.md) (current): New York's questions and UK good practice on consumer AI agents, a US senator's letter, dots on ChatGPT Plus worldwide and at Gmarket, Coinbase Wallet MCP, Tasklet, EU bank figures, a payee-check preprint, Public 24/5 agents and Korea.
@@ -157,7 +158,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (320)
+## Sources (336)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -191,6 +192,7 @@ Every page in the wiki, generated from page headers.
 | [al-09](sources/al-09.md): Trading API MCP | Alpaca | Alpaca Docs | official | 2026-11-19 |
 | [an-01](sources/an-01.md): Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (Ant International page) | Mastercard Agent Pay | Mastercard (posted by Ant International) | official | 2026-11-20 |
 | [an-02](sources/an-02.md): Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (PR Newswire) | Mastercard Agent Pay | Mastercard (via PR Newswire) | official | 2026-11-20 |
+| [au-01](sources/au-01.md): AllUnity brings agentic payments to European businesses as an alternative to US tech infrastructure | AllUnity | AllUnity | official | 2026-12-09 |
 | [aw-01](sources/aw-01.md): AWS Marketplace now supports agentic payments with AgentCore | Amazon Bedrock AgentCore payments | Amazon Web Services | official | 2026-11-20 |
 | [aw-02](sources/aw-02.md): Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments | Amazon Bedrock AgentCore payments | Amazon Web Services (AWS Machine Learning Blog) | official | 2026-11-20 |
 | [aw-03](sources/aw-03.md): Amazon Bedrock AgentCore payments: Enable secure microtransaction payments for AI agents | Amazon Bedrock AgentCore payments | Amazon Web Services (AgentCore Developer Guide) | official | 2026-11-20 |
@@ -211,6 +213,7 @@ Every page in the wiki, generated from page headers.
 | [bl-11](sources/bl-11.md): Schwab surprises analysts with extra rapid launch of own MCP servers, also leaping from read-only to agentic (get stuff done) AI; it leaves RIAs out for now, and makes Anthropic's days numbered as Schwab's exclusive LLM \| RIABiz | Charles Schwab | RIABiz | third-party | 2026-11-13 |
 | [bl-12](sources/bl-12.md): AI bots are using credit cards. Banks are racing to keep up. (The Wall Street Journal, via Mint) | JPMorgan Chase | The Wall Street Journal (syndicated on Mint) | third-party | 2026-11-19 |
 | [bl-13](sources/bl-13.md): JPMorgan Stops AI Agents From Using Customer Credit Cards (PYMNTS) | JPMorgan Chase | PYMNTS | third-party | 2026-11-19 |
+| [bl-14](sources/bl-14.md): JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents (The Information) | JPMorgan Chase | The Information | third-party | 2026-12-09 |
 | [bn-01](sources/bn-01.md): BNY and Microsoft Complete First Agentic Negotiation of a U.S. Treasury Trade | BNY and Microsoft Treasury bill negotiation | BNY | official | 2026-11-20 |
 | [cb-01](sources/cb-01.md): Coinbase MCP - Coinbase Developer Documentation | Coinbase | Coinbase Developer Platform | official | 2026-11-12 |
 | [cb-03](sources/cb-03.md): Coinbase for Agents setup skill (skill.md) | Coinbase | Coinbase Developer Platform | official | 2026-11-12 |
@@ -236,6 +239,8 @@ Every page in the wiki, generated from page headers.
 | [cl-02](sources/cl-02.md): Introducing Personal Finance in Claude | Claude Personal Finance | Anthropic | official | 2026-11-18 |
 | [cl-03](sources/cl-03.md): Claude Duet safety, privacy and security | Claude Duet | Anthropic | official | 2026-11-18 |
 | [cl-04](sources/cl-04.md): Introducing Claude Duet | Claude Duet | Anthropic | official | 2026-11-18 |
+| [cl-05](sources/cl-05.md): Workload Authorization Grant (Claude by Anthropic) | Workload Authorization Grant | Anthropic | official | 2026-12-09 |
+| [cl-06](sources/cl-06.md): Workload Authorization Grant (draft-carleton-workload-authz-grant) | Workload Authorization Grant | IETF Datatracker | official | 2026-12-09 |
 | [cn-01](sources/cn-01.md): As AI Agents act on our behalf, whose interests do they serve? | consumer protection and agent mandates | Consumers International | official | 2026-12-02 |
 | [cn-02](sources/cn-02.md): Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF) | consumer protection and agent mandates | Consumers International | official | 2026-12-02 |
 | [cr-01](sources/cr-01.md): A Consumer-First Standard for AI Payments (Affirm and Consumer Reports case study) | Payment Choice Framework | Affirm and Consumer Reports | official | 2026-11-23 |
@@ -262,6 +267,7 @@ Every page in the wiki, generated from page headers.
 | [gc-01](sources/gc-01.md): Take payments through AI agents | GoCardless | GoCardless | official | 2026-11-27 |
 | [gc-02](sources/gc-02.md): What we learned building the UK’s first agentic bank payment | GoCardless | GoCardless | official | 2026-11-27 |
 | [gc-03](sources/gc-03.md): How we collected the UK’s first agentic account-to-account payment with Trussell | GoCardless | GoCardless | official | 2026-11-27 |
+| [gc-04](sources/gc-04.md): GoCardless brings agentic payments to UK household bills in partnership with AI startup helloBill | GoCardless | GoCardless | official | 2026-12-09 |
 | [gg-01](sources/gg-01.md): Connect Google Wallet to Gemini for personal finance insights | Gemini and Google Wallet | Google | official | 2026-11-18 |
 | [gg-02](sources/gg-02.md): Get info & personalized insights from Google Wallet with Gemini Apps | Gemini and Google Wallet | Google Gemini Apps Help | official | 2026-11-18 |
 | [gg-03](sources/gg-03.md): A more tailored Google Search that’s uniquely yours | Gemini with Google Wallet | Google | official | 2026-11-25 |
@@ -292,6 +298,8 @@ Every page in the wiki, generated from page headers.
 | [kr-03](sources/kr-03.md): GitHub - krakenfx/kraken-cli: Kraken CLI · GitHub | Kraken | Kraken (GitHub) | official | 2026-11-19 |
 | [lf-01](sources/lf-01.md): Linux Foundation is Launching the x402 Foundation and Welcoming the Contribution of the x402 Protocol | x402 | The Linux Foundation | official | 2026-12-06 |
 | [lf-02](sources/lf-02.md): Linux Foundation Announces Operational Launch of x402 Foundation to Standardize Internet-Native Payments for AI Agents and Applications | x402 | The Linux Foundation | official | 2026-12-06 |
+| [li-01](sources/li-01.md): Meet Lithic Strata: Layered Controls for Agent Payments | Lithic Strata | Lithic | official | 2026-12-09 |
+| [li-02](sources/li-02.md): Lithic Enables AI Agent Payments Powered by Visa Intelligent Commerce (Business Wire, via Yahoo Finance) | Lithic Strata | Lithic (Business Wire release, syndicated on Yahoo Finance) | official | 2026-12-09 |
 | [ll-01](sources/ll-01.md): Lianlian DigiTech Launches LianLian XCard | LianLian XCard | Lianlian DigiTech (PR Newswire) | official | 2026-11-27 |
 | [ls-01](sources/ls-01.md): Lightspark Launches Agent Accounts for AI Agents to Make and Receive Payments | Lightspark Agent Accounts | Lightspark (via GlobeNewswire) | official | 2026-11-20 |
 | [ls-02](sources/ls-02.md): Agent Accounts (Lightspark documentation) | Lightspark Agent Accounts | Lightspark (documentation) | official | 2026-11-20 |
@@ -303,6 +311,8 @@ Every page in the wiki, generated from page headers.
 | [mm-02](sources/mm-02.md): How Muse works with Connectors (Meta Help Center) | Meta Muse | Meta | official | 2026-11-18 |
 | [mm-03](sources/mm-03.md): Introducing Muse (Meta newsroom) | Meta Muse | Meta | official | 2026-11-18 |
 | [mm-04](sources/mm-04.md): Introducing Muse in the UK: A Personal AI Agent You Control | Meta Muse | Meta (Newsroom) | official | 2026-12-02 |
+| [mm-05](sources/mm-05.md): Muse startet in Deutschland: der persönliche KI-Agent, den du steuerst | Meta Muse | Meta (German newsroom) | official | 2026-12-09 |
+| [mm-06](sources/mm-06.md): Meet Muse, Your Personal AI Agent, Now in the EU | Meta Muse | Meta (Newsroom) | official | 2026-12-09 |
 | [nd-01](sources/nd-01.md): Industry Letter: Request for Information Regarding Consumer-Facing Agentic AI | Agentic AI regulation | New York State Department of Financial Services | official | 2026-12-04 |
 | [np-02](sources/np-02.md): PrimeXBT Launches AI-Assisted Trading with MCP Integration, Connecting ChatGPT and Claude to Trading Accounts | PrimeXBT | GlobeNewswire | official | 2026-11-12 |
 | [ns-01](sources/ns-01.md): Frequently asked questions \| Nous | Nous | Nous | official | 2026-11-15 |
@@ -410,6 +420,8 @@ Every page in the wiki, generated from page headers.
 | [ra-02](sources/ra-02.md): Cloudflare Radar BFCM 2026 official data feed | personal agents | Cloudflare | official | 2026-11-30 |
 | [ra-03](sources/ra-03.md): Cloudflare Radar BFCM 2026 page text: which personal agents appear | personal agents | Cloudflare | official | 2026-11-30 |
 | [ra-04](sources/ra-04.md): Cloudflare Radar Bots Directory: Grok Bot | personal agents | Cloudflare | official | 2026-11-30 |
+| [rb-01](sources/rb-01.md): Agentic Commerce Payments (Review of Payments System Regulation, Issues Prioritisation) | Agent payments regulation in Australia | Reserve Bank of Australia | official | 2026-12-09 |
+| [rb-02](sources/rb-02.md): Review of Payments System Regulation – Issues Prioritisation Paper (Media Release 2026-34) | Agent payments regulation in Australia | Reserve Bank of Australia | official | 2026-12-09 |
 | [rf-01](sources/rf-01.md): RFC 2068, Hypertext Transfer Protocol -- HTTP/1.1 (section 10.4.3) | HTTP 402 | IETF (RFC Editor) | official | 2026-12-06 |
 | [rf-02](sources/rf-02.md): RFC 9110, HTTP Semantics (section 15.5.3) | HTTP 402 | IETF (RFC Editor) | official | 2026-12-06 |
 | [rg-01](sources/rg-01.md): Letter to the CFPB, OCC, FDIC and Federal Reserve on AI agent access to financial accounts | Agentic AI regulation | Office of US Senator Ruben Gallego | official | 2026-12-04 |
@@ -446,6 +458,11 @@ Every page in the wiki, generated from page headers.
 | [sp-04](sources/sp-04.md): Ernie Tedeschi on X: "The agentic story on the eve of the 2026 holiday season" | Link wallet for agents | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-11-22 |
 | [sp-05](sources/sp-05.md): Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest agentic day so far" | Link wallet for agents | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-11-30 |
 | [sp-06](sources/sp-06.md): Ernie Tedeschi on X: "Agentic data update: Black Friday was the busiest day yet for agentic shopping; Cyber Monday was 2nd" | Link wallet for agents | Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account | third-party | 2026-12-02 |
+| [sp-07](sources/sp-07.md): Agentic tokens - Stripe Documentation | Stripe | Stripe Docs | official | 2026-12-09 |
+| [sp-08](sources/sp-08.md): Dan Hill on X: "Today we’re introducing Vault for agents." | Stripe | Dan Hill (@danhilltech on X), head of consumer product for Link at Stripe, personal account | third-party | 2026-12-09 |
+| [sp-09](sources/sp-09.md): Pay with a Link balance - Stripe Documentation | Link wallet for agents | Stripe Docs | official | 2026-12-09 |
+| [sp-10](sources/sp-10.md): How Stripe is designing Checkout for AI agents | Stripe | Stripe (stripe.dev blog) | official | 2026-12-09 |
+| [sp-11](sources/sp-11.md): Use WebMCP to complete Stripe payments in a browser - Stripe Documentation | Stripe | Stripe Docs | official | 2026-12-09 |
 | [st-01](sources/st-01.md): 'Talk to transact': Starling customers can use their voice to send money | Starling Bank | Starling Bank | official | 2026-11-18 |
 | [tc-01](sources/tc-01.md): More banks say customers using AI agents are on their own — even if they get hacked (TechCrunch) | Banks (Citi, JPMorgan, Bank of America, PNC, Citizens) | TechCrunch | third-party | 2026-11-20 |
 | [tg-01](sources/tg-01.md): Terms & Conditions : Target | Target | Target | official | 2026-11-18 |
