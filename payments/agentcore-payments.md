@@ -4,7 +4,7 @@ id: agentcore-payments
 title: Amazon Bedrock AgentCore payments
 summary: AWS service that lets an agent pay for APIs, MCP servers and content over x402 and MPP within a per-session budget. Since 2026-11-19 it can also pay AWS Marketplace sellers in US dollars on the AWS bill, with no crypto wallet.
 page_status: current
-last_verified: '2026-11-30'
+last_verified: '2026-12-11'
 kind: payment-protocol
 operator: Amazon Web Services (AWS)
 agent_can: Pay for paid APIs, MCP servers and web content over x402 and the Machine Payments Protocol, through a configured wallet provider, and pay x402-enabled AWS Marketplace sellers per request in US dollars on the AWS bill. Since 2026-11-29 it can also add checkout to shopping agents through Stripe, PayPal and Amazon Pay, with the buyer approving the exact items and total
@@ -21,6 +21,7 @@ field_sources:
   - aw-02
   - aw-03
   - aw-04
+  - aw-06
   user_controls:
   - aw-01
   - aw-02
@@ -81,10 +82,18 @@ AWS announced on 2026-11-29 that developers can use AgentCore payments to add ch
 - **Merchant controls.** Merchants set spending limits through AgentCore policy and stay the [merchant of record](../glossary.md#merchant-of-record), with their existing provider, fraud and dispute processes.[^aw-04]
 - **Regions.** US East (N. Virginia), US East (Ohio), US West (Oregon), Europe (Ireland) and Europe (Paris). Prices are on a separate AWS pricing page and are unknown here.[^aw-04]
 
+On 2026-12-09 AWS said checkout for shopping agents is available today in those five Regions, with Stripe, PayPal and Amazon Pay at launch.[^aw-06]
+
+- **Hosted approval.** The shopper approves the exact cart in a hosted approval step and then pays in the provider's own form. If the cart changes, the shopper must approve again.[^aw-06]
+- **Signed record.** When the buyer approves, AgentCore signs a record of the merchant, item count and total, and no payment can start without a matching record.[^aw-06]
+- **When to charge.** Merchants can charge at checkout, as items ship, or later within an amount the shopper pre-approved, for example when an item drops in price. The pre-approved option is Stripe only at launch, and AgentCore makes sure the total never exceeds what the shopper approved.[^aw-06]
+- **Merchant rules.** With AgentCore policy, merchants can add rules such as blocking carts above a set amount.[^aw-06]
+- **Users named by AWS.** The post quotes Elevate and LoanPro, whose borrowers approve every payment.[^aw-06]
+
 ## What is still unknown?
 
 - The list of AWS Regions where AgentCore payments is available. AWS says only "all AWS Regions where AgentCore payments is available".[^aw-01]
-- Pricing for AgentCore payments and any fees on Marketplace purchases. The pages cited here do not give them.
+- Pricing for AgentCore payments, including checkout for shopping agents, and any fees on Marketplace purchases. The pages cited here do not give them.
 - Which sellers are live beyond the one AWS names, Tavily, in its example.[^aw-02]
 - Whether the budget and approved-seller limits apply to wallet-based payments in the same way as to AWS Marketplace purchases. AWS describes the session budget for both, but names approved sellers only for AWS Marketplace.[^aw-02][^aw-03]
 
@@ -98,6 +107,7 @@ AWS announced on 2026-11-29 that developers can use AgentCore payments to add ch
 [^cb-12]: [System Update: Take control of your money with Coinbase](../sources/cb-12.md). Coinbase, official, retrieved 2026-11-20.
 [^aw-04]: [Amazon Bedrock AgentCore payments now supports agentic e-commerce](../sources/aw-04.md). Amazon Web Services, official, retrieved 2026-11-30.
 [^aw-05]: [AgentCore payments concepts](../sources/aw-05.md). Amazon Web Services, official, retrieved 2026-11-30.
+[^aw-06]: [AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](../sources/aw-06.md). Amazon Web Services (AWS Machine Learning Blog), official, retrieved 2026-12-11.
 
 ---
 

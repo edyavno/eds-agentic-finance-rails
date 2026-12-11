@@ -3,7 +3,7 @@ type: payment
 title: Merchants and outside agents
 summary: Some merchants forbid AI agents from buying. eBay, United and Booking.com ban them without permission, while Target and Gmarket let in only agents they have approved.
 page_status: current
-last_verified: '2026-12-09'
+last_verified: '2026-12-11'
 ---
 
 # Merchants and outside agents
@@ -88,6 +88,8 @@ Some platforms now let merchants choose to sell through agents.
 - **Stripe Checkout.** Stripe says all its Checkout pages expose [WebMCP](../glossary.md#webmcp) tools, so browser agents can check out without working out the page, and that merchants get this without changing their integration. In Stripe's own tests agents used 42% fewer tokens and finished 39% faster. See [Stripe](stripe.md#checkout-pages-that-agents-can-use-webmcp).[^sp-10][^sp-11]
 - **Meta Muse in Germany.** Meta says it works with trivago, idealo, SIXT, GetYourGuide, MediaMarktSaturn, Flix, Kleinanzeigen, ahead and Le Petit Chef so that Muse can find its way around their websites from its German launch on 2026-12-07, and that shoppers can pay with PayPal across Germany. See [Meta Muse](../personal-money/meta-muse.md#is-muse-available-in-the-eu).[^mm-05]
 - **AWS.** Since 2026-11-29, AgentCore payments lets developers add checkout to shopping agents through Stripe, PayPal and Amazon Pay, with merchants staying the merchant of record. See [AgentCore payments](agentcore-payments.md).[^aw-04]
+- **AWS checkout, December update.** On 2026-12-09 AWS said the shopper approves the exact cart in a hosted step, must approve again if it changes, and can pre-approve an amount for a later charge (Stripe only at launch). AgentCore signs a record of what was agreed.[^aw-06] See [AgentCore payments](agentcore-payments.md#how-does-checkout-for-shopping-agents-work).
+- **Google UCP checkout.** Google said on 2026-12-10 that Shopify is extending checkout on Google through the Universal Commerce Protocol (UCP) to all eligible merchants in the US, Canada and Australia, that merchants using Stripe, BigCommerce and Salesforce can onboard, and that PayPal and WooCommerce will follow "in the near future". Retailers remain the [merchant of record](../glossary.md#merchant-of-record).[^gg-05] See [AP2](ap2.md#where-it-fits).
 
 ## What do card companies in Korea say about agent card payments?
 
@@ -140,6 +142,8 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^sp-11]: [Use WebMCP to complete Stripe payments in a browser - Stripe Documentation](../sources/sp-11.md). Stripe Docs, official, retrieved 2026-12-09.
 [^mm-05]: [Muse startet in Deutschland: der persönliche KI-Agent, den du steuerst](../sources/mm-05.md). Meta (German newsroom), official, retrieved 2026-12-09.
 [^aw-04]: [Amazon Bedrock AgentCore payments now supports agentic e-commerce](../sources/aw-04.md). Amazon Web Services, official, retrieved 2026-11-30.
+[^aw-06]: [AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](../sources/aw-06.md). Amazon Web Services (AWS Machine Learning Blog), official, retrieved 2026-12-11.
+[^gg-05]: [UCP checkout expands across Google and more platforms](../sources/gg-05.md). Google (The Keyword), official, retrieved 2026-12-11.
 
 ---
 

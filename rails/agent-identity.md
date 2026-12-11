@@ -3,7 +3,7 @@ type: rail
 title: Agent identity
 summary: How agents can prove who they are to websites and merchants - signed HTTP requests, network-run trust protocols and proof-of-human delegation.
 page_status: current
-last_verified: '2026-12-09'
+last_verified: '2026-12-11'
 ---
 
 # Agent identity
@@ -61,6 +61,7 @@ This term is used for both shopping and access to a financial account.
 - MAS says this gives banks the information to decide the terms and scope permitted to an agent, and to set up a dedicated secure channel for agent access.[^ma-01]
 - MAS says it will work with industry on these common approaches and protocols.[^ma-01]
 - In a separate release, NETS and Ant International say they will explore interoperability between Know-Your-Agent frameworks, to make onboarding more efficient and strengthen trust, accountability and risk visibility across both ecosystems.[^nt-01] See [Agent payments](agent-payments.md#is-there-an-agent-payment-protocol-for-mobile-wallets).
+- Cross River, a US bank, and Skyfire say that in a Black Friday pilot on Cross River-issued cards, Skyfire's Know Your Agent tokens identified the agent behind each purchase, while card limits and velocity controls checked each one. The companies report 100% successful checkout submissions with the tokens versus 45% without, and 5x faster checkout. These are their own figures, and the sample size is unknown.[^xr-01]
 - The protocol's text, date and participants are unknown.
 - In South Korea, a 2 December 2026 news report says 17 organizations, including the Korea Financial Telecommunications and Clearings Institute (KFTC), KB Kookmin Bank and KB Kookmin Card, signed an agreement on 1 December to build a framework that verifies AI agents' identities and the scope of authority customers delegate to them, then run pilot tests. The chair of Korea's Financial Services Commission attended.[^kb-01] This comes from a news report only; KB Kookmin Bank's own release was not found. The framework's details and timing are unknown.
 
@@ -110,6 +111,7 @@ BNY says its [Agentic Negotiation Protocol](../glossary.md#agentic-negotiation-p
 [^rg-01]: [Letter to the CFPB, OCC, FDIC and Federal Reserve on AI agent access to financial accounts](../sources/rg-01.md). Office of US Senator Ruben Gallego, official, retrieved 2026-12-04.
 [^ea-01]: [EBA Innovation Trends Factsheet 2026](../sources/ea-01.md). European Banking Authority, official, retrieved 2026-12-04.
 [^nt-01]: [NETS and Ant International Deepen Partnership to Empower Singapore’s Businesses for a Future in Agentic Commerce with Agentic Mobile Protocol](../sources/nt-01.md). NETS (Network for Electronic Transfers), official, retrieved 2026-11-20.
+[^xr-01]: [Cross River and Skyfire Deliver 100% Agent Checkout Success Through Know Your Agent](../sources/xr-01.md). Cross River, official, retrieved 2026-12-11.
 [^hu-01]: [How AI Agents Shopped on Black Friday and Cyber Monday](../sources/hu-01.md). HUMAN Security, official, retrieved 2026-12-02.
 [^ra-01]: [Personal agents are shopping this holiday season](../sources/ra-01.md). Cloudflare, official, retrieved 2026-11-27.
 [^ft-01]: [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](../sources/ft-01.md). Forter, official, retrieved 2026-11-27.

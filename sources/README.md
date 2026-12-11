@@ -132,6 +132,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Configure thresholds - AgentBank docs](ag-08.md) | AgentBank | official | 2026-11-19 |
 | [Amazon Bedrock AgentCore payments now supports agentic e-commerce](aw-04.md) | Amazon Web Services | official | 2026-11-30 |
 | [AgentCore payments concepts](aw-05.md) | Amazon Web Services | official | 2026-11-30 |
+| [AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](aw-06.md) | Amazon Web Services (AWS Machine Learning Blog) | official | 2026-12-11 |
 | [GitHub - agentic-commerce-protocol/agentic-commerce-protocol: The Agentic Commerce Protocol (ACP) is an interaction model and open standard for connec](pm-07.md) | ACP (GitHub) | official | 2026-11-12 |
 | [NETS and Ant International Deepen Partnership to Empower Singapore’s Businesses for a Future in Agentic Commerce with Agentic Mobile Protocol](nt-01.md) | NETS (Network for Electronic Transfers) | official | 2026-11-20 |
 | [Agentic payments: when payments learn to think](bb-01.md) | Deutsche Bundesbank | official | 2026-11-29 |
@@ -162,6 +163,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [RFC 2068, Hypertext Transfer Protocol -- HTTP/1.1 (section 10.4.3)](rf-01.md) | IETF (RFC Editor) | official | 2026-12-06 |
 | [RFC 9110, HTTP Semantics (section 15.5.3)](rf-02.md) | IETF (RFC Editor) | official | 2026-12-06 |
 | [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](pm-29.md) | Klarna and Adyen (Business Wire release on Klarna's investor site) | official | 2026-11-23 |
+| [Cross River and Skyfire Deliver 100% Agent Checkout Success Through Know Your Agent](xr-01.md) | Cross River | official | 2026-12-11 |
 | [Lianlian DigiTech Launches LianLian XCard](ll-01.md) | Lianlian DigiTech (PR Newswire) | official | 2026-11-27 |
 | [Lightspark Launches Agent Accounts for AI Agents to Make and Receive Payments](ls-01.md) | Lightspark (via GlobeNewswire) | official | 2026-11-20 |
 | [Agent Accounts (Lightspark documentation)](ls-02.md) | Lightspark (documentation) | official | 2026-11-20 |
@@ -189,6 +191,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Mastercard Open Finance US (Mastercard Developers documentation)](pm-24.md) | Mastercard Developers | official | 2026-11-19 |
 | [“쇼핑비서로 더 편하게” G마켓, 챗GPT 기반 AI에이전트 ‘Dots’ 쇼핑 서비스 제공 (Gmarket offers shopping with ChatGPT-based AI agent Dots)](gm-01.md) | Shinsegae Group Newsroom (Gmarket) | official | 2026-12-04 |
 | [Manage agentic checkout for ChatGPT](sh-01.md) | Shopify | official | 2026-11-30 |
+| [Pay-per-call & agents](so-02.md) | Solana (developer documentation) | official | 2026-12-11 |
 | [pay.sh](pm-33.md) | pay.sh | official | 2026-11-23 |
 | [Solana Foundation Launches Pay.sh in Collaboration with Google Cloud](so-01.md) | Solana Foundation | official | 2026-11-23 |
 | [AI Payments](pv-01.md) | paymove | official | 2026-11-27 |
@@ -219,8 +222,10 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Dan Hill on X: "Today we’re introducing Vault for agents."](sp-08.md) | Dan Hill (@danhilltech on X), head of consumer product for Link at Stripe, personal account | third-party | 2026-12-09 |
 | [How Stripe is designing Checkout for AI agents](sp-10.md) | Stripe (stripe.dev blog) | official | 2026-12-09 |
 | [Use WebMCP to complete Stripe payments in a browser - Stripe Documentation](sp-11.md) | Stripe Docs | official | 2026-12-09 |
+| [Launch and grow your business faster with Stripe in Claude Duet](sp-12.md) | Stripe | official | 2026-12-11 |
 | [Supercharged Sandbox](fc-03.md) | Financial Conduct Authority | official | 2026-11-30 |
 | [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](tl-01.md) | TrueLayer | official | 2026-11-30 |
+| [UCP checkout expands across Google and more platforms](gg-05.md) | Google (The Keyword) | official | 2026-12-11 |
 | [Visa CLI docs: Introduction](pm-27.md) | Visa CLI docs (Visa Crypto Labs) | official | 2026-11-23 |
 | [Visa CLI docs: What's live today](pm-28.md) | Visa CLI docs (Visa Crypto Labs) | official | 2026-11-23 |
 | [Visa Developer Center](pm-01.md) | Visa Developer | official | 2026-11-12 |
@@ -248,6 +253,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [ChatGPT personal finance experience, powered by Plaid](pb-11.md) | Plaid | official | 2026-11-18 |
 | [Claude Duet safety, privacy and security](cl-03.md) | Anthropic | official | 2026-11-18 |
 | [Introducing Claude Duet](cl-04.md) | Anthropic | official | 2026-11-18 |
+| [Claude Duet is out of research preview](cl-07.md) | Anthropic (Claude changelog) | official | 2026-12-11 |
 | [Use Personal Finance in Claude (Claude Help Center)](cl-01.md) | Anthropic | official | 2026-11-18 |
 | [Introducing Personal Finance in Claude](cl-02.md) | Anthropic | official | 2026-11-18 |
 | [Plaid powers financial insights in Claude](pb-10.md) | Plaid | official | 2026-11-18 |
@@ -263,6 +269,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Grok Bot changelog](gb-06.md) | xAI | official | 2026-11-30 |
 | [Instinct gets the full financial picture with Plaid](pb-09.md) | Plaid | official | 2026-11-18 |
 | [JPMorganChase and Plaid announce an extension to their data access agreement](jp-01.md) | JPMorganChase | official | 2026-11-18 |
+| [LHV launches agentic payments and investing](lh-01.md) | LHV | official | 2026-12-11 |
 | [Now Muse Can Do the Grocery Run, With Gopuff Delivering in Minutes](gp-01.md) | Gopuff | official | 2026-11-25 |
 | [JD partners with Meta as it launches Muse in UK](jd-01.md) | JD Sports Fashion plc | official | 2026-11-25 |
 | [How Muse works with payments (Meta Help Center)](mm-01.md) | Meta | official | 2026-11-18 |
@@ -297,6 +304,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Product Updates: August 2026 (Plaid)](pb-22.md) | Plaid | official | 2026-11-18 |
 | [AI agents scramble banks' fight with fintechs](pb-04.md) | POLITICO | third-party | 2026-11-12 |
 | ['Talk to transact': Starling customers can use their voice to send money](st-01.md) | Starling Bank | official | 2026-11-18 |
+| [SukuPay Launches Agentic Remittances: Send Money Home with One Sentence, No App Required](su-01.md) | SukuPay (via ACCESS Newswire) | official | 2026-12-11 |
 | [Put Gemini to work for you](gg-04.md) | Google | official | 2026-11-27 |
 | [X Money plugin README (cursor/plugins, third_party/x-money)](xm-01.md) | cursor/plugins (GitHub) | official | 2026-11-18 |
 | [Cross River Powers X Money: The First P2P Payments Experience Built Into a U.S. Social Media Platform](xm-02.md) | Cross River Bank | third-party | 2026-11-18 |
@@ -337,6 +345,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 
 | Source card | Publisher | Official or third-party | Retrieved |
 |---|---|---|---|
+| [US banks face pushback on efforts to shift liability for AI agents to consumers](bl-15.md) | Reuters (republished by Kitco) | third-party | 2026-12-11 |
 | [More banks say customers using AI agents are on their own — even if they get hacked (TechCrunch)](tc-01.md) | TechCrunch | third-party | 2026-11-20 |
 | [Scoop: Unvetted AI agents are accessing U.S. bank accounts](bl-02.md) | Axios | third-party | 2026-11-12 |
 | [Five Major Banks Are Blocking AI Agents From Logging Into Customer Accounts](bl-08.md) | Yahoo Finance | third-party | 2026-11-12 |
@@ -358,6 +367,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Terms & Conditions : Target](tg-01.md) | Target | official | 2026-11-18 |
 | [Contract of Carriage Document \| United Airlines](ua-01.md) | United Airlines | official | 2026-11-15 |
 | [Unauthorized third-party AI agents or assistants \| United Airlines](ua-02.md) | United Airlines | official | 2026-11-15 |
+| [Wells Fargo Online Access Agreement](wf-01.md) | Wells Fargo | official | 2026-12-11 |
+| [We Are Updating Our Online Access Agreement](wf-02.md) | Wells Fargo | official | 2026-12-11 |
 
 ### Rules and context
 
@@ -365,11 +376,13 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 |---|---|---|---|
 | [Agentic Commerce Payments (Review of Payments System Regulation, Issues Prioritisation)](rb-01.md) | Reserve Bank of Australia | official | 2026-12-09 |
 | [Review of Payments System Regulation – Issues Prioritisation Paper (Media Release 2026-34)](rb-02.md) | Reserve Bank of Australia | official | 2026-12-09 |
+| [ESMA and national authorities to examine the use of AI in investment services](es-01.md) | European Securities and Markets Authority (ESMA) | official | 2026-12-11 |
 | [Federal Register](pb-05.md) | Federal Register | official | 2026-11-12 |
 | [As AI Agents act on our behalf, whose interests do they serve?](cn-01.md) | Consumers International | official | 2026-12-02 |
 | [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](cn-02.md) | Consumers International | official | 2026-12-02 |
 | [Emerging Trend in GenAI: Observations on AI Agents](id-05.md) | FINRA | official | 2026-11-12 |
 | [GenAI: Continuing and Emerging Trends (FINRA 2026 oversight report)](id-06.md) | FINRA | official | 2026-11-12 |
+| [Ranking Member Maxine Waters and Congresswoman Brittany Pettersen Urge Immediate FSOC Action Amid Growing AI Threats to Americans’ Financial Accounts and U.S. Financial Stability](hf-01.md) | House Financial Services Committee Democrats | official | 2026-12-11 |
 | [Keynote address by the Managing Director of the Monetary Authority of Singapore at the Singapore FinTech Festival 2026](ma-01.md) | Monetary Authority of Singapore | official | 2026-11-20 |
 
 ### Prior art (leads only, not evidence)

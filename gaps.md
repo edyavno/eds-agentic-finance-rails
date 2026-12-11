@@ -3,7 +3,7 @@ type: gaps
 title: Gaps - what we do not know yet
 summary: 'Open questions the wiki cannot answer yet, ranked: missing agent terms, order limits, paper trading and more, from unknown fields and reader feedback.'
 page_status: current
-last_verified: '2026-12-09'
+last_verified: '2026-12-11'
 ---
 
 # Gaps
@@ -22,6 +22,7 @@ The biggest open questions are the brokers' agent terms and agreements, none of 
 5. **IBKR Autonomous Trading asset list.** An independent review found IBKR's descriptions inconsistent.[^ib-03]
 6. **Primary statements from blockers.** The JPMorgan and Morgan Stanley evidence is from news reports.[^bl-01][^bl-02]
    - Citi's and Chase's own user agreements are now cited on [Banks and outside agents](personal-money/banks-and-outside-agents.md#what-do-the-citi-and-chase-user-agreements-say).[^ci-01][^jp-02] The day each changed is unknown. Bank of America, Citizens and PNC are known only from a TechCrunch report, and PNC's wording is unknown.[^tc-01]
+   - Wells Fargo's own agreement is now cited too, effective 2026-11-24.[^wf-01] Bank of America's own page is known only from a Reuters report.[^bl-15]
 7. **Independent tests.** Only Robinhood and IBKR have independent write-ups in our sources.[^rh-02][^ib-03]
 
 ## Payments and personal money agents
@@ -96,6 +97,16 @@ The items below are not brokerage trades. They cover agents paying merchants, to
 - **Korean card companies and AI agent payments.** The only source is a machine-translated news report on a 2 December meeting. It names no measures, and no statement from the Credit Finance Association or from Pickle was found. Any guidance from Korean financial authorities is unknown.[^et-01] See [Merchants and outside agents](payments/merchants-and-outside-agents.md#what-do-card-companies-in-korea-say-about-agent-card-payments).
 - **Robinhood's analyst ratings tool.** Which company supplies the ratings is not named; Robinhood's video says only "third party market data providers".[^rh-14] See [Robinhood](providers/robinhood.md).
 - **South Korea's agent payment framework.** The only source read is a machine-translated news report. KB Kookmin Bank's own release was not found, and the framework's details and pilot dates are unknown.[^kb-01]
+- **Claude Duet and scheduled tasks.** Anthropic says Duet won't always ask first before an important action such as a purchase, for example on a scheduled task, while its safety article says paying is never covered by a "don't ask me again" rule. How these fit together, and when Duet reaches the EEA, the UK and Switzerland, are unknown.[^cl-07][^cl-03] See [Claude Duet](personal-money/claude-duet.md).
+- **Stripe Provisioning in Claude Duet.** Fees and default spending limits are not in Stripe's post.[^sp-12]
+- **LHV AI.** Fees, how long a proposal stays valid, and whether UK customers can use it are not in LHV's release.[^lh-01] See [LHV AI](personal-money/lhv.md).
+- **Bank terms and the law.** Whether California's consumer bureau or other states act on terms like Wells Fargo's, and how Regulation E applies to agent transactions, are unknown.[^bl-15][^wf-01] Answers to the House Democrats' letter to FSOC were requested by 22 December 2026; they are lawmakers, not a regulator.[^hf-01]
+- **AgentCore checkout.** Pricing is not in AWS's post, and the pre-approved amount for later charges is Stripe only at launch.[^aw-06]
+- **UCP checkout on more platforms.** Google gives no dates for PayPal and WooCommerce onboarding or for Tasks in Gemini.[^gg-05]
+- **Cross River and Skyfire pilot.** The 100% and 45% checkout figures are the companies' own, from a Black Friday pilot; the number of purchases, merchants and consumers is not given.[^xr-01]
+- **ESMA's review of AI in investment services.** It runs during 2027; findings are unknown.[^es-01] See [Mandates and data access](rails/mandates-and-data-access.md#what-will-eu-markets-regulators-review-in-2027).
+- **MPP compared with x402.** The side-by-side comparison cited is Solana's developer documentation, which has no date and no adoption figures, not MPP's own specification.[^so-02]
+- **SukuPay.** Fees, limits and how each send is approved are not in SukuPay's press release.[^su-01] See [SukuPay](personal-money/sukupay.md).
 
 ## Unknown fields by provider
 
@@ -123,6 +134,8 @@ These cards are prior art or competing directories. They are leads only: use the
 [^ci-01]: [Citi Online User Agreement (Section H: Use of Third-party AI Agents)](sources/ci-01.md). Citi, official, retrieved 2026-11-20.
 [^jp-02]: [Digital Services Agreement (J.P. Morgan Chase)](sources/jp-02.md). JPMorgan Chase, official, retrieved 2026-11-20.
 [^tc-01]: [More banks say customers using AI agents are on their own — even if they get hacked (TechCrunch)](sources/tc-01.md). TechCrunch, third-party, retrieved 2026-11-20.
+[^wf-01]: [Wells Fargo Online Access Agreement](sources/wf-01.md). Wells Fargo, official, retrieved 2026-12-11.
+[^bl-15]: [US banks face pushback on efforts to shift liability for AI agents to consumers](sources/bl-15.md). Reuters (republished by Kitco), third-party, retrieved 2026-12-11.
 [^rh-02]: [Robinhood MCP Server: What 73 Tools and an OAuth Handshake Look Like Up Close — DeskTested](sources/rh-02.md). DeskTested, third-party, retrieved 2026-11-12.
 [^pm-19]: [Mastercard Developers Agent Toolkit](sources/pm-19.md). Mastercard Developers, official, retrieved 2026-11-19.
 [^pm-20]: [Use the MCP SDK (Mastercard Developers Agent Toolkit FAQ)](sources/pm-20.md). Mastercard Developers, official, retrieved 2026-11-19.
@@ -207,6 +220,17 @@ These cards are prior art or competing directories. They are leads only: use the
 [^et-01]: [Exclusive: Card firms struggle to address AI Pickle payment security concerns](sources/et-01.md). Electronic Times (Korea), English edition, third-party, retrieved 2026-12-07.
 [^rh-14]: [Robinhood on X: "See what the analysts think, without leaving your chat."](sources/rh-14.md). Robinhood (@RobinhoodApp on X), official, retrieved 2026-12-07.
 [^kb-01]: [KB Kookmin Bank Signs Agreement With KFTC to Build AI Agent Payment Ecosystem](sources/kb-01.md). Financial News (Korea), English edition, third-party, retrieved 2026-12-04.
+[^cl-07]: [Claude Duet is out of research preview](sources/cl-07.md). Anthropic (Claude changelog), official, retrieved 2026-12-11.
+[^cl-03]: [Claude Duet safety, privacy and security](sources/cl-03.md). Anthropic, official, retrieved 2026-11-18.
+[^sp-12]: [Launch and grow your business faster with Stripe in Claude Duet](sources/sp-12.md). Stripe, official, retrieved 2026-12-11.
+[^lh-01]: [LHV launches agentic payments and investing](sources/lh-01.md). LHV, official, retrieved 2026-12-11.
+[^hf-01]: [Ranking Member Maxine Waters and Congresswoman Brittany Pettersen Urge Immediate FSOC Action Amid Growing AI Threats to Americans’ Financial Accounts and U.S. Financial Stability](sources/hf-01.md). House Financial Services Committee Democrats, official, retrieved 2026-12-11.
+[^aw-06]: [AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](sources/aw-06.md). Amazon Web Services (AWS Machine Learning Blog), official, retrieved 2026-12-11.
+[^gg-05]: [UCP checkout expands across Google and more platforms](sources/gg-05.md). Google (The Keyword), official, retrieved 2026-12-11.
+[^xr-01]: [Cross River and Skyfire Deliver 100% Agent Checkout Success Through Know Your Agent](sources/xr-01.md). Cross River, official, retrieved 2026-12-11.
+[^es-01]: [ESMA and national authorities to examine the use of AI in investment services](sources/es-01.md). European Securities and Markets Authority (ESMA), official, retrieved 2026-12-11.
+[^so-02]: [Pay-per-call & agents](sources/so-02.md). Solana (developer documentation), official, retrieved 2026-12-11.
+[^su-01]: [SukuPay Launches Agentic Remittances: Send Money Home with One Sentence, No App Required](sources/su-01.md). SukuPay (via ACCESS Newswire), official, retrieved 2026-12-11.
 [^pa-01]: [GitHub - mphinance/awesome-broker-mcp: Which brokers can an AI actually trade through? A verified directory of broker MCP servers — official vs commun](sources/pa-01.md). mphinance (GitHub), third-party, retrieved 2026-11-12.
 [^pa-02]: [GitHub - BlockRunAI/awesome-finance-mcp: A curated list of MCP servers for AI finance agents · GitHub](sources/pa-02.md). BlockRunAI (GitHub), third-party, retrieved 2026-11-12.
 [^pa-05]: [GitHub - macoloye/awesome-finance-agent: A curated list of finance agent SDKs, MCP tools, wallet infrastructure, safeguards, simulation systems, and s](sources/pa-05.md). macoloye (GitHub), third-party, retrieved 2026-11-12.

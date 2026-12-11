@@ -3,7 +3,7 @@ type: rail
 title: Local MCP servers and CLIs
 summary: Self-run MCP servers and CLIs authenticate with API keys you hold, so their guardrails are only as strong as your local setup.
 page_status: current
-last_verified: '2026-12-09'
+last_verified: '2026-12-11'
 ---
 
 # Local MCP servers and CLIs
@@ -21,6 +21,8 @@ Some providers publish servers or [CLIs](../glossary.md#cli) you run locally wit
 | tastytrade | Self-hosted MCP only | [OAuth](../glossary.md#oauth)2 [refresh token](../glossary.md#refresh-token) in env vars | Defaults to production; read-only mode available | [^tt-03][^tt-04] |
 
 A newsroom post describes real-time quotes, option chains with [Greeks](../glossary.md#greeks), single- and multi-leg orders, and [preflight](../glossary.md#preflight) cost estimates.[^tt-02]
+
+Some banks host the MCP connection themselves instead of a local server. LHV in Estonia lets customers connect Claude, ChatGPT or any MCP app to their accounts; the assistant prepares payments and orders for shares, bonds and cryptocurrencies, and the customer confirms each one in the LHV app.[^lh-01] See [LHV AI](../personal-money/lhv.md).
 
 ## What should builders watch for with local servers?
 
@@ -42,6 +44,7 @@ A newsroom post describes real-time quotes, option chains with [Greeks](../gloss
 [^tt-03]: [MCP Server · tastytrade Developer Docs](../sources/tt-03.md). tastytrade Developer Docs, official, retrieved 2026-11-12.
 [^tt-04]: [OAuth2 authentication · tastytrade Developer Docs](../sources/tt-04.md). tastytrade Developer Docs, official, retrieved 2026-11-12.
 [^tt-02]: [Open API MCP Brings AI to Your tastytrade Account](../sources/tt-02.md). tastytrade, official, retrieved 2026-11-12.
+[^lh-01]: [LHV launches agentic payments and investing](../sources/lh-01.md). LHV, official, retrieved 2026-12-11.
 [^wb-04]: [GitHub - webull-inc/webull-openapi-skills · GitHub](../sources/wb-04.md). Webull (GitHub), official, retrieved 2026-11-12.
 [^tx-01]: [TermiX on X: "TermiX Security Update — Quant Services Paused"](../sources/tx-01.md). TermiX (@termix_ai on X), official, retrieved 2026-12-07.
 [^tx-02]: [TermiX on X: "TermiX Skills Security Alert"](../sources/tx-02.md). TermiX (@termix_ai on X), official, retrieved 2026-12-07.

@@ -3,7 +3,7 @@ type: approval-model
 title: Approval models
 summary: The five ways brokers decide who approves an agent's order, from a walled-off account to no broker-side approval at all.
 page_status: current
-last_verified: '2026-12-09'
+last_verified: '2026-12-11'
 ---
 
 # Approval models
@@ -333,12 +333,16 @@ Two newer shopping examples put the approval outside the agent. With TrueLayer's
 
 Coinbase's Wallet MCP offers both styles for a crypto wallet. Connect your main wallet and you sign every transaction yourself through an approval link. Turn on a separate agent wallet instead and the agent can act on its own within a daily US-dollar limit you save, with no access to your main wallet.[^cb-15] See [Coinbase](../providers/coinbase.md#what-is-coinbase-wallet-mcp). Paymove, a payment company registered in Poland, says that when an AI assistant sells and takes payments in a chat, the customer approves every payment in their banking app and the payment code never goes into the chat.[^pv-03] These are Paymove's own claims, and which banks and countries support it is unknown. See [paymove](../payments/paymove.md#what-did-paymove-launch-on-26-november-2026). The UK's Financial Conduct Authority says agents should get consent before a payment, confirming key details such as the amount and payee, and lists letting an agent complete higher-risk transactions without active approval as an area for improvement.[^fc-04]
 
-Four December examples show how far apart the approaches are:
+December examples show how far apart the approaches are:
 
 - **A threshold instead of each purchase.** With a Link balance, the customer sets an amount for each agent. Below it the agent spends without asking; above it the customer approves in Link.[^sp-09] See [Link wallet for agents](../payments/link-wallet-for-agents.md#can-an-agent-spend-from-link-without-asking-each-time).
 - **Approval in the bank.** helloBill's assistant asks before paying a household bill, and the customer approves each payment in their own bank through GoCardless.[^gc-04] See [GoCardless agentic payments](../payments/gocardless.md#can-a-consumer-app-use-it-to-pay-bills).
 - **The card program's own rules.** Lithic, a company that runs card programs for other firms, says Visa checks each agent purchase against the limits set for it, and the card program can add its own rules.[^li-02] Lithic's blog says tokens and mandates record what an agent was told to do but do not stop it, so its rules decline purchases outside policy before they settle.[^li-01] These are Lithic's own claims. See [Visa Intelligent Commerce](../payments/visa-intelligent-commerce.md#who-says-they-work-with-it).
 - **Asking before each purchase.** Meta says Muse, now also in the EU, asks before making a purchase and cannot see card details. In Germany it can pay with PayPal, where PayPal Buyer Protection covers eligible purchases if its conditions are met.[^mm-06][^mm-05] See [Meta Muse](../personal-money/meta-muse.md#how-does-muse-pay-for-things).
+- **Not always asking first.** Anthropic says Claude Duet, out of research preview since 2026-12-10, is built to check before a purchase but won't always ask first, for example when it runs a scheduled task.[^cl-07] See [Claude Duet](../personal-money/claude-duet.md#what-do-you-control).
+- **Spending limits per service.** With Stripe Provisioning in Claude Duet, the business approves paid services and can set a spending limit for each provider.[^sp-12] See [Stripe in Claude Duet](../payments/stripe.md#stripe-in-claude-duet).
+- **Approval in the bank's own app.** LHV's assistant prepares a payment or an investment order, and the customer confirms each one in the LHV app or internet bank. Each proposal expires.[^lh-01] See [LHV AI](../personal-money/lhv.md).
+- **A pre-approved amount for later.** With AWS's AgentCore payments, a shopper can pre-approve purchases up to a set amount so the merchant can charge later without asking again, with Stripe only at launch. AgentCore signs a record of what the shopper agreed to.[^aw-06] See [AgentCore payments](../payments/agentcore-payments.md#how-does-checkout-for-shopping-agents-work).
 
 ## Sources
 
@@ -371,6 +375,10 @@ Four December examples show how far apart the approaches are:
 [^li-01]: [Meet Lithic Strata: Layered Controls for Agent Payments](../sources/li-01.md). Lithic, official, retrieved 2026-12-09.
 [^mm-06]: [Meet Muse, Your Personal AI Agent, Now in the EU](../sources/mm-06.md). Meta (Newsroom), official, retrieved 2026-12-09.
 [^mm-05]: [Muse startet in Deutschland: der persönliche KI-Agent, den du steuerst](../sources/mm-05.md). Meta (German newsroom), official, retrieved 2026-12-09.
+[^cl-07]: [Claude Duet is out of research preview](../sources/cl-07.md). Anthropic (Claude changelog), official, retrieved 2026-12-11.
+[^sp-12]: [Launch and grow your business faster with Stripe in Claude Duet](../sources/sp-12.md). Stripe, official, retrieved 2026-12-11.
+[^lh-01]: [LHV launches agentic payments and investing](../sources/lh-01.md). LHV, official, retrieved 2026-12-11.
+[^aw-06]: [AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](../sources/aw-06.md). Amazon Web Services (AWS Machine Learning Blog), official, retrieved 2026-12-11.
 
 ---
 

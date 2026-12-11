@@ -282,7 +282,7 @@
       "kind": "payment-protocol",
       "page": "payments/agentcore-payments.md",
       "page_status": "current",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-11",
       "summary": "AWS service that lets an agent pay for APIs, MCP servers and content over x402 and MPP within a per-session budget. Since 2026-11-19 it can also pay AWS Marketplace sellers in US dollars on the AWS bill, with no crypto wallet.",
       "operator": "Amazon Web Services (AWS)",
       "agent_can": "Pay for paid APIs, MCP servers and web content over x402 and the Machine Payments Protocol, through a configured wallet provider, and pay x402-enabled AWS Marketplace sellers per request in US dollars on the AWS bill. Since 2026-11-29 it can also add checkout to shopping agents through Stripe, PayPal and Amazon Pay, with the buyer approving the exact items and total",
@@ -323,6 +323,11 @@
           {
             "id": "aw-04",
             "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
+            "authority": "official"
+          },
+          {
+            "id": "aw-06",
+            "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
             "authority": "official"
           }
         ],
@@ -381,6 +386,11 @@
           "id": "aw-05",
           "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/payments-concepts.html",
           "card": "sources/aw-05.md"
+        },
+        {
+          "id": "aw-06",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+          "card": "sources/aw-06.md"
         },
         {
           "id": "cb-12",
@@ -463,7 +473,7 @@
       "kind": "mandate-protocol",
       "page": "payments/ap2.md",
       "page_status": "current",
-      "last_verified": "2026-11-27",
+      "last_verified": "2026-12-11",
       "summary": "An open protocol that records what a user authorized an agent to buy as signed mandates: a Checkout Mandate for the merchant, a Payment Mandate for payment.",
       "operator": "Google (reference code on GitHub)",
       "agent_can": "Carry signed proof of what the user authorized: a Checkout Mandate shared with the merchant and a Payment Mandate shared with the credential provider, the card networks and the payment processor",
@@ -524,6 +534,11 @@
           "id": "gg-04",
           "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
           "card": "sources/gg-04.md"
+        },
+        {
+          "id": "gg-05",
+          "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+          "card": "sources/gg-05.md"
         },
         {
           "id": "pm-12",
@@ -1345,7 +1360,7 @@
       "kind": "payment-mcp",
       "page": "payments/paypal.md",
       "page_status": "current",
-      "last_verified": "2026-11-25",
+      "last_verified": "2026-12-11",
       "summary": "PayPal offers an MCP server, run locally or hosted, and an agent toolkit that let AI agents use PayPal business APIs such as orders, invoices, subscriptions and disputes.",
       "operator": "PayPal",
       "agent_can": "Use PayPal APIs for orders, invoices, subscriptions, shipment tracking, transaction details and disputes",
@@ -1408,6 +1423,11 @@
           "id": "aw-04",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
           "card": "sources/aw-04.md"
+        },
+        {
+          "id": "gg-05",
+          "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+          "card": "sources/gg-05.md"
         },
         {
           "id": "pm-10",
@@ -1601,7 +1621,7 @@
       "kind": "payment-credential",
       "page": "payments/stripe.md",
       "page_status": "current",
-      "last_verified": "2026-12-09",
+      "last_verified": "2026-12-11",
       "summary": "Stripe offers shared payment tokens, which give a seller scoped, time-limited use of a customer's payment method for agent purchases, plus an official MCP server at mcp.stripe.com.",
       "operator": "Stripe",
       "agent_can": "Grant a seller a shared payment token for a purchase. Separately, call the Stripe API and search Stripe's docs through the Stripe MCP server",
@@ -1754,6 +1774,16 @@
           "id": "sp-11",
           "url": "https://docs.stripe.com/agentic-commerce/agents/webmcp",
           "card": "sources/sp-11.md"
+        },
+        {
+          "id": "sp-12",
+          "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+          "card": "sources/sp-12.md"
+        },
+        {
+          "id": "su-01",
+          "url": "https://www.accessnewswire.com/newsroom/en/blockchain-and-cryptocurrency/sukupay-launches-agentic-remittances-send-money-home-with-one-sentenc-1548529",
+          "card": "sources/su-01.md"
         }
       ],
       "unknown_fields": []
@@ -2071,7 +2101,7 @@
       "kind": "payment-protocol",
       "page": "payments/x402.md",
       "page_status": "current",
-      "last_verified": "2026-12-06",
+      "last_verified": "2026-12-11",
       "summary": "An open payment standard built on HTTP 402 Payment Required: the server asks for payment inside the request, and the client pays and retries. Coinbase uses it.",
       "operator": "x402 Foundation",
       "agent_can": "Pay for a web resource as part of the request: the server replies 402 Payment Required with its terms, and the client retries with a payment attached",
@@ -2222,6 +2252,11 @@
           "card": "sources/so-01.md"
         },
         {
+          "id": "so-02",
+          "url": "https://solana.com/developers/docs/payments/agentic-payments",
+          "card": "sources/so-02.md"
+        },
+        {
           "id": "xf-01",
           "url": "https://raw.githubusercontent.com/x402-foundation/x402/main/specs/schemes/exact/scheme_exact_lnbtc.md",
           "card": "sources/xf-01.md"
@@ -2322,14 +2357,14 @@
       "kind": "personal-agent",
       "page": "personal-money/claude-duet.md",
       "page_status": "current",
-      "last_verified": "2026-11-18",
-      "summary": "Claude Duet is Anthropic's proactive agent app, in research preview. It asks before it pays, sends or deletes, pays with a one-time Link card, and cannot trade or move money between accounts.",
+      "last_verified": "2026-12-11",
+      "summary": "Claude Duet is Anthropic's proactive agent app, out of research preview since 2026-12-10. It is built to ask before it pays, sends or deletes, though Anthropic says not always, for example on scheduled tasks. It pays with a one-time Link card, and cannot trade or move money between accounts.",
       "operator": "Anthropic",
       "agent_can": "Work as a proactive agent with its own virtual machine and browser, across connected apps. For purchases it pays with a one-time card from a wallet like Link from Stripe, limited to that merchant and amount. Trading securities and banking actions such as moving money between accounts stay off-limits even with approval",
-      "user_controls": "It shows the action, destination and content and waits for approval before sending a sensitive message, paying or deleting, with a separate automated check running alongside. Paying or sending money cannot be covered by a don't-ask-again rule. You approve a purchase in your Link app",
+      "user_controls": "It shows the action, destination and content and waits for approval before sending a sensitive message, paying or deleting, with a separate automated check running alongside. Paying or sending money cannot be covered by a don't-ask-again rule. You approve a purchase in your Link app. Anthropic says it won't always ask first before important actions such as a purchase, for example when it runs a task you have scheduled",
       "mcp_server": "unknown",
       "endpoint": "unknown",
-      "availability": "Research preview on iOS, Android and claude.ai, included in Pro, Max and Ultra plans. It starts with Pro, Max and Ultra users in the US, through a waitlist",
+      "availability": "Out of research preview since 2026-12-10, with no waitlist, on iOS, Android, Mac and the web for Pro, Max, Ultra and Team subscribers, except in the EEA, the UK and Switzerland. On Team plans it turns on 2026-12-17. It first opened as a research preview for Pro, Max and Ultra users in the US, through a waitlist",
       "notes": "",
       "field_sources": {
         "operator": [
@@ -2356,12 +2391,22 @@
             "id": "cl-03",
             "url": "https://claude.com/resources/articles/claude-duet-safety-privacy-and-security",
             "authority": "official"
+          },
+          {
+            "id": "cl-07",
+            "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+            "authority": "official"
           }
         ],
         "availability": [
           {
             "id": "cl-04",
             "url": "https://claude.com/resources/articles/claude-duet",
+            "authority": "official"
+          },
+          {
+            "id": "cl-07",
+            "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
             "authority": "official"
           }
         ]
@@ -2381,6 +2426,16 @@
           "id": "cl-04",
           "url": "https://claude.com/resources/articles/claude-duet",
           "card": "sources/cl-04.md"
+        },
+        {
+          "id": "cl-07",
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+          "card": "sources/cl-07.md"
+        },
+        {
+          "id": "sp-12",
+          "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
+          "card": "sources/sp-12.md"
         }
       ],
       "unknown_fields": [
@@ -2591,7 +2646,7 @@
       "kind": "personal-agent",
       "page": "personal-money/gemini-tasks.md",
       "page_status": "current",
-      "last_verified": "2026-11-27",
+      "last_verified": "2026-12-11",
       "summary": "Google's Tasks in Gemini can shop and check out with Google Pay, using the Agent Payments Protocol. You can set a hard spending cap, and it is designed to ask before buying, unless you set a routine action to Always allow.",
       "operator": "Google",
       "agent_can": "Shop and check out using Google Pay, with digital tokens on supported Mastercard and Visa cards. American Express is coming soon. Receipts and tracking land in Google Wallet",
@@ -2635,6 +2690,11 @@
           "id": "gg-04",
           "url": "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
           "card": "sources/gg-04.md"
+        },
+        {
+          "id": "gg-05",
+          "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
+          "card": "sources/gg-05.md"
         }
       ],
       "unknown_fields": [
@@ -2917,6 +2977,64 @@
       ],
       "unknown_fields": [
         "user_controls",
+        "mcp_server",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "lhv",
+      "section": "personal-money",
+      "title": "LHV AI",
+      "kind": "bank-tool",
+      "page": "personal-money/lhv.md",
+      "page_status": "current",
+      "last_verified": "2026-12-11",
+      "summary": "LHV, an Estonian bank, lets customers connect Claude, ChatGPT or another MCP app to their accounts. The assistant prepares payments and investment orders, and the customer confirms each one in the LHV app.",
+      "operator": "LHV",
+      "agent_can": "Through LHV AI, an assistant such as Claude or ChatGPT, or any app that supports MCP, can view balances and statements, request money, answer loan and insurance questions, prepare payments (for example from an invoice in a linked email inbox) and prepare orders for shares, bonds and cryptocurrencies",
+      "user_controls": "The customer confirms each payment or order in the LHV mobile app or internet bank with Smart-ID, Mobile-ID, biometrics or an ID card, and can amend the details first. Each proposal expires. The customer grants the assistant access and can end it at any time",
+      "mcp_server": "unknown",
+      "endpoint": "unknown",
+      "availability": "Payments since 2026-12-10 and securities orders since late November 2026. LHV AI launched in July 2026. Which countries' customers can use it is not stated",
+      "notes": "",
+      "field_sources": {
+        "operator": [
+          {
+            "id": "lh-01",
+            "url": "https://www.lhv.ee/en/news/2026/57",
+            "authority": "official"
+          }
+        ],
+        "agent_can": [
+          {
+            "id": "lh-01",
+            "url": "https://www.lhv.ee/en/news/2026/57",
+            "authority": "official"
+          }
+        ],
+        "user_controls": [
+          {
+            "id": "lh-01",
+            "url": "https://www.lhv.ee/en/news/2026/57",
+            "authority": "official"
+          }
+        ],
+        "availability": [
+          {
+            "id": "lh-01",
+            "url": "https://www.lhv.ee/en/news/2026/57",
+            "authority": "official"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "lh-01",
+          "url": "https://www.lhv.ee/en/news/2026/57",
+          "card": "sources/lh-01.md"
+        }
+      ],
+      "unknown_fields": [
         "mcp_server",
         "endpoint"
       ]
@@ -3631,6 +3749,58 @@
         }
       ],
       "unknown_fields": [
+        "mcp_server",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "sukupay",
+      "section": "personal-money",
+      "title": "SukuPay",
+      "kind": "personal-agent",
+      "page": "personal-money/sukupay.md",
+      "page_status": "current",
+      "last_verified": "2026-12-11",
+      "summary": "SukuPay says its AI agent sends money from the US to Colombia from a single message in WhatsApp, Messenger, Telegram, ChatGPT or Claude, running on Stripe and settling in a stablecoin. Fees, limits and approval steps are unknown.",
+      "operator": "SukuPay",
+      "agent_can": "According to SukuPay's press release, send money abroad from one message using the recipient's phone number, repeat or schedule transfers, send by voice note and split a transfer across several people, starting with sends from the United States to Colombia",
+      "user_controls": "unknown",
+      "mcp_server": "unknown",
+      "endpoint": "unknown",
+      "availability": "Available since 2026-12-10 for sends from the United States to Colombia, according to SukuPay's press release. Banks and wallets can also offer it under their own brand",
+      "notes": "",
+      "field_sources": {
+        "operator": [
+          {
+            "id": "su-01",
+            "url": "https://www.accessnewswire.com/newsroom/en/blockchain-and-cryptocurrency/sukupay-launches-agentic-remittances-send-money-home-with-one-sentenc-1548529",
+            "authority": "official"
+          }
+        ],
+        "agent_can": [
+          {
+            "id": "su-01",
+            "url": "https://www.accessnewswire.com/newsroom/en/blockchain-and-cryptocurrency/sukupay-launches-agentic-remittances-send-money-home-with-one-sentenc-1548529",
+            "authority": "official"
+          }
+        ],
+        "availability": [
+          {
+            "id": "su-01",
+            "url": "https://www.accessnewswire.com/newsroom/en/blockchain-and-cryptocurrency/sukupay-launches-agentic-remittances-send-money-home-with-one-sentenc-1548529",
+            "authority": "official"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "su-01",
+          "url": "https://www.accessnewswire.com/newsroom/en/blockchain-and-cryptocurrency/sukupay-launches-agentic-remittances-send-money-home-with-one-sentenc-1548529",
+          "card": "sources/su-01.md"
+        }
+      ],
+      "unknown_fields": [
+        "user_controls",
         "mcp_server",
         "endpoint"
       ]

@@ -4,7 +4,7 @@ id: stripe
 title: Stripe
 summary: Stripe offers shared payment tokens, which give a seller scoped, time-limited use of a customer's payment method for agent purchases, plus an official MCP server at mcp.stripe.com.
 page_status: current
-last_verified: '2026-12-09'
+last_verified: '2026-12-11'
 kind: payment-credential
 operator: Stripe
 agent_can: Grant a seller a shared payment token for a purchase. Separately, call the Stripe API and search Stripe's docs through the Stripe MCP server
@@ -101,6 +101,20 @@ A business connects a compatible AI tool, such as Claude or Codex, through Strip
 - If the agent connects through [OAuth](../glossary.md#oauth) as an authorized user, it inherits that user's permissions, and the business must confirm every action that moves money, including a refund or payout.[^pm-30]
 - The business can also give an agent its own identity with an agent API key, and set that key's permissions, expiry and rotation. By default, agent-initiated refunds, payouts and outbound transfers still need human approval. The business can change those rules, for example letting an agent process an ACH transfer under $50 automatically.[^pm-30]
 
+## Stripe in Claude Duet
+
+On 2026-12-10 Stripe said three of its products work in Anthropic's [Claude Duet](../personal-money/claude-duet.md), available in preview for businesses on Stripe through the Stripe plugin.[^sp-12]
+
+- **Provisioning.** A new product in the Stripe MCP server. The agent finds, pays for and sets up accounts at software services, starting with Vercel, Supabase, Neon and Squarespace. When a paid service is needed, Duet presents the purchase for approval, and the business can set spending limits per service provider.[^sp-12]
+- **Atlas.** Duet guides a founder through forming a US C corporation, LLC or subsidiary, including applying for a tax ID.[^sp-12]
+- **Treasury.** Duet can review financial activity and prepare payments, transfers or currency conversions for the business to approve. See [Treasury for agents](#treasury-for-agents).[^sp-12]
+
+Fees for Provisioning and default spending limits are not in the post, so they are unknown.
+
+## Remittances through SukuPay
+
+SukuPay, a Miami company, says in a press release that its remittance agent runs on Stripe: Stripe accepts the sender's debit card and runs the on-ramp, including identity verification, and Privy, a Stripe company, provides the wallet the agent moves funds from with the customer's consent. Funds move in a [stablecoin](../glossary.md#stablecoin) on [Tempo](../glossary.md#tempo). These are SukuPay's claims. See [SukuPay](../personal-money/sukupay.md).[^su-01]
+
 ## Issuing for agents
 
 Separately, Stripe documents [Issuing](https://docs.stripe.com/issuing/agents) for agents as a private preview. A business can issue cards and credentials that agents use to buy, with spend controls, real-time authorization and transaction visibility, using Stripe Issuing APIs. Before a purchase, the business can decide what the agent can spend, where, and how much.[^pm-31]
@@ -123,7 +137,7 @@ Since 2026-11-29, AWS's AgentCore payments can connect shopping agents to Stripe
 
 Fees for shared payment tokens. No cited source confirms it, so the wiki says unknown.
 
-Also unknown: spending caps on Treasury sends and transfers made through the MCP server, and the countries where the MCP server is available. Default spend-limit values for Treasury write access, and when Issuing for agents will leave private preview, are also unknown. So are the price of agentic tokens and when they will leave private preview.
+Also unknown: spending caps on Treasury sends and transfers made through the MCP server, and the countries where the MCP server is available. Default spend-limit values for Treasury write access, and when Issuing for agents will leave private preview, are also unknown. So are the price of agentic tokens and when they will leave private preview, and the fees and default spending limits for Provisioning in Claude Duet.
 
 All programs: [Payments](README.md).
 
@@ -138,6 +152,8 @@ All programs: [Payments](README.md).
 [^sp-10]: [How Stripe is designing Checkout for AI agents](../sources/sp-10.md). Stripe (stripe.dev blog), official, retrieved 2026-12-09.
 [^sp-11]: [Use WebMCP to complete Stripe payments in a browser - Stripe Documentation](../sources/sp-11.md). Stripe Docs, official, retrieved 2026-12-09.
 [^pm-30]: [Give your agents controlled access to analyze your data and move funds](../sources/pm-30.md). Stripe, official, retrieved 2026-11-23.
+[^sp-12]: [Launch and grow your business faster with Stripe in Claude Duet](../sources/sp-12.md). Stripe, official, retrieved 2026-12-11.
+[^su-01]: [SukuPay Launches Agentic Remittances: Send Money Home with One Sentence, No App Required](../sources/su-01.md). SukuPay (via ACCESS Newswire), official, retrieved 2026-12-11.
 [^pm-31]: [Issuing for agents - Stripe Documentation](../sources/pm-31.md). Stripe Docs, official, retrieved 2026-11-23.
 [^sp-02]: [Giving agents the ability to pay (Stripe)](../sources/sp-02.md). Stripe, official, retrieved 2026-11-18.
 [^sp-01]: [Stripe helps Meta Muse shop with Link](../sources/sp-01.md). Stripe, official, retrieved 2026-11-18.

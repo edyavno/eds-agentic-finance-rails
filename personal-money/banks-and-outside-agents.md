@@ -3,7 +3,7 @@ type: personal-money
 title: Banks and outside agents
 summary: What news reports say about big US banks blocking or limiting outside AI agents, including Chase's block on agents shopping with a card number, the read-only middle ground, and the US data-rights rule in the background.
 page_status: current
-last_verified: '2026-12-09'
+last_verified: '2026-12-11'
 ---
 
 # Banks and outside agents
@@ -20,6 +20,9 @@ Most of what is known here comes from news reports, not from the banks. Each lin
 - The Information reported on 2026-12-07, from one unnamed source, that JPMorgan is in talks with several AI firms about letting their agents use Chase cards directly. JPMorgan declined to comment.[^bl-14] See [the December report](#what-did-the-information-report-in-december).
 - Some banks are building their own AI tools, such as [JPMorgan Smart Cash](jpmorgan-smart-cash.md)[^bl-01] and, in the UK, [Starling Assistant](starling-assistant.md).[^st-01]
 - Citi and JPMorgan Chase now say in their own user agreements that if you give an outside AI agent your login, they treat the agent's actions as yours.[^ci-01][^jp-02] See [the Citi and Chase terms](#what-do-the-citi-and-chase-user-agreements-say).
+- Wells Fargo's Online Access Agreement, effective 2026-11-24, says an AI agent's instructions are treated as yours without further verification, that the bank has no obligation to investigate them, and that "Your use of any AI Agent is AT YOUR OWN RISK."[^wf-01] See [the Wells Fargo terms](#what-does-the-wells-fargo-agreement-say).
+- Reuters reported on 2026-12-07 that California's consumer protection bureau is looking into whether such terms unfairly shift AI-agent losses onto customers.[^bl-15] Two House Democrats asked US regulators on 2026-12-09 to address unauthorized AI agent access to financial accounts.[^hf-01]
+- In Estonia, LHV lets customers connect Claude, ChatGPT or another MCP app to the bank, and confirm each payment or order the assistant prepares in the LHV app.[^lh-01] See [LHV AI](lhv.md).
 - The UK's Financial Conduct Authority published pages on 2026-11-24 for firms and for consumers about AI agents in financial services.[^fc-01][^fc-02]
 
 ## Bank by bank (news reports)
@@ -28,6 +31,7 @@ Most of what is known here comes from news reports, not from the banks. Each lin
 - **Morgan Stanley.** Has begun blocking third-party agents from its platforms, according to people familiar with the decision. A spokesperson said the bank had not seen "rogue AI agents accessing our platforms."[^bl-02]
 - **Citi.** Says it does not let third-party AI agents log into customer accounts or transact directly, but allows some read-only access through approved open-banking providers, as reported by Yahoo Finance.[^bl-08]
 - **Bank of America and Wells Fargo.** Named among the banks limiting third-party agent access. The cited reports give no bank-specific detail.[^bl-02][^bl-08]
+  Wells Fargo's own agreement is now cited [below](#what-does-the-wells-fargo-agreement-say). Reuters reports that Bank of America added a page warning that customers who give AI agents their login credentials will be held responsible for any resulting activity.[^bl-15]
 - **Schwab.** Covered on the [overview](../overview.md), because it blocks some agents while running its own MCP pilot.
 
 ## What do the Citi and Chase user agreements say?
@@ -53,6 +57,18 @@ These two come from the banks' own terms, not from news reports. Both say an out
 - The agreement says that, subject to applicable law, the customer assumes the entire risk for the fraudulent, unauthorized or otherwise improper use of their login credentials.[^jp-02]
 - The wiki read an excerpt of the agreement, not the whole document.[^jp-02]
 
+## What does the Wells Fargo agreement say?
+
+This comes from the bank's own terms. Wells Fargo's Online Access Agreement, version effective 2026-11-24, has a Section 15 on AI agents.[^wf-01] Its summary of changes says requests submitted through a third-party AI tool may be treated as if they came directly from you, and that Wells Fargo may restrict or block access from certain third-party AI tools.[^wf-02]
+
+- **What counts.** An AI agent is any software that takes autonomous, semi-autonomous or non-autonomous action on someone's behalf.[^wf-01]
+- **Not the bank's tool.** Wells Fargo says it does not provide, control or endorse AI agents and does not monitor their security or data handling. Using one means consenting to sharing your account and personal information with it.[^wf-01]
+- **Treated as you.** Unless law or regulation says otherwise, if you give an agent your login or otherwise authorize it, its instructions and transactions are deemed initiated and authorized by you, without further verification, and the bank has no obligation to investigate them.[^wf-01]
+- **Your risk.** "Your use of any AI Agent is AT YOUR OWN RISK." You are responsible for monitoring the agent, keeping it within the authority you gave, the accuracy of your instructions and, unless law says otherwise, its errors, unintended actions and actions beyond its authority.[^wf-01]
+- **Revoking access.** You must revoke an agent's access yourself and remain responsible for its activity until you notify the bank.[^wf-01]
+- **Bank controls.** The bank may require you to register your agents, change or end API access for agents, and limit or block any agent's access.[^wf-01]
+- **Age.** Customers under 18 may not let an agent use the service.[^wf-01]
+
 ## What do reports and a regulator say about other banks' new terms?
 
 - TechCrunch reported on 2026-11-18 that Citi had changed its terms of service that week.[^tc-01]
@@ -60,6 +76,9 @@ These two come from the banks' own terms, not from news reports. Both say an out
 - TechCrunch says Citizens emailed its customers that week, warning that they are on the hook for anything their AI assistant does, according to an email TechCrunch saw.[^tc-01]
 - These are TechCrunch's accounts. The wiki has not seen Bank of America's, Citizens' or PNC's own wording, so those details are unknown, and PNC's wording is unknown.[^tc-01]
 - The Monetary Authority of Singapore said on 2026-11-19 that it would not advise giving personal agents login credentials to financial accounts, as there is insufficient assurance of safety.[^ma-01] See [Mandates and data access](../rails/mandates-and-data-access.md#what-have-a-regulator-and-two-banks-said-about-agent-authority).
+- Reuters reported on 2026-12-07 that California's consumer protection bureau is looking into whether the largest US banks are unfairly seeking to hold customers responsible for losses tied to AI agents. Rohit Chopra, secretary of the California Business and Consumer Services Agency, told Reuters: "I am concerned the banks are trying to pass off on consumers a liability that should be the banks' or the AI provider's."[^bl-15]
+- Reuters also says JPMorgan amended its digital services agreement in October, that Regulation E in most cases caps a customer's liability for unauthorized electronic transfers at $500, and that the banks did not comment on how it applies to agents. These are Reuters' accounts.[^bl-15]
+- Representatives Maxine Waters and Brittany Pettersen, Democrats on the House Financial Services Committee, wrote to the Financial Stability Oversight Council (FSOC) before its 2026-12-10 meeting. They cited reports of unauthorized AI access to customers' accounts and banks blocking third-party agents, and asked FSOC's AI Working Group to address "unauthorized AI agent access to financial accounts". They are lawmakers, not a regulator, and asked for written answers by 2026-12-22.[^hf-01]
 - In a 16 November 2026 speech, Federal Reserve Governor Michael S. Barr said major banks now report finding AI agents attempting to take actions in retail customer accounts, without the bank being able to verify authenticity, consent, and alignment with customer instructions. He called for strict authentication, explicit consent verification for specific actions, and technical controls limiting agent capabilities.[^fr-01]
 - The UK's Financial Conduct Authority (FCA) published firm and consumer pages on 2026-11-24. The firm page tells technology providers to consider whether they are carrying out regulated activities, including payments services, and says the FCA has powers to intervene if regulated financial services are offered without authorisation. It tells regulated firms to consider how they know they are dealing with an agent, what consents are in place, what the agent may do, and whether it is appropriate to accept payments instructed by an AI agent, or from a digital wallet controlled by an AI agent.[^fc-01] The consumer page says people should understand how a tool works and what protections they might have if something goes wrong, and consider whether to consent to every transaction, set limits, or let decisions be made for them. It also warns of scams and of the risks of providing bank account details to AI agents.[^fc-02] See [Mandates and data access](../rails/mandates-and-data-access.md#what-have-a-regulator-and-two-banks-said-about-agent-authority).
 - GoCardless, a UK payments company, says it was selected for the FCA's Live AI Testing Programme and, working alongside that programme, completed what it calls the UK's first agentic account-to-account payment, a recurring donation to Trussell. A GoCardless-hosted MCP server can set up a Direct Debit mandate or a one-off bank payment; a secure form opens in the chat, and the agent does not get the payer's bank details. The product is in early access for UK merchants taking payments in GBP.[^gc-01][^gc-02][^gc-03] See [GoCardless agentic payments](../payments/gocardless.md).
@@ -107,7 +126,7 @@ Rules are background here, not a focus. The CFPB's personal financial data right
 
 ## Unknown
 
-Primary statements from most of these banks, and the price in the JPMorgan and Plaid agreement. Whether Chase's card block applies to agents that use ChatGPT Wallet is also unknown; a December news report describes Wallet as Chase's own integration but does not answer it directly.[^bl-14] Which AI firms JPMorgan is talking to is unknown. The exact days on which Citi's and Chase's terms changed are unknown, and so are Bank of America's, Citizens' and PNC's own wording. This is listed on [gaps](../gaps.md).
+Whether California's consumer bureau or other states act on the banks' new terms, how Regulation E applies to agent transactions, and how US regulators answer the House Democrats' letter.[^bl-15][^hf-01] Primary statements from most of these banks, and the price in the JPMorgan and Plaid agreement. Whether Chase's card block applies to agents that use ChatGPT Wallet is also unknown; a December news report describes Wallet as Chase's own integration but does not answer it directly.[^bl-14] Which AI firms JPMorgan is talking to is unknown. The exact days on which Citi's and Chase's terms changed are unknown, and so are Bank of America's, Citizens' and PNC's own wording. This is listed on [gaps](../gaps.md).
 
 All pages: [Personal money agents](README.md).
 
@@ -122,8 +141,13 @@ All pages: [Personal money agents](README.md).
 [^st-01]: ['Talk to transact': Starling customers can use their voice to send money](../sources/st-01.md). Starling Bank, official, retrieved 2026-11-18.
 [^ci-01]: [Citi Online User Agreement (Section H: Use of Third-party AI Agents)](../sources/ci-01.md). Citi, official, retrieved 2026-11-20.
 [^jp-02]: [Digital Services Agreement (J.P. Morgan Chase)](../sources/jp-02.md). JPMorgan Chase, official, retrieved 2026-11-20.
+[^wf-01]: [Wells Fargo Online Access Agreement](../sources/wf-01.md). Wells Fargo, official, retrieved 2026-12-11.
+[^bl-15]: [US banks face pushback on efforts to shift liability for AI agents to consumers](../sources/bl-15.md). Reuters (republished by Kitco), third-party, retrieved 2026-12-11.
+[^hf-01]: [Ranking Member Maxine Waters and Congresswoman Brittany Pettersen Urge Immediate FSOC Action Amid Growing AI Threats to Americans’ Financial Accounts and U.S. Financial Stability](../sources/hf-01.md). House Financial Services Committee Democrats, official, retrieved 2026-12-11.
+[^lh-01]: [LHV launches agentic payments and investing](../sources/lh-01.md). LHV, official, retrieved 2026-12-11.
 [^fc-01]: [Our approach to Agentic AI](../sources/fc-01.md). Financial Conduct Authority, official, retrieved 2026-11-25.
 [^fc-02]: [Using AI agents](../sources/fc-02.md). Financial Conduct Authority, official, retrieved 2026-11-25.
+[^wf-02]: [We Are Updating Our Online Access Agreement](../sources/wf-02.md). Wells Fargo, official, retrieved 2026-12-11.
 [^tc-01]: [More banks say customers using AI agents are on their own — even if they get hacked (TechCrunch)](../sources/tc-01.md). TechCrunch, third-party, retrieved 2026-11-20.
 [^ma-01]: [Keynote address by the Managing Director of the Monetary Authority of Singapore at the Singapore FinTech Festival 2026](../sources/ma-01.md). Monetary Authority of Singapore, official, retrieved 2026-11-20.
 [^fr-01]: [Speech by Governor Barr: Some Potential Financial Stability Implications of Artificial Intelligence](../sources/fr-01.md). Board of Governors of the Federal Reserve System, official, retrieved 2026-11-23.

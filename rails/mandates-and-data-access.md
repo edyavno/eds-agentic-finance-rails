@@ -3,7 +3,7 @@ type: rail
 title: Mandates and data access
 summary: Protocols that record what a user authorized an agent to do, the US data-rights rule that may shape agent access to bank data, and what regulators in the UK, New York and Washington are asking.
 page_status: current
-last_verified: '2026-12-09'
+last_verified: '2026-12-11'
 ---
 
 # Mandates and data access
@@ -102,6 +102,22 @@ On 9 December 2026 the Reserve Bank of Australia (RBA) published its position on
 
 No timeline is given, so when or whether the RBA looks at rules again is unknown.
 
+## What do Wells Fargo's terms and California's consumer bureau say?
+
+Wells Fargo's Online Access Agreement, effective 2026-11-24, treats an AI agent's instructions as initiated and authorized by the customer, without further verification, and says the bank has no obligation to investigate them. It also lets the bank require customers to register their agents and block any agent's access.[^wf-01] See [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-does-the-wells-fargo-agreement-say).
+
+Reuters reported on 2026-12-07 that California's consumer protection bureau is looking into whether bank terms like these unfairly shift AI-agent losses onto customers, and noted that Regulation E in most cases caps customer liability for unauthorized electronic transfers at $500.[^bl-15]
+
+## What will EU markets regulators review in 2027?
+
+The European Securities and Markets Authority (ESMA), the EU's financial markets regulator, said on 2026-12-01 that it will run a Common Supervisory Action with national regulators during 2027 on how investment firms use AI.[^es-01] It is a planned supervisory review of firms, not a new rule. It will look at:
+
+- How chatbots and virtual assistants interact with clients, and tools that support investment or portfolio decisions.[^es-01]
+- Who is responsible for AI tools and their outputs, how new uses are approved, staff training, and how firms oversee third-party or publicly available AI tools.[^es-01]
+- How firms prevent inaccurate or misleading outputs, address bias and ensure human oversight.[^es-01]
+
+Its findings are unknown until the review is done.
+
 ## What does Consumers International say about mandates and loyalty?
 
 On 2026-11-25 Consumers International published "Whose Side is the Agent On? A Consumer Framework for Agentic Commerce", built on evidence from consumer advocates in 33 countries.[^cn-01]
@@ -144,6 +160,9 @@ In a UK pilot with Papa Johns, TrueLayer says an AI agent paid by [Pay by Bank](
 [^et-01]: [Exclusive: Card firms struggle to address AI Pickle payment security concerns](../sources/et-01.md). Electronic Times (Korea), English edition, third-party, retrieved 2026-12-07.
 [^rb-01]: [Agentic Commerce Payments (Review of Payments System Regulation, Issues Prioritisation)](../sources/rb-01.md). Reserve Bank of Australia, official, retrieved 2026-12-09.
 [^rb-02]: [Review of Payments System Regulation – Issues Prioritisation Paper (Media Release 2026-34)](../sources/rb-02.md). Reserve Bank of Australia, official, retrieved 2026-12-09.
+[^wf-01]: [Wells Fargo Online Access Agreement](../sources/wf-01.md). Wells Fargo, official, retrieved 2026-12-11.
+[^bl-15]: [US banks face pushback on efforts to shift liability for AI agents to consumers](../sources/bl-15.md). Reuters (republished by Kitco), third-party, retrieved 2026-12-11.
+[^es-01]: [ESMA and national authorities to examine the use of AI in investment services](../sources/es-01.md). European Securities and Markets Authority (ESMA), official, retrieved 2026-12-11.
 [^cn-01]: [As AI Agents act on our behalf, whose interests do they serve?](../sources/cn-01.md). Consumers International, official, retrieved 2026-12-02.
 [^cn-02]: [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](../sources/cn-02.md). Consumers International, official, retrieved 2026-12-02.
 [^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](../sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.

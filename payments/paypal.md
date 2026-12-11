@@ -4,7 +4,7 @@ id: paypal
 title: PayPal
 summary: PayPal offers an MCP server, run locally or hosted, and an agent toolkit that let AI agents use PayPal business APIs such as orders, invoices, subscriptions and disputes.
 page_status: current
-last_verified: '2026-11-25'
+last_verified: '2026-12-11'
 kind: payment-mcp
 operator: PayPal
 agent_can: Use PayPal APIs for orders, invoices, subscriptions, shipment tracking, transaction details and disputes
@@ -76,6 +76,10 @@ Visa lists PayPal among the initial participants in its [Agentic Ready](../gloss
 
 Since 2026-11-29, AWS's AgentCore payments can connect shopping agents to PayPal for checkout, with the buyer approving the exact items and total. See [AgentCore payments](agentcore-payments.md#how-does-checkout-for-shopping-agents-work).[^aw-04]
 
+## UCP checkout on Google
+
+Google said on 2026-12-10 that more businesses will begin onboarding to its Universal Commerce Protocol checkout through PayPal "in the near future". No date is given.[^gg-05] See [AP2](ap2.md#where-it-fits).
+
 ## Unknown
 
 Whether a consumer's own agent can pay with a PayPal account through these tools, and any per-action approval. Which agent commerce services trigger an Agentic VC is also unknown. No cited source confirms either, so the wiki says unknown.
@@ -91,6 +95,7 @@ All programs: [Payments](README.md).
 [^pm-26]: [CORRECTING and REPLACING Visa Expands Agentic Ready to Help Scale Trusted AI Commerce Globally](../sources/pm-26.md). Visa, official, retrieved 2026-11-20.
 [^pm-25]: [Visa Expands Agentic Ready to Help Scale Trusted AI Commerce across Europe](../sources/pm-25.md). Visa (Visa UK newsroom), official, retrieved 2026-11-20.
 [^aw-04]: [Amazon Bedrock AgentCore payments now supports agentic e-commerce](../sources/aw-04.md). Amazon Web Services, official, retrieved 2026-11-30.
+[^gg-05]: [UCP checkout expands across Google and more platforms](../sources/gg-05.md). Google (The Keyword), official, retrieved 2026-12-11.
 
 ---
 

@@ -3,7 +3,7 @@ type: rail
 title: Agent payments
 summary: 'How agent payments work: card-network programs, scoped payment tokens, open commerce protocols and HTTP 402 payments. Also called agentic payments.'
 page_status: current
-last_verified: '2026-12-09'
+last_verified: '2026-12-11'
 ---
 
 # Agent payments
@@ -38,6 +38,9 @@ Agent payments, also called [agentic payments](../glossary.md#agentic-payments),
 | AllUnity Agentic Facilitator | A German e-money company runs an x402 [facilitator](../glossary.md#facilitator) that pays sellers in its euro, Swiss franc, Swedish krona or US dollar [e-money tokens](../glossary.md#e-money-token). It says it holds no funds or keys. See [Payments](../payments/README.md#allunitys-euro-x402-facilitator) | [^au-01] |
 | [pay.sh](https://pay.sh/) | A client and gateway for x402 and MPP payments in stablecoins on Solana, launched 2026-05-05 by the Solana Foundation with Google Cloud | [^pm-33][^so-01] |
 | [Amazon Bedrock AgentCore payments](../payments/agentcore-payments.md) | AWS service for agents to pay over x402 and MPP within per-session budgets. Since 2026-11-19 it can also pay AWS Marketplace sellers in US dollars on the AWS bill | [^aw-01][^aw-03] |
+| [UCP checkout on Google](../payments/ap2.md#where-it-fits) | Google's checkout through the Universal Commerce Protocol, in Gemini, AI Mode and Search; Shopify is extending it to all eligible merchants in the US, Canada and Australia, with PayPal and WooCommerce "in the near future" | [^gg-05] |
+| [Cross River and Skyfire Know Your Agent pilot](agent-identity.md#what-is-know-your-agent) | In a Black Friday pilot on Cross River-issued cards, Skyfire's tokens identified the agent behind each purchase; the companies report 100% checkout success with them versus 45% without | [^xr-01] |
+| [SukuPay](../personal-money/sukupay.md) | An agent that sends money from the US to Colombia from one message, on Stripe and the OUSD stablecoin, according to SukuPay's press release | [^su-01] |
 | [Lightspark Agent Accounts](../payments/lightspark-agent-accounts.md) | Accounts where an agent holds and spends money within limits and approvals the owner sets; pays Visa merchants with a card valid for one purchase | [^ls-01] |
 
 ## How do Visa and Mastercard agent payments compare?
@@ -142,6 +145,9 @@ Not always, according to an independent study of AP2, ACP, Visa's Trusted Agent 
 [^so-01]: [Solana Foundation Launches Pay.sh in Collaboration with Google Cloud](../sources/so-01.md). Solana Foundation, official, retrieved 2026-11-23.
 [^aw-01]: [AWS Marketplace now supports agentic payments with AgentCore](../sources/aw-01.md). Amazon Web Services, official, retrieved 2026-11-20.
 [^aw-03]: [Amazon Bedrock AgentCore payments: Enable secure microtransaction payments for AI agents](../sources/aw-03.md). Amazon Web Services (AgentCore Developer Guide), official, retrieved 2026-11-20.
+[^gg-05]: [UCP checkout expands across Google and more platforms](../sources/gg-05.md). Google (The Keyword), official, retrieved 2026-12-11.
+[^xr-01]: [Cross River and Skyfire Deliver 100% Agent Checkout Success Through Know Your Agent](../sources/xr-01.md). Cross River, official, retrieved 2026-12-11.
+[^su-01]: [SukuPay Launches Agentic Remittances: Send Money Home with One Sentence, No App Required](../sources/su-01.md). SukuPay (via ACCESS Newswire), official, retrieved 2026-12-11.
 [^ls-01]: [Lightspark Launches Agent Accounts for AI Agents to Make and Receive Payments](../sources/ls-01.md). Lightspark (via GlobeNewswire), official, retrieved 2026-11-20.
 [^cb-01]: [Coinbase MCP - Coinbase Developer Documentation](../sources/cb-01.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
 [^cb-14]: [Coinbase for Agents adds support for self-custody wallets](../sources/cb-14.md). Coinbase, official, retrieved 2026-12-04.

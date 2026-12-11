@@ -3,7 +3,7 @@ type: analysis
 title: "Can ChatGPT, Grok or Claude buy things for me?"
 summary: Sometimes, and always with an approval step. ChatGPT's dots, Grok Bot and Claude Duet can pay a merchant, while Finances in ChatGPT and Claude Personal Finance only read your accounts.
 page_status: current
-last_verified: '2026-12-04'
+last_verified: '2026-12-11'
 ---
 
 # Can ChatGPT, Grok or Claude buy things for me?
@@ -38,7 +38,7 @@ Yes. Grok Bot shows a card with the amount to Allow or Deny, and Link then compl
 
 ## Can Claude buy things for me?
 
-Claude Duet can, in a research preview with a waitlist. It pays with a one-time card limited to that merchant and amount, and trading securities and moving money between your accounts stay off-limits even with your approval.[^cl-03][^cl-04] Claude Personal Finance, a separate product, reads your bank accounts through Plaid and cannot pay, and it is not available in Duet.[^cl-01]
+Claude Duet can. It first opened as a research preview with a waitlist, and since 2026-12-10 it is out of research preview for Pro, Max, Ultra and Team subscribers, except in the EEA, the UK and Switzerland.[^cl-07] Anthropic says it is built to check with you before a purchase but won't always ask first, for example when it runs a task you've scheduled.[^cl-07] It pays with a one-time card limited to that merchant and amount, and trading securities and moving money between your accounts stay off-limits even with your approval.[^cl-03][^cl-04] Claude Personal Finance, a separate product, reads your bank accounts through Plaid and cannot pay, and it is not available in Duet.[^cl-01]
 
 ## Can an agent buy from any website?
 
@@ -91,6 +91,7 @@ Sometimes. OpenAI's terms allow granting ChatGPT authority to approve purchases 
 [^oa-06]: [A new personal finance experience in ChatGPT (OpenAI)](../sources/oa-06.md). OpenAI, official, retrieved 2026-11-18.
 [^oa-07]: [Dots privacy, security, and safety FAQs (OpenAI Help Center)](../sources/oa-07.md). OpenAI, official, retrieved 2026-11-18.
 [^sh-01]: [Manage agentic checkout for ChatGPT](../sources/sh-01.md). Shopify, official, retrieved 2026-11-30.
+[^cl-07]: [Claude Duet is out of research preview](../sources/cl-07.md). Anthropic (Claude changelog), official, retrieved 2026-12-11.
 [^eb-01]: [User Agreement - eBay](../sources/eb-01.md). eBay, official, retrieved 2026-11-15.
 [^ua-01]: [Contract of Carriage Document - United Airlines](../sources/ua-01.md). United Airlines, official, retrieved 2026-11-15.
 [^bk-01]: [Booking.com: Terms and Conditions (Customer terms of service)](../sources/bk-01.md). Booking.com, official, retrieved 2026-11-18.

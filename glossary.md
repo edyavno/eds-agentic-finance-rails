@@ -3,7 +3,7 @@ type: guide
 title: Glossary
 summary: Short, plain-English definitions of recurring terms in this wiki, including MCP, OAuth, paper trading, payment tokens, open banking, and related agent-finance vocabulary.
 page_status: current
-last_verified: '2026-12-09'
+last_verified: '2026-12-11'
 ---
 
 # Glossary
@@ -242,6 +242,8 @@ The business that legally sells to the buyer and is named on the charge. It hand
 
 Machine Payments Protocol. A way for an agent to pay for a web request using the HTTP 402 Payment Required status code, as [x402](#x402) does. AWS's AgentCore payments guide supports both.[^aw-03]
 
+Solana's developer documentation says MPP and x402 share the 402 code but use different headers and payment models. MPP asks for payment with a `WWW-Authenticate: Payment` header, the client pays with `Authorization: Payment`, and the server answers with a `Payment-Receipt`. MPP offers a one-time charge or a capped, metered session, which sets a spending limit before the agent starts paying, and the server checks payment itself or through an optional relay. A service may offer both protocols. MPP is not [MCP](#mcp). This is Solana's description, not MPP's own specification.[^so-02]
+
 ## Network token
 
 A [payment token](#payment-token) issued by a card network, such as Visa or Mastercard, in place of the card number. The merchant charges the token, and the network maps it to the real card.
@@ -459,6 +461,7 @@ A protocol for paying for a resource as part of a web request, often used so an 
 [^ma-01]: [Keynote address by the Managing Director of the Monetary Authority of Singapore at the Singapore FinTech Festival 2026](sources/ma-01.md). Monetary Authority of Singapore, official, retrieved 2026-11-20.
 [^sd-01]: [Know Your Human (KYH): Fraud prevention for agentic commerce](sources/sd-01.md). Sardine, official, retrieved 2026-11-20.
 [^aw-03]: [Amazon Bedrock AgentCore payments: Enable secure microtransaction payments for AI agents](sources/aw-03.md). Amazon Web Services (AgentCore Developer Guide), official, retrieved 2026-11-20.
+[^so-02]: [Pay-per-call & agents](sources/so-02.md). Solana (developer documentation), official, retrieved 2026-12-11.
 [^pm-27]: [Visa CLI docs: Introduction](sources/pm-27.md). Visa CLI docs (Visa Crypto Labs), official, retrieved 2026-11-23.
 [^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.
 [^pm-29]: [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](sources/pm-29.md). Klarna and Adyen (Business Wire release on Klarna's investor site), official, retrieved 2026-11-23.
