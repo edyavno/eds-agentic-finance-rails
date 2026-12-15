@@ -23,7 +23,7 @@
       "provider": "Alpaca",
       "page": "providers/alpaca.md",
       "page_status": "current",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-12-15",
       "summary": "Alpaca's hosted Trading MCP uses OAuth for live and paper accounts; a local MCP and a CLI use API keys. No broker-side per-order approval is documented.",
       "status": "official-mcp",
       "can_place_orders": [
@@ -48,7 +48,7 @@
         "bracket",
         "multi-leg options"
       ],
-      "auth": "Hosted Trading MCP: OAuth sign-in with an Alpaca account (plugins for Cursor, Claude Code and Codex). Local Trading MCP and CLI: API key and secret in environment variables",
+      "auth": "Hosted Trading MCP: OAuth sign-in with an Alpaca account (plugins for Grok Build, formerly Cursor, Claude Code and Codex). Local Trading MCP and CLI: API key and secret in environment variables",
       "endpoint": "https://api.alpaca.markets/mcp",
       "transport": [
         "remote-http",
@@ -119,6 +119,11 @@
           {
             "id": "al-02",
             "url": "https://github.com/alpacahq/alpaca-mcp-server",
+            "authority": "official"
+          },
+          {
+            "id": "al-06",
+            "url": "https://alpaca.markets/blog/alpaca-trading-api-plugin-grok-build/",
             "authority": "official"
           }
         ],
@@ -198,6 +203,11 @@
           "id": "al-05",
           "url": "https://github.com/alpacahq/cli",
           "card": "sources/al-05.md"
+        },
+        {
+          "id": "al-06",
+          "url": "https://alpaca.markets/blog/alpaca-trading-api-plugin-grok-build/",
+          "card": "sources/al-06.md"
         },
         {
           "id": "al-07",

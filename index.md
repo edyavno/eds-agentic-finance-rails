@@ -166,7 +166,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (362)
+## Sources (363)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -195,6 +195,7 @@ Every page in the wiki, generated from page headers.
 | [al-03](sources/al-03.md): GitHub - alpacahq/agentic: Multi-platform plugin marketplace for Alpaca APIs · GitHub | Alpaca | Alpaca (GitHub) | official | 2026-11-19 |
 | [al-04](sources/al-04.md): GitHub - alpacahq/alpaca-skills: Agent skills for Alpaca's Trading API and Broker API: drop-in SKILL.md files for AI coding assistants · GitHub | Alpaca | Alpaca (GitHub) | official | 2026-11-12 |
 | [al-05](sources/al-05.md): GitHub - alpacahq/cli: CLI for Trading API · GitHub | Alpaca | Alpaca (GitHub) | official | 2026-11-12 |
+| [al-06](sources/al-06.md): Live Trading Available On Grok Build: Your Alpaca Account in One Window | Alpaca | Alpaca | official | 2026-12-15 |
 | [al-07](sources/al-07.md): Alpaca Launches MCP Servers in Public Beta for Broker Partners. | Alpaca | Alpaca | official | 2026-11-12 |
 | [al-08](sources/al-08.md): Broker API MCP (Alpaca Docs) | Alpaca | Alpaca Docs | official | 2026-11-12 |
 | [al-09](sources/al-09.md): Trading API MCP | Alpaca | Alpaca Docs | official | 2026-11-19 |

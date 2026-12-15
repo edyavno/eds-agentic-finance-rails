@@ -37,7 +37,7 @@ Other brokers the wiki mentions:
 
 ## Which brokers let an AI agent paper trade?
 
-- **Alpaca: yes.** Paper mode starts with $100K in simulated funds.[^al-01] The hosted Trading MCP has a paper-trading twin at `https://paper-api.alpaca.markets/mcp`.[^al-03] The local server defaults to paper trading; live trading needs `ALPACA_PAPER_TRADE=false` and live keys.[^al-09]
+- **Alpaca: yes.** Paper mode starts with $100K in simulated funds.[^al-01] The hosted Trading MCP has a paper-trading twin at `https://paper-api.alpaca.markets/mcp`.[^al-03] The local server defaults to paper trading; live trading needs `ALPACA_PAPER_TRADE=false` and live keys.[^al-09] Alpaca's Trading API plugin is listed in the Grok Build Marketplace; Alpaca calls Grok Build the new name of Cursor. The plugin bundles two hosted MCP servers, `alpaca-trading-paper` for paper trading and `alpaca-trading` for live trading, and both can place orders.[^al-06]
 - **Kraken: yes.** The `paper` (spot) and `futures-paper` services run against live prices with no authentication.[^kr-01][^kr-02] Kraken's quickstart set, `kraken-mcp -s market,paper,feedback`, needs no credentials, and no tool in it can trade live or move funds.[^kr-01]
 - **Webull: yes for the local MCP, unknown for Cloud MCP.** The local OpenAPI MCP defaults to the UAT sandbox until you set `WEBULL_ENVIRONMENT=prod`.[^wb-03] A paper mode for the Cloud MCP is unknown.
 - **Public: no.** Public says placing a trade through the hosted MCP is a real order using real money, and that all orders are live, with no paper trading mode.[^pu-02][^pu-06]
@@ -91,6 +91,7 @@ No. Public says all orders through its hosted MCP are live, with no paper tradin
 [^bl-06]: [Schwab and JPMorgan are blocking AI agents from moving customer money](../sources/bl-06.md). The Next Web, third-party, retrieved 2026-11-12.
 [^bl-05]: [Schwab Announces Platform Enhancements Including MCP Server to Connect Clients’ AI Platforms With Their Schwab Accounts - Charles Schwab](../sources/bl-05.md). Charles Schwab, official, retrieved 2026-11-12.
 [^sf-01]: [Safra lets clients connect their AI agents to its trading platform](../sources/sf-01.md). Valor International, third-party, retrieved 2026-12-15.
+[^al-06]: [Live Trading Available On Grok Build: Your Alpaca Account in One Window](../sources/al-06.md). Alpaca, official, retrieved 2026-12-15.
 
 ---
 

@@ -435,3 +435,10 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 - payments/merchants-and-outside-agents.md: new section "Which merchants do news reports say block AI shopping agents?" with dated lists from CNBC (2026-11-27, mb-01) and Business Insider (2026-11-12, mb-02). New source cards mb-01 and mb-02.
 - Added changelog/2026-12-15.md; overview.md latest changelog link moved to 2026-12-15.
 - Unknown and left so: paper trading for agents at Coinbase, Interactive Brokers, Robinhood, Scalable Capital, Webull Cloud MCP, tastytrade, Schwab and Safra.
+
+## [2026-12-15] edit | Alpaca Trading API plugin in the Grok Build Marketplace
+- New source card sources/al-06.md: Alpaca blog "Live Trading Available On Grok Build: Your Alpaca Account in One Window" (Chiranjeev Shah, 2026-12-15), official, retrieved 2026-12-15.
+- providers/alpaca.md: added the Grok Build Marketplace listing (Grok Build is the new name of Cursor, per Alpaca), the two hosted servers alpaca-trading-paper and alpaca-trading, OAuth sign-in with no API keys to paste, and market data depending on account entitlements. Auth field and the hosted install row now say Grok Build, formerly Cursor, with the blog's install steps. Guardrails table adds Alpaca's advice to verify account and order details before authorizing live transactions and to check which MCP server answered, since paper and live replies look alike. Added the separate Alpaca Broker API plugin for broker partners. last_verified 2026-12-15; page changelog line added. Every earlier fact and footnote kept.
+- analyses/brokers-mcp-and-paper-trading.md: one sentence on the Alpaca bullet about the Grok Build Marketplace listing and the two servers, cited to al-06.
+- changelog/2026-12-15.md: bullet added; summary and sources line updated.
+- On preview only; production and push wait for Edward's OK.

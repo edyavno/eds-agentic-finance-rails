@@ -31,6 +31,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [GitHub - alpacahq/agentic: Multi-platform plugin marketplace for Alpaca APIs · GitHub](al-03.md) | Alpaca (GitHub) | official | 2026-11-19 |
 | [GitHub - alpacahq/alpaca-skills: Agent skills for Alpaca's Trading API and Broker API: drop-in SKILL.md files for AI coding assistants · GitHub](al-04.md) | Alpaca (GitHub) | official | 2026-11-12 |
 | [GitHub - alpacahq/cli: CLI for Trading API · GitHub](al-05.md) | Alpaca (GitHub) | official | 2026-11-12 |
+| [Live Trading Available On Grok Build: Your Alpaca Account in One Window](al-06.md) | Alpaca | official | 2026-12-15 |
 | [Alpaca Launches MCP Servers in Public Beta for Broker Partners.](al-07.md) | Alpaca | official | 2026-11-12 |
 | [Broker API MCP (Alpaca Docs)](al-08.md) | Alpaca Docs | official | 2026-11-12 |
 | [Trading API MCP](al-09.md) | Alpaca Docs | official | 2026-11-19 |
