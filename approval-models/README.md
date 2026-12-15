@@ -3,7 +3,7 @@ type: approval-model
 title: Approval models
 summary: The five ways brokers decide who approves an agent's order, from a walled-off account to no broker-side approval at all.
 page_status: current
-last_verified: '2026-12-11'
+last_verified: '2026-12-15'
 ---
 
 # Approval models
@@ -343,6 +343,9 @@ December examples show how far apart the approaches are:
 - **Spending limits per service.** With Stripe Provisioning in Claude Duet, the business approves paid services and can set a spending limit for each provider.[^sp-12] See [Stripe in Claude Duet](../payments/stripe.md#stripe-in-claude-duet).
 - **Approval in the bank's own app.** LHV's assistant prepares a payment or an investment order, and the customer confirms each one in the LHV app or internet bank. Each proposal expires.[^lh-01] See [LHV AI](../personal-money/lhv.md).
 - **A pre-approved amount for later.** With AWS's AgentCore payments, a shopper can pre-approve purchases up to a set amount so the merchant can charge later without asking again, with Stripe only at launch. AgentCore signs a record of what the shopper agreed to.[^aw-06] See [AgentCore payments](../payments/agentcore-payments.md#how-does-checkout-for-shopping-agents-work).
+- **A prepaid balance and caps.** The OneBank AI Card, a virtual prepaid card for AI agents in Japan, lets the agent spend only what the customer loaded, up to ¥100,000, and the customer can set caps per purchase, per day and per month. Smartbank warns that at shops where the final amount is settled later, a payment can rarely go past the balance or a cap.[^ob-01][^ob-02] See [OneBank AI Card](../personal-money/onebank-ai-card.md).
+- **Limits set at the bank.** Emirates NBD's Agentic Control Centre in the ENBD X app lets cardholders review and manage AI agents connected to their cards, set monthly spending and individual transaction limits, and monitor purchases made on their behalf.[^en-01] See [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-do-banks-offer-their-own-customers-for-ai-tools).
+- **Confirming trades in the bank's app (news report).** Valor International reports that with Safra's Agentic Trader in Brazil, no order is executed automatically and every transaction must be confirmed on internet banking or in the mobile app.[^sf-01] See [Safra](../providers/safra.md).
 
 ## Sources
 
@@ -379,6 +382,10 @@ December examples show how far apart the approaches are:
 [^sp-12]: [Launch and grow your business faster with Stripe in Claude Duet](../sources/sp-12.md). Stripe, official, retrieved 2026-12-11.
 [^lh-01]: [LHV launches agentic payments and investing](../sources/lh-01.md). LHV, official, retrieved 2026-12-11.
 [^aw-06]: [AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](../sources/aw-06.md). Amazon Web Services (AWS Machine Learning Blog), official, retrieved 2026-12-11.
+[^ob-01]: [ワンバンク、日本初のAIエージェント専用 プリペイドカード「AIカード」を提供開始 (OneBank launches "AI Card", a prepaid card for AI agents)](../sources/ob-01.md). Smartbank, official, retrieved 2026-12-15.
+[^ob-02]: [AIに買い物を頼むときに使える「AIカード」が登場しました (OneBank notice: the AI Card)](../sources/ob-02.md). OneBank (Smartbank), official, retrieved 2026-12-15.
+[^en-01]: [Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys](../sources/en-01.md). Emirates NBD, official, retrieved 2026-12-15.
+[^sf-01]: [Safra lets clients connect their AI agents to its trading platform](../sources/sf-01.md). Valor International, third-party, retrieved 2026-12-15.
 
 ---
 

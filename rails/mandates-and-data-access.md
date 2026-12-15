@@ -3,7 +3,7 @@ type: rail
 title: Mandates and data access
 summary: Protocols that record what a user authorized an agent to do, the US data-rights rule that may shape agent access to bank data, and what regulators in the UK, New York and Washington are asking.
 page_status: current
-last_verified: '2026-12-11'
+last_verified: '2026-12-15'
 ---
 
 # Mandates and data access
@@ -68,6 +68,23 @@ On 2026-11-19 the Monetary Authority of Singapore (MAS) spoke about who is respo
 - The details and what is unknown are on [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-do-the-citi-and-chase-user-agreements-say).
 
 Rules and risk are background here, not a focus. A January 27, 2026 FINRA blog, "Emerging Trend in [GenAI](../glossary.md#genai): Observations on AI Agents," discusses member firms' use of AI agents.[^id-05] FINRA's 2026 Annual Regulatory Oversight Report has a GenAI section on emerging agent trends, describing AI agents as systems that can autonomously perform and complete tasks on behalf of a user.[^id-06]
+
+## What does FINRA's 2027 report say about AI agents?
+
+FINRA published its 2027 Annual Regulatory Oversight Report on 2026-12-07, earlier than in prior years.[^id-09] Its AI section is about how member firms themselves use AI, including their own AI agents, not about customers' agents.[^id-08]
+
+- **Use is growing.** 25% of firms reported using GenAI solutions, double the number from a year earlier, and many firms are beginning to use AI agents, which FINRA describes as systems that can autonomously complete single or multi-step tasks on behalf of users with minimal human intervention.[^id-08]
+- **Risks it names.** Unexplained decisions, scope creep (an agent gradually going beyond its original limits), data misuse, compounding hallucination errors and regulatory noncompliance, which limited auditability may make worse.[^id-08]
+- **Access limits.** Firms should define what systems and data agents can and cannot access, starting with very limited access, "while ensuring AI cannot reach trading, payment or account modification systems."[^id-08]
+- **Approvals.** Firms should decide which actions agents can take without pre-approval and which need explicit human authorization, and set thresholds, while keeping all agent activity under human oversight and supervisory review.[^id-08]
+- **Records and shutdown.** Agent actions should be logged in enough detail to reconstruct what happened and why, and firms should have procedures to suspend an agent immediately if concerning behavior appears, including who can decide.[^id-08]
+- **Gradual rollout.** Deploy agents first with more human review, and expand autonomy only on demonstrated performance and clear criteria.[^id-08]
+
+The 2026 report cited above stays on this page as the earlier edition.
+
+## What do banks' own read-only connections allow?
+
+Up, an Australian bank, launched Up MCP on 2026-11-30, an optional connection from eligible accounts to ChatGPT or Claude. Up says it is read-only: a connected AI "cannot transfer money, make payments, change account settings or take action on a customer's behalf." Access can be revoked at any time in the Up app.[^up-01] Up says the customer approves the connection in the Up app and Up login details aren't shared with the AI tool.[^up-02] See [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-do-banks-offer-their-own-customers-for-ai-tools).
 
 ## What are New York's regulator and a US senator asking?
 
@@ -154,6 +171,10 @@ In a UK pilot with Papa Johns, TrueLayer says an AI agent paid by [Pay by Bank](
 [^jp-02]: [Digital Services Agreement (J.P. Morgan Chase)](../sources/jp-02.md). JPMorgan Chase, official, retrieved 2026-11-20.
 [^id-05]: [Emerging Trend in GenAI: Observations on AI Agents](../sources/id-05.md). FINRA, official, retrieved 2026-11-12.
 [^id-06]: [GenAI: Continuing and Emerging Trends (FINRA 2026 oversight report)](../sources/id-06.md). FINRA, official, retrieved 2026-11-12.
+[^id-09]: [FINRA Publishes 2027 Regulatory Oversight Report to Help Firms Enhance Investor Protection](../sources/id-09.md). FINRA, official, retrieved 2026-12-15.
+[^id-08]: [Artificial Intelligence: Continuing and Emerging Trends (FINRA 2027 oversight report)](../sources/id-08.md). FINRA, official, retrieved 2026-12-15.
+[^up-01]: [Introducing Up MCP, a new way to explore your money](../sources/up-01.md). Up, official, retrieved 2026-12-15.
+[^up-02]: [Up MCP: Connecting your Up data to AI tools](../sources/up-02.md). Up (blog), official, retrieved 2026-12-15.
 [^nd-01]: [Industry Letter: Request for Information Regarding Consumer-Facing Agentic AI](../sources/nd-01.md). New York State Department of Financial Services, official, retrieved 2026-12-04.
 [^rg-01]: [Letter to the CFPB, OCC, FDIC and Federal Reserve on AI agent access to financial accounts](../sources/rg-01.md). Office of US Senator Ruben Gallego, official, retrieved 2026-12-04.
 [^kb-01]: [KB Kookmin Bank Signs Agreement With KFTC to Build AI Agent Payment Ecosystem](../sources/kb-01.md). Financial News (Korea), English edition, third-party, retrieved 2026-12-04.

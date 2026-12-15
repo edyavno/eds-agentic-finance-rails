@@ -1240,6 +1240,50 @@
       "unknown_count": 2
     },
     {
+      "id": "safra",
+      "provider": "Banco Safra (Safra's brokerage)",
+      "page": "providers/safra.md",
+      "page_status": "current",
+      "last_verified": "2026-12-15",
+      "summary": "According to Valor International, Safra's brokerage in Brazil is launching Agentic Trader, which lets clients connect their own AI agent over MCP. Every transaction must be confirmed in the app or internet banking. Provider fields are unknown.",
+      "status": "unknown",
+      "can_place_orders": "unknown",
+      "approval_model": "unknown",
+      "assets": "unknown",
+      "order_types": "unknown",
+      "auth": "unknown",
+      "endpoint": "unknown",
+      "transport": "unknown",
+      "reads_portfolio": "unknown",
+      "paper_trading": "unknown",
+      "limits": "unknown",
+      "notifications": "unknown",
+      "notes": "",
+      "field_sources": {},
+      "sources": [
+        {
+          "id": "sf-01",
+          "url": "https://valorinternational.globo.com/markets/news/2026/12/04/safra-lets-clients-connect-their-ai-agents-to-its-trading-platform.ghtml",
+          "card": "sources/sf-01.md"
+        }
+      ],
+      "unknown_fields": [
+        "status",
+        "can_place_orders",
+        "approval_model",
+        "assets",
+        "order_types",
+        "auth",
+        "endpoint",
+        "transport",
+        "reads_portfolio",
+        "paper_trading",
+        "limits",
+        "notifications"
+      ],
+      "unknown_count": 12
+    },
+    {
       "id": "scalable-capital",
       "provider": "Scalable Capital",
       "page": "providers/scalable-capital.md",

@@ -38,6 +38,7 @@ Every page in the wiki, generated from page headers.
 - [Kraken](providers/kraken.md) (current): Kraken ships a local MCP server with its CLI. It runs on your own machine, can trade live only when you turn on trading services, and asks you to approve each order, withdrawal or transfer.
 - [Public](providers/public.md) (current): Public runs a hosted MCP server at mcp.public.com/mcp for Claude, ChatGPT, Codex, Meta Muse, Perplexity and Grok. Most apps sign in with OAuth; Muse uses a Public API key. Every trade is a real order, with no paper mode.
 - [Robinhood](providers/robinhood.md) (current): Remote Trading MCP with OAuth. Agents read all Robinhood accounts but trade only in a dedicated agentic (MCP) account; per-order approval is an optional toggle.
+- [Safra](providers/safra.md) (current): According to Valor International, Safra's brokerage in Brazil is launching Agentic Trader, which lets clients connect their own AI agent over MCP. Every transaction must be confirmed in the app or internet banking. Provider fields are unknown.
 - [Scalable Capital](providers/scalable-capital.md) (current): Scalable Capital runs an MCP server with four access levels you set in its web app. Buy and sell orders need Full access, and each order needs your fresh, explicit confirmation of a preview.
 - [Webull](providers/webull.md) (current): Webull's hosted Cloud MCP prepares trades you confirm in the Webull app; its local OpenAPI MCP places orders directly, with risk limits and a sandbox default.
 
@@ -81,10 +82,11 @@ Every page in the wiki, generated from page headers.
 - [LHV AI](personal-money/lhv.md) (current): LHV, an Estonian bank, lets customers connect Claude, ChatGPT or another MCP app to their accounts. The assistant prepares payments and investment orders, and the customer confirms each one in the LHV app.
 - [Meta Muse](personal-money/meta-muse.md) (current): Meta's personal AI agent. Its finance features use Plaid so people can connect bank, card, investment and mortgage accounts for personalized money guidance.
 - [Nous](personal-money/nous.md) (current): A UK household AI agent that tracks bills and subscriptions, switches providers and cancels services for you. You choose how much it decides on its own. It reads bank data through an FCA-regulated open banking provider but cannot move money.
+- [OneBank AI Card](personal-money/onebank-ai-card.md) (current): OneBank, a Japanese wallet app, offers a virtual Visa prepaid card just for AI agents. You load up to ¥100,000, can cap spending per purchase, day and month, and get a push alert on every payment. Smartbank says its tests confirmed it works with Muse, Grok Bot and Instinct.
 - [OpenAI dots](personal-money/openai-dots.md) (current): OpenAI's dots are always-on agents with their own cloud computer, now on ChatGPT Plus, Pro and Business plans worldwide. They can buy with a card saved on a merchant site, or with ChatGPT Wallet, after approval. Whether a dot can read your Finances data is unknown.
 - [Perplexity Personal CFO](personal-money/perplexity-personal-cfo.md) (current): Perplexity lets people connect accounts through Plaid and ask about their own money, read-only. Plaid reports it in the US with Perplexity Computer and in 17 European countries as Personal CFO.
 - [Plaid MCP servers](personal-money/plaid.md) (current): Plaid's MCP servers are developer tools: a hosted Dashboard MCP for diagnostics and a local sandbox MCP. They do not give agents access to users' accounts.
-- [Starling Assistant](personal-money/starling-assistant.md) (current): Starling Bank's in-app AI assistant will set up payments from voice or text, and the customer approves each one with a tap. It reaches all retail customers by the end of 2026.
+- [Starling Assistant](personal-money/starling-assistant.md) (current): Starling Bank's in-app AI assistant sets up payments from voice or text, and the customer approves each one with a tap. The Paypers reported on 2026-12-09 that agentic payments are now available in the app.
 - [SukuPay](personal-money/sukupay.md) (current): SukuPay says its AI agent sends money from the US to Colombia from a single message in WhatsApp, Messenger, Telegram, ChatGPT or Claude, running on Stripe and settling in a stablecoin. Fees, limits and approval steps are unknown.
 - [X Money](personal-money/x-money.md) (current): X Money is a US money account inside the X app, run by X Payments LLC with Cross River Bank. Through the Grok Bot plugin, an agent can read the balance and history, and send or pay with approval per action.
 
@@ -130,6 +132,7 @@ Every page in the wiki, generated from page headers.
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-12-14](changelog/2026-12-14.md) (current): OneBank's prepaid card for AI agents in Japan, Up's read-only MCP in Australia, FINRA's 2027 AI section, MONEI's agent checkout, x402's clearing scheme, Safra's Agentic Trader, Emirates NBD's agent controls and Starling's agentic payments reported live.
 - [What changed: 2026-12-11](changelog/2026-12-11.md) (current): Claude Duet leaves research preview with Stripe tools for businesses, LHV's assistant payments and investing, Wells Fargo's AI agent terms, AgentCore checkout, Google UCP checkout, a Know Your Agent pilot, ESMA's 2027 AI review, MPP compared with x402, SukuPay remittances and a House letter to FSOC.
 - [What changed: 2026-12-09](changelog/2026-12-09.md) (current): Stripe's agentic tokens and Link balance limits, Muse in the EU with PayPal in Germany, Australia's central bank, Lithic Strata, helloBill bill pay, and a report on JPMorgan and Chase cards.
 - [What changed: 2026-12-07](changelog/2026-12-07.md) (current): Robinhood's analyst ratings tool, paymove's bank-app approval for payments in AI chats, a TermiX security notice, Coinbase's spot and derivatives chart by AI app, and Korean card companies on agent payments.
@@ -161,7 +164,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (349)
+## Sources (360)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -253,6 +256,7 @@ Every page in the wiki, generated from page headers.
 | [cr-02](sources/cr-02.md): GitHub - consumer-reports-innovation-lab/payment-choice-framework | Payment Choice Framework | Consumer Reports Innovation Lab (GitHub), with Affirm | official | 2026-11-23 |
 | [ea-01](sources/ea-01.md): EBA Innovation Trends Factsheet 2026 | Agentic payments | European Banking Authority | official | 2026-12-04 |
 | [eb-01](sources/eb-01.md): User Agreement \| eBay | eBay | eBay | official | 2026-11-15 |
+| [en-01](sources/en-01.md): Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys | Emirates NBD | Emirates NBD | official | 2026-12-15 |
 | [es-01](sources/es-01.md): ESMA and national authorities to examine the use of AI in investment services | AI in investment services | European Securities and Markets Authority (ESMA) | official | 2026-12-11 |
 | [et-01](sources/et-01.md): Exclusive: Card firms struggle to address AI Pickle payment security concerns | AI agent card payments in Korea | Electronic Times (Korea), English edition | third-party | 2026-12-07 |
 | [fc-01](sources/fc-01.md): Our approach to Agentic AI | Agentic AI regulation | Financial Conduct Authority | official | 2026-11-25 |
@@ -298,6 +302,8 @@ Every page in the wiki, generated from page headers.
 | [id-05](sources/id-05.md): Emerging Trend in GenAI: Observations on AI Agents | FINRA | FINRA | official | 2026-11-12 |
 | [id-06](sources/id-06.md): GenAI: Continuing and Emerging Trends (FINRA 2026 oversight report) | FINRA | FINRA | official | 2026-11-12 |
 | [id-07](sources/id-07.md): ERC-8004: Trustless Agents | ERC-8004 | Ethereum Improvement Proposals | official | 2026-11-14 |
+| [id-08](sources/id-08.md): Artificial Intelligence: Continuing and Emerging Trends (FINRA 2027 oversight report) | FINRA | FINRA | official | 2026-12-15 |
+| [id-09](sources/id-09.md): FINRA Publishes 2027 Regulatory Oversight Report to Help Firms Enhance Investor Protection | FINRA | FINRA | official | 2026-12-15 |
 | [jd-01](sources/jd-01.md): JD partners with Meta as it launches Muse in UK | Meta Muse | JD Sports Fashion plc | official | 2026-11-25 |
 | [jp-01](sources/jp-01.md): JPMorganChase and Plaid announce an extension to their data access agreement | JPMorgan and Plaid | JPMorganChase | official | 2026-11-18 |
 | [jp-02](sources/jp-02.md): Digital Services Agreement (J.P. Morgan Chase) | JPMorgan Chase | JPMorgan Chase | official | 2026-11-20 |
@@ -323,6 +329,7 @@ Every page in the wiki, generated from page headers.
 | [mm-04](sources/mm-04.md): Introducing Muse in the UK: A Personal AI Agent You Control | Meta Muse | Meta (Newsroom) | official | 2026-12-02 |
 | [mm-05](sources/mm-05.md): Muse startet in Deutschland: der persönliche KI-Agent, den du steuerst | Meta Muse | Meta (German newsroom) | official | 2026-12-09 |
 | [mm-06](sources/mm-06.md): Meet Muse, Your Personal AI Agent, Now in the EU | Meta Muse | Meta (Newsroom) | official | 2026-12-09 |
+| [mn-01](sources/mn-01.md): MONEI Checkout Is Now Ready for AI Shoppers | MONEI | MONEI | official | 2026-12-15 |
 | [nd-01](sources/nd-01.md): Industry Letter: Request for Information Regarding Consumer-Facing Agentic AI | Agentic AI regulation | New York State Department of Financial Services | official | 2026-12-04 |
 | [np-02](sources/np-02.md): PrimeXBT Launches AI-Assisted Trading with MCP Integration, Connecting ChatGPT and Claude to Trading Accounts | PrimeXBT | GlobeNewswire | official | 2026-11-12 |
 | [ns-01](sources/ns-01.md): Frequently asked questions \| Nous | Nous | Nous | official | 2026-11-15 |
@@ -339,6 +346,8 @@ Every page in the wiki, generated from page headers.
 | [oa-08](sources/oa-08.md): Introducing dots (OpenAI) | OpenAI dots | OpenAI | official | 2026-11-18 |
 | [oa-09](sources/oa-09.md): Getting started with your dot (OpenAI Help Center) | OpenAI dots | OpenAI | official | 2026-11-18 |
 | [oa-10](sources/oa-10.md): Bringing dots to more people in ChatGPT | OpenAI dots | OpenAI | official | 2026-12-04 |
+| [ob-01](sources/ob-01.md): ワンバンク、日本初のAIエージェント専用 プリペイドカード「AIカード」を提供開始 (OneBank launches "AI Card", a prepaid card for AI agents) | OneBank AI Card | Smartbank | official | 2026-12-15 |
+| [ob-02](sources/ob-02.md): AIに買い物を頼むときに使える「AIカード」が登場しました (OneBank notice: the AI Card) | OneBank AI Card | OneBank (Smartbank) | official | 2026-12-15 |
 | [pa-01](sources/pa-01.md): GitHub - mphinance/awesome-broker-mcp: Which brokers can an AI actually trade through? A verified directory of broker MCP servers — official vs commun | awesome-broker-mcp | mphinance (GitHub) | third-party | 2026-11-12 |
 | [pa-02](sources/pa-02.md): GitHub - BlockRunAI/awesome-finance-mcp: A curated list of MCP servers for AI finance agents · GitHub | awesome-finance-mcp | BlockRunAI (GitHub) | third-party | 2026-11-12 |
 | [pa-03](sources/pa-03.md): GitHub - frankxai/awesome-payment-agent-skills: Web-first payment-agent skills: mandates, auth, settlement. Human spend cap required. · GitHub | awesome-payment-agent-skills | frankxai (GitHub) | third-party | 2026-11-12 |
@@ -456,6 +465,7 @@ Every page in the wiki, generated from page headers.
 | [sc-03](sources/sc-03.md): How are orders approved and protected when using Scalable MCP? \| Scalable Capital Help Center | Scalable Capital | Scalable Capital Help Center | official | 2026-11-19 |
 | [sd-01](sources/sd-01.md): Know Your Human (KYH): Fraud prevention for agentic commerce | Sardine Know Your Human | Sardine | official | 2026-11-20 |
 | [sd-02](sources/sd-02.md): Know Your Human (KYH) for Agentic Commerce \| Sardine | Sardine Know Your Human | Sardine | official | 2026-11-20 |
+| [sf-01](sources/sf-01.md): Safra lets clients connect their AI agents to its trading platform | Safra Agentic Trader | Valor International | third-party | 2026-12-15 |
 | [sh-01](sources/sh-01.md): Manage agentic checkout for ChatGPT | Merchants and outside agents | Shopify | official | 2026-11-30 |
 | [sh-02](sources/sh-02.md): Tobi Lütke on X: "Big Black Friday for Shopify merchants" | personal agents | Tobi Lütke (@tobi on X), Shopify CEO | official | 2026-11-30 |
 | [sh-03](sources/sh-03.md): Harley Finkelstein on X: "$7.6 billion on Black Friday" | personal agents | Harley Finkelstein (@harleyf on X), Shopify president | official | 2026-11-30 |
@@ -476,6 +486,7 @@ Every page in the wiki, generated from page headers.
 | [sp-11](sources/sp-11.md): Use WebMCP to complete Stripe payments in a browser - Stripe Documentation | Stripe | Stripe Docs | official | 2026-12-09 |
 | [sp-12](sources/sp-12.md): Launch and grow your business faster with Stripe in Claude Duet | Stripe | Stripe | official | 2026-12-11 |
 | [st-01](sources/st-01.md): 'Talk to transact': Starling customers can use their voice to send money | Starling Bank | Starling Bank | official | 2026-11-18 |
+| [st-02](sources/st-02.md): Starling Bank makes agentic payments available in its app | Starling Bank | The Paypers | third-party | 2026-12-15 |
 | [su-01](sources/su-01.md): SukuPay Launches Agentic Remittances: Send Money Home with One Sentence, No App Required | SukuPay | SukuPay (via ACCESS Newswire) | official | 2026-12-11 |
 | [tc-01](sources/tc-01.md): More banks say customers using AI agents are on their own — even if they get hacked (TechCrunch) | Banks (Citi, JPMorgan, Bank of America, PNC, Citizens) | TechCrunch | third-party | 2026-11-20 |
 | [tg-01](sources/tg-01.md): Terms & Conditions : Target | Target | Target | official | 2026-11-18 |
@@ -489,6 +500,8 @@ Every page in the wiki, generated from page headers.
 | [tx-02](sources/tx-02.md): TermiX on X: "TermiX Skills Security Alert" | TermiX | TermiX (@termix_ai on X) | official | 2026-12-07 |
 | [ua-01](sources/ua-01.md): Contract of Carriage Document \| United Airlines | United Airlines | United Airlines | official | 2026-11-15 |
 | [ua-02](sources/ua-02.md): Unauthorized third-party AI agents or assistants \| United Airlines | United Airlines | United Airlines | official | 2026-11-15 |
+| [up-01](sources/up-01.md): Introducing Up MCP, a new way to explore your money | Up MCP | Up | official | 2026-12-15 |
+| [up-02](sources/up-02.md): Up MCP: Connecting your Up data to AI tools | Up MCP | Up (blog) | official | 2026-12-15 |
 | [wb-01](sources/wb-01.md): Webull Agentic Trading — Let your AI agent trade the markets | Webull | Webull | official | 2026-11-19 |
 | [wb-02](sources/wb-02.md): Webull Cloud MCP Server \| Webull API | Webull | Webull Developer | official | 2026-11-19 |
 | [wb-03](sources/wb-03.md): GitHub - webull-inc/webull-openapi-mcp: Webull OpenAPI MCP · GitHub | Webull | Webull (GitHub) | official | 2026-11-19 |
@@ -505,6 +518,7 @@ Every page in the wiki, generated from page headers.
 | [wm-01](sources/wm-01.md): Walmart’s Black Friday Deals Continue. Meta’s Muse Can Now Shop Them, Too. | Walmart Agent Gateway | Walmart | official | 2026-11-25 |
 | [wm-02](sources/wm-02.md): Making It Possible for Agents to Shop on Behalf of Customers | Walmart Agent Gateway | Walmart | official | 2026-11-25 |
 | [xf-01](sources/xf-01.md): Scheme: exact on Bitcoin Lightning (lnbtc) | x402 | x402 Foundation | official | 2026-11-27 |
+| [xf-02](sources/xf-02.md): docs(specs): add clearing payment scheme specification (x402 pull request #4619) | x402 | x402 Foundation (GitHub) | official | 2026-12-15 |
 | [xm-01](sources/xm-01.md): X Money plugin README (cursor/plugins, third_party/x-money) | X Money | cursor/plugins (GitHub) | official | 2026-11-18 |
 | [xm-02](sources/xm-02.md): Cross River Powers X Money: The First P2P Payments Experience Built Into a U.S. Social Media Platform | X Money | Cross River Bank | third-party | 2026-11-18 |
 | [xm-03](sources/xm-03.md): X Money overview (payments.x.com) | X Money | X Corp | official | 2026-11-18 |

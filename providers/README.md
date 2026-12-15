@@ -26,6 +26,7 @@ Alpaca, Coinbase, Interactive Brokers, Robinhood and Webull are the wiki's five 
 | [Kraken](kraken.md) | official-mcp | per-order-confirm | 2026-11-19 |
 | [Public](public.md) | official-mcp | separate-account; per-order-confirm | 2026-12-04 |
 | [Robinhood](robinhood.md) | official-mcp | separate-account; per-order-confirm | 2026-12-07 |
+| [Safra](safra.md) | unknown | unknown | 2026-12-15 |
 | [Scalable Capital](scalable-capital.md) | official-mcp | per-order-confirm | 2026-11-19 |
 | [Webull](webull.md) | official-mcp | per-order-confirm; none | 2026-11-23 |
 

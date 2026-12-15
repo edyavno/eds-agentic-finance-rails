@@ -3,7 +3,7 @@ type: gaps
 title: Gaps - what we do not know yet
 summary: 'Open questions the wiki cannot answer yet, ranked: missing agent terms, order limits, paper trading and more, from unknown fields and reader feedback.'
 page_status: current
-last_verified: '2026-12-11'
+last_verified: '2026-12-15'
 ---
 
 # Gaps
@@ -107,6 +107,14 @@ The items below are not brokerage trades. They cover agents paying merchants, to
 - **ESMA's review of AI in investment services.** It runs during 2027; findings are unknown.[^es-01] See [Mandates and data access](rails/mandates-and-data-access.md#what-will-eu-markets-regulators-review-in-2027).
 - **MPP compared with x402.** The side-by-side comparison cited is Solana's developer documentation, which has no date and no adoption figures, not MPP's own specification.[^so-02]
 - **SukuPay.** Fees, limits and how each send is approved are not in SukuPay's press release.[^su-01] See [SukuPay](personal-money/sukupay.md).
+- **OneBank AI Card.** Whether it is available outside Japan, and fees other than reissue, are not stated.[^ob-01] See [OneBank AI Card](personal-money/onebank-ai-card.md).
+- **Up MCP.** Which accounts are eligible, and any fees, are not stated.[^up-01] See [Banks and outside agents](personal-money/banks-and-outside-agents.md#what-do-banks-offer-their-own-customers-for-ai-tools).
+- **FINRA's 2027 report.** It covers member firms' own AI agents, not customers' agents, and whether FINRA will issue further rulemaking or guidance on AI is not settled; FINRA says it is assessing this.[^id-08] See [Mandates and data access](rails/mandates-and-data-access.md#what-does-finras-2027-report-say-about-ai-agents).
+- **MONEI agent checkout.** Pricing and how many merchants use it are not stated.[^mn-01]
+- **x402 clearing scheme.** The specification lists the Base mainnet operator address as reserved until mainnet launch, and the x402 docs say the scheme is available on Base Sepolia, a test network.[^xf-02] See [x402](payments/x402.md#where-it-shows-up).
+- **Safra Agentic Trader.** Only a news report by Valor International was found, with no Safra page, so every provider field is unknown.[^sf-01] See [Safra](providers/safra.md).
+- **Emirates NBD Agentic Control Centre.** Which AI agents can be connected, and whether each agent purchase needs the cardholder's approval, are not stated.[^en-01]
+- **Starling agentic payments.** The report that they are available comes from The Paypers; no Starling newsroom post was found, and the article does not say how each payment is approved in this update.[^st-02] See [Starling Assistant](personal-money/starling-assistant.md#is-it-available-now).
 
 ## Unknown fields by provider
 
@@ -231,6 +239,14 @@ These cards are prior art or competing directories. They are leads only: use the
 [^es-01]: [ESMA and national authorities to examine the use of AI in investment services](sources/es-01.md). European Securities and Markets Authority (ESMA), official, retrieved 2026-12-11.
 [^so-02]: [Pay-per-call & agents](sources/so-02.md). Solana (developer documentation), official, retrieved 2026-12-11.
 [^su-01]: [SukuPay Launches Agentic Remittances: Send Money Home with One Sentence, No App Required](sources/su-01.md). SukuPay (via ACCESS Newswire), official, retrieved 2026-12-11.
+[^ob-01]: [ワンバンク、日本初のAIエージェント専用 プリペイドカード「AIカード」を提供開始 (OneBank launches "AI Card", a prepaid card for AI agents)](sources/ob-01.md). Smartbank, official, retrieved 2026-12-15.
+[^up-01]: [Introducing Up MCP, a new way to explore your money](sources/up-01.md). Up, official, retrieved 2026-12-15.
+[^id-08]: [Artificial Intelligence: Continuing and Emerging Trends (FINRA 2027 oversight report)](sources/id-08.md). FINRA, official, retrieved 2026-12-15.
+[^mn-01]: [MONEI Checkout Is Now Ready for AI Shoppers](sources/mn-01.md). MONEI, official, retrieved 2026-12-15.
+[^xf-02]: [docs(specs): add clearing payment scheme specification (x402 pull request #4619)](sources/xf-02.md). x402 Foundation (GitHub), official, retrieved 2026-12-15.
+[^sf-01]: [Safra lets clients connect their AI agents to its trading platform](sources/sf-01.md). Valor International, third-party, retrieved 2026-12-15.
+[^en-01]: [Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys](sources/en-01.md). Emirates NBD, official, retrieved 2026-12-15.
+[^st-02]: [Starling Bank makes agentic payments available in its app](sources/st-02.md). The Paypers, third-party, retrieved 2026-12-15.
 [^pa-01]: [GitHub - mphinance/awesome-broker-mcp: Which brokers can an AI actually trade through? A verified directory of broker MCP servers — official vs commun](sources/pa-01.md). mphinance (GitHub), third-party, retrieved 2026-11-12.
 [^pa-02]: [GitHub - BlockRunAI/awesome-finance-mcp: A curated list of MCP servers for AI finance agents · GitHub](sources/pa-02.md). BlockRunAI (GitHub), third-party, retrieved 2026-11-12.
 [^pa-05]: [GitHub - macoloye/awesome-finance-agent: A curated list of finance agent SDKs, MCP tools, wallet infrastructure, safeguards, simulation systems, and s](sources/pa-05.md). macoloye (GitHub), third-party, retrieved 2026-11-12.

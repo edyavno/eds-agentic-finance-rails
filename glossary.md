@@ -106,6 +106,10 @@ India's Bharat Bill Payment System, the bill payment network that connects most 
 
 A credential sent with a request, usually in an HTTP header, to prove the client is allowed to access a resource.
 
+## Bizum
+
+A Spanish payment method that pays from the customer's bank account using their phone number. With MONEI's agent checkout, the buyer approves a Bizum payment in their banking app.[^mn-01] See [Merchants and outside agents](payments/merchants-and-outside-agents.md#can-merchants-let-agents-check-out).
+
 ## BLIK
 
 A Polish payment method confirmed with a code in the customer's banking app. [paymove](payments/paymove.md) uses a fresh BLIK transaction for each agent payment.[^pv-01]
@@ -447,6 +451,7 @@ A protocol for paying for a resource as part of a web request, often used so an 
 [^pm-34]: [PayPal Agentic Commerce Merchant Virtual Card Terms](sources/pm-34.md). PayPal, official, retrieved 2026-11-25.
 [^gg-04]: [Put Gemini to work for you](sources/gg-04.md). Google, official, retrieved 2026-11-27.
 [^cf-02]: [AgentPay MCP](sources/cf-02.md). Cashfree, official, retrieved 2026-11-25.
+[^mn-01]: [MONEI Checkout Is Now Ready for AI Shoppers](sources/mn-01.md). MONEI, official, retrieved 2026-12-15.
 [^pv-01]: [AI Payments](sources/pv-01.md). paymove, official, retrieved 2026-11-27.
 [^xf-01]: [Scheme: exact on Bitcoin Lightning (lnbtc)](sources/xf-01.md). x402 Foundation, official, retrieved 2026-11-27.
 [^cr-01]: [A Consumer-First Standard for AI Payments (Affirm and Consumer Reports case study)](sources/cr-01.md). Affirm and Consumer Reports, official, retrieved 2026-11-23.

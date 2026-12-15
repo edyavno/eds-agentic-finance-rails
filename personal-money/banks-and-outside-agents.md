@@ -3,7 +3,7 @@ type: personal-money
 title: Banks and outside agents
 summary: What news reports say about big US banks blocking or limiting outside AI agents, including Chase's block on agents shopping with a card number, the read-only middle ground, and the US data-rights rule in the background.
 page_status: current
-last_verified: '2026-12-11'
+last_verified: '2026-12-15'
 ---
 
 # Banks and outside agents
@@ -24,6 +24,8 @@ Most of what is known here comes from news reports, not from the banks. Each lin
 - Reuters reported on 2026-12-07 that California's consumer protection bureau is looking into whether such terms unfairly shift AI-agent losses onto customers.[^bl-15] Two House Democrats asked US regulators on 2026-12-09 to address unauthorized AI agent access to financial accounts.[^hf-01]
 - In Estonia, LHV lets customers connect Claude, ChatGPT or another MCP app to the bank, and confirm each payment or order the assistant prepares in the LHV app.[^lh-01] See [LHV AI](lhv.md).
 - The UK's Financial Conduct Authority published pages on 2026-11-24 for firms and for consumers about AI agents in financial services.[^fc-01][^fc-02]
+- In Australia, Up launched Up MCP on 2026-11-30, an optional, read-only connection from eligible accounts to ChatGPT or Claude. Up says a connected AI "cannot transfer money, make payments, change account settings or take action on a customer's behalf."[^up-01] See [banks' own connections for AI tools](#what-do-banks-offer-their-own-customers-for-ai-tools).
+- In the UAE, Emirates NBD launched an Agentic Control Centre in its ENBD X app on 2026-12-14, where cardholders can review and manage the AI agents connected to their cards and set monthly and per-transaction limits.[^en-01] See [banks' own connections for AI tools](#what-do-banks-offer-their-own-customers-for-ai-tools).
 
 ## Bank by bank (news reports)
 
@@ -82,6 +84,25 @@ This comes from the bank's own terms. Wells Fargo's Online Access Agreement, ver
 - In a 16 November 2026 speech, Federal Reserve Governor Michael S. Barr said major banks now report finding AI agents attempting to take actions in retail customer accounts, without the bank being able to verify authenticity, consent, and alignment with customer instructions. He called for strict authentication, explicit consent verification for specific actions, and technical controls limiting agent capabilities.[^fr-01]
 - The UK's Financial Conduct Authority (FCA) published firm and consumer pages on 2026-11-24. The firm page tells technology providers to consider whether they are carrying out regulated activities, including payments services, and says the FCA has powers to intervene if regulated financial services are offered without authorisation. It tells regulated firms to consider how they know they are dealing with an agent, what consents are in place, what the agent may do, and whether it is appropriate to accept payments instructed by an AI agent, or from a digital wallet controlled by an AI agent.[^fc-01] The consumer page says people should understand how a tool works and what protections they might have if something goes wrong, and consider whether to consent to every transaction, set limits, or let decisions be made for them. It also warns of scams and of the risks of providing bank account details to AI agents.[^fc-02] See [Mandates and data access](../rails/mandates-and-data-access.md#what-have-a-regulator-and-two-banks-said-about-agent-authority).
 - GoCardless, a UK payments company, says it was selected for the FCA's Live AI Testing Programme and, working alongside that programme, completed what it calls the UK's first agentic account-to-account payment, a recurring donation to Trussell. A GoCardless-hosted MCP server can set up a Direct Debit mandate or a one-off bank payment; a secure form opens in the chat, and the agent does not get the payer's bank details. The product is in early access for UK merchants taking payments in GBP.[^gc-01][^gc-02][^gc-03] See [GoCardless agentic payments](../payments/gocardless.md).
+
+## What do banks offer their own customers for AI tools?
+
+Some banks now offer their own way for customers to connect AI tools, or to control agents that use their cards.
+
+**Up (Australia), Up MCP.** On 2026-11-30 Up announced Up MCP, an optional way for customers to link eligible Up accounts to AI tools such as ChatGPT and Claude over [MCP](../glossary.md#mcp) and ask questions about their financial activity, such as categorising weekend spending or finding subscriptions. Up says it is the first Australian bank to let customers connect their financial data to ChatGPT and Claude.[^up-01]
+
+- **Read-only.** "Up MCP is read-only, meaning connected AI can analyse approved account information but cannot transfer money, make payments, change account settings or take action on a customer's behalf."[^up-01] The blog says it is optional and off by default.[^up-02]
+- **Permission and revoking.** Customers must choose to connect, and no data is shared without their permission. "Access can be revoked at any time directly in the Up app."[^up-01]
+- **Login details.** The customer approves the connection in the Up app, and Up login details aren't shared with the AI tool.[^up-02]
+- **After disconnecting.** Up warns that how an AI service uses shared information is outside Up's control, and that disconnecting does not delete information the service has already received.[^up-02]
+- Unlike [LHV AI](lhv.md), which lets an assistant prepare payments and investment orders for the customer to confirm, Up MCP cannot move money.[^lh-01]
+- Which accounts are eligible, and any fees, are unknown.
+
+**Emirates NBD (UAE), Agentic Control Centre.** On 2026-12-14 Emirates NBD said it introduced agentic commerce capabilities and payment passkeys through its ENBD X mobile banking app, and called itself the first bank in the region to enable the feature.[^en-01]
+
+- **Agent controls.** The Agentic Control Centre in the ENBD X app lets cardholders review and manage AI agents connected to their cards, set monthly spending and individual transaction limits, and monitor purchases made on their behalf.[^en-01]
+- **Payment passkeys.** Emirates NBD is also introducing [payment passkeys](../glossary.md#passkey), which combine payment tokenisation with device biometrics such as fingerprint and facial recognition, in place of passwords and one-time passcodes. It says it is the first bank in the region to let customers create both Visa and Mastercard payment passkeys for their credit cards.[^en-01]
+- Which AI agents can be connected, and whether each agent purchase needs the cardholder's approval, are unknown.
 
 ## Why banks say they are worried
 
@@ -147,6 +168,8 @@ All pages: [Personal money agents](README.md).
 [^lh-01]: [LHV launches agentic payments and investing](../sources/lh-01.md). LHV, official, retrieved 2026-12-11.
 [^fc-01]: [Our approach to Agentic AI](../sources/fc-01.md). Financial Conduct Authority, official, retrieved 2026-11-25.
 [^fc-02]: [Using AI agents](../sources/fc-02.md). Financial Conduct Authority, official, retrieved 2026-11-25.
+[^up-01]: [Introducing Up MCP, a new way to explore your money](../sources/up-01.md). Up, official, retrieved 2026-12-15.
+[^en-01]: [Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys](../sources/en-01.md). Emirates NBD, official, retrieved 2026-12-15.
 [^wf-02]: [We Are Updating Our Online Access Agreement](../sources/wf-02.md). Wells Fargo, official, retrieved 2026-12-11.
 [^tc-01]: [More banks say customers using AI agents are on their own — even if they get hacked (TechCrunch)](../sources/tc-01.md). TechCrunch, third-party, retrieved 2026-11-20.
 [^ma-01]: [Keynote address by the Managing Director of the Monetary Authority of Singapore at the Singapore FinTech Festival 2026](../sources/ma-01.md). Monetary Authority of Singapore, official, retrieved 2026-11-20.
@@ -154,6 +177,7 @@ All pages: [Personal money agents](README.md).
 [^gc-01]: [Take payments through AI agents](../sources/gc-01.md). GoCardless, official, retrieved 2026-11-27.
 [^gc-02]: [What we learned building the UK’s first agentic bank payment](../sources/gc-02.md). GoCardless, official, retrieved 2026-11-27.
 [^gc-03]: [How we collected the UK’s first agentic account-to-account payment with Trussell](../sources/gc-03.md). GoCardless, official, retrieved 2026-11-27.
+[^up-02]: [Up MCP: Connecting your Up data to AI tools](../sources/up-02.md). Up (blog), official, retrieved 2026-12-15.
 [^pb-06]: [Introducing Agent Detection: building trust in the age of agentic finance](../sources/pb-06.md). Plaid, official, retrieved 2026-11-18.
 [^jp-01]: [JPMorganChase and Plaid announce an extension to their data access agreement](../sources/jp-01.md). JPMorganChase, official, retrieved 2026-11-18.
 [^oa-02]: [Making purchases with ChatGPT Wallet](../sources/oa-02.md). OpenAI Help Center, official, retrieved 2026-11-19.

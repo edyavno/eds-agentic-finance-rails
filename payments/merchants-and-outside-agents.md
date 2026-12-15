@@ -3,7 +3,7 @@ type: payment
 title: Merchants and outside agents
 summary: Some merchants forbid AI agents from buying. eBay, United and Booking.com ban them without permission, while Target and Gmarket let in only agents they have approved.
 page_status: current
-last_verified: '2026-12-11'
+last_verified: '2026-12-15'
 ---
 
 # Merchants and outside agents
@@ -90,6 +90,7 @@ Some platforms now let merchants choose to sell through agents.
 - **AWS.** Since 2026-11-29, AgentCore payments lets developers add checkout to shopping agents through Stripe, PayPal and Amazon Pay, with merchants staying the merchant of record. See [AgentCore payments](agentcore-payments.md).[^aw-04]
 - **AWS checkout, December update.** On 2026-12-09 AWS said the shopper approves the exact cart in a hosted step, must approve again if it changes, and can pre-approve an amount for a later charge (Stripe only at launch). AgentCore signs a record of what was agreed.[^aw-06] See [AgentCore payments](agentcore-payments.md#how-does-checkout-for-shopping-agents-work).
 - **Google UCP checkout.** Google said on 2026-12-10 that Shopify is extending checkout on Google through the Universal Commerce Protocol (UCP) to all eligible merchants in the US, Canada and Australia, that merchants using Stripe, BigCommerce and Salesforce can onboard, and that PayPal and WooCommerce will follow "in the near future". Retailers remain the [merchant of record](../glossary.md#merchant-of-record).[^gg-05] See [AP2](ap2.md#where-it-fits).
+- **MONEI.** On 2026-12-07 MONEI, a payment provider, said AI agents can now open a MONEI checkout, read the order and pay by card or [Bizum](../glossary.md#bizum) for shoppers. Every MONEI hosted payment page and payment modal now offers payment tools to agents by default through [WebMCP](../glossary.md#webmcp). MONEI also has a payment handler for UCP checkouts: for Visa and Mastercard cards, the agent platform gets a single-use token tied to one checkout, capped at one amount and valid for 15 minutes; for Bizum, the agent sends the buyer's phone number and the buyer approves the purchase in their banking app. MONEI says every Bizum payment is confirmed in the customer's banking app. Pricing and how many merchants use it are unknown.[^mn-01] See [AP2](ap2.md#where-it-fits).
 
 ## What do card companies in Korea say about agent card payments?
 
@@ -144,6 +145,7 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^aw-04]: [Amazon Bedrock AgentCore payments now supports agentic e-commerce](../sources/aw-04.md). Amazon Web Services, official, retrieved 2026-11-30.
 [^aw-06]: [AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](../sources/aw-06.md). Amazon Web Services (AWS Machine Learning Blog), official, retrieved 2026-12-11.
 [^gg-05]: [UCP checkout expands across Google and more platforms](../sources/gg-05.md). Google (The Keyword), official, retrieved 2026-12-11.
+[^mn-01]: [MONEI Checkout Is Now Ready for AI Shoppers](../sources/mn-01.md). MONEI, official, retrieved 2026-12-15.
 
 ---
 

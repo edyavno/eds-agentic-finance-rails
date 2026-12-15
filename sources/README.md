@@ -191,6 +191,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Mastercard Open Finance US (Mastercard Developers documentation)](pm-24.md) | Mastercard Developers | official | 2026-11-19 |
 | [“쇼핑비서로 더 편하게” G마켓, 챗GPT 기반 AI에이전트 ‘Dots’ 쇼핑 서비스 제공 (Gmarket offers shopping with ChatGPT-based AI agent Dots)](gm-01.md) | Shinsegae Group Newsroom (Gmarket) | official | 2026-12-04 |
 | [Manage agentic checkout for ChatGPT](sh-01.md) | Shopify | official | 2026-11-30 |
+| [MONEI Checkout Is Now Ready for AI Shoppers](mn-01.md) | MONEI | official | 2026-12-15 |
 | [Pay-per-call & agents](so-02.md) | Solana (developer documentation) | official | 2026-12-11 |
 | [pay.sh](pm-33.md) | pay.sh | official | 2026-11-23 |
 | [Solana Foundation Launches Pay.sh in Collaboration with Google Cloud](so-01.md) | Solana Foundation | official | 2026-11-23 |
@@ -242,6 +243,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [GitHub - x402-foundation/x402: A payments protocol for the internet. Built on HTTP. · GitHub](pm-14.md) | x402 Foundation (GitHub) | official | 2026-11-12 |
 | [x402 specification v2](pm-15.md) | x402 Foundation (GitHub) | official | 2026-12-06 |
 | [Scheme: exact on Bitcoin Lightning (lnbtc)](xf-01.md) | x402 Foundation | official | 2026-11-27 |
+| [docs(specs): add clearing payment scheme specification (x402 pull request #4619)](xf-02.md) | x402 Foundation (GitHub) | official | 2026-12-15 |
 
 ### Personal money agents
 
@@ -257,6 +259,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Use Personal Finance in Claude (Claude Help Center)](cl-01.md) | Anthropic | official | 2026-11-18 |
 | [Introducing Personal Finance in Claude](cl-02.md) | Anthropic | official | 2026-11-18 |
 | [Plaid powers financial insights in Claude](pb-10.md) | Plaid | official | 2026-11-18 |
+| [Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys](en-01.md) | Emirates NBD | official | 2026-12-15 |
 | [Connect Google Wallet to Gemini for personal finance insights](gg-01.md) | Google | official | 2026-11-18 |
 | [Get info & personalized insights from Google Wallet with Gemini Apps](gg-02.md) | Google Gemini Apps Help | official | 2026-11-18 |
 | [Plaid is powering personalized financial insights with Google Wallet in the Gemini app](pb-08.md) | Plaid | official | 2026-11-18 |
@@ -283,6 +286,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Frequently asked questions \| Nous](ns-01.md) | Nous | official | 2026-11-15 |
 | [Terms of use \| Nous](ns-02.md) | Nous | official | 2026-11-15 |
 | [We've raised $17M to get Nous into every household that's had enough of life admin](ns-03.md) | Nous | official | 2026-11-15 |
+| [ワンバンク、日本初のAIエージェント専用 プリペイドカード「AIカード」を提供開始 (OneBank launches "AI Card", a prepaid card for AI agents)](ob-01.md) | Smartbank | official | 2026-12-15 |
+| [AIに買い物を頼むときに使える「AIカード」が登場しました (OneBank notice: the AI Card)](ob-02.md) | OneBank (Smartbank) | official | 2026-12-15 |
 | [Dots privacy, security, and safety FAQs (OpenAI Help Center)](oa-07.md) | OpenAI | official | 2026-11-18 |
 | [Introducing dots (OpenAI)](oa-08.md) | OpenAI | official | 2026-11-18 |
 | [Getting started with your dot (OpenAI Help Center)](oa-09.md) | OpenAI | official | 2026-11-18 |
@@ -304,8 +309,11 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Product Updates: August 2026 (Plaid)](pb-22.md) | Plaid | official | 2026-11-18 |
 | [AI agents scramble banks' fight with fintechs](pb-04.md) | POLITICO | third-party | 2026-11-12 |
 | ['Talk to transact': Starling customers can use their voice to send money](st-01.md) | Starling Bank | official | 2026-11-18 |
+| [Starling Bank makes agentic payments available in its app](st-02.md) | The Paypers | third-party | 2026-12-15 |
 | [SukuPay Launches Agentic Remittances: Send Money Home with One Sentence, No App Required](su-01.md) | SukuPay (via ACCESS Newswire) | official | 2026-12-11 |
 | [Put Gemini to work for you](gg-04.md) | Google | official | 2026-11-27 |
+| [Introducing Up MCP, a new way to explore your money](up-01.md) | Up | official | 2026-12-15 |
+| [Up MCP: Connecting your Up data to AI tools](up-02.md) | Up (blog) | official | 2026-12-15 |
 | [X Money plugin README (cursor/plugins, third_party/x-money)](xm-01.md) | cursor/plugins (GitHub) | official | 2026-11-18 |
 | [Cross River Powers X Money: The First P2P Payments Experience Built Into a U.S. Social Media Platform](xm-02.md) | Cross River Bank | third-party | 2026-11-18 |
 | [X Money overview (payments.x.com)](xm-03.md) | X Corp | official | 2026-11-18 |
@@ -382,6 +390,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](cn-02.md) | Consumers International | official | 2026-12-02 |
 | [Emerging Trend in GenAI: Observations on AI Agents](id-05.md) | FINRA | official | 2026-11-12 |
 | [GenAI: Continuing and Emerging Trends (FINRA 2026 oversight report)](id-06.md) | FINRA | official | 2026-11-12 |
+| [Artificial Intelligence: Continuing and Emerging Trends (FINRA 2027 oversight report)](id-08.md) | FINRA | official | 2026-12-15 |
+| [FINRA Publishes 2027 Regulatory Oversight Report to Help Firms Enhance Investor Protection](id-09.md) | FINRA | official | 2026-12-15 |
 | [Ranking Member Maxine Waters and Congresswoman Brittany Pettersen Urge Immediate FSOC Action Amid Growing AI Threats to Americans’ Financial Accounts and U.S. Financial Stability](hf-01.md) | House Financial Services Committee Democrats | official | 2026-12-11 |
 | [Keynote address by the Managing Director of the Monetary Authority of Singapore at the Singapore FinTech Festival 2026](ma-01.md) | Monetary Authority of Singapore | official | 2026-11-20 |
 
@@ -399,6 +409,12 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [GitHub - mpp-best/awesome_mpp: A curated list of open-source AI agent payment & x402 projects, SDKs and tools. Full directory at mpp.best · GitHub](pa-04.md) | mpp-best (GitHub) | third-party | 2026-11-12 |
 | [FintechAI Directory — AI Tools for Finance, Curated by Finance Professionals](pa-07.md) | FintechAI Directory | third-party | 2026-11-12 |
 | [How do I connect an AI agent to Interactive Brokers?](pa-10.md) | theagentictrader.com | third-party | 2026-11-12 |
+
+### Brokers
+
+| Source card | Publisher | Official or third-party | Retrieved |
+|---|---|---|---|
+| [Safra lets clients connect their AI agents to its trading platform](sf-01.md) | Valor International | third-party | 2026-12-15 |
 
 ### Exchange
 

@@ -2,25 +2,27 @@
 type: personal-money
 id: starling-assistant
 title: Starling Assistant
-summary: Starling Bank's in-app AI assistant will set up payments from voice or text, and the customer approves each one with a tap. It reaches all retail customers by the end of 2026.
+summary: Starling Bank's in-app AI assistant sets up payments from voice or text, and the customer approves each one with a tap. The Paypers reported on 2026-12-09 that agentic payments are now available in the app.
 page_status: current
-last_verified: '2026-11-18'
+last_verified: '2026-12-15'
 kind: bank-tool
 operator: Starling Bank
-agent_can: 'Set up a payment from a voice or text prompt such as "Pay the plumber £200", for the customer to approve. The assistant also analyses direct debits and subscriptions, builds personalised budgets and creates Spaces'
+agent_can: 'Set up a payment from a voice or text prompt such as "Pay the plumber £200", for the customer to approve. The assistant also analyses direct debits and subscriptions, builds personalised budgets and creates Spaces. The Paypers reported on 2026-12-09 that it can now set up new payees, send payments to new and existing payees, move money into Spaces and transfer money to the customer''s other Starling accounts, including by voice'
 user_controls: The customer authorises each payment with a screen tap
 mcp_server: unknown
 endpoint: unknown
-availability: 'Announced 2026-11-13 and rolling out to all retail customers by the end of 2026, so not yet available to everyone. Small business customers will soon get a similar feature for paying invoices, with no date given'
+availability: 'The Paypers reported on 2026-12-09 that agentic payments are available in the Starling app. Earlier, Starling announced the feature on 2026-11-13 and said it would reach all retail customers by the end of 2026. Small business customers will soon get a similar feature for paying invoices, with no date given'
 field_sources:
   operator:
   - st-01
   agent_can:
   - st-01
+  - st-02
   user_controls:
   - st-01
   availability:
   - st-01
+  - st-02
 ---
 
 # Starling Assistant
@@ -28,6 +30,16 @@ field_sources:
 Context: sending cash or paying a bill
 
 Starling Bank is adding payments to its in-app Starling Assistant. A customer can speak or type a prompt, the assistant sets up the payment, and the customer authorises it with a tap on the screen.[^st-01] It is a bank's own agent inside its own app, not an outside agent that logs in to a bank account.
+
+## Is it available now?
+
+The Paypers reported on 2026-12-09 that Starling has made agentic payments available in its app, so Starling Assistant can start transactions and account changes for customers in the mobile app.[^st-02]
+
+- **Payees and payments.** Customers can ask the assistant to set up new payees and send payments to both new and existing payees.[^st-02]
+- **Spaces and other accounts.** It can move money into Spaces linked to a current account, such as U16 Spaces or Spaces for budgeting, and transfer money to the customer's other Starling accounts, such as a joint or business account.[^st-02]
+- **Voice.** Payments can also be started by voice through "talk to transact".[^st-02]
+
+This report comes from The Paypers, a payments news site. No Starling newsroom post about the update was found. The article does not say how the customer approves each payment in this update; Starling's November announcement said the customer authorises each payment with a screen tap.[^st-01]
 
 ## What can the assistant do?
 
@@ -43,7 +55,9 @@ The customer. Starling says the customer authorises each payment with a screen t
 
 ## When is it available?
 
-Starling announced it on 2026-11-13. It says the capability will reach all retail customers by the end of the year, so it is announced, not yet available to everyone. The small business version has no date.[^st-01]
+The Paypers reported on 2026-12-09 that agentic payments are available in the Starling app.[^st-02]
+
+Earlier: Starling announced it on 2026-11-13. It said the capability would reach all retail customers by the end of the year, so at that time it was announced, not yet available to everyone.[^st-01] The small business version has no date.[^st-01]
 
 ## Unknown
 
@@ -54,6 +68,7 @@ All pages: [Personal money agents](README.md). See also [JPMorgan Smart Cash](jp
 ## Sources
 
 [^st-01]: ['Talk to transact': Starling customers can use their voice to send money](../sources/st-01.md). Starling Bank, official, retrieved 2026-11-18.
+[^st-02]: [Starling Bank makes agentic payments available in its app](../sources/st-02.md). The Paypers, third-party, retrieved 2026-12-15.
 
 ---
 

@@ -473,7 +473,7 @@
       "kind": "mandate-protocol",
       "page": "payments/ap2.md",
       "page_status": "current",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-15",
       "summary": "An open protocol that records what a user authorized an agent to buy as signed mandates: a Checkout Mandate for the merchant, a Payment Mandate for payment.",
       "operator": "Google (reference code on GitHub)",
       "agent_can": "Carry signed proof of what the user authorized: a Checkout Mandate shared with the merchant and a Payment Mandate shared with the credential provider, the card networks and the payment processor",
@@ -539,6 +539,11 @@
           "id": "gg-05",
           "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
           "card": "sources/gg-05.md"
+        },
+        {
+          "id": "mn-01",
+          "url": "https://monei.com/blog/ai-agents-can-pay-with-monei/",
+          "card": "sources/mn-01.md"
         },
         {
           "id": "pm-12",
@@ -2101,7 +2106,7 @@
       "kind": "payment-protocol",
       "page": "payments/x402.md",
       "page_status": "current",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-15",
       "summary": "An open payment standard built on HTTP 402 Payment Required: the server asks for payment inside the request, and the client pays and retries. Coinbase uses it.",
       "operator": "x402 Foundation",
       "agent_can": "Pay for a web resource as part of the request: the server replies 402 Payment Required with its terms, and the client retries with a payment attached",
@@ -2260,6 +2265,11 @@
           "id": "xf-01",
           "url": "https://raw.githubusercontent.com/x402-foundation/x402/main/specs/schemes/exact/scheme_exact_lnbtc.md",
           "card": "sources/xf-01.md"
+        },
+        {
+          "id": "xf-02",
+          "url": "https://github.com/x402-foundation/x402/pull/4619",
+          "card": "sources/xf-02.md"
         }
       ],
       "unknown_fields": [
@@ -2709,7 +2719,7 @@
       "kind": "personal-agent",
       "page": "personal-money/grok-bot.md",
       "page_status": "current",
-      "last_verified": "2026-11-30",
+      "last_verified": "2026-12-15",
       "summary": "Grok Bot can read balances, spending and investments from accounts you link through Plaid, read-only. It can also shop from product cards and pay with a Link one-time card or X Money, with a prompt to approve each purchase.",
       "operator": "xAI",
       "agent_can": "Through its Finance integration, answer questions about balances, spending, subscriptions and investments from bank, card and investment accounts linked through Plaid, read-only. Separately, shop from product cards and pay at checkout with Stripe Link or X Money, with an approval step for each purchase. From version 1.3.0, a single-product card on iPhone and Android shows Buy now when the chat can buy it",
@@ -2839,6 +2849,16 @@
           "card": "sources/gb-06.md"
         },
         {
+          "id": "ob-01",
+          "url": "https://smartbank.co.jp/news/v9jb7o5sj_w",
+          "card": "sources/ob-01.md"
+        },
+        {
+          "id": "ob-02",
+          "url": "https://onebank.jp/news/entry/ai-card",
+          "card": "sources/ob-02.md"
+        },
+        {
           "id": "sp-04",
           "url": "https://x.com/ernietedeschi/status/2123852064027471901",
           "card": "sources/sp-04.md"
@@ -2853,7 +2873,7 @@
       "kind": "personal-agent",
       "page": "personal-money/instinct.md",
       "page_status": "current",
-      "last_verified": "2026-11-22",
+      "last_verified": "2026-12-15",
       "summary": "Instinct is a personal assistant that works in iMessage and WhatsApp. Plaid says it powers read-only account connections for US users, and Stripe says Link helps power its payments.",
       "operator": "Instinct",
       "agent_can": "Read balances and transactions from accounts connected through Plaid, read-only, alongside connections such as email and calendar, to spot patterns and flag what needs attention. Stripe says Link's agent wallet helps power its payments",
@@ -2907,6 +2927,11 @@
           "id": "bl-01",
           "url": "https://www.cnbc.com/2026/10/13/jpmorgan-ai-agents-account-access.html",
           "card": "sources/bl-01.md"
+        },
+        {
+          "id": "ob-01",
+          "url": "https://smartbank.co.jp/news/v9jb7o5sj_w",
+          "card": "sources/ob-01.md"
         },
         {
           "id": "pb-09",
@@ -3046,7 +3071,7 @@
       "kind": "personal-agent",
       "page": "personal-money/meta-muse.md",
       "page_status": "current",
-      "last_verified": "2026-12-09",
+      "last_verified": "2026-12-15",
       "summary": "Meta's personal AI agent. Its finance features use Plaid so people can connect bank, card, investment and mortgage accounts for personalized money guidance.",
       "operator": "Meta",
       "agent_can": "Give personalized money guidance from accounts you connect through Plaid, such as balances, transactions, investment holdings and mortgage information. Separately, with your approval each time, buy online using Link by Stripe or a card saved in its Secure Credential Store. From 2026-11-24, shop Walmart through the Walmart Agent Gateway, shop Gopuff once you approve the order, and shop JD Sports in the UK. In the UK, from 2026-11-24, check out with Onelink built by Stripe or with Shop Pay at supported stores. In Germany, from 2026-12-07, pay with Link or with PayPal from a PayPal balance or a linked bank account",
@@ -3222,6 +3247,11 @@
           "card": "sources/mm-06.md"
         },
         {
+          "id": "ob-01",
+          "url": "https://smartbank.co.jp/news/v9jb7o5sj_w",
+          "card": "sources/ob-01.md"
+        },
+        {
           "id": "pb-01",
           "url": "https://plaid.com/blog/meta-muse/",
           "card": "sources/pb-01.md"
@@ -3333,6 +3363,79 @@
           "id": "ns-03",
           "url": "https://www.nous.co/blog/weve-raised-17m-to-get-nous-into-every-household",
           "card": "sources/ns-03.md"
+        }
+      ],
+      "unknown_fields": [
+        "mcp_server",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "onebank-ai-card",
+      "section": "personal-money",
+      "title": "OneBank AI Card",
+      "kind": "agent-card",
+      "page": "personal-money/onebank-ai-card.md",
+      "page_status": "current",
+      "last_verified": "2026-12-15",
+      "summary": "OneBank, a Japanese wallet app, offers a virtual Visa prepaid card just for AI agents. You load up to ¥100,000, can cap spending per purchase, day and month, and get a push alert on every payment. Smartbank says its tests confirmed it works with Muse, Grok Bot and Instinct.",
+      "operator": "Smartbank (OneBank)",
+      "agent_can": "Pay with a virtual Visa prepaid card that the customer registers with an AI agent, from a separate prepaid balance loaded in advance, up to ¥100,000",
+      "user_controls": "The customer loads only the money the AI may spend and can set caps per purchase, per day and per month; a payment over a cap is not approved. The app sends a push notification after each payment. The card can be reissued from the app, which stops the old card; reissue is free 3 times a month, then ¥300 per card",
+      "mcp_server": "unknown",
+      "endpoint": "unknown",
+      "availability": "Launched in Japan on 2026-12-08. Whether it is available outside Japan is unknown",
+      "notes": "",
+      "field_sources": {
+        "operator": [
+          {
+            "id": "ob-01",
+            "url": "https://smartbank.co.jp/news/v9jb7o5sj_w",
+            "authority": "official"
+          }
+        ],
+        "agent_can": [
+          {
+            "id": "ob-01",
+            "url": "https://smartbank.co.jp/news/v9jb7o5sj_w",
+            "authority": "official"
+          },
+          {
+            "id": "ob-02",
+            "url": "https://onebank.jp/news/entry/ai-card",
+            "authority": "official"
+          }
+        ],
+        "user_controls": [
+          {
+            "id": "ob-01",
+            "url": "https://smartbank.co.jp/news/v9jb7o5sj_w",
+            "authority": "official"
+          },
+          {
+            "id": "ob-02",
+            "url": "https://onebank.jp/news/entry/ai-card",
+            "authority": "official"
+          }
+        ],
+        "availability": [
+          {
+            "id": "ob-01",
+            "url": "https://smartbank.co.jp/news/v9jb7o5sj_w",
+            "authority": "official"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "ob-01",
+          "url": "https://smartbank.co.jp/news/v9jb7o5sj_w",
+          "card": "sources/ob-01.md"
+        },
+        {
+          "id": "ob-02",
+          "url": "https://onebank.jp/news/entry/ai-card",
+          "card": "sources/ob-02.md"
         }
       ],
       "unknown_fields": [
@@ -3702,14 +3805,14 @@
       "kind": "bank-tool",
       "page": "personal-money/starling-assistant.md",
       "page_status": "current",
-      "last_verified": "2026-11-18",
-      "summary": "Starling Bank's in-app AI assistant will set up payments from voice or text, and the customer approves each one with a tap. It reaches all retail customers by the end of 2026.",
+      "last_verified": "2026-12-15",
+      "summary": "Starling Bank's in-app AI assistant sets up payments from voice or text, and the customer approves each one with a tap. The Paypers reported on 2026-12-09 that agentic payments are now available in the app.",
       "operator": "Starling Bank",
-      "agent_can": "Set up a payment from a voice or text prompt such as \"Pay the plumber £200\", for the customer to approve. The assistant also analyses direct debits and subscriptions, builds personalised budgets and creates Spaces",
+      "agent_can": "Set up a payment from a voice or text prompt such as \"Pay the plumber £200\", for the customer to approve. The assistant also analyses direct debits and subscriptions, builds personalised budgets and creates Spaces. The Paypers reported on 2026-12-09 that it can now set up new payees, send payments to new and existing payees, move money into Spaces and transfer money to the customer's other Starling accounts, including by voice",
       "user_controls": "The customer authorises each payment with a screen tap",
       "mcp_server": "unknown",
       "endpoint": "unknown",
-      "availability": "Announced 2026-11-13 and rolling out to all retail customers by the end of 2026, so not yet available to everyone. Small business customers will soon get a similar feature for paying invoices, with no date given",
+      "availability": "The Paypers reported on 2026-12-09 that agentic payments are available in the Starling app. Earlier, Starling announced the feature on 2026-11-13 and said it would reach all retail customers by the end of 2026. Small business customers will soon get a similar feature for paying invoices, with no date given",
       "notes": "",
       "field_sources": {
         "operator": [
@@ -3724,6 +3827,11 @@
             "id": "st-01",
             "url": "https://www.starlingbank.com/news/-talk-to-transact-starling-customers-can-use-their-voice-to-send-money/",
             "authority": "official"
+          },
+          {
+            "id": "st-02",
+            "url": "https://thepaypers.com/payments/news/starling-bank-makes-agentic-payments-available-in-its-app",
+            "authority": "third-party"
           }
         ],
         "user_controls": [
@@ -3738,6 +3846,11 @@
             "id": "st-01",
             "url": "https://www.starlingbank.com/news/-talk-to-transact-starling-customers-can-use-their-voice-to-send-money/",
             "authority": "official"
+          },
+          {
+            "id": "st-02",
+            "url": "https://thepaypers.com/payments/news/starling-bank-makes-agentic-payments-available-in-its-app",
+            "authority": "third-party"
           }
         ]
       },
@@ -3746,6 +3859,11 @@
           "id": "st-01",
           "url": "https://www.starlingbank.com/news/-talk-to-transact-starling-customers-can-use-their-voice-to-send-money/",
           "card": "sources/st-01.md"
+        },
+        {
+          "id": "st-02",
+          "url": "https://thepaypers.com/payments/news/starling-bank-makes-agentic-payments-available-in-its-app",
+          "card": "sources/st-02.md"
         }
       ],
       "unknown_fields": [

@@ -2,7 +2,7 @@
 title: Trading
 summary: Which brokers let AI agents trade and who approves each order, plus key fields for every provider. Every value is sourced or says unknown.
 page_status: current
-last_verified: '2026-12-07'
+last_verified: '2026-12-15'
 ---
 
 # Trading
@@ -11,7 +11,7 @@ Context: [investing and brokerage](glossary.md#investing-and-brokerage)
 
 ## Which brokers let AI agents trade, and who approves the order?
 
-All eight providers here publish an official [MCP](glossary.md#mcp) server for AI agents.[^al-02][^cb-01][^ib-01][^kr-01][^pu-01][^rh-01][^sc-01][^wb-02] The providers differ on who says yes before an order reaches the market.
+Providers differ in whether they publish an official [MCP](glossary.md#mcp) server; see the table below. The providers differ on who says yes before an order reaches the market.
 
 - [Robinhood:](providers/robinhood.md) The agent trades only in a separate account you fund. Per-order approval is an optional toggle, off by default for MCP accounts.[^rh-01][^rh-04]
 - [Coinbase:](providers/coinbase.md) The agent trades in the portfolios you pick when you sign in, which can include your main account. You can limit it to a dedicated portfolio.[^cb-03][^cb-07]
@@ -172,6 +172,7 @@ Every broker side by side. Each value is sourced on its own page, and `unknown` 
 | [Kraken](providers/kraken.md) | official-mcp | yes | per-order-confirm | crypto spot; xStocks (tokenized US stocks and ETFs); forex; perpetual futures; inverse and fixed-date futures; earn and staking | API key and secret in environment variables, or a stored key: a browser sign-in key from kraken auth login (restricted, no withdrawal rights, expires after 90 days by default) or a key you created, stored with kraken setup | none (self-hosted only) | yes | 2026-11-19 | current | 1 of 12 |
 | [Public](providers/public.md) | official-mcp | yes | separate-account; per-order-confirm | US-listed stocks and ETFs; options; crypto; bonds; prediction markets | OAuth for Claude, ChatGPT, Codex, Perplexity and Grok; a Public API key as the bearer token for Meta Muse and for the Public Agent Skill | `https://mcp.public.com/mcp` | no | 2026-12-04 | current | 1 of 12 |
 | [Robinhood](providers/robinhood.md) | official-mcp | yes | separate-account; per-order-confirm | long equities; options (single-leg only); crypto (not in some states, including New York) | OAuth to the remote MCP server; protected-resource metadata lists the scope "internal"; an independent test reports PKCE and dynamic client registration | `https://agent.robinhood.com/mcp/trading` | unknown | 2026-12-07 | current | 2 of 12 |
+| [Safra](providers/safra.md) | unknown | unknown | unknown | unknown | unknown | unknown | unknown | 2026-12-15 | current | 12 of 12 |
 | [Scalable Capital](providers/scalable-capital.md) | official-mcp | yes | per-order-confirm | unknown | Browser sign-in to Scalable through the AI app, with two-factor authentication; the MCP access level is set in the web version under Profile > Security > Agentic Investing | `https://mcp.scalable.capital/mcp` | unknown | 2026-11-19 | current | 5 of 12 |
 | [Webull](providers/webull.md) | official-mcp | confirm-in-app; yes | per-order-confirm; none | stocks; options (single-leg and strategies); futures; crypto; event contracts | Cloud MCP: OAuth authorization code flow with a per-account Non-Trading or Trading capability. Local OpenAPI MCP: App Key and App Secret, with a 2FA flow | `https://api.webull.com/mcp` | yes | 2026-11-23 | current | 2 of 12 |
 
@@ -186,19 +187,13 @@ A page marked stale or archived should not be treated as current; check last_ver
 
 ## Sources
 
-[^al-02]: [GitHub - alpacahq/alpaca-mcp-server: Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strat](sources/al-02.md). Alpaca (GitHub), official, retrieved 2026-11-19.
-[^cb-01]: [Coinbase MCP - Coinbase Developer Documentation](sources/cb-01.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
-[^ib-01]: [Interactive Brokers AI Hub](sources/ib-01.md). Interactive Brokers, official, retrieved 2026-11-12.
-[^kr-01]: [MCP server - Kraken docs](sources/kr-01.md). Kraken, official, retrieved 2026-11-19.
-[^pu-01]: [Public MCP Server for trading on AI platforms](sources/pu-01.md). Public.com, official, retrieved 2026-11-19.
 [^rh-01]: [Onboarding an external agent - Robinhood](sources/rh-01.md). Robinhood, official, retrieved 2026-11-19.
-[^sc-01]: [How do I connect to Scalable MCP? - Scalable Capital Help Center](sources/sc-01.md). Scalable Capital Help Center, official, retrieved 2026-11-19.
-[^wb-02]: [Webull Cloud MCP Server - Webull API](sources/wb-02.md). Webull Developer, official, retrieved 2026-11-19.
 [^rh-04]: [Trading with your agent - Robinhood](sources/rh-04.md). Robinhood, official, retrieved 2026-12-07.
 [^cb-03]: [Coinbase for Agents setup skill (skill.md)](sources/cb-03.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
 [^cb-07]: [Coinbase for Agents: Your AI Agent Can Now Trade and Pay with Coinbase](sources/cb-07.md). Coinbase, official, retrieved 2026-11-12.
 [^wb-07]: [Webull Expands Cloud MCP to Enable AI-Powered Trading Without Coding or Installation](sources/wb-07.md). Webull / PR Newswire, official, retrieved 2026-11-12.
 [^wb-03]: [GitHub - webull-inc/webull-openapi-mcp: Webull OpenAPI MCP · GitHub](sources/wb-03.md). Webull (GitHub), official, retrieved 2026-11-19.
+[^ib-01]: [Interactive Brokers AI Hub](sources/ib-01.md). Interactive Brokers, official, retrieved 2026-11-12.
 [^ib-07]: [AI Instructions](sources/ib-07.md). IBKR Guides, official, retrieved 2026-11-12.
 [^ib-06]: [AI-Powered Portfolio Analysis & Trading Tools (IBKR AI Integrations)](sources/ib-06.md). Interactive Brokers, official, retrieved 2026-11-12.
 [^al-05]: [GitHub - alpacahq/cli: CLI for Trading API · GitHub](sources/al-05.md). Alpaca (GitHub), official, retrieved 2026-11-12.
@@ -206,7 +201,9 @@ A page marked stale or archived should not be treated as current; check last_ver
 [^al-01]: [Alpaca - Trade with AI Using Alpaca's MCP Server](sources/al-01.md). Alpaca, official, retrieved 2026-11-19.
 [^pu-02]: [Connect the Public Hosted MCP Server to Claude, ChatGPT, Codex, Muse, Perplexity, and Grok - AI Trading Setup](sources/pu-02.md). Public.com API docs, official, retrieved 2026-11-19.
 [^pu-06]: [How to Trade Stocks, Options & Crypto Using Claude](sources/pu-06.md). Public.com, official, retrieved 2026-11-12.
+[^pu-01]: [Public MCP Server for trading on AI platforms](sources/pu-01.md). Public.com, official, retrieved 2026-11-19.
 [^sc-03]: [How are orders approved and protected when using Scalable MCP? - Scalable Capital Help Center](sources/sc-03.md). Scalable Capital Help Center, official, retrieved 2026-11-19.
+[^kr-01]: [MCP server - Kraken docs](sources/kr-01.md). Kraken, official, retrieved 2026-11-19.
 
 ---
 

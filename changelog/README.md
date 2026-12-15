@@ -13,15 +13,16 @@ Every update to the wiki, newest first.
 
 | Measure | Count |
 |---|---|
-| Brokers | 8 |
-| Payment and money programs | 37 |
-| Source cards | 349 |
-| Official sources | 306 |
-| Broker fields still unknown | 19 of 96 |
-| Latest broker check | 2026-12-07 |
+| Brokers | 9 |
+| Payment and money programs | 38 |
+| Source cards | 360 |
+| Official sources | 315 |
+| Broker fields still unknown | 31 of 108 |
+| Latest broker check | 2026-12-15 |
 
 ## Updates
 
+- [What changed: 2026-12-14](2026-12-14.md): OneBank's prepaid card for AI agents in Japan, Up's read-only MCP in Australia, FINRA's 2027 AI section, MONEI's agent checkout, x402's clearing scheme, Safra's Agentic Trader, Emirates NBD's agent controls and Starling's agentic payments reported live.
 - [What changed: 2026-12-11](2026-12-11.md): Claude Duet leaves research preview with Stripe tools for businesses, LHV's assistant payments and investing, Wells Fargo's AI agent terms, AgentCore checkout, Google UCP checkout, a Know Your Agent pilot, ESMA's 2027 AI review, MPP compared with x402, SukuPay remittances and a House letter to FSOC.
 - [What changed: 2026-12-09](2026-12-09.md): Stripe's agentic tokens and Link balance limits, Muse in the EU with PayPal in Germany, Australia's central bank, Lithic Strata, helloBill bill pay, and a report on JPMorgan and Chase cards.
 - [What changed: 2026-12-07](2026-12-07.md): Robinhood's analyst ratings tool, paymove's bank-app approval for payments in AI chats, a TermiX security notice, Coinbase's spot and derivatives chart by AI app, and Korean card companies on agent payments.

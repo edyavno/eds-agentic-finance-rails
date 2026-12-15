@@ -4,7 +4,7 @@ id: meta-muse
 title: Meta Muse
 summary: Meta's personal AI agent. Its finance features use Plaid so people can connect bank, card, investment and mortgage accounts for personalized money guidance.
 page_status: current
-last_verified: '2026-12-09'
+last_verified: '2026-12-15'
 kind: personal-agent
 operator: Meta
 agent_can: Give personalized money guidance from accounts you connect through Plaid, such as balances, transactions, investment holdings and mortgage information. Separately, with your approval each time, buy online using Link by Stripe or a card saved in its Secure Credential Store. From 2026-11-24, shop Walmart through the Walmart Agent Gateway, shop Gopuff once you approve the order, and shop JD Sports in the UK. In the UK, from 2026-11-24, check out with Onelink built by Stripe or with Shop Pay at supported stores. In Germany, from 2026-12-07, pay with Link or with PayPal from a PayPal balance or a linked bank account
@@ -83,6 +83,10 @@ Yes, since 2026-12-07. Meta says Muse is available to anyone aged 18 and over in
 - By default Muse will not take many important actions without your approval, and you can disconnect a Connector at any time in Settings. Information Muse already used may remain in its memories and your conversation history.[^mm-02]
 - On Walmart, you set a spending limit in your Agent Profile, approve purchases, and can delete the profile at any time.[^wm-01][^wm-02]
 
+## A prepaid card for AI agents in Japan
+
+On 2026-12-08 Smartbank launched the [OneBank AI Card](onebank-ai-card.md), a virtual Visa prepaid card for AI agents in Japan. Smartbank says that for Muse, the card is registered by choosing Link or Shop Pay under Settings, then Wallet. As of that day, Smartbank says its own internal tests confirmed the card works with Muse, Grok Bot and Instinct.[^ob-01]
+
 ## How banks reacted (news reports)
 
 - CNBC says bank stocks fell in September when Muse topped the app download charts, on fears that people would use agents to move money to higher-yield accounts.[^bl-01]
@@ -114,6 +118,7 @@ All pages: [Personal money agents](README.md).
 [^jd-01]: [JD partners with Meta as it launches Muse in UK](../sources/jd-01.md). JD Sports Fashion plc, official, retrieved 2026-11-25.
 [^mm-03]: [Introducing Muse (Meta newsroom)](../sources/mm-03.md). Meta, official, retrieved 2026-11-18.
 [^mm-02]: [How Muse works with Connectors (Meta Help Center)](../sources/mm-02.md). Meta, official, retrieved 2026-11-18.
+[^ob-01]: [ワンバンク、日本初のAIエージェント専用 プリペイドカード「AIカード」を提供開始 (OneBank launches "AI Card", a prepaid card for AI agents)](../sources/ob-01.md). Smartbank, official, retrieved 2026-12-15.
 [^bl-01]: [JPMorgan blocks outside AI agents like Muse, Instinct from account access](../sources/bl-01.md). CNBC, third-party, retrieved 2026-11-12.
 [^pb-04]: [AI agents scramble banks' fight with fintechs](../sources/pb-04.md). POLITICO, third-party, retrieved 2026-11-12.
 [^ra-01]: [Personal agents are shopping this holiday season](../sources/ra-01.md). Cloudflare, official, retrieved 2026-11-27.

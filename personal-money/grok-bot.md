@@ -4,7 +4,7 @@ id: grok-bot
 title: Grok Bot
 summary: Grok Bot can read balances, spending and investments from accounts you link through Plaid, read-only. It can also shop from product cards and pay with a Link one-time card or X Money, with a prompt to approve each purchase.
 page_status: current
-last_verified: '2026-11-30'
+last_verified: '2026-12-15'
 kind: personal-agent
 operator: xAI
 agent_can: Through its Finance integration, answer questions about balances, spending, subscriptions and investments from bank, card and investment accounts linked through Plaid, read-only. Separately, shop from product cards and pay at checkout with Stripe Link or X Money, with an approval step for each purchase. From version 1.3.0, a single-product card on iPhone and Android shows Buy now when the chat can buy it
@@ -81,6 +81,10 @@ Yes. Coinbase lists Grok Bot as a supported app for its remote [MCP](../glossary
 - **How much it is used there.** In Coinbase's own chart, Grok Bot was the largest AI app by [notional trading volume](../glossary.md#notional-volume) on Coinbase for Agents, at 40.4%.[^cb-13] Coinbase's post says "for now". Dollar totals are unknown. Period: 11/09 - 11/15 (the video does not show a year; 2026 is inferred from the post date).[^cb-13] See [the table](../providers/coinbase.md#which-ai-apps-trade-the-most-on-coinbase).
 - **Connectors are account-wide.** A connector added by one Bot is available to all of your Bots. Coinbase says to limit access by selecting a dedicated portfolio on its approval screen.[^cb-09]
 
+## A prepaid card for AI agents in Japan
+
+On 2026-12-08 Smartbank launched the [OneBank AI Card](onebank-ai-card.md), a virtual Visa prepaid card for AI agents in Japan. As of that day, Smartbank says its own internal tests confirmed the card works with Muse, Grok Bot and Instinct.[^ob-01] The customer loads up to ¥100,000 and can set caps per purchase, per day and per month.[^ob-01][^ob-02]
+
 ## Unknown
 
 - Which plans and countries can use the Finance integration. The posts and README do not say.
@@ -103,6 +107,8 @@ All pages: [Personal money agents](README.md).
 [^gb-04]: [Approvals, security, and privacy (Grok Bot docs)](../sources/gb-04.md). xAI Docs, official, retrieved 2026-11-18.
 [^cb-09]: [Coinbase MCP - Coinbase Developer Documentation](../sources/cb-09.md). Coinbase Developer Platform, official, retrieved 2026-11-19.
 [^cb-13]: [Coinbase on X: "Which AI agent is the most popular on Coinbase?" (with video chart)](../sources/cb-13.md). Coinbase (@coinbase on X), official, retrieved 2026-11-21.
+[^ob-01]: [ワンバンク、日本初のAIエージェント専用 プリペイドカード「AIカード」を提供開始 (OneBank launches "AI Card", a prepaid card for AI agents)](../sources/ob-01.md). Smartbank, official, retrieved 2026-12-15.
+[^ob-02]: [AIに買い物を頼むときに使える「AIカード」が登場しました (OneBank notice: the AI Card)](../sources/ob-02.md). OneBank (Smartbank), official, retrieved 2026-12-15.
 
 ---
 
