@@ -12,7 +12,7 @@ Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
 
 Eight brokers and exchanges publish an official [MCP](../glossary.md#mcp) server that lets an AI agent connect to a trading account: Alpaca, Coinbase, Interactive Brokers, Kraken, Public, Robinhood, Scalable Capital and Webull.[^al-02][^cb-01][^ib-01][^kr-01][^pu-01][^rh-01][^sc-01][^wb-02] They differ most on who approves an agent's order and whether the broker or your own client enforces that guardrail. Some brokers ask you to confirm each order, some only draft it for you, some limit the agent to a separate funded account or partition, and Alpaca documents no broker-side approval at all.
 
-A [cheatsheet of who says yes and who enforces it](../approval-models/README.md#who-says-yes-and-who-enforces-it) places the five launch brokers on those two axes. Public, Scalable Capital and Kraken were added later. This is not investment advice, and the wiki does not rank brokers.
+A [cheatsheet of who says yes and who enforces it](../approval-models/README.md#who-says-yes-and-who-enforces-it) places the five launch brokers on those two axes. Public, Scalable Capital and Kraken were added later. This is not investment advice, and the wiki does not rank brokers. For which brokers have an MCP server and which let an AI agent paper trade, see [Which brokers have an MCP server, and which let an AI agent paper trade?](../analyses/brokers-mcp-and-paper-trading.md).
 
 ## Which brokers let AI agents trade, and who approves each order?
 

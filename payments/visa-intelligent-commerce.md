@@ -1,8 +1,8 @@
 ---
 type: payment
 id: visa-intelligent-commerce
-title: Visa Intelligent Commerce
-summary: 'Visa''s agent payments program: approved agent builders get tokenized Visa credentials, network-level controls and consumer-approved purchase instructions.'
+title: "Visa Intelligent Commerce: how AI agents pay with Visa"
+summary: Visa Intelligent Commerce is Visa's program for AI agent payments. Approved agent builders pay with tokenized Visa credentials under purchase instructions the consumer approved.
 page_status: current
 last_verified: '2026-12-09'
 kind: card-network-program
@@ -27,11 +27,11 @@ field_sources:
   - pm-04
 ---
 
-# Visa Intelligent Commerce
+# Visa Intelligent Commerce: how AI agents pay with Visa
 
 Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
 
-Visa Intelligent Commerce (VIC) lets agent providers, wallet providers and agent enablers buy things for consumers with Visa credentials. Visa says it provides network-level controls, consumer-approved purchase instructions, agent validation and tokenized payment credentials.[^pm-01] See [payment token](../glossary.md#payment-token).
+Visa Intelligent Commerce (VIC) lets agent providers, wallet providers and agent enablers buy things for consumers with Visa credentials. Visa says it provides network-level controls, consumer-approved purchase instructions, agent validation and tokenized payment credentials.[^pm-01] See [payment token](../glossary.md#payment-token). For a side-by-side with Mastercard's program, see [How do Visa and Mastercard agent payments compare?](../analyses/visa-vs-mastercard-agent-payments.md).
 
 ## Who can use it
 

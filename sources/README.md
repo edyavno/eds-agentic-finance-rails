@@ -365,6 +365,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Schwab surprises analysts with extra rapid launch of own MCP servers, also leaping from read-only to agentic (get stuff done) AI; it leaves RIAs out for now, and makes Anthropic's days numbered as Schwab's exclusive LLM \| RIABiz](bl-11.md) | RIABiz | third-party | 2026-11-13 |
 | [Schwab and JPMorgan are blocking outside AI agents from accounts](bl-09.md) | Quartz | third-party | 2026-11-12 |
 | [Citi Online User Agreement (Section H: Use of Third-party AI Agents)](ci-01.md) | Citi | official | 2026-11-20 |
+| [Not so fast, bot: Companies are banning AI agents. Here's the list.](mb-02.md) | Business Insider | third-party | 2026-12-15 |
 | [User Agreement \| eBay](eb-01.md) | eBay | official | 2026-11-15 |
 | [JPMorgan blocks outside AI agents like Muse, Instinct from account access](bl-01.md) | CNBC | third-party | 2026-11-12 |
 | [JPMorgan CEO Dimon warns customers of 'liability transfer' with AI](bl-07.md) | Banking Dive | third-party | 2026-11-12 |
@@ -372,6 +373,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [JPMorgan Stops AI Agents From Using Customer Credit Cards (PYMNTS)](bl-13.md) | PYMNTS | third-party | 2026-11-19 |
 | [JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents (The Information)](bl-14.md) | The Information | third-party | 2026-12-09 |
 | [Digital Services Agreement (J.P. Morgan Chase)](jp-02.md) | JPMorgan Chase | official | 2026-11-20 |
+| [AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth](mb-01.md) | CNBC | third-party | 2026-12-15 |
 | [Terms & Conditions : Target](tg-01.md) | Target | official | 2026-11-18 |
 | [Contract of Carriage Document \| United Airlines](ua-01.md) | United Airlines | official | 2026-11-15 |
 | [Unauthorized third-party AI agents or assistants \| United Airlines](ua-02.md) | United Airlines | official | 2026-11-15 |

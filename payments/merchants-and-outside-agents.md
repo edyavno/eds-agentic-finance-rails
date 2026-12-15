@@ -41,6 +41,31 @@ An agent that can pay still needs the merchant to accept it. Some merchants now 
 - **Walmart.** From 2026-11-24, [Muse](../personal-money/meta-muse.md) can shop Walmart through the [Walmart Agent Gateway](../glossary.md#agent-gateway-walmart). The shopper sets up an [Agent Profile](../glossary.md#agent-profile) in their Walmart account, including a spending limit, and can approve purchases and check which purchases the agent made. Checkout uses a card saved in the Walmart account. Walmart's 2026-10-21 announcement said customers must approve agent purchases by default, that Walmart may require additional approvals even within the spending limit, that an Agent Profile can be deleted at any time, and that agents do not receive payment-card information. Which other agents can use the Gateway, and the default spending-limit figures, are unknown.[^wm-01][^wm-02]
 - **Gmarket.** In a 3 December 2026 press release (in Korean), Gmarket says it set up its website so OpenAI's dots can carry out shopping tasks there. After the customer logs in, a dot can fill the cart, compare the customer's coupons and show the final amount, and when the customer asks to buy it proceeds through payment with the saved delivery address and payment method. Gmarket says it allows pre-approved AI agents to access the site within an agreed scope, and can limit excessive access requests that could affect the service.[^gm-01] Which other agents are approved, and the terms of that scope, are unknown.
 
+## Which merchants do news reports say block AI shopping agents?
+
+Two news reports list merchants that block or restrict AI shopping agents. Each line says what the report said, on the date it was published. The merchants' own terms, where the wiki has them, are in [Merchant by merchant](#merchant-by-merchant) above.
+
+**CNBC, 27 November 2026.**[^mb-01]
+
+- **Amazon, eBay, United Airlines and Kohl's.** CNBC says these companies "limit what actions agents can take or block them outright". It does not describe Kohl's limits in detail.
+- **Amazon.** CNBC says Amazon "has responded the most aggressively to agents by walling off its site entirely". It says Amazon prevented Elon Musk's Grok Bot from placing orders the month before, and blocked Meta's Muse from shopping on its platform in September.
+- **Coach and Gap.** CNBC says these retailers "allow AI bots to browse but not check out".
+- **Target.** CNBC says others such as Target sometimes "block shopping agents by accident", citing an August audit by the agent security company Billions Network. This is about accidental blocks, not a ban.
+
+CNBC also says some major retailers, such as Walmart and Sephora, have opened their sites to agents.
+
+**Business Insider, 12 November 2026.**[^mb-02] Business Insider lists companies that "have banned or restricted AI agents":
+
+- **Amazon.** Its Conditions of Use say it "may limit, including by technical measures" the access AI agents have to the site. Business Insider says the conditions do not explicitly ban all AI agents.
+- **Booking.com.** It does not allow automated assistants to make bookings or reservations without express permission, and says it will block anyone it suspects of using AI-powered assistants.
+- **eBay.** It updated its user agreement to prohibit automated access without its permission, naming "buy-for-me agents" and "LLM-driven bots".
+- **Resy**, a restaurant booking platform. It supports discovery and booking with ChatGPT and Claude, but can block AI activity outside those approved services.
+- **Target.** Its terms prohibit AI shopping agents unless explicitly authorized. The approved list includes "Target's AI Shopping Assistant, OAI, Google and Microsoft".
+- **United Airlines.** Its policy says unauthorized AI agents are not permitted to search, book, buy or manage trips on its platforms.
+- **Yelp.** It does not allow non-human traffic without express permission. It has a paid data-licensing program for approved integrations, including one that lets ChatGPT users make reservations.
+
+These reports are snapshots. A merchant's current rules are on its own terms or help pages, and rules may have changed since these dates.
+
 ## Why merchants say they restrict agents
 
 - United says agents with account access could expose personal information or make bookings, account changes or use of miles without the customer's approval. It wants standard integrations with privacy, security, authorization and accountability protections first.[^ua-02]
@@ -129,6 +154,8 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^et-01]: [Exclusive: Card firms struggle to address AI Pickle payment security concerns](../sources/et-01.md). Electronic Times (Korea), English edition, third-party, retrieved 2026-12-07.
 [^oa-01]: [Introducing ChatGPT Wallet](../sources/oa-01.md). OpenAI, official, retrieved 2026-11-15.
 [^sd-01]: [Know Your Human (KYH): Fraud prevention for agentic commerce](../sources/sd-01.md). Sardine, official, retrieved 2026-11-20.
+[^mb-01]: [AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth](../sources/mb-01.md). CNBC, third-party, retrieved 2026-12-15.
+[^mb-02]: [Not so fast, bot: Companies are banning AI agents. Here's the list.](../sources/mb-02.md). Business Insider, third-party, retrieved 2026-12-15.
 [^bl-12]: [AI bots are using credit cards. Banks are racing to keep up. (The Wall Street Journal, via Mint)](../sources/bl-12.md). The Wall Street Journal (syndicated on Mint), third-party, retrieved 2026-11-19.
 [^bl-13]: [JPMorgan Stops AI Agents From Using Customer Credit Cards (PYMNTS)](../sources/bl-13.md). PYMNTS, third-party, retrieved 2026-11-19.
 [^pm-34]: [PayPal Agentic Commerce Merchant Virtual Card Terms](../sources/pm-34.md). PayPal, official, retrieved 2026-11-25.
