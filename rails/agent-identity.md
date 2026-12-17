@@ -3,7 +3,7 @@ type: rail
 title: Agent identity
 summary: How agents can prove who they are to websites and merchants - signed HTTP requests, network-run trust protocols and proof-of-human delegation.
 page_status: current
-last_verified: '2026-12-11'
+last_verified: '2026-12-17'
 ---
 
 # Agent identity
@@ -77,6 +77,8 @@ HUMAN Security, a bot-detection company, reports requests from AI agents on site
 
 Cloudflare Radar's Black Friday / Cyber Monday 2026 Spotlight, updated hourly, is a network-level look at personal-agent requests. When the page was read at about 1:17 PM ET (America/New_York) on 27 November 2026, it showed personal-agent share of requests up from 0.02% in the 1–7 October baseline to 0.05% in the last 7 days, 98.39% of personal-agent requests allowed and 1.61% blocked, and the United States as 75.4% of that global traffic. Requests to cart, payment and purchase pages were shown as all personal agents +535% versus the baseline, with Muse +919%, dots +148% and Gemini Tasks +784%.[^ra-01] Forter's own page, retrieved at about 1:16 PM ET the same day, reported that agentic orders on its merchant network so far that Cyber Week were 107 times a year earlier, and that 20% of agentic orders in the week of 16 November 2026 checked out through a commerce protocol. Those are Forter's vendor-reported figures.[^ft-01] See [Merchants and outside agents](../payments/merchants-and-outside-agents.md#what-do-holiday-traffic-reports-say-about-personal-agents).
 
+Bloomberg reported on 2026-12-16 that OpenAI says it is working on ways to tell websites that a visiting AI agent is authorized by an authentic ChatGPT user for "legitimate use cases" like shopping, and that it has been in talks with Shopify about "human-in-the-loop" approvals that "attest that the user gave their explicit consent to move through something like a checkout." Those are talks, not a launch. OpenAI also says it cut bot-blocking rates "more than in half" across the top 1,000 websites over a couple of weeks in November; the rates and the method are unknown. These are OpenAI's own claims as reported.[^bg-01][^py-02] See [Merchants and outside agents](../payments/merchants-and-outside-agents.md#which-merchants-do-news-reports-say-block-ai-shopping-agents).
+
 ## How do agents from different firms identify each other?
 
 This section is about agents acting for firms, including investing and brokerage.
@@ -115,6 +117,8 @@ BNY says its [Agentic Negotiation Protocol](../glossary.md#agentic-negotiation-p
 [^hu-01]: [How AI Agents Shopped on Black Friday and Cyber Monday](../sources/hu-01.md). HUMAN Security, official, retrieved 2026-12-02.
 [^ra-01]: [Personal agents are shopping this holiday season](../sources/ra-01.md). Cloudflare, official, retrieved 2026-11-27.
 [^ft-01]: [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](../sources/ft-01.md). Forter, official, retrieved 2026-11-27.
+[^bg-01]: [OpenAI Says Fewer Websites Are Blocking ChatGPT AI Agents (Bloomberg, as published by Deccan Chronicle)](../sources/bg-01.md). Bloomberg (via Deccan Chronicle), third-party, retrieved 2026-12-17.
+[^py-02]: [OpenAI Gets More Websites to Permit AI Agent Access](../sources/py-02.md). PYMNTS, third-party, retrieved 2026-12-17.
 
 ---
 

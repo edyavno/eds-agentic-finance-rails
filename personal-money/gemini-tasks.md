@@ -4,7 +4,7 @@ id: gemini-tasks
 title: Tasks in Gemini
 summary: 'Google''s Tasks in Gemini can shop and check out with Google Pay, using the Agent Payments Protocol. You can set a hard spending cap, and it is designed to ask before buying, unless you set a routine action to Always allow.'
 page_status: current
-last_verified: '2026-12-11'
+last_verified: '2026-12-17'
 kind: personal-agent
 operator: Google
 agent_can: Shop and check out using Google Pay, with digital tokens on supported Mastercard and Visa cards. American Express is coming soon. Receipts and tracking land in Google Wallet
@@ -57,9 +57,20 @@ The post does not say in which countries checkout with Google Pay is available. 
 
 On 2026-12-10 Google said it will keep expanding Universal Commerce Protocol checkout into more agentic experiences, "including Tasks in Gemini", without giving a date.[^gg-05] See [AP2](../payments/ap2.md#where-it-fits).
 
+## What about the new Gemini agent?
+
+On 2026-12-14 Google introduced the new Gemini agent, an "Agent" tab in the Gemini app that handles errands across Google apps and the web in one continuous conversation. Google says it is rolling out at no cost to eligible users in the US, Canada, Australia and South Korea, and expanding to more countries early next year.[^gg-06]
+
+- **Buying when a price drops.** Google says you can have Gemini monitor for deals on any product and securely check out with Google Pay when a promo hits. A footnote in the post says Google Pay capabilities are only available in the U.S.[^gg-06]
+- **Approval.** Google says you can confirm important actions, such as sending messages or completing purchases, with a quick voice or 1-tap approval.[^gg-06]
+- **Universal Commerce Protocol (UCP).** Google says that on eligible products, checkout "will soon be powered by" UCP. It gives no date.[^gg-06] See [AP2](../payments/ap2.md#where-it-fits).
+- **Tasks.** Google says that over time Chat and Tasks will come together in the Agent conversation too.[^gg-06]
+
+The post does not give a purchase limit, name the eligible products, or say whether the Agent tab replaces Tasks in Gemini. Those are unknown.
+
 ## Unknown
 
-The default spending-cap amount, which merchants accept these checkouts, and the countries where Google Pay checkout is available beyond the US. No cited source confirms them, so the wiki says unknown. Whether Tasks in Gemini has an official MCP server is also unknown.
+The default spending-cap amount, which merchants accept these checkouts, and the countries where Google Pay checkout is available beyond the US. No cited source confirms them, so the wiki says unknown. Whether Tasks in Gemini has an official MCP server is also unknown. For the new Gemini agent, the purchase limits, the eligible products and the date for UCP checkout are unknown.
 
 All pages: [Personal money agents](README.md). See also [AP2](../payments/ap2.md) and [Gemini with Google Wallet](gemini-google-wallet.md).
 
@@ -67,6 +78,7 @@ All pages: [Personal money agents](README.md). See also [AP2](../payments/ap2.md
 
 [^gg-04]: [Put Gemini to work for you](../sources/gg-04.md). Google, official, retrieved 2026-11-27.
 [^gg-05]: [UCP checkout expands across Google and more platforms](../sources/gg-05.md). Google (The Keyword), official, retrieved 2026-12-11.
+[^gg-06]: [Meet the new Gemini agent, built to stay steps ahead](../sources/gg-06.md). Google (The Keyword), official, retrieved 2026-12-17.
 
 ---
 

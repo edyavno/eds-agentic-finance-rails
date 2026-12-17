@@ -5,7 +5,7 @@ title: Public
 summary: 'Public runs a hosted MCP server at mcp.public.com/mcp for Claude, ChatGPT, Codex, Meta Muse, Perplexity and Grok. Most apps sign in with OAuth; Muse uses a Public API key. Every trade is a real order, with no paper mode.'
 provider: Public.com
 page_status: current
-last_verified: '2026-12-04'
+last_verified: '2026-12-17'
 status: official-mcp
 can_place_orders: ['yes']
 approval_model: [separate-account, per-order-confirm]
@@ -103,11 +103,20 @@ Public's docs give step-by-step setup for each app.[^pu-02] Before you start, yo
 | Perplexity | Select Plugins in the sidebar and search for Public (or go to Customize → Connectors), open the Public connector, click Connect and follow the sign-in flow. Perplexity Computer has a separate Agent Skill guide | [^pu-15] |
 | Grok | Two options. MCP: open grok.com/connectors (or Plugins → Connectors → New Connector → Custom), name it Public, enter the server URL and sign in with OAuth. Agent Skill: download the Public Agent Skill ZIP, upload it at grok.com/skills, then create an API key and paste it into your first message to Grok | [^pu-13] |
 
+## What is Public Pro?
+
+On 2026-12-15 Public announced Public Pro, an advanced trading platform for active traders that you run by speaking or typing. It is announced, not live: the waitlist opened that day, and the desktop app goes live for the first users in early 2027, with a browser-based version also available.[^pu-19]
+
+Public says its agents infrastructure is built in, so traders can run and manage agents from the platform they trade on. It says agents can run trading strategies, manage risk or handle a one-off instruction, such as monitoring positions and closing option spreads at 50% of maximum profit. Public also says Public Pro is free to download and use.[^pu-19]
+
+The release does not say how Public Pro's agents are approved or limited, whether they use the hosted MCP server above, or whether Public Pro has paper trading. All three are unknown.
+
 ## What is still unknown about Public?
 
 - How to revoke an app's access to the hosted MCP: unknown.
 - Whether the hosted server confirms each order or enforces limits the way self-hosted release 0.11.0 does: unknown.[^pu-11]
 - Order types accepted through the hosted MCP: unknown.
+- How Public Pro's agents are approved and limited, and whether Public Pro has paper trading: unknown.[^pu-19]
 - Agent terms of use: not yet reviewed here.
 - Which agents, assets and order types the 24/5 agent trading covers: unknown.[^pu-17]
 
@@ -115,6 +124,7 @@ Every fact on this page links to a source card; "unknown" means no source we cit
 
 ## What changed on this page?
 
+- 2026-12-17: Added Public Pro, announced 2026-12-15 (waitlist now, first users in early 2027).[^pu-19]
 - 2026-12-04: Added Public's 2026-12-03 post that AI agents can now trade 24/5, with the session hours from Public's help page.[^pu-17][^pu-18]
 - 2026-11-19: First version of this page.
 
@@ -138,6 +148,7 @@ Every fact on this page links to a source card; "unknown" means no source we cit
 [^pu-14]: [Meta Muse Connector for Stock & Options Trading on Public MCP](../sources/pu-14.md). Public.com API docs, official, retrieved 2026-11-19.
 [^pu-13]: [Grok Connector for Stock & Options Trading on Public MCP](../sources/pu-13.md). Public.com API docs, official, retrieved 2026-11-19.
 [^pu-15]: [Perplexity Connector for Stock & Options Trading on Public MCP](../sources/pu-15.md). Public.com API docs, official, retrieved 2026-11-19.
+[^pu-19]: [Introducing Public Pro: the first AI-native active trading platform](../sources/pu-19.md). Public (via PR Newswire), official, retrieved 2026-12-17.
 
 ---
 

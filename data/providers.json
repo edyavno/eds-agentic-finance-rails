@@ -792,7 +792,7 @@
       "provider": "Public.com",
       "page": "providers/public.md",
       "page_status": "current",
-      "last_verified": "2026-12-04",
+      "last_verified": "2026-12-17",
       "summary": "Public runs a hosted MCP server at mcp.public.com/mcp for Claude, ChatGPT, Codex, Meta Muse, Perplexity and Grok. Most apps sign in with OAuth; Muse uses a Public API key. Every trade is a real order, with no paper mode.",
       "status": "official-mcp",
       "can_place_orders": [
@@ -1025,6 +1025,11 @@
           "id": "pu-18",
           "url": "https://help.public.com/en/articles/16311408-24-5-the-basics",
           "card": "sources/pu-18.md"
+        },
+        {
+          "id": "pu-19",
+          "url": "https://www.prnewswire.com/news-releases/introducing-public-pro-the-first-ai-native-active-trading-platform-302967107.html",
+          "card": "sources/pu-19.md"
         }
       ],
       "unknown_fields": [

@@ -3,7 +3,7 @@ type: rail
 title: Mandates and data access
 summary: Protocols that record what a user authorized an agent to do, the US data-rights rule that may shape agent access to bank data, and what regulators in the UK, New York and Washington are asking.
 page_status: current
-last_verified: '2026-12-15'
+last_verified: '2026-12-17'
 ---
 
 # Mandates and data access
@@ -85,6 +85,8 @@ The 2026 report cited above stays on this page as the earlier edition.
 ## What do banks' own read-only connections allow?
 
 Up, an Australian bank, launched Up MCP on 2026-11-30, an optional connection from eligible accounts to ChatGPT or Claude. Up says it is read-only: a connected AI "cannot transfer money, make payments, change account settings or take action on a customer's behalf." Access can be revoked at any time in the Up app.[^up-01] Up says the customer approves the connection in the Up app and Up login details aren't shared with the AI tool.[^up-02] See [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-do-banks-offer-their-own-customers-for-ai-tools).
+
+BTG Pactual, a Brazilian bank, began a phased release on 2026-12-14 of an MCP connection to ChatGPT, Claude and Grok. News reports say it only reads information, with no payments, transfers, investments or redemptions, and that the client must give express authorization and can revoke it at any time.[^bt-01][^bt-02] The wiki found no page from BTG itself. See [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-do-banks-offer-their-own-customers-for-ai-tools).
 
 ## What are New York's regulator and a US senator asking?
 
@@ -175,6 +177,8 @@ In a UK pilot with Papa Johns, TrueLayer says an AI agent paid by [Pay by Bank](
 [^id-08]: [Artificial Intelligence: Continuing and Emerging Trends (FINRA 2027 oversight report)](../sources/id-08.md). FINRA, official, retrieved 2026-12-15.
 [^up-01]: [Introducing Up MCP, a new way to explore your money](../sources/up-01.md). Up, official, retrieved 2026-12-15.
 [^up-02]: [Up MCP: Connecting your Up data to AI tools](../sources/up-02.md). Up (blog), official, retrieved 2026-12-15.
+[^bt-01]: [BTG conecta contas ao ChatGPT e transforma o chatbot em “analista” da carteira (BTG connects accounts to ChatGPT and turns the chatbot into a portfolio “analyst”)](../sources/bt-01.md). Exame, third-party, retrieved 2026-12-17.
+[^bt-02]: [BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok (BTG Pactual launches integration of client accounts with ChatGPT, Claude and Grok)](../sources/bt-02.md). TI Inside, third-party, retrieved 2026-12-17.
 [^nd-01]: [Industry Letter: Request for Information Regarding Consumer-Facing Agentic AI](../sources/nd-01.md). New York State Department of Financial Services, official, retrieved 2026-12-04.
 [^rg-01]: [Letter to the CFPB, OCC, FDIC and Federal Reserve on AI agent access to financial accounts](../sources/rg-01.md). Office of US Senator Ruben Gallego, official, retrieved 2026-12-04.
 [^kb-01]: [KB Kookmin Bank Signs Agreement With KFTC to Build AI Agent Payment Ecosystem](../sources/kb-01.md). Financial News (Korea), English edition, third-party, retrieved 2026-12-04.

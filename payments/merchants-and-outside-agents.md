@@ -3,7 +3,7 @@ type: payment
 title: Merchants and outside agents
 summary: Some merchants forbid AI agents from buying. eBay, United and Booking.com ban them without permission, while Target and Gmarket let in only agents they have approved.
 page_status: current
-last_verified: '2026-12-15'
+last_verified: '2026-12-17'
 ---
 
 # Merchants and outside agents
@@ -64,6 +64,14 @@ CNBC also says some major retailers, such as Walmart and Sephora, have opened th
 - **United Airlines.** Its policy says unauthorized AI agents are not permitted to search, book, buy or manage trips on its platforms.
 - **Yelp.** It does not allow non-human traffic without express permission. It has a paid data-licensing program for approved integrations, including one that lets ChatGPT users make reservations.
 
+**Bloomberg, 16 December 2026.**[^bg-01][^py-02] Bloomberg interviewed Glen Coates, OpenAI's head of app platform. This is OpenAI's account of its own agents, as reported by Bloomberg.
+
+- OpenAI says it cut bot-blocking rates "more than in half" over a couple of weeks in November across the top 1,000 websites. The actual rates and the method are unknown.[^bg-01]
+- Coates said OpenAI is working on ways to tell websites that a visiting AI agent is authorized by an authentic ChatGPT user for "legitimate use cases" like shopping.[^bg-01]
+- Coates said OpenAI has been in talks with Shopify to introduce "human-in-the-loop" approvals that "attest that the user gave their explicit consent to move through something like a checkout." The report describes talks, not a launch.[^bg-01]
+
+See [Agent identity](../rails/agent-identity.md#how-do-merchants-tell-a-persons-agent-from-a-bot).
+
 These reports are snapshots. A merchant's current rules are on its own terms or help pages, and rules may have changed since these dates.
 
 ## Why merchants say they restrict agents
@@ -116,6 +124,8 @@ Some platforms now let merchants choose to sell through agents.
 - **AWS checkout, December update.** On 2026-12-09 AWS said the shopper approves the exact cart in a hosted step, must approve again if it changes, and can pre-approve an amount for a later charge (Stripe only at launch). AgentCore signs a record of what was agreed.[^aw-06] See [AgentCore payments](agentcore-payments.md#how-does-checkout-for-shopping-agents-work).
 - **Google UCP checkout.** Google said on 2026-12-10 that Shopify is extending checkout on Google through the Universal Commerce Protocol (UCP) to all eligible merchants in the US, Canada and Australia, that merchants using Stripe, BigCommerce and Salesforce can onboard, and that PayPal and WooCommerce will follow "in the near future". Retailers remain the [merchant of record](../glossary.md#merchant-of-record).[^gg-05] See [AP2](ap2.md#where-it-fits).
 - **MONEI.** On 2026-12-07 MONEI, a payment provider, said AI agents can now open a MONEI checkout, read the order and pay by card or [Bizum](../glossary.md#bizum) for shoppers. Every MONEI hosted payment page and payment modal now offers payment tools to agents by default through [WebMCP](../glossary.md#webmcp). MONEI also has a payment handler for UCP checkouts: for Visa and Mastercard cards, the agent platform gets a single-use token tied to one checkout, capped at one amount and valid for 15 minutes; for Bizum, the agent sends the buyer's phone number and the buyer approves the purchase in their banking app. MONEI says every Bizum payment is confirmed in the customer's banking app. Pricing and how many merchants use it are unknown.[^mn-01] See [AP2](ap2.md#where-it-fits).
+- **MoneyHash a-stream.** On 2026-12-14 MoneyHash, a payment orchestration company, said it launched a-stream, a layer that lets AI agents read a business's catalog, check out and pay on a customer's behalf. Its Agentic Consent lets a customer approve a purchase once, for now or for later, and set the spending limit and how long the approval lasts; MoneyHash says every payment is checked against it and card details never reach the agent. It is available now with limited early-access spots for selected enterprise merchants, and connections to public AI agents roll out with pilot partners. Pricing and the pilot partners are unknown.[^mh-01]
+- **Sweetgreen.** The US restaurant chain lets customers build an order in an AI assistant, but checkout stays with Sweetgreen. PYMNTS says Sweetgreen launched ordering in ChatGPT and Claude on 18 November, and that checkout stays with Sweetgreen by design, according to its chief technology officer.[^py-01] QSR Magazine reported on 15 December that Muse, Meta's personal AI agent, was added too. Each order arrives as a link to Sweetgreen's online ordering, where the customer reviews the bag, applies loyalty rewards and checks out with saved payment methods.[^qs-01] Sweetgreen's own page says the bag waits in the Sweetgreen app or at order.sweetgreen.com, where the customer signs in, applies rewards and pays.[^sw-01] See [Meta Muse](../personal-money/meta-muse.md#where-can-muse-shop).
 
 ## What do card companies in Korea say about agent card payments?
 
@@ -156,6 +166,8 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^sd-01]: [Know Your Human (KYH): Fraud prevention for agentic commerce](../sources/sd-01.md). Sardine, official, retrieved 2026-11-20.
 [^mb-01]: [AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth](../sources/mb-01.md). CNBC, third-party, retrieved 2026-12-15.
 [^mb-02]: [Not so fast, bot: Companies are banning AI agents. Here's the list.](../sources/mb-02.md). Business Insider, third-party, retrieved 2026-12-15.
+[^bg-01]: [OpenAI Says Fewer Websites Are Blocking ChatGPT AI Agents (Bloomberg, as published by Deccan Chronicle)](../sources/bg-01.md). Bloomberg (via Deccan Chronicle), third-party, retrieved 2026-12-17.
+[^py-02]: [OpenAI Gets More Websites to Permit AI Agent Access](../sources/py-02.md). PYMNTS, third-party, retrieved 2026-12-17.
 [^bl-12]: [AI bots are using credit cards. Banks are racing to keep up. (The Wall Street Journal, via Mint)](../sources/bl-12.md). The Wall Street Journal (syndicated on Mint), third-party, retrieved 2026-11-19.
 [^bl-13]: [JPMorgan Stops AI Agents From Using Customer Credit Cards (PYMNTS)](../sources/bl-13.md). PYMNTS, third-party, retrieved 2026-11-19.
 [^pm-34]: [PayPal Agentic Commerce Merchant Virtual Card Terms](../sources/pm-34.md). PayPal, official, retrieved 2026-11-25.
@@ -173,6 +185,10 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^aw-06]: [AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](../sources/aw-06.md). Amazon Web Services (AWS Machine Learning Blog), official, retrieved 2026-12-11.
 [^gg-05]: [UCP checkout expands across Google and more platforms](../sources/gg-05.md). Google (The Keyword), official, retrieved 2026-12-11.
 [^mn-01]: [MONEI Checkout Is Now Ready for AI Shoppers](../sources/mn-01.md). MONEI, official, retrieved 2026-12-15.
+[^mh-01]: [MoneyHash Launches a-stream, the Infrastructure Connecting Businesses to Every AI Agent](../sources/mh-01.md). MoneyHash (via Newswire.com), official, retrieved 2026-12-17.
+[^py-01]: [Sweetgreen Turns a Lunch Prompt Into an Order](../sources/py-01.md). PYMNTS, third-party, retrieved 2026-12-17.
+[^qs-01]: [Sweetgreen customers can now order through Muse](../sources/qs-01.md). QSR Magazine, third-party, retrieved 2026-12-17.
+[^sw-01]: [Order sweetgreen in ChatGPT, Claude, and Muse](../sources/sw-01.md). Sweetgreen, official, retrieved 2026-12-17.
 
 ---
 

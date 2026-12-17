@@ -3,7 +3,7 @@ type: rail
 title: Agent payments
 summary: 'How agent payments work: card-network programs, scoped payment tokens, open commerce protocols and HTTP 402 payments. Also called agentic payments.'
 page_status: current
-last_verified: '2026-12-15'
+last_verified: '2026-12-17'
 ---
 
 # Agent payments
@@ -42,6 +42,9 @@ Agent payments, also called [agentic payments](../glossary.md#agentic-payments),
 | [Cross River and Skyfire Know Your Agent pilot](agent-identity.md#what-is-know-your-agent) | In a Black Friday pilot on Cross River-issued cards, Skyfire's tokens identified the agent behind each purchase; the companies report 100% checkout success with them versus 45% without | [^xr-01] |
 | [SukuPay](../personal-money/sukupay.md) | An agent that sends money from the US to Colombia from one message, on Stripe and the OUSD stablecoin, according to SukuPay's press release | [^su-01] |
 | [OneBank AI Card](../personal-money/onebank-ai-card.md) | A virtual Visa prepaid card for AI agents from OneBank in Japan, loaded with up to ¥100,000, with caps per purchase, day and month and a push alert on each payment | [^ob-01][^ob-02] |
+| [Pine Labs Staq Wallet](../personal-money/pine-labs-staq-wallet.md) | A separate prepaid wallet in India: the agent gets a one-time credential for each purchase, within a limit set for that agent, and the customer approves every payment in the app. Waitlist | [^pl-01] |
+| [Prava](../payments/mastercard-agent-pay.md#who-says-they-work-with-it) | A developer API and SDK in the US that lets AI apps make Mastercard Agent Pay payments, each approved by the user within limits they set | [^pr-01] |
+| [MoneyHash a-stream](../payments/merchants-and-outside-agents.md#can-merchants-let-agents-check-out) | A merchant-side layer in early access: a customer approves a purchase once, with a spending limit and an end date, and each payment is checked against it | [^mh-01] |
 | [MONEI agent checkout](../payments/merchants-and-outside-agents.md#can-merchants-let-agents-check-out) | MONEI's hosted checkout offers payment tools to agents through WebMCP; in UCP checkouts, a card payment gets a single-use token tied to one checkout, capped at one amount and valid for 15 minutes, and Bizum payments are approved in the buyer's banking app | [^mn-01] |
 | [Emirates NBD Agentic Control Centre](../personal-money/banks-and-outside-agents.md#what-do-banks-offer-their-own-customers-for-ai-tools) | In the ENBD X app, cardholders can review and manage AI agents connected to their cards, set monthly and per-transaction limits, and monitor purchases made for them | [^en-01] |
 | [Lightspark Agent Accounts](../payments/lightspark-agent-accounts.md) | Accounts where an agent holds and spends money within limits and approvals the owner sets; pays Visa merchants with a card valid for one purchase | [^ls-01] |
@@ -153,6 +156,9 @@ Not always, according to an independent study of AP2, ACP, Visa's Trusted Agent 
 [^su-01]: [SukuPay Launches Agentic Remittances: Send Money Home with One Sentence, No App Required](../sources/su-01.md). SukuPay (via ACCESS Newswire), official, retrieved 2026-12-11.
 [^ob-01]: [ワンバンク、日本初のAIエージェント専用 プリペイドカード「AIカード」を提供開始 (OneBank launches "AI Card", a prepaid card for AI agents)](../sources/ob-01.md). Smartbank, official, retrieved 2026-12-15.
 [^ob-02]: [AIに買い物を頼むときに使える「AIカード」が登場しました (OneBank notice: the AI Card)](../sources/ob-02.md). OneBank (Smartbank), official, retrieved 2026-12-15.
+[^pl-01]: [Introducing Pine Labs Staq Wallet: Let AI agents pay, while you stay in control](../sources/pl-01.md). Pine Labs, official, retrieved 2026-12-17.
+[^pr-01]: [Prava Integrates Mastercard Agent Pay and Verifiable Intent to Enable Trusted, User-Authorized Payments With AI Agents](../sources/pr-01.md). Prava (via EIN Presswire), official, retrieved 2026-12-17.
+[^mh-01]: [MoneyHash Launches a-stream, the Infrastructure Connecting Businesses to Every AI Agent](../sources/mh-01.md). MoneyHash (via Newswire.com), official, retrieved 2026-12-17.
 [^mn-01]: [MONEI Checkout Is Now Ready for AI Shoppers](../sources/mn-01.md). MONEI, official, retrieved 2026-12-15.
 [^en-01]: [Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys](../sources/en-01.md). Emirates NBD, official, retrieved 2026-12-15.
 [^ls-01]: [Lightspark Launches Agent Accounts for AI Agents to Make and Receive Payments](../sources/ls-01.md). Lightspark (via GlobeNewswire), official, retrieved 2026-11-20.

@@ -4,7 +4,7 @@ id: mastercard-agent-pay
 title: Mastercard Agent Pay
 summary: Mastercard's program for agent payments. Agents are registered and verified before they can pay, and they pay with agentic tokens. Merchants can verify agents with Web Bot Auth.
 page_status: current
-last_verified: '2026-12-02'
+last_verified: '2026-12-17'
 kind: card-network-program
 operator: Mastercard
 agent_can: Pay with agentic tokens once registered and verified, including through a merchant's normal card checkout form
@@ -106,6 +106,7 @@ This is the first Agent Pay item on this wiki that involves a bank account rathe
 - Travelport, Booked AI and Basis Theory took part in the live flight purchase above.[^pm-17]
 - Antom, Ant International's merchant payment platform, took part in the coffee purchase and the Agent Pay for Machines pilot above.[^an-01]
 - AXS, a Singapore bill payment network, says Mastercard is working with it to bring agentic bill payment capabilities into Mastercard's ecosystem, and that Mastercard will show its AI agents connecting to the AXS MCP server at the Singapore FinTech Festival 2026.[^ax-01] See [Agent payments](../rails/agent-payments.md#can-an-agent-pay-bills).
+- Prava, a payments company for AI agents, said on 2026-12-15 that it has integrated Mastercard Agent Pay and [Verifiable Intent](../glossary.md#verifiable-intent), beginning in the United States. Companies building AI shopping, travel and concierge apps can use its API and SDK to let agents complete Mastercard payments for a user, with every purchase approved by the user and kept within limits the user sets, such as merchant, amount, frequency and duration. Prava says it is available now to eligible Prava customers in the U.S., subject to issuer participation and network availability. Pricing and which issuers take part are unknown.[^pr-01]
 
 ## Unknown
 
@@ -130,6 +131,7 @@ See the [side-by-side comparison](../analyses/visa-vs-mastercard-agent-payments.
 [^oa-01]: [Introducing ChatGPT Wallet](../sources/oa-01.md). OpenAI, official, retrieved 2026-11-15.
 [^rn-01]: [Rain Agent Vaults bring embedded payments to AI agents](../sources/rn-01.md). Rain, official, retrieved 2026-11-15.
 [^ax-01]: [AXS Pioneers Agentic Bill Payments in South-East Asia, Opening Its Bill Payment Network to AI-Powered Partners](../sources/ax-01.md). AXS, official, retrieved 2026-11-20.
+[^pr-01]: [Prava Integrates Mastercard Agent Pay and Verifiable Intent to Enable Trusted, User-Authorized Payments With AI Agents](../sources/pr-01.md). Prava (via EIN Presswire), official, retrieved 2026-12-17.
 
 ---
 

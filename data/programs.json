@@ -473,7 +473,7 @@
       "kind": "mandate-protocol",
       "page": "payments/ap2.md",
       "page_status": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-17",
       "summary": "An open protocol that records what a user authorized an agent to buy as signed mandates: a Checkout Mandate for the merchant, a Payment Mandate for payment.",
       "operator": "Google (reference code on GitHub)",
       "agent_can": "Carry signed proof of what the user authorized: a Checkout Mandate shared with the merchant and a Payment Mandate shared with the credential provider, the card networks and the payment processor",
@@ -539,6 +539,11 @@
           "id": "gg-05",
           "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
           "card": "sources/gg-05.md"
+        },
+        {
+          "id": "gg-06",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "card": "sources/gg-06.md"
         },
         {
           "id": "mn-01",
@@ -1139,7 +1144,7 @@
       "kind": "card-network-program",
       "page": "payments/mastercard-agent-pay.md",
       "page_status": "current",
-      "last_verified": "2026-12-02",
+      "last_verified": "2026-12-17",
       "summary": "Mastercard's program for agent payments. Agents are registered and verified before they can pay, and they pay with agentic tokens. Merchants can verify agents with Web Bot Auth.",
       "operator": "Mastercard",
       "agent_can": "Pay with agentic tokens once registered and verified, including through a merchant's normal card checkout form",
@@ -1251,6 +1256,11 @@
           "id": "pm-35",
           "url": "https://www.prnewswire.com/apac/news-releases/mastercard-and-krungthai-bank-expand-agentic-commerce-with-bank-account-payments-302952620.html",
           "card": "sources/pm-35.md"
+        },
+        {
+          "id": "pr-01",
+          "url": "https://www.einnews.com/pr_news/962588944/prava-integrates-mastercard-agent-pay-and-verifiable-intent-to-enable-trusted-user-authorized-payments-with-ai-agents",
+          "card": "sources/pr-01.md"
         },
         {
           "id": "rn-01",
@@ -2656,7 +2666,7 @@
       "kind": "personal-agent",
       "page": "personal-money/gemini-tasks.md",
       "page_status": "current",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-17",
       "summary": "Google's Tasks in Gemini can shop and check out with Google Pay, using the Agent Payments Protocol. You can set a hard spending cap, and it is designed to ask before buying, unless you set a routine action to Always allow.",
       "operator": "Google",
       "agent_can": "Shop and check out using Google Pay, with digital tokens on supported Mastercard and Visa cards. American Express is coming soon. Receipts and tracking land in Google Wallet",
@@ -2705,6 +2715,11 @@
           "id": "gg-05",
           "url": "https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/",
           "card": "sources/gg-05.md"
+        },
+        {
+          "id": "gg-06",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "card": "sources/gg-06.md"
         }
       ],
       "unknown_fields": [
@@ -3071,7 +3086,7 @@
       "kind": "personal-agent",
       "page": "personal-money/meta-muse.md",
       "page_status": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-17",
       "summary": "Meta's personal AI agent. Its finance features use Plaid so people can connect bank, card, investment and mortgage accounts for personalized money guidance.",
       "operator": "Meta",
       "agent_can": "Give personalized money guidance from accounts you connect through Plaid, such as balances, transactions, investment holdings and mortgage information. Separately, with your approval each time, buy online using Link by Stripe or a card saved in its Secure Credential Store. From 2026-11-24, shop Walmart through the Walmart Agent Gateway, shop Gopuff once you approve the order, and shop JD Sports in the UK. In the UK, from 2026-11-24, check out with Onelink built by Stripe or with Shop Pay at supported stores. In Germany, from 2026-12-07, pay with Link or with PayPal from a PayPal balance or a linked bank account",
@@ -3267,6 +3282,11 @@
           "card": "sources/pb-04.md"
         },
         {
+          "id": "qs-01",
+          "url": "https://www.qsrmagazine.com/news/sweetgreen-customers-can-now-order-through-muse/",
+          "card": "sources/qs-01.md"
+        },
+        {
           "id": "ra-01",
           "url": "https://radar.cloudflare.com/bfcm/2026",
           "card": "sources/ra-01.md"
@@ -3280,6 +3300,11 @@
           "id": "sp-04",
           "url": "https://x.com/ernietedeschi/status/2123852064027471901",
           "card": "sources/sp-04.md"
+        },
+        {
+          "id": "sw-01",
+          "url": "https://www.sweetgreen.com/landing/order-with-ai",
+          "card": "sources/sw-01.md"
         },
         {
           "id": "wm-01",
@@ -3563,14 +3588,14 @@
       "kind": "personal-agent",
       "page": "personal-money/perplexity-personal-cfo.md",
       "page_status": "current",
-      "last_verified": "2026-11-18",
-      "summary": "Perplexity lets people connect accounts through Plaid and ask about their own money, read-only. Plaid reports it in the US with Perplexity Computer and in 17 European countries as Personal CFO.",
+      "last_verified": "2026-12-17",
+      "summary": "Perplexity lets people connect accounts through Plaid and ask about their own money, read-only. Plaid reports it in the US with Perplexity Computer, in 17 European countries as Personal CFO, and, from 2026-12-15, in the UK.",
       "operator": "Perplexity",
       "agent_can": "According to Plaid, answer questions about spending, subscriptions and balances from accounts connected through Plaid, and build tools such as a budget tracker, net worth view or debt payoff plan. Plaid says access is read-only",
       "user_controls": "According to Plaid, you choose which accounts to share and access is read-only. In the EU, Plaid provides the connection as a regulated account information service through Plaid B.V.",
       "mcp_server": "unknown",
       "endpoint": "unknown",
-      "availability": "According to Plaid, US users can connect accounts through Plaid, and Pro and Max users get Perplexity Computer features, from 2026-04-09. Plaid says people in 17 European countries can use Personal CFO from 2026-11-12",
+      "availability": "According to Plaid, US users can connect accounts through Plaid, and Pro and Max users get Perplexity Computer features, from 2026-04-09. Plaid says people in 17 European countries can use Personal CFO from 2026-11-12, and said on 2026-12-15 that it is now also available in the UK",
       "notes": "",
       "field_sources": {
         "operator": [
@@ -3609,6 +3634,11 @@
             "id": "pb-13",
             "url": "https://plaid.com/en-eu/blog/perplexity-personal-cfo-europe/",
             "authority": "official"
+          },
+          {
+            "id": "pb-23",
+            "url": "https://plaid.com/blog/perplexity-personal-cfo-europe/",
+            "authority": "official"
           }
         ]
       },
@@ -3622,6 +3652,69 @@
           "id": "pb-13",
           "url": "https://plaid.com/en-eu/blog/perplexity-personal-cfo-europe/",
           "card": "sources/pb-13.md"
+        },
+        {
+          "id": "pb-23",
+          "url": "https://plaid.com/blog/perplexity-personal-cfo-europe/",
+          "card": "sources/pb-23.md"
+        }
+      ],
+      "unknown_fields": [
+        "mcp_server",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "pine-labs-staq-wallet",
+      "section": "personal-money",
+      "title": "Pine Labs Staq Wallet",
+      "kind": "payment-credential",
+      "page": "personal-money/pine-labs-staq-wallet.md",
+      "page_status": "current",
+      "last_verified": "2026-12-17",
+      "summary": "Pine Labs, an Indian payments company, announced a separate prepaid wallet that an AI agent can pay from. You set a limit for each agent, approve every payment in the app, and the agent gets a one-time credential for each purchase. Access is a waitlist.",
+      "operator": "Pine Labs",
+      "agent_can": "Pay at online stores across India from a separate prepaid wallet the customer funds, using a one-time payment credential for the exact checkout amount of each purchase, within the limit set for that agent. Every payment needs the customer's approval in the Staq Wallet app",
+      "user_controls": "The customer funds the wallet (top-up starts with UPI), connects each agent through a sign-in and consent flow, sets a spending limit and a time period for each agent, approves every payment in the app, sees each agent's payments, changes limits, and pauses or removes an agent",
+      "mcp_server": "unknown",
+      "endpoint": "unknown",
+      "availability": "Early access opens with a waitlist from 2026-12-15, in phases. Pine Labs says it is working with partners to bring the wallet to leading AI agents and platforms, starting in early 2027. Which agents will be supported is unknown",
+      "notes": "",
+      "field_sources": {
+        "operator": [
+          {
+            "id": "pl-01",
+            "url": "https://www.pinelabs.com/blog/introducing-pine-labs-staq-wallet-ai-agent-payments",
+            "authority": "official"
+          }
+        ],
+        "agent_can": [
+          {
+            "id": "pl-01",
+            "url": "https://www.pinelabs.com/blog/introducing-pine-labs-staq-wallet-ai-agent-payments",
+            "authority": "official"
+          }
+        ],
+        "user_controls": [
+          {
+            "id": "pl-01",
+            "url": "https://www.pinelabs.com/blog/introducing-pine-labs-staq-wallet-ai-agent-payments",
+            "authority": "official"
+          }
+        ],
+        "availability": [
+          {
+            "id": "pl-01",
+            "url": "https://www.pinelabs.com/blog/introducing-pine-labs-staq-wallet-ai-agent-payments",
+            "authority": "official"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "pl-01",
+          "url": "https://www.pinelabs.com/blog/introducing-pine-labs-staq-wallet-ai-agent-payments",
+          "card": "sources/pl-01.md"
         }
       ],
       "unknown_fields": [

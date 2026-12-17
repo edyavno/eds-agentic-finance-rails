@@ -3,7 +3,7 @@ type: analysis
 title: "Which brokers have an MCP server, and which let an AI agent paper trade?"
 summary: Eight brokers publish an official MCP server for AI agents. Alpaca and Kraken document paper trading for agents, Webull's local MCP defaults to a sandbox, and Public has no paper mode.
 page_status: current
-last_verified: '2026-12-15'
+last_verified: '2026-12-17'
 ---
 
 # Which brokers have an MCP server, and which let an AI agent paper trade?
@@ -66,7 +66,7 @@ Alpaca has a separate paper endpoint with a $100K simulated balance,[^al-01][^al
 
 ### Does Public have paper trading for AI agents?
 
-No. Public says all orders through its hosted MCP are live, with no paper trading mode.[^pu-06]
+No. Public says all orders through its hosted MCP are live, with no paper trading mode.[^pu-06] Public Pro, announced on 2026-12-15, is not live yet (waitlist now, first users in early 2027), and its release does not mention paper trading, so for Public Pro it is unknown.[^pu-19]
 
 ## Sources
 
@@ -92,6 +92,7 @@ No. Public says all orders through its hosted MCP are live, with no paper tradin
 [^bl-05]: [Schwab Announces Platform Enhancements Including MCP Server to Connect Clients’ AI Platforms With Their Schwab Accounts - Charles Schwab](../sources/bl-05.md). Charles Schwab, official, retrieved 2026-11-12.
 [^sf-01]: [Safra lets clients connect their AI agents to its trading platform](../sources/sf-01.md). Valor International, third-party, retrieved 2026-12-15.
 [^al-06]: [Live Trading Available On Grok Build: Your Alpaca Account in One Window](../sources/al-06.md). Alpaca, official, retrieved 2026-12-15.
+[^pu-19]: [Introducing Public Pro: the first AI-native active trading platform](../sources/pu-19.md). Public (via PR Newswire), official, retrieved 2026-12-17.
 
 ---
 

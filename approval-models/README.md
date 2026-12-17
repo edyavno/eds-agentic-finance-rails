@@ -3,7 +3,7 @@ type: approval-model
 title: Approval models
 summary: The five ways brokers decide who approves an agent's order, from a walled-off account to no broker-side approval at all.
 page_status: current
-last_verified: '2026-12-15'
+last_verified: '2026-12-17'
 ---
 
 # Approval models
@@ -346,6 +346,11 @@ December examples show how far apart the approaches are:
 - **A prepaid balance and caps.** The OneBank AI Card, a virtual prepaid card for AI agents in Japan, lets the agent spend only what the customer loaded, up to ¥100,000, and the customer can set caps per purchase, per day and per month. Smartbank warns that at shops where the final amount is settled later, a payment can rarely go past the balance or a cap.[^ob-01][^ob-02] See [OneBank AI Card](../personal-money/onebank-ai-card.md).
 - **Limits set at the bank.** Emirates NBD's Agentic Control Centre in the ENBD X app lets cardholders review and manage AI agents connected to their cards, set monthly spending and individual transaction limits, and monitor purchases made on their behalf.[^en-01] See [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-do-banks-offer-their-own-customers-for-ai-tools).
 - **Confirming trades in the bank's app (news report).** Valor International reports that with Safra's Agentic Trader in Brazil, no order is executed automatically and every transaction must be confirmed on internet banking or in the mobile app.[^sf-01] See [Safra](../providers/safra.md).
+- **Buying when a price hits.** Google says its new Gemini agent can monitor for deals and check out with Google Pay when a promo hits, and that you confirm important actions such as purchases with a quick voice or 1-tap approval. Purchase limits are unknown.[^gg-06] See [Tasks in Gemini](../personal-money/gemini-tasks.md#what-about-the-new-gemini-agent).
+- **A one-time credential and approval of every payment.** Pine Labs says that with Staq Wallet in India the agent gets a one-time credential for the exact amount of each purchase, which expires in minutes, within a limit set for that agent, and the customer approves every payment in the app. It is on a waitlist.[^pl-01] See [Pine Labs Staq Wallet](../personal-money/pine-labs-staq-wallet.md).
+- **Approvals within limits on Mastercard.** Prava says its API lets AI apps make Mastercard Agent Pay payments with every purchase approved by the user and kept within limits the user sets, including merchant, amount, frequency and duration.[^pr-01] See [Mastercard Agent Pay](../payments/mastercard-agent-pay.md#who-says-they-work-with-it).
+- **A saved approval with a limit and an end date.** MoneyHash says its Agentic Consent lets a customer approve a purchase once, for now or for later, set the spending limit and how long the approval lasts, and every payment is checked against it. It is in early access for selected enterprise merchants.[^mh-01] See [Merchants and outside agents](../payments/merchants-and-outside-agents.md#can-merchants-let-agents-check-out).
+- **The agent builds the order, the merchant keeps checkout.** At Sweetgreen, the assistant builds the order and the customer signs in, applies rewards and pays in Sweetgreen's own app or site.[^sw-01][^qs-01] See [Merchants and outside agents](../payments/merchants-and-outside-agents.md#can-merchants-let-agents-check-out).
 
 ## Sources
 
@@ -386,6 +391,12 @@ December examples show how far apart the approaches are:
 [^ob-02]: [AIに買い物を頼むときに使える「AIカード」が登場しました (OneBank notice: the AI Card)](../sources/ob-02.md). OneBank (Smartbank), official, retrieved 2026-12-15.
 [^en-01]: [Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys](../sources/en-01.md). Emirates NBD, official, retrieved 2026-12-15.
 [^sf-01]: [Safra lets clients connect their AI agents to its trading platform](../sources/sf-01.md). Valor International, third-party, retrieved 2026-12-15.
+[^gg-06]: [Meet the new Gemini agent, built to stay steps ahead](../sources/gg-06.md). Google (The Keyword), official, retrieved 2026-12-17.
+[^pl-01]: [Introducing Pine Labs Staq Wallet: Let AI agents pay, while you stay in control](../sources/pl-01.md). Pine Labs, official, retrieved 2026-12-17.
+[^pr-01]: [Prava Integrates Mastercard Agent Pay and Verifiable Intent to Enable Trusted, User-Authorized Payments With AI Agents](../sources/pr-01.md). Prava (via EIN Presswire), official, retrieved 2026-12-17.
+[^mh-01]: [MoneyHash Launches a-stream, the Infrastructure Connecting Businesses to Every AI Agent](../sources/mh-01.md). MoneyHash (via Newswire.com), official, retrieved 2026-12-17.
+[^sw-01]: [Order sweetgreen in ChatGPT, Claude, and Muse](../sources/sw-01.md). Sweetgreen, official, retrieved 2026-12-17.
+[^qs-01]: [Sweetgreen customers can now order through Muse](../sources/qs-01.md). QSR Magazine, third-party, retrieved 2026-12-17.
 
 ---
 

@@ -3,7 +3,7 @@ type: rail
 title: Local MCP servers and CLIs
 summary: Self-run MCP servers and CLIs authenticate with API keys you hold, so their guardrails are only as strong as your local setup.
 page_status: current
-last_verified: '2026-12-15'
+last_verified: '2026-12-17'
 ---
 
 # Local MCP servers and CLIs
@@ -25,6 +25,8 @@ A newsroom post describes real-time quotes, option chains with [Greeks](../gloss
 Some banks host the MCP connection themselves instead of a local server. LHV in Estonia lets customers connect Claude, ChatGPT or any MCP app to their accounts; the assistant prepares payments and orders for shares, bonds and cryptocurrencies, and the customer confirms each one in the LHV app.[^lh-01] See [LHV AI](../personal-money/lhv.md).
 
 Up, an Australian bank, launched Up MCP on 2026-11-30. It is an optional connection that lets customers link eligible accounts to ChatGPT or Claude; Up says it is read-only and "cannot transfer money, make payments, change account settings or take action on a customer's behalf", and access can be revoked at any time in the Up app.[^up-01] See [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-do-banks-offer-their-own-customers-for-ai-tools).
+
+BTG Pactual, a Brazilian bank, began a phased release on 2026-12-14 of a hosted MCP connection that lets clients link investment, business and bank accounts to ChatGPT, Claude and Grok. News reports say it only reads information and that the client must give express authorization and can revoke it at any time.[^bt-01][^bt-02] No BTG page was found. See [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-do-banks-offer-their-own-customers-for-ai-tools).
 
 Valor International reported on 2026-12-04 that Safra's brokerage in Brazil is launching Agentic Trader, which lets clients connect their own AI agent over MCP to check portfolios, balances and quotes and to start buy and sell orders on B3. Valor says every transaction must be confirmed on internet banking or in the mobile app. No Safra page was found.[^sf-01] See [Safra](../providers/safra.md).
 
@@ -50,6 +52,8 @@ Valor International reported on 2026-12-04 that Safra's brokerage in Brazil is l
 [^tt-02]: [Open API MCP Brings AI to Your tastytrade Account](../sources/tt-02.md). tastytrade, official, retrieved 2026-11-12.
 [^lh-01]: [LHV launches agentic payments and investing](../sources/lh-01.md). LHV, official, retrieved 2026-12-11.
 [^up-01]: [Introducing Up MCP, a new way to explore your money](../sources/up-01.md). Up, official, retrieved 2026-12-15.
+[^bt-01]: [BTG conecta contas ao ChatGPT e transforma o chatbot em “analista” da carteira (BTG connects accounts to ChatGPT and turns the chatbot into a portfolio “analyst”)](../sources/bt-01.md). Exame, third-party, retrieved 2026-12-17.
+[^bt-02]: [BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok (BTG Pactual launches integration of client accounts with ChatGPT, Claude and Grok)](../sources/bt-02.md). TI Inside, third-party, retrieved 2026-12-17.
 [^sf-01]: [Safra lets clients connect their AI agents to its trading platform](../sources/sf-01.md). Valor International, third-party, retrieved 2026-12-15.
 [^wb-04]: [GitHub - webull-inc/webull-openapi-skills · GitHub](../sources/wb-04.md). Webull (GitHub), official, retrieved 2026-11-12.
 [^tx-01]: [TermiX on X: "TermiX Security Update — Quant Services Paused"](../sources/tx-01.md). TermiX (@termix_ai on X), official, retrieved 2026-12-07.

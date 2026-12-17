@@ -75,6 +75,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Guides (Public.com API docs index)](pu-16.md) | Public.com API docs | official | 2026-11-19 |
 | [Public on X: "Update: AI Agents on Public can now trade 24/5."](pu-17.md) | Public (@public on X) | official | 2026-12-04 |
 | [24/5: The basics](pu-18.md) | Public.com Help Center | official | 2026-12-04 |
+| [Introducing Public Pro: the first AI-native active trading platform](pu-19.md) | Public (via PR Newswire) | official | 2026-12-17 |
 | [Onboarding an external agent \| Robinhood](rh-01.md) | Robinhood | official | 2026-11-19 |
 | [Robinhood MCP Server: What 73 Tools and an OAuth Handshake Look Like Up Close — DeskTested](rh-02.md) | DeskTested | third-party | 2026-11-12 |
 | [Trading with your agent \| Robinhood](rh-04.md) | Robinhood | official | 2026-12-07 |
@@ -193,6 +194,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [“쇼핑비서로 더 편하게” G마켓, 챗GPT 기반 AI에이전트 ‘Dots’ 쇼핑 서비스 제공 (Gmarket offers shopping with ChatGPT-based AI agent Dots)](gm-01.md) | Shinsegae Group Newsroom (Gmarket) | official | 2026-12-04 |
 | [Manage agentic checkout for ChatGPT](sh-01.md) | Shopify | official | 2026-11-30 |
 | [MONEI Checkout Is Now Ready for AI Shoppers](mn-01.md) | MONEI | official | 2026-12-15 |
+| [MoneyHash Launches a-stream, the Infrastructure Connecting Businesses to Every AI Agent](mh-01.md) | MoneyHash (via Newswire.com) | official | 2026-12-17 |
 | [Pay-per-call & agents](so-02.md) | Solana (developer documentation) | official | 2026-12-11 |
 | [pay.sh](pm-33.md) | pay.sh | official | 2026-11-23 |
 | [Solana Foundation Launches Pay.sh in Collaboration with Google Cloud](so-01.md) | Solana Foundation | official | 2026-11-23 |
@@ -210,6 +212,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Tobi Lütke on X: "Big Black Friday for Shopify merchants"](sh-02.md) | Tobi Lütke (@tobi on X), Shopify CEO | official | 2026-11-30 |
 | [Harley Finkelstein on X: "$7.6 billion on Black Friday"](sh-03.md) | Harley Finkelstein (@harleyf on X), Shopify president | official | 2026-11-30 |
 | [Shopify's president puts AI agent sales up 3.3x as Black Friday opens (PPC Land)](sh-04.md) | PPC Land | third-party | 2026-11-30 |
+| [Prava Integrates Mastercard Agent Pay and Verifiable Intent to Enable Trusted, User-Authorized Payments With AI Agents](pr-01.md) | Prava (via EIN Presswire) | official | 2026-12-17 |
 | [Rain Agent Vaults bring embedded payments to AI agents](rn-01.md) | Rain | official | 2026-11-15 |
 | [Rain Agent Vaults \| Embedded payments for AI agents](rn-02.md) | Rain | official | 2026-11-15 |
 | [Replit Agent can now buy for your business and help you reach customers](rp-01.md) | Replit | official | 2026-11-20 |
@@ -225,6 +228,9 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [How Stripe is designing Checkout for AI agents](sp-10.md) | Stripe (stripe.dev blog) | official | 2026-12-09 |
 | [Use WebMCP to complete Stripe payments in a browser - Stripe Documentation](sp-11.md) | Stripe Docs | official | 2026-12-09 |
 | [Launch and grow your business faster with Stripe in Claude Duet](sp-12.md) | Stripe | official | 2026-12-11 |
+| [Sweetgreen Turns a Lunch Prompt Into an Order](py-01.md) | PYMNTS | third-party | 2026-12-17 |
+| [Sweetgreen customers can now order through Muse](qs-01.md) | QSR Magazine | third-party | 2026-12-17 |
+| [Order sweetgreen in ChatGPT, Claude, and Muse](sw-01.md) | Sweetgreen | official | 2026-12-17 |
 | [Supercharged Sandbox](fc-03.md) | Financial Conduct Authority | official | 2026-11-30 |
 | [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](tl-01.md) | TrueLayer | official | 2026-11-30 |
 | [UCP checkout expands across Google and more platforms](gg-05.md) | Google (The Keyword) | official | 2026-12-11 |
@@ -251,6 +257,9 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | Source card | Publisher | Official or third-party | Retrieved |
 |---|---|---|---|
 | [Speech by Governor Barr: Some Potential Financial Stability Implications of Artificial Intelligence](fr-01.md) | Board of Governors of the Federal Reserve System | official | 2026-11-23 |
+| [BTG conecta contas ao ChatGPT e transforma o chatbot em “analista” da carteira (BTG connects accounts to ChatGPT and turns the chatbot into a portfolio “analyst”)](bt-01.md) | Exame | third-party | 2026-12-17 |
+| [BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok (BTG Pactual launches integration of client accounts with ChatGPT, Claude and Grok)](bt-02.md) | TI Inside | third-party | 2026-12-17 |
+| [BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok (Valor Econômico)](bt-03.md) | Valor Econômico | third-party | 2026-12-17 |
 | [Finances in ChatGPT (OpenAI Help Center)](oa-05.md) | OpenAI | official | 2026-11-18 |
 | [A new personal finance experience in ChatGPT (OpenAI)](oa-06.md) | OpenAI | official | 2026-11-18 |
 | [ChatGPT personal finance experience, powered by Plaid](pb-11.md) | Plaid | official | 2026-11-18 |
@@ -261,6 +270,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Introducing Personal Finance in Claude](cl-02.md) | Anthropic | official | 2026-11-18 |
 | [Plaid powers financial insights in Claude](pb-10.md) | Plaid | official | 2026-11-18 |
 | [Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys](en-01.md) | Emirates NBD | official | 2026-12-15 |
+| [Meet the new Gemini agent, built to stay steps ahead](gg-06.md) | Google (The Keyword) | official | 2026-12-17 |
 | [Connect Google Wallet to Gemini for personal finance insights](gg-01.md) | Google | official | 2026-11-18 |
 | [Get info & personalized insights from Google Wallet with Gemini Apps](gg-02.md) | Google Gemini Apps Help | official | 2026-11-18 |
 | [Plaid is powering personalized financial insights with Google Wallet in the Gemini app](pb-08.md) | Plaid | official | 2026-11-18 |
@@ -297,6 +307,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [GitHub - consumer-reports-innovation-lab/payment-choice-framework](cr-02.md) | Consumer Reports Innovation Lab (GitHub), with Affirm | official | 2026-11-23 |
 | [Plaid and Perplexity expand integration to power personalized financial insights](pb-12.md) | Plaid | official | 2026-11-18 |
 | [Perplexity brings Personal CFO to Europe with Plaid](pb-13.md) | Plaid | official | 2026-11-18 |
+| [Perplexity’s Personal CFO comes to the UK and Europe](pb-23.md) | Plaid | official | 2026-12-17 |
+| [Introducing Pine Labs Staq Wallet: Let AI agents pay, while you stay in control](pl-01.md) | Pine Labs | official | 2026-12-17 |
 | [Resources - MCP Server \| Plaid Docs](pb-02.md) | Plaid Docs | official | 2026-11-12 |
 | [Introducing Agent Detection: building trust in the age of agentic finance](pb-06.md) | Plaid | official | 2026-11-18 |
 | [Link overview (Plaid Docs)](pb-14.md) | Plaid Docs | official | 2026-11-18 |
@@ -375,6 +387,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents (The Information)](bl-14.md) | The Information | third-party | 2026-12-09 |
 | [Digital Services Agreement (J.P. Morgan Chase)](jp-02.md) | JPMorgan Chase | official | 2026-11-20 |
 | [AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth](mb-01.md) | CNBC | third-party | 2026-12-15 |
+| [OpenAI Says Fewer Websites Are Blocking ChatGPT AI Agents (Bloomberg, as published by Deccan Chronicle)](bg-01.md) | Bloomberg (via Deccan Chronicle) | third-party | 2026-12-17 |
+| [OpenAI Gets More Websites to Permit AI Agent Access](py-02.md) | PYMNTS | third-party | 2026-12-17 |
 | [Terms & Conditions : Target](tg-01.md) | Target | official | 2026-11-18 |
 | [Contract of Carriage Document \| United Airlines](ua-01.md) | United Airlines | official | 2026-11-15 |
 | [Unauthorized third-party AI agents or assistants \| United Airlines](ua-02.md) | United Airlines | official | 2026-11-15 |

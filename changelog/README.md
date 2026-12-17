@@ -14,14 +14,15 @@ Every update to the wiki, newest first.
 | Measure | Count |
 |---|---|
 | Brokers | 9 |
-| Payment and money programs | 38 |
-| Source cards | 363 |
-| Official sources | 316 |
+| Payment and money programs | 39 |
+| Source cards | 377 |
+| Official sources | 323 |
 | Broker fields still unknown | 31 of 108 |
-| Latest broker check | 2026-12-15 |
+| Latest broker check | 2026-12-17 |
 
 ## Updates
 
+- [What changed: 2026-12-17](2026-12-17.md): A new page on Pine Labs Staq Wallet in India, plus updates on the new Gemini agent, Public Pro, Prava with Mastercard Agent Pay, MoneyHash, BTG Pactual's read-only MCP in Brazil, Sweetgreen ordering and OpenAI's report on website blocking.
 - [What changed: 2026-12-15](2026-12-15.md): A new answer on which brokers have an MCP server and which let an AI agent paper trade, a clearer Visa Intelligent Commerce title and description, and a dated list of merchants that news reports say block AI shopping agents.
 - [What changed: 2026-12-14](2026-12-14.md): OneBank's prepaid card for AI agents in Japan, Up's read-only MCP in Australia, FINRA's 2027 AI section, MONEI's agent checkout, x402's clearing scheme, Safra's Agentic Trader, Emirates NBD's agent controls and Starling's agentic payments reported live.
 - [What changed: 2026-12-11](2026-12-11.md): Claude Duet leaves research preview with Stripe tools for businesses, LHV's assistant payments and investing, Wells Fargo's AI agent terms, AgentCore checkout, Google UCP checkout, a Know Your Agent pilot, ESMA's 2027 AI review, MPP compared with x402, SukuPay remittances and a House letter to FSOC.

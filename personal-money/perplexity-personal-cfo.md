@@ -2,16 +2,16 @@
 type: personal-money
 id: perplexity-personal-cfo
 title: Perplexity Personal CFO
-summary: Perplexity lets people connect accounts through Plaid and ask about their own money, read-only. Plaid reports it in the US with Perplexity Computer and in 17 European countries as Personal CFO.
+summary: Perplexity lets people connect accounts through Plaid and ask about their own money, read-only. Plaid reports it in the US with Perplexity Computer, in 17 European countries as Personal CFO, and, from 2026-12-15, in the UK.
 page_status: current
-last_verified: '2026-11-18'
+last_verified: '2026-12-17'
 kind: personal-agent
 operator: Perplexity
 agent_can: According to Plaid, answer questions about spending, subscriptions and balances from accounts connected through Plaid, and build tools such as a budget tracker, net worth view or debt payoff plan. Plaid says access is read-only
 user_controls: According to Plaid, you choose which accounts to share and access is read-only. In the EU, Plaid provides the connection as a regulated account information service through Plaid B.V.
 mcp_server: unknown
 endpoint: unknown
-availability: According to Plaid, US users can connect accounts through Plaid, and Pro and Max users get Perplexity Computer features, from 2026-04-09. Plaid says people in 17 European countries can use Personal CFO from 2026-11-12
+availability: According to Plaid, US users can connect accounts through Plaid, and Pro and Max users get Perplexity Computer features, from 2026-04-09. Plaid says people in 17 European countries can use Personal CFO from 2026-11-12, and said on 2026-12-15 that it is now also available in the UK
 field_sources:
   operator:
   - pb-13
@@ -23,6 +23,7 @@ field_sources:
   availability:
   - pb-12
   - pb-13
+  - pb-23
 ---
 
 # Perplexity Personal CFO
@@ -35,6 +36,7 @@ Perplexity lets people connect bank and other accounts through Plaid and ask que
 
 - **In the US.** Plaid says it expanded its Perplexity integration on 2026-04-09 so users can connect more account types beyond investments. It says Perplexity Computer Pro and Max users can link credit cards, connect mortgages, auto loans and student loans, and combine accounts for a net worth view. Plaid says Perplexity then builds tools such as a net worth calculator, budget tracker and debt payoff planner.[^pb-12]
 - **In Europe.** Plaid says that from 2026-11-12 people in 17 European countries, including France, Germany, Spain, Italy, Ireland, Poland and the Netherlands, can ask Perplexity questions based on their own bank account data through Personal CFO, with Plaid powering the connection.[^pb-13]
+- **In the UK.** On 2026-12-15 Plaid said Personal CFO is now available in the UK, joining the 17 European countries where it launched in November. Plaid says access is read-only and people choose which accounts to share. In the UK it says the connection is provided through Plaid Financial Ltd., an account information service authorised by the FCA.[^pb-23]
 - **Aggregator.** Plaid is a [data aggregator](../glossary.md#data-aggregator). See [Plaid](plaid.md).
 
 ## What do you control?
@@ -54,6 +56,7 @@ All pages: [Personal money agents](README.md).
 
 [^pb-12]: [Plaid and Perplexity expand integration to power personalized financial insights](../sources/pb-12.md). Plaid, official, retrieved 2026-11-18.
 [^pb-13]: [Perplexity brings Personal CFO to Europe with Plaid](../sources/pb-13.md). Plaid, official, retrieved 2026-11-18.
+[^pb-23]: [Perplexity’s Personal CFO comes to the UK and Europe](../sources/pb-23.md). Plaid, official, retrieved 2026-12-17.
 
 ---
 

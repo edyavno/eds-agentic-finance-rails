@@ -3,7 +3,7 @@ type: guide
 title: Glossary
 summary: Short, plain-English definitions of recurring terms in this wiki, including MCP, OAuth, paper trading, payment tokens, open banking, and related agent-finance vocabulary.
 page_status: current
-last_verified: '2026-12-11'
+last_verified: '2026-12-17'
 ---
 
 # Glossary
@@ -403,6 +403,10 @@ A Visa protocol that lets a merchant check an agent's identity using HTTP Messag
 ## UAT
 
 User acceptance testing. A test environment used to try a system before using the live one. See also [sandbox](#sandbox).
+
+## UPI
+
+India's real-time payment system for sending money between bank accounts, used from phone apps.
 
 ## Variable recurring payments (VRP)
 

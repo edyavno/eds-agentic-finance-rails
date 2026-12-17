@@ -4,7 +4,7 @@ id: meta-muse
 title: Meta Muse
 summary: Meta's personal AI agent. Its finance features use Plaid so people can connect bank, card, investment and mortgage accounts for personalized money guidance.
 page_status: current
-last_verified: '2026-12-15'
+last_verified: '2026-12-17'
 kind: personal-agent
 operator: Meta
 agent_can: Give personalized money guidance from accounts you connect through Plaid, such as balances, transactions, investment holdings and mortgage information. Separately, with your approval each time, buy online using Link by Stripe or a card saved in its Secure Credential Store. From 2026-11-24, shop Walmart through the Walmart Agent Gateway, shop Gopuff once you approve the order, and shop JD Sports in the UK. In the UK, from 2026-11-24, check out with Onelink built by Stripe or with Shop Pay at supported stores. In Germany, from 2026-12-07, pay with Link or with PayPal from a PayPal balance or a linked bank account
@@ -69,6 +69,7 @@ The points above are about reading account data. This section is about paying a 
 - **Walmart.** From 2026-11-24, customers can shop Walmart through Muse via the [Walmart Agent Gateway](../glossary.md#agent-gateway-walmart). Muse passes the shopping list, and you set up an [Agent Profile](../glossary.md#agent-profile) the first time you add an item to your cart, inside your Walmart account, including a spending limit. You can set spending limits, approve purchases and check which purchases were made by the agent. Checkout uses a card saved in the Walmart account, and Walmart's return policy still applies.[^wm-01]
 - Walmart's 2026-10-21 announcement of the Agent Gateway said customers must approve agent purchases by default, that Walmart may require additional approvals even for purchases within the spending limit, that you can delete an Agent Profile at any time, and that agents do not receive payment-card information and cannot add or change a customer's payment methods. Those are the published control rules from October. The 2026-11-24 article is the source for Muse being live.[^wm-02][^wm-01]
 - **Gopuff.** Gopuff said on 2026-11-24 that Muse can find items at the nearest Gopuff, build an order, and check out once you approve. Before anything is purchased, Muse shows what is in stock and when it will arrive, then asks for approval.[^gp-01]
+- **Sweetgreen.** QSR Magazine reported on 2026-12-15 that Sweetgreen customers can now order through Muse, for pickup and first-party delivery orders at all Sweetgreen restaurants. Each order arrives as a link to Sweetgreen's online ordering, where the customer reviews the bag, applies loyalty rewards and checks out with saved payment methods.[^qs-01] Sweetgreen's own page lists Muse alongside ChatGPT and Claude, and says the customer finishes at Sweetgreen.[^sw-01] See [Merchants and outside agents](../payments/merchants-and-outside-agents.md#can-merchants-let-agents-check-out).
 - **JD Sports.** JD Sports Fashion plc said on 2026-11-24 that it is a UK launch connector partner for Muse. Through the connector, customers can discover, compare and purchase JD products in Muse. JD says users are in full control, with Muse checking before it spends, sends or shares. It says Muse is available to anyone aged 18 and over in the UK from that day on iOS, Android and muse.ai, and is coming to Meta's AI glasses in the months ahead.[^jd-01]
 - **UK launch.** Meta says Muse is available to anyone aged 18 and over in the UK from 2026-11-24 on iOS, Android, muse.ai and WhatsApp, and is coming to Meta's AI glasses in the months ahead. It is free to use for most of what people need, with subscription plans for those who want to do more. Meta names UK partners including Marks & Spencer, Debenhams Group, ASOS, Currys, easyJet and Jet2, and says Muse asks for your go-ahead before important actions such as making a purchase.[^mm-04]
 
@@ -115,6 +116,8 @@ All pages: [Personal money agents](README.md).
 [^wm-01]: [Walmart’s Black Friday Deals Continue. Meta’s Muse Can Now Shop Them, Too.](../sources/wm-01.md). Walmart, official, retrieved 2026-11-25.
 [^wm-02]: [Making It Possible for Agents to Shop on Behalf of Customers](../sources/wm-02.md). Walmart, official, retrieved 2026-11-25.
 [^gp-01]: [Now Muse Can Do the Grocery Run, With Gopuff Delivering in Minutes](../sources/gp-01.md). Gopuff, official, retrieved 2026-11-25.
+[^qs-01]: [Sweetgreen customers can now order through Muse](../sources/qs-01.md). QSR Magazine, third-party, retrieved 2026-12-17.
+[^sw-01]: [Order sweetgreen in ChatGPT, Claude, and Muse](../sources/sw-01.md). Sweetgreen, official, retrieved 2026-12-17.
 [^jd-01]: [JD partners with Meta as it launches Muse in UK](../sources/jd-01.md). JD Sports Fashion plc, official, retrieved 2026-11-25.
 [^mm-03]: [Introducing Muse (Meta newsroom)](../sources/mm-03.md). Meta, official, retrieved 2026-11-18.
 [^mm-02]: [How Muse works with Connectors (Meta Help Center)](../sources/mm-02.md). Meta, official, retrieved 2026-11-18.

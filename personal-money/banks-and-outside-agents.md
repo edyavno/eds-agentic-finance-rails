@@ -3,7 +3,7 @@ type: personal-money
 title: Banks and outside agents
 summary: What news reports say about big US banks blocking or limiting outside AI agents, including Chase's block on agents shopping with a card number, the read-only middle ground, and the US data-rights rule in the background.
 page_status: current
-last_verified: '2026-12-15'
+last_verified: '2026-12-17'
 ---
 
 # Banks and outside agents
@@ -104,6 +104,13 @@ Some banks now offer their own way for customers to connect AI tools, or to cont
 - **Payment passkeys.** Emirates NBD is also introducing [payment passkeys](../glossary.md#passkey), which combine payment tokenisation with device biometrics such as fingerprint and facial recognition, in place of passwords and one-time passcodes. It says it is the first bank in the region to let customers create both Visa and Mastercard payment passkeys for their credit cards.[^en-01]
 - Which AI agents can be connected, and whether each agent purchase needs the cardholder's approval, are unknown.
 
+**BTG Pactual (Brazil), MCP connection to ChatGPT, Claude and Grok.** On 2026-12-14 news reports said BTG Pactual began a phased release of an [MCP](../glossary.md#mcp) connection that lets clients in its Investimentos (investments), Empresas (business) and Banking segments connect their accounts to ChatGPT, Claude and Grok.[^bt-01][^bt-02][^bt-03] The wiki found no page from BTG itself, so this section rests on three news reports in Portuguese.
+
+- **Read-only.** The reports say the connector only reads information. It does not make payments, transfers, investments or redemptions, and Exame adds that the assistant can at most simulate a scenario.[^bt-01][^bt-02]
+- **Permission and revoking.** The reports say the connection is made only with the client's express authorization, through secure authentication at BTG Pactual. Using an AI platform does not turn sharing on, and the client can see active connections and revoke them at any time.[^bt-01][^bt-02]
+- **Rollout.** It is being released to clients in phases.[^bt-01][^bt-03]
+- BTG's own terms, the dates for each client group, and any fees are unknown.
+
 ## Why banks say they are worried
 
 - Banks are finding unvetted agents inside customer accounts. These usually log in with the customer's permission and password, which most banks' rules forbid. Some agents appear to act on their own, beyond the user's instructions.[^bl-02]
@@ -178,6 +185,9 @@ All pages: [Personal money agents](README.md).
 [^gc-02]: [What we learned building the UK’s first agentic bank payment](../sources/gc-02.md). GoCardless, official, retrieved 2026-11-27.
 [^gc-03]: [How we collected the UK’s first agentic account-to-account payment with Trussell](../sources/gc-03.md). GoCardless, official, retrieved 2026-11-27.
 [^up-02]: [Up MCP: Connecting your Up data to AI tools](../sources/up-02.md). Up (blog), official, retrieved 2026-12-15.
+[^bt-01]: [BTG conecta contas ao ChatGPT e transforma o chatbot em “analista” da carteira (BTG connects accounts to ChatGPT and turns the chatbot into a portfolio “analyst”)](../sources/bt-01.md). Exame, third-party, retrieved 2026-12-17.
+[^bt-02]: [BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok (BTG Pactual launches integration of client accounts with ChatGPT, Claude and Grok)](../sources/bt-02.md). TI Inside, third-party, retrieved 2026-12-17.
+[^bt-03]: [BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok (Valor Econômico)](../sources/bt-03.md). Valor Econômico, third-party, retrieved 2026-12-17.
 [^pb-06]: [Introducing Agent Detection: building trust in the age of agentic finance](../sources/pb-06.md). Plaid, official, retrieved 2026-11-18.
 [^jp-01]: [JPMorganChase and Plaid announce an extension to their data access agreement](../sources/jp-01.md). JPMorganChase, official, retrieved 2026-11-18.
 [^oa-02]: [Making purchases with ChatGPT Wallet](../sources/oa-02.md). OpenAI Help Center, official, retrieved 2026-11-19.

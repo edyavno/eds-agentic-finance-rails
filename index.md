@@ -84,7 +84,8 @@ Every page in the wiki, generated from page headers.
 - [Nous](personal-money/nous.md) (current): A UK household AI agent that tracks bills and subscriptions, switches providers and cancels services for you. You choose how much it decides on its own. It reads bank data through an FCA-regulated open banking provider but cannot move money.
 - [OneBank AI Card](personal-money/onebank-ai-card.md) (current): OneBank, a Japanese wallet app, offers a virtual Visa prepaid card just for AI agents. You load up to ¥100,000, can cap spending per purchase, day and month, and get a push alert on every payment. Smartbank says its tests confirmed it works with Muse, Grok Bot and Instinct.
 - [OpenAI dots](personal-money/openai-dots.md) (current): OpenAI's dots are always-on agents with their own cloud computer, now on ChatGPT Plus, Pro and Business plans worldwide. They can buy with a card saved on a merchant site, or with ChatGPT Wallet, after approval. Whether a dot can read your Finances data is unknown.
-- [Perplexity Personal CFO](personal-money/perplexity-personal-cfo.md) (current): Perplexity lets people connect accounts through Plaid and ask about their own money, read-only. Plaid reports it in the US with Perplexity Computer and in 17 European countries as Personal CFO.
+- [Perplexity Personal CFO](personal-money/perplexity-personal-cfo.md) (current): Perplexity lets people connect accounts through Plaid and ask about their own money, read-only. Plaid reports it in the US with Perplexity Computer, in 17 European countries as Personal CFO, and, from 2026-12-15, in the UK.
+- [Pine Labs Staq Wallet](personal-money/pine-labs-staq-wallet.md) (current): Pine Labs, an Indian payments company, announced a separate prepaid wallet that an AI agent can pay from. You set a limit for each agent, approve every payment in the app, and the agent gets a one-time credential for each purchase. Access is a waitlist.
 - [Plaid MCP servers](personal-money/plaid.md) (current): Plaid's MCP servers are developer tools: a hosted Dashboard MCP for diagnostics and a local sandbox MCP. They do not give agents access to users' accounts.
 - [Starling Assistant](personal-money/starling-assistant.md) (current): Starling Bank's in-app AI assistant sets up payments from voice or text, and the customer approves each one with a tap. The Paypers reported on 2026-12-09 that agentic payments are now available in the app.
 - [SukuPay](personal-money/sukupay.md) (current): SukuPay says its AI agent sends money from the US to Colombia from a single message in WhatsApp, Messenger, Telegram, ChatGPT or Claude, running on Stripe and settling in a stablecoin. Fees, limits and approval steps are unknown.
@@ -133,6 +134,7 @@ Every page in the wiki, generated from page headers.
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-12-17](changelog/2026-12-17.md) (current): A new page on Pine Labs Staq Wallet in India, plus updates on the new Gemini agent, Public Pro, Prava with Mastercard Agent Pay, MoneyHash, BTG Pactual's read-only MCP in Brazil, Sweetgreen ordering and OpenAI's report on website blocking.
 - [What changed: 2026-12-15](changelog/2026-12-15.md) (current): A new answer on which brokers have an MCP server and which let an AI agent paper trade, a clearer Visa Intelligent Commerce title and description, and a dated list of merchants that news reports say block AI shopping agents.
 - [What changed: 2026-12-14](changelog/2026-12-14.md) (current): OneBank's prepaid card for AI agents in Japan, Up's read-only MCP in Australia, FINRA's 2027 AI section, MONEI's agent checkout, x402's clearing scheme, Safra's Agentic Trader, Emirates NBD's agent controls and Starling's agentic payments reported live.
 - [What changed: 2026-12-11](changelog/2026-12-11.md) (current): Claude Duet leaves research preview with Stripe tools for businesses, LHV's assistant payments and investing, Wells Fargo's AI agent terms, AgentCore checkout, Google UCP checkout, a Know Your Agent pilot, ESMA's 2027 AI review, MPP compared with x402, SukuPay remittances and a House letter to FSOC.
@@ -166,7 +168,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (363)
+## Sources (377)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -210,6 +212,7 @@ Every page in the wiki, generated from page headers.
 | [aw-06](sources/aw-06.md): AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay | AgentCore payments | Amazon Web Services (AWS Machine Learning Blog) | official | 2026-12-11 |
 | [ax-01](sources/ax-01.md): AXS Pioneers Agentic Bill Payments in South-East Asia, Opening Its Bill Payment Network to AI-Powered Partners | AXS agentic bill payments | AXS | official | 2026-11-20 |
 | [bb-01](sources/bb-01.md): Agentic payments: when payments learn to think | Agentic payments | Deutsche Bundesbank | official | 2026-11-29 |
+| [bg-01](sources/bg-01.md): OpenAI Says Fewer Websites Are Blocking ChatGPT AI Agents (Bloomberg, as published by Deccan Chronicle) | OpenAI agents and website blocking | Bloomberg (via Deccan Chronicle) | third-party | 2026-12-17 |
 | [bk-01](sources/bk-01.md): Booking.com: Terms and Conditions (Customer terms of service) | Booking.com | Booking.com | official | 2026-11-18 |
 | [bl-01](sources/bl-01.md): JPMorgan blocks outside AI agents like Muse, Instinct from account access | JPMorgan Chase | CNBC | third-party | 2026-11-12 |
 | [bl-02](sources/bl-02.md): Scoop: Unvetted AI agents are accessing U.S. bank accounts | Banks (JPM, MS, BofA, Citi, Wells) | Axios | third-party | 2026-11-12 |
@@ -226,6 +229,9 @@ Every page in the wiki, generated from page headers.
 | [bl-14](sources/bl-14.md): JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents (The Information) | JPMorgan Chase | The Information | third-party | 2026-12-09 |
 | [bl-15](sources/bl-15.md): US banks face pushback on efforts to shift liability for AI agents to consumers | Bank AI agent terms | Reuters (republished by Kitco) | third-party | 2026-12-11 |
 | [bn-01](sources/bn-01.md): BNY and Microsoft Complete First Agentic Negotiation of a U.S. Treasury Trade | BNY and Microsoft Treasury bill negotiation | BNY | official | 2026-11-20 |
+| [bt-01](sources/bt-01.md): BTG conecta contas ao ChatGPT e transforma o chatbot em “analista” da carteira (BTG connects accounts to ChatGPT and turns the chatbot into a portfolio “analyst”) | BTG Pactual | Exame | third-party | 2026-12-17 |
+| [bt-02](sources/bt-02.md): BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok (BTG Pactual launches integration of client accounts with ChatGPT, Claude and Grok) | BTG Pactual | TI Inside | third-party | 2026-12-17 |
+| [bt-03](sources/bt-03.md): BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok (Valor Econômico) | BTG Pactual | Valor Econômico | third-party | 2026-12-17 |
 | [cb-01](sources/cb-01.md): Coinbase MCP - Coinbase Developer Documentation | Coinbase | Coinbase Developer Platform | official | 2026-11-12 |
 | [cb-03](sources/cb-03.md): Coinbase for Agents setup skill (skill.md) | Coinbase | Coinbase Developer Platform | official | 2026-11-12 |
 | [cb-04](sources/cb-04.md): Coinbase for Agents MCP: OAuth protected-resource metadata | Coinbase | Coinbase (endpoint metadata) | official | 2026-11-12 |
@@ -287,6 +293,7 @@ Every page in the wiki, generated from page headers.
 | [gg-03](sources/gg-03.md): A more tailored Google Search that’s uniquely yours | Gemini with Google Wallet | Google | official | 2026-11-25 |
 | [gg-04](sources/gg-04.md): Put Gemini to work for you | Tasks in Gemini | Google | official | 2026-11-27 |
 | [gg-05](sources/gg-05.md): UCP checkout expands across Google and more platforms | Universal Commerce Protocol | Google (The Keyword) | official | 2026-12-11 |
+| [gg-06](sources/gg-06.md): Meet the new Gemini agent, built to stay steps ahead | Gemini agent | Google (The Keyword) | official | 2026-12-17 |
 | [gm-01](sources/gm-01.md): “쇼핑비서로 더 편하게” G마켓, 챗GPT 기반 AI에이전트 ‘Dots’ 쇼핑 서비스 제공 (Gmarket offers shopping with ChatGPT-based AI agent Dots) | Merchant agent policies | Shinsegae Group Newsroom (Gmarket) | official | 2026-12-04 |
 | [gp-01](sources/gp-01.md): Now Muse Can Do the Grocery Run, With Gopuff Delivering in Minutes | Meta Muse | Gopuff | official | 2026-11-25 |
 | [hf-01](sources/hf-01.md): Ranking Member Maxine Waters and Congresswoman Brittany Pettersen Urge Immediate FSOC Action Amid Growing AI Threats to Americans’ Financial Accounts and U.S. Financial Stability | FSOC and AI | House Financial Services Committee Democrats | official | 2026-12-11 |
@@ -326,6 +333,7 @@ Every page in the wiki, generated from page headers.
 | [mb-01](sources/mb-01.md): AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth | Merchants and AI shopping agents | CNBC | third-party | 2026-12-15 |
 | [mb-02](sources/mb-02.md): Not so fast, bot: Companies are banning AI agents. Here's the list. | Companies banning or restricting AI agents | Business Insider | third-party | 2026-12-15 |
 | [md-01](sources/md-01.md): 402 Payment Required | HTTP 402 | MDN (Mozilla) | third-party | 2026-12-06 |
+| [mh-01](sources/mh-01.md): MoneyHash Launches a-stream, the Infrastructure Connecting Businesses to Every AI Agent | MoneyHash a-stream | MoneyHash (via Newswire.com) | official | 2026-12-17 |
 | [mi-01](sources/mi-01.md): Trusted intelligence in banking, insurance, and capital markets: Six firms show how | BNY and Microsoft Treasury bill negotiation | Microsoft (Microsoft Cloud Blog) | official | 2026-11-20 |
 | [mi-02](sources/mi-02.md): Microsoft Ignite 2026: Empowering human ambition, intelligence and trust | BNY and Microsoft Treasury bill negotiation | Microsoft (Microsoft Source) | official | 2026-11-20 |
 | [mm-01](sources/mm-01.md): How Muse works with payments (Meta Help Center) | Meta Muse | Meta | official | 2026-11-18 |
@@ -384,6 +392,8 @@ Every page in the wiki, generated from page headers.
 | [pb-20](sources/pb-20.md): Announcing Plaid Portal: An ongoing commitment to data privacy | Plaid | Plaid | official | 2026-11-18 |
 | [pb-21](sources/pb-21.md): Can I remove app access or delete my data from Plaid? (Plaid Consumer Help Center) | Plaid | Plaid Consumer Help Center | official | 2026-11-18 |
 | [pb-22](sources/pb-22.md): Product Updates: August 2026 (Plaid) | Plaid | Plaid | official | 2026-11-18 |
+| [pb-23](sources/pb-23.md): Perplexity’s Personal CFO comes to the UK and Europe | Perplexity Personal CFO | Plaid | official | 2026-12-17 |
+| [pl-01](sources/pl-01.md): Introducing Pine Labs Staq Wallet: Let AI agents pay, while you stay in control | Pine Labs Staq Wallet | Pine Labs | official | 2026-12-17 |
 | [pm-01](sources/pm-01.md): Visa Developer Center | Visa Intelligent Commerce | Visa Developer | official | 2026-11-12 |
 | [pm-02](sources/pm-02.md): MCP docs \| Visa Developer | Visa Intelligent Commerce | Visa Developer | official | 2026-11-12 |
 | [pm-03](sources/pm-03.md): GitHub - visa/trusted-agent-protocol: Establishing a universal standard of trust between AI agents and merchants for the next phase of agentic commerc | Visa Trusted Agent Protocol | Visa (GitHub) | official | 2026-11-12 |
@@ -419,6 +429,7 @@ Every page in the wiki, generated from page headers.
 | [pm-33](sources/pm-33.md): pay.sh | pay.sh | pay.sh | official | 2026-11-23 |
 | [pm-34](sources/pm-34.md): PayPal Agentic Commerce Merchant Virtual Card Terms | PayPal | PayPal | official | 2026-11-25 |
 | [pm-35](sources/pm-35.md): Mastercard and Krungthai Bank expand agentic commerce with bank account payments | Mastercard Agent Pay | Mastercard (via PR Newswire) | official | 2026-12-02 |
+| [pr-01](sources/pr-01.md): Prava Integrates Mastercard Agent Pay and Verifiable Intent to Enable Trusted, User-Authorized Payments With AI Agents | Prava | Prava (via EIN Presswire) | official | 2026-12-17 |
 | [pu-01](sources/pu-01.md): Public MCP Server for trading on AI platforms | Public | Public.com | official | 2026-11-19 |
 | [pu-02](sources/pu-02.md): Connect the Public Hosted MCP Server to Claude, ChatGPT, Codex, Muse, Perplexity, and Grok \| AI Trading Setup | Public | Public.com API docs | official | 2026-11-19 |
 | [pu-03](sources/pu-03.md): Public Trading API Changelog \| Latest Updates & Release Notes | Public | Public.com API docs | official | 2026-11-12 |
@@ -437,9 +448,13 @@ Every page in the wiki, generated from page headers.
 | [pu-16](sources/pu-16.md): Guides (Public.com API docs index) | Public | Public.com API docs | official | 2026-11-19 |
 | [pu-17](sources/pu-17.md): Public on X: "Update: AI Agents on Public can now trade 24/5." | Public | Public (@public on X) | official | 2026-12-04 |
 | [pu-18](sources/pu-18.md): 24/5: The basics | Public | Public.com Help Center | official | 2026-12-04 |
+| [pu-19](sources/pu-19.md): Introducing Public Pro: the first AI-native active trading platform | Public Pro | Public (via PR Newswire) | official | 2026-12-17 |
 | [pv-01](sources/pv-01.md): AI Payments | paymove | paymove | official | 2026-11-27 |
 | [pv-02](sources/pv-02.md): paymove for agents | paymove | paymove | official | 2026-11-27 |
 | [pv-03](sources/pv-03.md): Paymove Agentic Commerce launch: what we showed on 26 November 2026 | paymove | Paymove | official | 2026-12-07 |
+| [py-01](sources/py-01.md): Sweetgreen Turns a Lunch Prompt Into an Order | Sweetgreen AI ordering | PYMNTS | third-party | 2026-12-17 |
+| [py-02](sources/py-02.md): OpenAI Gets More Websites to Permit AI Agent Access | OpenAI agents and website blocking | PYMNTS | third-party | 2026-12-17 |
+| [qs-01](sources/qs-01.md): Sweetgreen customers can now order through Muse | Sweetgreen AI ordering | QSR Magazine | third-party | 2026-12-17 |
 | [ra-01](sources/ra-01.md): Personal agents are shopping this holiday season | personal agents | Cloudflare | official | 2026-11-27 |
 | [ra-02](sources/ra-02.md): Cloudflare Radar BFCM 2026 official data feed | personal agents | Cloudflare | official | 2026-11-30 |
 | [ra-03](sources/ra-03.md): Cloudflare Radar BFCM 2026 page text: which personal agents appear | personal agents | Cloudflare | official | 2026-11-30 |
@@ -493,6 +508,7 @@ Every page in the wiki, generated from page headers.
 | [st-01](sources/st-01.md): 'Talk to transact': Starling customers can use their voice to send money | Starling Bank | Starling Bank | official | 2026-11-18 |
 | [st-02](sources/st-02.md): Starling Bank makes agentic payments available in its app | Starling Bank | The Paypers | third-party | 2026-12-15 |
 | [su-01](sources/su-01.md): SukuPay Launches Agentic Remittances: Send Money Home with One Sentence, No App Required | SukuPay | SukuPay (via ACCESS Newswire) | official | 2026-12-11 |
+| [sw-01](sources/sw-01.md): Order sweetgreen in ChatGPT, Claude, and Muse | Sweetgreen AI ordering | Sweetgreen | official | 2026-12-17 |
 | [tc-01](sources/tc-01.md): More banks say customers using AI agents are on their own — even if they get hacked (TechCrunch) | Banks (Citi, JPMorgan, Bank of America, PNC, Citizens) | TechCrunch | third-party | 2026-11-20 |
 | [tg-01](sources/tg-01.md): Terms & Conditions : Target | Target | Target | official | 2026-11-18 |
 | [tk-01](sources/tk-01.md): Give your agent a wallet | Link wallet for agents | Tasklet | official | 2026-12-04 |
