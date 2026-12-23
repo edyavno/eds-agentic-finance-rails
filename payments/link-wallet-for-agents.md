@@ -194,6 +194,12 @@ Tasklet, which makes AI agents for work and personal tasks, gave its agents two 
 - **Approvals for saved cards.** Tasklet says you approve the item and the total, and that an agent can either check with you every time or have standing permission for recurring purchases.[^tk-01]
 - **Shared agents.** Anyone who can use the agent can use its saved cards, and the agent's managers can edit or remove them.[^tk-01]
 
+## Can an agent pay for OpenRouter credits with Link?
+
+Yes, by card, when the quote offers it. OpenRouter's guide on agent credit purchases, which Stripe linked in an X post on 2026-12-22, says an agent can pay for OpenRouter credits over the [Machine Payments Protocol](../glossary.md#mpp). The agent uses Link instead of [Tempo](../glossary.md#tempo) when the quote contains `method="stripe"` and the person paying has a US or Canadian Link account. It pays with the Link CLI command `link-cli mpp pay`.[^or-01]
+
+If Link returns an approval URL, the person paying opens it and approves the charge. OpenRouter's default Link fee is 5.5%, with a $0.80 minimum, and fees can vary by account. Daily or per-purchase dollar limits on these Link card payments are not in the guide, so they are unknown. See [Stripe](stripe.md#openrouter-credit-purchases-over-mpp).[^or-01]
+
 ## What else did Stripe add?
 
 - **Incremental authorization.** An agent can request a higher approved amount when the final price exceeds the original, for example when a checked bag is added to a flight.[^sp-03]
@@ -330,6 +336,7 @@ More on payments: [Payments](README.md).
 [^bl-12]: [AI bots are using credit cards. Banks are racing to keep up. (The Wall Street Journal, via Mint)](../sources/bl-12.md). The Wall Street Journal (syndicated on Mint), third-party, retrieved 2026-11-19.
 [^bl-13]: [JPMorgan Stops AI Agents From Using Customer Credit Cards (PYMNTS)](../sources/bl-13.md). PYMNTS, third-party, retrieved 2026-11-19.
 [^bl-14]: [JPMorgan in Talks With AI Firms to Integrate Card Payments by Personal Agents (The Information)](../sources/bl-14.md). The Information, third-party, retrieved 2026-12-09.
+[^or-01]: [Agent Credit Purchases - OpenRouter - Documentation](../sources/or-01.md). OpenRouter, official, retrieved 2026-12-23.
 [^sp-03]: [Helping personal agents shop more intelligently and reliably with Link (Stripe)](../sources/sp-03.md). Stripe, official, retrieved 2026-11-18.
 [^sp-08]: [Dan Hill on X: "Today we’re introducing Vault for agents."](../sources/sp-08.md). Dan Hill (@danhilltech on X), head of consumer product for Link at Stripe, personal account, third-party, retrieved 2026-12-09.
 [^sp-07]: [Agentic tokens - Stripe Documentation](../sources/sp-07.md). Stripe Docs, official, retrieved 2026-12-09.

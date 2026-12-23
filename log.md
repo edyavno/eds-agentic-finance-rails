@@ -448,3 +448,10 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 - New page: personal-money/pine-labs-staq-wallet.md. Edited: personal-money/{README, gemini-tasks, perplexity-personal-cfo, meta-muse, banks-and-outside-agents}, providers/public, analyses/brokers-mcp-and-paper-trading, payments/{ap2, mastercard-agent-pay, merchants-and-outside-agents}, rails/{agent-payments, agent-identity, local-mcp-and-cli, mandates-and-data-access}, approval-models/README, glossary (new term UPI), plus generated files. Every earlier fact and footnote kept.
 - The McKinsey estimate in the Bloomberg text is not used. OpenAI's blocking-rate claim is labelled as OpenAI's own claim as reported; rates and method are unknown. Shopify talks are labelled as talks only.
 - Added changelog/2026-12-17.md; overview.md latest changelog link moved to 2026-12-17.
+## [2026-12-23] ingest | OpenRouter agent credit purchases over the Machine Payments Protocol
+- Edward approved this one item on 2026-12-23 ("Yes", to the evaluation of Stripe's 2026-12-22 X post). No other Friday, Monday or Wednesday candidates were ingested.
+- New source card: sources/or-01.md (OpenRouter guide "Agent Credit Purchases", official, retrieved 2026-12-23). Stripe's X post was read but has no card; its wording is quoted and attributed in the text.
+- Edited: payments/stripe.md (new section OpenRouter credit purchases over MPP), payments/link-wallet-for-agents.md (new section on the Link CLI payment), rails/agent-payments.md (one row). Every earlier fact and footnote kept.
+- Stripe's word "instantly" is labelled as Stripe's wording; OpenRouter says 202 Accepted means accepted, not that the credits are ready.
+- Added changelog/2026-12-23.md; overview.md latest changelog link moved to 2026-12-23.
+- Preview only; production and push wait for Edward's OK.

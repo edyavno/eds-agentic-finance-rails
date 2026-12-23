@@ -15,13 +15,14 @@ Every update to the wiki, newest first.
 |---|---|
 | Brokers | 9 |
 | Payment and money programs | 39 |
-| Source cards | 377 |
-| Official sources | 323 |
+| Source cards | 378 |
+| Official sources | 324 |
 | Broker fields still unknown | 31 of 108 |
 | Latest broker check | 2026-12-17 |
 
 ## Updates
 
+- [What changed: 2026-12-23](2026-12-23.md): OpenRouter's guide on letting an AI agent buy OpenRouter credits over the Machine Payments Protocol, paying with OUSD or USDC.e on Tempo or by card through Link, added to Stripe, Link wallet for agents and agent payments.
 - [What changed: 2026-12-17](2026-12-17.md): A new page on Pine Labs Staq Wallet in India, plus updates on the new Gemini agent, Public Pro, Prava with Mastercard Agent Pay, MoneyHash, BTG Pactual's read-only MCP in Brazil, Sweetgreen ordering and OpenAI's report on website blocking.
 - [What changed: 2026-12-15](2026-12-15.md): A new answer on which brokers have an MCP server and which let an AI agent paper trade, a clearer Visa Intelligent Commerce title and description, and a dated list of merchants that news reports say block AI shopping agents.
 - [What changed: 2026-12-14](2026-12-14.md): OneBank's prepaid card for AI agents in Japan, Up's read-only MCP in Australia, FINRA's 2027 AI section, MONEI's agent checkout, x402's clearing scheme, Safra's Agentic Trader, Emirates NBD's agent controls and Starling's agentic payments reported live.

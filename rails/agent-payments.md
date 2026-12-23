@@ -26,6 +26,7 @@ Agent payments, also called [agentic payments](../glossary.md#agentic-payments),
 | [Stripe Shared Payment Tokens](../payments/stripe.md) | A scoped, expiring payment credential with usage limits for agent purchases | [^pm-08] |
 | [Stripe agentic tokens (Vault for agents)](../payments/stripe.md#agentic-tokens-vault-for-agents) | For companies that build their own agent checkout: Stripe stores the cards and gets Visa, Mastercard and American Express agentic tokens, with a purchase mandate and a one-time code for each purchase. Private preview | [^sp-07][^sp-08] |
 | [Stripe Treasury for agents](../payments/stripe.md#treasury-for-agents) | Business accounts only, in public preview: agents can read financial data and, within limits the business sets, transfer funds, convert currencies and pay vendors | [^pm-30] |
+| [OpenRouter agent credit purchases](../payments/stripe.md#openrouter-credit-purchases-over-mpp) | An agent buys OpenRouter credits over the [Machine Payments Protocol](../glossary.md#mpp), paying with [OUSD](../glossary.md#ousd) or USDC.e on [Tempo](../glossary.md#tempo), or by card through Link. The owner gives the agent a billing-only key with an expiration; on the Link path, the person approves the charge if Link returns an approval URL. A 202 Accepted response means the purchase was accepted, not that the credits are ready | [^or-01] |
 | [PayPal Agent Ready](../payments/paypal.md#agent-ready) | Lets Braintree and PayPal merchants accept agent checkout on ChatGPT, Google AI Mode and Gemini over ACP or UCP | [^pm-32] |
 | [Stripe MCP](../payments/stripe.md#stripe-mcp-server) | Official Stripe MCP server for API actions and knowledge search, at `https://mcp.stripe.com`, with OAuth or agent API keys | [^pm-09] |
 | [PayPal MCP server and Agent Toolkit](../payments/paypal.md) | MCP server that runs locally or remotely | [^pm-10][^pm-11] |
@@ -129,6 +130,7 @@ Not always, according to an independent study of AP2, ACP, Visa's Trusted Agent 
 [^sp-07]: [Agentic tokens - Stripe Documentation](../sources/sp-07.md). Stripe Docs, official, retrieved 2026-12-09.
 [^sp-08]: [Dan Hill on X: "Today we’re introducing Vault for agents."](../sources/sp-08.md). Dan Hill (@danhilltech on X), head of consumer product for Link at Stripe, personal account, third-party, retrieved 2026-12-09.
 [^pm-30]: [Give your agents controlled access to analyze your data and move funds](../sources/pm-30.md). Stripe, official, retrieved 2026-11-23.
+[^or-01]: [Agent Credit Purchases - OpenRouter - Documentation](../sources/or-01.md). OpenRouter, official, retrieved 2026-12-23.
 [^pm-32]: [Agent Ready overview - PayPal Developer](../sources/pm-32.md). PayPal Developer, official, retrieved 2026-11-23.
 [^pm-09]: [Model Context Protocol (MCP) - Stripe Documentation](../sources/pm-09.md). Stripe Docs, official, retrieved 2026-11-19.
 [^pm-10]: [MCP server quickstart guide - PayPal Developer](../sources/pm-10.md). PayPal Developer, official, retrieved 2026-11-12.

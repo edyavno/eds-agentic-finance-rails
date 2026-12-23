@@ -1077,6 +1077,11 @@
           "card": "sources/mm-04.md"
         },
         {
+          "id": "or-01",
+          "url": "https://openrouter.ai/docs/guides/features/agent-credit-purchases",
+          "card": "sources/or-01.md"
+        },
+        {
           "id": "rp-01",
           "url": "https://replit.com/blog/replit-agent-ads-commerce",
           "card": "sources/rp-01.md"
@@ -1714,6 +1719,11 @@
           "id": "aw-05",
           "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/payments-concepts.html",
           "card": "sources/aw-05.md"
+        },
+        {
+          "id": "or-01",
+          "url": "https://openrouter.ai/docs/guides/features/agent-credit-purchases",
+          "card": "sources/or-01.md"
         },
         {
           "id": "pm-07",

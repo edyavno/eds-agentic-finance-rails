@@ -134,6 +134,7 @@ Every page in the wiki, generated from page headers.
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-12-23](changelog/2026-12-23.md) (current): OpenRouter's guide on letting an AI agent buy OpenRouter credits over the Machine Payments Protocol, paying with OUSD or USDC.e on Tempo or by card through Link, added to Stripe, Link wallet for agents and agent payments.
 - [What changed: 2026-12-17](changelog/2026-12-17.md) (current): A new page on Pine Labs Staq Wallet in India, plus updates on the new Gemini agent, Public Pro, Prava with Mastercard Agent Pay, MoneyHash, BTG Pactual's read-only MCP in Brazil, Sweetgreen ordering and OpenAI's report on website blocking.
 - [What changed: 2026-12-15](changelog/2026-12-15.md) (current): A new answer on which brokers have an MCP server and which let an AI agent paper trade, a clearer Visa Intelligent Commerce title and description, and a dated list of merchants that news reports say block AI shopping agents.
 - [What changed: 2026-12-14](changelog/2026-12-14.md) (current): OneBank's prepaid card for AI agents in Japan, Up's read-only MCP in Australia, FINRA's 2027 AI section, MONEI's agent checkout, x402's clearing scheme, Safra's Agentic Trader, Emirates NBD's agent controls and Starling's agentic payments reported live.
@@ -168,7 +169,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (377)
+## Sources (378)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -361,6 +362,7 @@ Every page in the wiki, generated from page headers.
 | [oa-10](sources/oa-10.md): Bringing dots to more people in ChatGPT | OpenAI dots | OpenAI | official | 2026-12-04 |
 | [ob-01](sources/ob-01.md): ワンバンク、日本初のAIエージェント専用 プリペイドカード「AIカード」を提供開始 (OneBank launches "AI Card", a prepaid card for AI agents) | OneBank AI Card | Smartbank | official | 2026-12-15 |
 | [ob-02](sources/ob-02.md): AIに買い物を頼むときに使える「AIカード」が登場しました (OneBank notice: the AI Card) | OneBank AI Card | OneBank (Smartbank) | official | 2026-12-15 |
+| [or-01](sources/or-01.md): Agent Credit Purchases - OpenRouter \| Documentation | OpenRouter agent credit purchases over the Machine Payments Protocol | OpenRouter | official | 2026-12-23 |
 | [pa-01](sources/pa-01.md): GitHub - mphinance/awesome-broker-mcp: Which brokers can an AI actually trade through? A verified directory of broker MCP servers — official vs commun | awesome-broker-mcp | mphinance (GitHub) | third-party | 2026-11-12 |
 | [pa-02](sources/pa-02.md): GitHub - BlockRunAI/awesome-finance-mcp: A curated list of MCP servers for AI finance agents · GitHub | awesome-finance-mcp | BlockRunAI (GitHub) | third-party | 2026-11-12 |
 | [pa-03](sources/pa-03.md): GitHub - frankxai/awesome-payment-agent-skills: Web-first payment-agent skills: mandates, auth, settlement. Human spend cap required. · GitHub | awesome-payment-agent-skills | frankxai (GitHub) | third-party | 2026-11-12 |

@@ -196,6 +196,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [MONEI Checkout Is Now Ready for AI Shoppers](mn-01.md) | MONEI | official | 2026-12-15 |
 | [MoneyHash Launches a-stream, the Infrastructure Connecting Businesses to Every AI Agent](mh-01.md) | MoneyHash (via Newswire.com) | official | 2026-12-17 |
 | [Pay-per-call & agents](so-02.md) | Solana (developer documentation) | official | 2026-12-11 |
+| [Agent Credit Purchases - OpenRouter \| Documentation](or-01.md) | OpenRouter | official | 2026-12-23 |
 | [pay.sh](pm-33.md) | pay.sh | official | 2026-11-23 |
 | [Solana Foundation Launches Pay.sh in Collaboration with Google Cloud](so-01.md) | Solana Foundation | official | 2026-11-23 |
 | [AI Payments](pv-01.md) | paymove | official | 2026-11-27 |
