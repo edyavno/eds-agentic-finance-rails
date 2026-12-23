@@ -455,3 +455,5 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 - Stripe's word "instantly" is labelled as Stripe's wording; OpenRouter says 202 Accepted means accepted, not that the credits are ready.
 - Added changelog/2026-12-23.md; overview.md latest changelog link moved to 2026-12-23.
 - Preview only; production and push wait for Edward's OK.
+## [2026-12-23] ingest | Cite Stripe's X post on OpenRouter credit purchases
+- New source card: sources/sp-13.md (Stripe's X post of 2026-12-22). Stripe's quoted wording on payments/stripe.md and the mention of that post on payments/link-wallet-for-agents.md now cite sp-13.

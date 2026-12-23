@@ -169,7 +169,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (378)
+## Sources (379)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -507,6 +507,7 @@ Every page in the wiki, generated from page headers.
 | [sp-10](sources/sp-10.md): How Stripe is designing Checkout for AI agents | Stripe | Stripe (stripe.dev blog) | official | 2026-12-09 |
 | [sp-11](sources/sp-11.md): Use WebMCP to complete Stripe payments in a browser - Stripe Documentation | Stripe | Stripe Docs | official | 2026-12-09 |
 | [sp-12](sources/sp-12.md): Launch and grow your business faster with Stripe in Claude Duet | Stripe | Stripe | official | 2026-12-11 |
+| [sp-13](sources/sp-13.md): Stripe on X: "New: let your agent buy @OpenRouter credits instantly over the Machine Payments Protocol." | Stripe | Stripe | official | 2026-12-23 |
 | [st-01](sources/st-01.md): 'Talk to transact': Starling customers can use their voice to send money | Starling Bank | Starling Bank | official | 2026-11-18 |
 | [st-02](sources/st-02.md): Starling Bank makes agentic payments available in its app | Starling Bank | The Paypers | third-party | 2026-12-15 |
 | [su-01](sources/su-01.md): SukuPay Launches Agentic Remittances: Send Money Home with One Sentence, No App Required | SukuPay | SukuPay (via ACCESS Newswire) | official | 2026-12-11 |

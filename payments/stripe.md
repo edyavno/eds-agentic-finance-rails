@@ -123,14 +123,14 @@ Agents can pay through programmatic checkout, including a scoped [shared payment
 
 ## OpenRouter credit purchases over MPP
 
-OpenRouter, a service that gives developers access to AI models, documents how an agent can buy OpenRouter credits with the [Machine Payments Protocol](../glossary.md#mpp) (MPP). On 2026-12-22 Stripe posted on X: "New: let your agent buy @OpenRouter credits instantly over the Machine Payments Protocol. Pay with OUSD on @tempo, other stablecoins, or cards." The post links to OpenRouter's guide.[^or-01]
+OpenRouter, a service that gives developers access to AI models, documents how an agent can buy OpenRouter credits with the [Machine Payments Protocol](../glossary.md#mpp) (MPP). On 2026-12-22 Stripe posted on X: "New: let your agent buy @OpenRouter credits instantly over the Machine Payments Protocol. Pay with OUSD on @tempo, other stablecoins, or cards."[^sp-13] The post links to OpenRouter's guide.[^or-01]
 
 - **Setup.** An agent can add credits to a personal or organization account and check when they are ready. The account owner selects the account in Management Keys settings. If credit purchases are enabled for the account, the owner can create a Custom key with only Billing Read & Write (`billing:write`) and an expiration. An existing account-level Read and write key, or a Custom key with `billing:write`, can also buy credits. Workspace keys cannot buy credits.[^or-01]
 - **Quote.** An unpaid purchase request returns HTTP 402 Payment Required, with one payment challenge for each available payment option. A challenge names the currency and the total charge, including fees. Requesting a quote does not charge you.[^or-01]
 - **Tempo.** On [Tempo](../glossary.md#tempo), the agent pays with [OUSD](../glossary.md#ousd), the default [stablecoin](../glossary.md#stablecoin) when offered, or with USDC.e (Bridged USDC) if the quote offers it. The person paying funds the Tempo wallet before the payment command. The Tempo CLI has a `--max-spend` setting for the approved limit, including fees. The guide does not describe a separate approval by a person for each Tempo payment, so whether one is needed is unknown.[^or-01]
 - **Card through Link.** The agent can pay by card with Link when the quote offers Stripe and the person paying has a US or Canadian Link account, using the command `link-cli mpp pay`. If Link returns an approval URL, the person paying opens it and approves the charge. See [Link wallet for agents](link-wallet-for-agents.md#can-an-agent-pay-for-openrouter-credits-with-link).[^or-01]
 - **Fees and limits.** The default fee is 5% on Tempo, and 5.5% on Link with a $0.80 minimum. The minimum purchase is $5 in credits. Tempo payments are capped at $10,000 including fees. Fees can vary by account, so OpenRouter says to use the total in the quote.[^or-01]
-- **When the credits are ready.** After payment, OpenRouter returns 202 Accepted with a purchase ID. That confirms the request was accepted, not that the credits are ready. When the status is `credited`, the credits are ready. Stripe's post uses the word "instantly", but OpenRouter's guide separates acceptance from readiness. Payment challenges expire after 10 minutes.[^or-01]
+- **When the credits are ready.** After payment, OpenRouter returns 202 Accepted with a purchase ID. That confirms the request was accepted, not that the credits are ready. When the status is `credited`, the credits are ready. Stripe's post uses the word "instantly",[^sp-13] but OpenRouter's guide separates acceptance from readiness. Payment challenges expire after 10 minutes.[^or-01]
 
 Unknown: whether credit purchases are enabled for every account, and any daily or per-purchase dollar limits on Link card payments.
 
@@ -168,6 +168,7 @@ All programs: [Payments](README.md).
 [^sp-12]: [Launch and grow your business faster with Stripe in Claude Duet](../sources/sp-12.md). Stripe, official, retrieved 2026-12-11.
 [^su-01]: [SukuPay Launches Agentic Remittances: Send Money Home with One Sentence, No App Required](../sources/su-01.md). SukuPay (via ACCESS Newswire), official, retrieved 2026-12-11.
 [^pm-31]: [Issuing for agents - Stripe Documentation](../sources/pm-31.md). Stripe Docs, official, retrieved 2026-11-23.
+[^sp-13]: [Stripe on X: "New: let your agent buy @OpenRouter credits instantly over the Machine Payments Protocol."](../sources/sp-13.md). Stripe, official, retrieved 2026-12-23.
 [^or-01]: [Agent Credit Purchases - OpenRouter - Documentation](../sources/or-01.md). OpenRouter, official, retrieved 2026-12-23.
 [^sp-02]: [Giving agents the ability to pay (Stripe)](../sources/sp-02.md). Stripe, official, retrieved 2026-11-18.
 [^sp-01]: [Stripe helps Meta Muse shop with Link](../sources/sp-01.md). Stripe, official, retrieved 2026-11-18.

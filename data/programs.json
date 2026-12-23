@@ -1132,6 +1132,11 @@
           "card": "sources/sp-09.md"
         },
         {
+          "id": "sp-13",
+          "url": "https://x.com/stripe/status/2135422588256231710",
+          "card": "sources/sp-13.md"
+        },
+        {
           "id": "tk-01",
           "url": "https://tasklet.ai/blog/2026-12-03-agent-wallet",
           "card": "sources/tk-01.md"
@@ -1804,6 +1809,11 @@
           "id": "sp-12",
           "url": "https://stripe.com/blog/launch-and-grow-your-business-faster-with-stripe-in-claude-duet",
           "card": "sources/sp-12.md"
+        },
+        {
+          "id": "sp-13",
+          "url": "https://x.com/stripe/status/2135422588256231710",
+          "card": "sources/sp-13.md"
         },
         {
           "id": "su-01",

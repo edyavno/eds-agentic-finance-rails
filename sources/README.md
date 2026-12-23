@@ -229,6 +229,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [How Stripe is designing Checkout for AI agents](sp-10.md) | Stripe (stripe.dev blog) | official | 2026-12-09 |
 | [Use WebMCP to complete Stripe payments in a browser - Stripe Documentation](sp-11.md) | Stripe Docs | official | 2026-12-09 |
 | [Launch and grow your business faster with Stripe in Claude Duet](sp-12.md) | Stripe | official | 2026-12-11 |
+| [Stripe on X: "New: let your agent buy @OpenRouter credits instantly over the Machine Payments Protocol."](sp-13.md) | Stripe | official | 2026-12-23 |
 | [Sweetgreen Turns a Lunch Prompt Into an Order](py-01.md) | PYMNTS | third-party | 2026-12-17 |
 | [Sweetgreen customers can now order through Muse](qs-01.md) | QSR Magazine | third-party | 2026-12-17 |
 | [Order sweetgreen in ChatGPT, Claude, and Muse](sw-01.md) | Sweetgreen | official | 2026-12-17 |
