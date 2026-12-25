@@ -154,6 +154,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Making purchases with ChatGPT Wallet](oa-02.md) | OpenAI Help Center | official | 2026-11-19 |
 | [ChatGPT Wallet terms](oa-03.md) | OpenAI | official | 2026-11-15 |
 | [Accept payments - OpenAI Commerce](oa-04.md) | OpenAI Developers | official | 2026-11-15 |
+| [中国银联正式启动智能体支付开放合作计划 (China UnionPay officially launches its agentic payment open cooperation plan)](uy-01.md) | China UnionPay (中国银联) | official | 2026-12-25 |
+| [UnionPay opens its agentic payment framework to partners and starts a Know Your Agent registry](uy-03.md) | China Fintech (chinafintech.com) | third-party | 2026-12-25 |
 | [Take payments through AI agents](gc-01.md) | GoCardless | official | 2026-11-27 |
 | [What we learned building the UK’s first agentic bank payment](gc-02.md) | GoCardless | official | 2026-11-27 |
 | [How we collected the UK’s first agentic account-to-account payment with Trussell](gc-03.md) | GoCardless | official | 2026-11-27 |
@@ -196,6 +198,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [MONEI Checkout Is Now Ready for AI Shoppers](mn-01.md) | MONEI | official | 2026-12-15 |
 | [MoneyHash Launches a-stream, the Infrastructure Connecting Businesses to Every AI Agent](mh-01.md) | MoneyHash (via Newswire.com) | official | 2026-12-17 |
 | [Pay-per-call & agents](so-02.md) | Solana (developer documentation) | official | 2026-12-11 |
+| [スマートバンク、国内のAIエージェント決済を後押しする共同実験パートナーを募集 (SmartBank Seeks Partners for Joint Experiments to Advance AI Agent Payments in Japan)](ob-03.md) | SmartBank (Smartbank) | official | 2026-12-25 |
 | [Agent Credit Purchases - OpenRouter \| Documentation](or-01.md) | OpenRouter | official | 2026-12-23 |
 | [pay.sh](pm-33.md) | pay.sh | official | 2026-11-23 |
 | [Solana Foundation Launches Pay.sh in Collaboration with Google Cloud](so-01.md) | Solana Foundation | official | 2026-11-23 |
@@ -219,6 +222,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Replit Agent can now buy for your business and help you reach customers](rp-01.md) | Replit | official | 2026-11-20 |
 | [Know Your Human (KYH): Fraud prevention for agentic commerce](sd-01.md) | Sardine | official | 2026-11-20 |
 | [Know Your Human (KYH) for Agentic Commerce \| Sardine](sd-02.md) | Sardine | official | 2026-11-20 |
+| [State of Agentic Commerce · December 2026 (interim report)](as-01.md) | agentic-commerce.sh | third-party | 2026-12-25 |
 | [Shared payment tokens \| Stripe Documentation](pm-08.md) | Stripe Docs | official | 2026-11-12 |
 | [Model Context Protocol (MCP) \| Stripe Documentation](pm-09.md) | Stripe Docs | official | 2026-11-19 |
 | [Model Context Protocol (MCP) \| Stripe Documentation (Markdown version)](pm-18.md) | Stripe Docs | official | 2026-11-19 |
@@ -235,6 +239,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Order sweetgreen in ChatGPT, Claude, and Muse](sw-01.md) | Sweetgreen | official | 2026-12-17 |
 | [Supercharged Sandbox](fc-03.md) | Financial Conduct Authority | official | 2026-11-30 |
 | [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](tl-01.md) | TrueLayer | official | 2026-11-30 |
+| [让 AI 的每一次行动都能被识别、授权、追溯与查验 (KYA: making every AI action identifiable, authorizable, traceable and verifiable)](uy-02.md) | China UnionPay (中国银联) | official | 2026-12-25 |
 | [UCP checkout expands across Google and more platforms](gg-05.md) | Google (The Keyword) | official | 2026-12-11 |
 | [Visa CLI docs: Introduction](pm-27.md) | Visa CLI docs (Visa Crypto Labs) | official | 2026-11-23 |
 | [Visa CLI docs: What's live today](pm-28.md) | Visa CLI docs (Visa Crypto Labs) | official | 2026-11-23 |
@@ -443,6 +448,12 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [kraken-cli - Kraken docs](kr-02.md) | Kraken | official | 2026-11-19 |
 | [GitHub - krakenfx/kraken-cli: Kraken CLI · GitHub](kr-03.md) | Kraken (GitHub) | official | 2026-11-19 |
 
+### Providers
+
+| Source card | Publisher | Official or third-party | Retrieved |
+|---|---|---|---|
+| [Over 2M Clients at Four Brokerages Used AI Trading Tools](em-01.md) | Emergent (emergent.sh) | third-party | 2026-12-25 |
+
 ### Rails
 
 | Source card | Publisher | Official or third-party | Retrieved |
@@ -457,10 +468,13 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Cyber Week 2026: What AI Shopping Agents Did at Checkout](ft-05.md) | Forter | official | 2026-12-02 |
 | [How AI Agents Shopped on Black Friday and Cyber Monday](hu-01.md) | HUMAN Security | official | 2026-12-02 |
 | [Exclusive: Card firms struggle to address AI Pickle payment security concerns](et-01.md) | Electronic Times (Korea), English edition | third-party | 2026-12-07 |
+| [FAQ (Parchment docs)](pc-02.md) | Parchment (docs.parchment.trade) | official | 2026-12-25 |
+| [MCP server for AI agents (Parchment developer docs)](pc-01.md) | Parchment (docs.parchment.trade) | official | 2026-12-25 |
 | [Personal agents are shopping this holiday season](ra-01.md) | Cloudflare | official | 2026-11-27 |
 | [Cloudflare Radar BFCM 2026 official data feed](ra-02.md) | Cloudflare | official | 2026-11-30 |
 | [Cloudflare Radar BFCM 2026 page text: which personal agents appear](ra-03.md) | Cloudflare | official | 2026-11-30 |
 | [Cloudflare Radar Bots Directory: Grok Bot](ra-04.md) | Cloudflare | official | 2026-11-30 |
+| [Parchment Launches MCP Server for Trading From Claude and Other AI Apps](pc-03.md) | SuiWire | third-party | 2026-12-25 |
 | [TermiX on X: "TermiX Security Update — Quant Services Paused"](tx-01.md) | TermiX (@termix_ai on X) | official | 2026-12-07 |
 | [TermiX on X: "TermiX Skills Security Alert"](tx-02.md) | TermiX (@termix_ai on X) | official | 2026-12-07 |
 | [Make Holiday Shopping Agent-Ready with Visa TAP](ak-01.md) | Akamai | official | 2026-11-25 |

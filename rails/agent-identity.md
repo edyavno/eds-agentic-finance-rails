@@ -3,7 +3,7 @@ type: rail
 title: Agent identity
 summary: How agents can prove who they are to websites and merchants - signed HTTP requests, network-run trust protocols and proof-of-human delegation.
 page_status: current
-last_verified: '2026-12-17'
+last_verified: '2026-12-25'
 ---
 
 # Agent identity
@@ -29,6 +29,7 @@ Agents can prove who they are to websites and merchants by signing their web req
 | Agent payment framework (South Korea) | Planned. A news report says 17 organizations, including the Korea Financial Telecommunications and Clearings Institute and KB Kookmin Bank, agreed to build a way to verify an agent's identity and the authority customers delegate to it, then run pilots. News report only | [^kb-01] |
 | [Workload Authorization Grant (WAG)](../glossary.md#workload-authorization-grant-wag) | An open standard built on OAuth, from Anthropic and others, that gives each agent its own short-lived credential to sign in to tools such as MCP servers, instead of a shared key. Proposed as an IETF draft; in beta in Claude Tag and Claude Managed Agents. No finance company is named as using it | [^cl-05][^cl-06] |
 | Know Your Human (Sardine) | Sardine's method to tie the customer's own device to an agent's session with a short-lived link and a one-time code. Sardine's own claims | [^sd-01][^sd-02] |
+| China UnionPay KYA | A financial-grade certification centre that binds an institution code, a 32-character AgentID and a CFCA digital certificate into one identity per agent, checked at registration, with large-model, algorithm and ICP filings recorded. Runs on CFCA's existing system, so verifiers need no changes. See [China UnionPay APOP](../payments/unionpay-apop.md) | [^uy-01][^uy-02] |
 
 ## Why does agent identity matter for finance?
 
@@ -64,6 +65,10 @@ This term is used for both shopping and access to a financial account.
 - Cross River, a US bank, and Skyfire say that in a Black Friday pilot on Cross River-issued cards, Skyfire's Know Your Agent tokens identified the agent behind each purchase, while card limits and velocity controls checked each one. The companies report 100% successful checkout submissions with the tokens versus 45% without, and 5x faster checkout. These are their own figures, and the sample size is unknown.[^xr-01]
 - The protocol's text, date and participants are unknown.
 - In South Korea, a 2 December 2026 news report says 17 organizations, including the Korea Financial Telecommunications and Clearings Institute (KFTC), KB Kookmin Bank and KB Kookmin Card, signed an agreement on 1 December to build a framework that verifies AI agents' identities and the scope of authority customers delegate to them, then run pilot tests. The chair of Korea's Financial Services Commission attended.[^kb-01] This comes from a news report only; KB Kookmin Bank's own release was not found. The framework's details and timing are unknown.
+- China UnionPay focuses on building a KYA (Know Your Agent) certification centre as part of its agentic payment framework, announced 2026-12-21. It binds an institution code, a 32-character AgentID and a CFCA digital certificate into one identity per agent, checked at registration, with large-model filing, algorithm filing and ICP qualifications recorded at the same time.[^uy-01][^uy-02] The KYA page marks its interface documentation as coming soon.[^uy-02]
+- UnionPay says the centre means a bank can find the responsible party behind every agent transaction, and an agent vendor no longer needs to build a separate identity check for each institution it works with.[^uy-01][^uy-03]
+- A third-party English summary describes the centre as binding the three elements, checking them at registration and recording the filings, and says the plan invites agent service providers, merchants, acquirers, card issuers and wallet operators.[^uy-03]
+- Details: [China UnionPay APOP](../payments/unionpay-apop.md).
 
 ## How do merchants tell a person's agent from a bot?
 
@@ -106,6 +111,8 @@ BNY says its [Agentic Negotiation Protocol](../glossary.md#agentic-negotiation-p
 [^cl-06]: [Workload Authorization Grant (draft-carleton-workload-authz-grant)](../sources/cl-06.md). IETF Datatracker, official, retrieved 2026-12-09.
 [^sd-01]: [Know Your Human (KYH): Fraud prevention for agentic commerce](../sources/sd-01.md). Sardine, official, retrieved 2026-11-20.
 [^sd-02]: [Know Your Human (KYH) for Agentic Commerce - Sardine](../sources/sd-02.md). Sardine, official, retrieved 2026-11-20.
+[^uy-01]: [中国银联正式启动智能体支付开放合作计划 (China UnionPay officially launches its agentic payment open cooperation plan)](../sources/uy-01.md). China UnionPay (中国银联), official, retrieved 2026-12-25.
+[^uy-02]: [让 AI 的每一次行动都能被识别、授权、追溯与查验 (KYA: making every AI action identifiable, authorizable, traceable and verifiable)](../sources/uy-02.md). China UnionPay (中国银联), official, retrieved 2026-12-25.
 [^bl-04]: [Schwab CEO says firm is blocking rogue AI agents from client accounts  - InvestmentNews](../sources/bl-04.md). InvestmentNews, third-party, retrieved 2026-11-12.
 [^bl-08]: [Five Major Banks Are Blocking AI Agents From Logging Into Customer Accounts](../sources/bl-08.md). Yahoo Finance, third-party, retrieved 2026-11-12.
 [^fc-04]: [Personal AI agents: good practice and areas for improvement](../sources/fc-04.md). Financial Conduct Authority, official, retrieved 2026-12-04.
@@ -114,6 +121,7 @@ BNY says its [Agentic Negotiation Protocol](../glossary.md#agentic-negotiation-p
 [^ea-01]: [EBA Innovation Trends Factsheet 2026](../sources/ea-01.md). European Banking Authority, official, retrieved 2026-12-04.
 [^nt-01]: [NETS and Ant International Deepen Partnership to Empower Singapore’s Businesses for a Future in Agentic Commerce with Agentic Mobile Protocol](../sources/nt-01.md). NETS (Network for Electronic Transfers), official, retrieved 2026-11-20.
 [^xr-01]: [Cross River and Skyfire Deliver 100% Agent Checkout Success Through Know Your Agent](../sources/xr-01.md). Cross River, official, retrieved 2026-12-11.
+[^uy-03]: [UnionPay opens its agentic payment framework to partners and starts a Know Your Agent registry](../sources/uy-03.md). China Fintech (chinafintech.com), third-party, retrieved 2026-12-25.
 [^hu-01]: [How AI Agents Shopped on Black Friday and Cyber Monday](../sources/hu-01.md). HUMAN Security, official, retrieved 2026-12-02.
 [^ra-01]: [Personal agents are shopping this holiday season](../sources/ra-01.md). Cloudflare, official, retrieved 2026-11-27.
 [^ft-01]: [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](../sources/ft-01.md). Forter, official, retrieved 2026-11-27.

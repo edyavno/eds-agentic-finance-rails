@@ -1042,7 +1042,7 @@
       "provider": "Robinhood",
       "page": "providers/robinhood.md",
       "page_status": "current",
-      "last_verified": "2026-12-07",
+      "last_verified": "2026-12-25",
       "summary": "Remote Trading MCP with OAuth. Agents read all Robinhood accounts but trade only in a dedicated agentic (MCP) account; per-order approval is an optional toggle.",
       "status": "official-mcp",
       "can_place_orders": [
@@ -1182,6 +1182,11 @@
         ]
       },
       "sources": [
+        {
+          "id": "em-01",
+          "url": "https://emergent.sh/news/two-million-clients-four-brokerages-ai-trading-tools",
+          "card": "sources/em-01.md"
+        },
         {
           "id": "rh-01",
           "url": "https://robinhood.com/us/en/support/articles/agentic-trading-overview/",
@@ -1421,7 +1426,7 @@
       "provider": "Webull",
       "page": "providers/webull.md",
       "page_status": "current",
-      "last_verified": "2026-11-23",
+      "last_verified": "2026-12-25",
       "summary": "Webull's hosted Cloud MCP prepares trades you confirm in the Webull app; its local OpenAPI MCP places orders directly, with risk limits and a sandbox default.",
       "status": "official-mcp",
       "can_place_orders": [
@@ -1580,6 +1585,11 @@
         ]
       },
       "sources": [
+        {
+          "id": "em-01",
+          "url": "https://emergent.sh/news/two-million-clients-four-brokerages-ai-trading-tools",
+          "card": "sources/em-01.md"
+        },
         {
           "id": "wb-01",
           "url": "https://webull.com/agentic",

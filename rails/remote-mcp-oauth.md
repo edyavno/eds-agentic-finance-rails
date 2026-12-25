@@ -3,7 +3,7 @@ type: rail
 title: Remote MCP with OAuth
 summary: How hosted broker MCP servers advertise their OAuth setup, how AI clients register with them, and why a broker's allowlist of clients still matters.
 page_status: current
-last_verified: '2026-12-04'
+last_verified: '2026-12-25'
 ---
 
 # Remote MCP with OAuth
@@ -40,6 +40,24 @@ Public also documents a Claude and Claude Code connector for its MCP, and an off
 - Read the metadata before you build a consent screen; it tells you what a token can do.
 - Expect allowlisting. A working registration call does not mean your client may trade.[^cb-01]
 
+## What does Parchment's trading MCP server do?
+
+Parchment is a venue for perpetual futures (leveraged crypto contracts with no set end date) on the Sui blockchain. Since 2026-12-23 it has run a public [MCP](../glossary.md#mcp) server for AI agents at `https://mcp.parchment.trade/mcp`.[^pc-01][^pc-03]
+
+There are two endpoints:[^pc-01]
+
+- `/mcp`, with no sign-in, for market data and account reads for any wallet whose address the request names.
+- `/mcp/wallet`, which signs in with your Sui wallet over [OAuth](../glossary.md#oauth) and serves only your own account; builds and account reads for any other wallet are refused.
+
+It offers two ways to trade, and both keep signing with you:[^pc-01][^pc-02]
+
+- **Unsigned transactions, signed in your wallet.** The agent builds an unsigned transaction for an open, close, cancel, deposit, withdrawal, account setup, or granting or revoking an agent key. Each build comes with a plain-language summary and the risk numbers — entry, liquidation, fees and max loss — and a simulation. In a chat app such as Claude or ChatGPT, the build comes with a review-and-sign link: you read what it does and sign it in your own wallet, and nothing moves until you do.[^pc-01][^pc-02]
+- **A granted agent key.** Your wallet can grant an agent key as a trading delegate. The grant lasts 30 days by default, up to 365, and renewing takes a new wallet signature. The key can open, close and cancel orders and set take-profit and stop-loss, but it can never withdraw or deposit, and Parchment pays the gas for its trades.[^pc-01]
+
+The server never holds, asks for or signs with your keys, and it cannot trade on its own.[^pc-01]
+
+Whether the server is restricted by geography is unknown.[^pc-01]
+
 ## Sources
 
 [^rh-13]: [Robinhood Trading MCP: OAuth protected-resource metadata](../sources/rh-13.md). Robinhood (endpoint metadata), official, retrieved 2026-11-12.
@@ -53,6 +71,9 @@ Public also documents a Claude and Claude Code connector for its MCP, and an off
 [^cb-01]: [Coinbase MCP - Coinbase Developer Documentation](../sources/cb-01.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
 [^al-03]: [GitHub - alpacahq/agentic: Multi-platform plugin marketplace for Alpaca APIs · GitHub](../sources/al-03.md). Alpaca (GitHub), official, retrieved 2026-11-19.
 [^cb-15]: [Wallet MCP (Coinbase Developer Documentation)](../sources/cb-15.md). Coinbase Developer Platform, official, retrieved 2026-12-04.
+[^pc-01]: [MCP server for AI agents (Parchment developer docs)](../sources/pc-01.md). Parchment (docs.parchment.trade), official, retrieved 2026-12-25.
+[^pc-03]: [Parchment Launches MCP Server for Trading From Claude and Other AI Apps](../sources/pc-03.md). SuiWire, third-party, retrieved 2026-12-25.
+[^pc-02]: [FAQ (Parchment docs)](../sources/pc-02.md). Parchment (docs.parchment.trade), official, retrieved 2026-12-25.
 
 ---
 

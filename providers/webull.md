@@ -5,7 +5,7 @@ title: Webull
 summary: Webull's hosted Cloud MCP prepares trades you confirm in the Webull app; its local OpenAPI MCP places orders directly, with risk limits and a sandbox default.
 provider: Webull
 page_status: current
-last_verified: '2026-11-23'
+last_verified: '2026-12-25'
 status: official-mcp
 can_place_orders: [confirm-in-app, 'yes']
 approval_model: [per-order-confirm, none]
@@ -105,6 +105,11 @@ The Agentic Trading page also lists Perplexity among the apps Webull is built in
 
 Webull's connectors for ChatGPT, Claude and Grok give eligible users natural-language access to account information, market data, research, portfolios, watchlists and order activity.[^wb-08]
 
+## How many clients use AI trading tools?
+
+- A secondary report summarizing a paywalled Bloomberg article says more than 2 million clients used AI trading tools at four brokerages in 2026, about 6% of their combined user base. It names Robinhood, Webull and eToro among the four, and gives no per-broker split, so Webull's own share is unknown.[^em-01]
+- The report also notes that the brokers mix in-app agents with MCP servers, so "AI user" does not mean the same thing at every firm.[^em-01]
+
 ## What is still unknown about Webull?
 
 - Cloud MCP limits, notifications and [paper mode](../glossary.md#paper-trading): unknown.
@@ -136,6 +141,7 @@ Every fact on this page links to a source card; "unknown" means no source we cit
 [^wb-09]: [Webull API: OAuth protected-resource metadata](../sources/wb-09.md). Webull (endpoint metadata), official, retrieved 2026-11-12.
 [^wb-05]: [GitHub - webull-inc/webull-openapi-cli · GitHub](../sources/wb-05.md). Webull (GitHub), official, retrieved 2026-11-12.
 [^wb-04]: [GitHub - webull-inc/webull-openapi-skills · GitHub](../sources/wb-04.md). Webull (GitHub), official, retrieved 2026-11-12.
+[^em-01]: [Over 2M Clients at Four Brokerages Used AI Trading Tools](../sources/em-01.md). Emergent (emergent.sh), third-party, retrieved 2026-12-25.
 
 ---
 

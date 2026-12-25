@@ -3,7 +3,7 @@ type: approval-model
 title: Approval models
 summary: The five ways brokers decide who approves an agent's order, from a walled-off account to no broker-side approval at all.
 page_status: current
-last_verified: '2026-12-17'
+last_verified: '2026-12-25'
 ---
 
 # Approval models
@@ -351,6 +351,8 @@ December examples show how far apart the approaches are:
 - **Approvals within limits on Mastercard.** Prava says its API lets AI apps make Mastercard Agent Pay payments with every purchase approved by the user and kept within limits the user sets, including merchant, amount, frequency and duration.[^pr-01] See [Mastercard Agent Pay](../payments/mastercard-agent-pay.md#who-says-they-work-with-it).
 - **A saved approval with a limit and an end date.** MoneyHash says its Agentic Consent lets a customer approve a purchase once, for now or for later, set the spending limit and how long the approval lasts, and every payment is checked against it. It is in early access for selected enterprise merchants.[^mh-01] See [Merchants and outside agents](../payments/merchants-and-outside-agents.md#can-merchants-let-agents-check-out).
 - **The agent builds the order, the merchant keeps checkout.** At Sweetgreen, the assistant builds the order and the customer signs in, applies rewards and pays in Sweetgreen's own app or site.[^sw-01][^qs-01] See [Merchants and outside agents](../payments/merchants-and-outside-agents.md#can-merchants-let-agents-check-out).
+- **An authorization credential with limits (China UnionPay).** Under UnionPay's APOP framework, the user's stated intent is transcribed into a read-only credential that the wallet side confirms and signs, carrying the amount cap, allowed merchants and a time window; every payment is compared against it before it starts, and anything outside it is blocked. Changing the credential needs a new user signature.[^uy-01][^uy-02] Details: [China UnionPay APOP](../payments/unionpay-apop.md#how-authorization-works).
+- **A trading key that cannot move money (Parchment).** Parchment's agent key is granted by the wallet for 30 days by default, up to 365, and can open, close and cancel orders and set take-profit and stop-loss, but can never withdraw or deposit; renewing takes a new wallet signature.[^pc-01] See [Remote MCP with OAuth](../rails/remote-mcp-oauth.md#what-does-parchments-trading-mcp-server-do).
 
 ## Sources
 
@@ -397,6 +399,9 @@ December examples show how far apart the approaches are:
 [^mh-01]: [MoneyHash Launches a-stream, the Infrastructure Connecting Businesses to Every AI Agent](../sources/mh-01.md). MoneyHash (via Newswire.com), official, retrieved 2026-12-17.
 [^sw-01]: [Order sweetgreen in ChatGPT, Claude, and Muse](../sources/sw-01.md). Sweetgreen, official, retrieved 2026-12-17.
 [^qs-01]: [Sweetgreen customers can now order through Muse](../sources/qs-01.md). QSR Magazine, third-party, retrieved 2026-12-17.
+[^uy-01]: [中国银联正式启动智能体支付开放合作计划 (China UnionPay officially launches its agentic payment open cooperation plan)](../sources/uy-01.md). China UnionPay (中国银联), official, retrieved 2026-12-25.
+[^uy-02]: [让 AI 的每一次行动都能被识别、授权、追溯与查验 (KYA: making every AI action identifiable, authorizable, traceable and verifiable)](../sources/uy-02.md). China UnionPay (中国银联), official, retrieved 2026-12-25.
+[^pc-01]: [MCP server for AI agents (Parchment developer docs)](../sources/pc-01.md). Parchment (docs.parchment.trade), official, retrieved 2026-12-25.
 
 ---
 

@@ -3,7 +3,7 @@ type: gaps
 title: Gaps - what we do not know yet
 summary: 'Open questions the wiki cannot answer yet, ranked: missing agent terms, order limits, paper trading and more, from unknown fields and reader feedback.'
 page_status: current
-last_verified: '2026-12-15'
+last_verified: '2026-12-25'
 ---
 
 # Gaps
@@ -108,6 +108,10 @@ The items below are not brokerage trades. They cover agents paying merchants, to
 - **MPP compared with x402.** The side-by-side comparison cited is Solana's developer documentation, which has no date and no adoption figures, not MPP's own specification.[^so-02]
 - **SukuPay.** Fees, limits and how each send is approved are not in SukuPay's press release.[^su-01] See [SukuPay](personal-money/sukupay.md).
 - **OneBank AI Card.** Whether it is available outside Japan, and fees other than reissue, are not stated.[^ob-01] See [OneBank AI Card](personal-money/onebank-ai-card.md).
+- **OneBank AI Card first two weeks.** The exact payment count and yen volume behind SmartBank's usage figures for 2026-12-08 to 2026-12-21, and the share of payments declined, are not given; SmartBank says several hundred payments.[^ob-03] See [OneBank AI Card](personal-money/onebank-ai-card.md).
+- **China UnionPay APOP.** Which issuers and merchants are live participants, fees, and whether the framework works for cross-border payments outside mainland China are not stated in the pages read.[^uy-01][^uy-02] See [China UnionPay APOP](payments/unionpay-apop.md).
+- **Parchment MCP.** Whether the MCP server is restricted by geography is not stated in the docs read, and no independent test of the server was found.[^pc-01][^pc-03] See [Remote MCP with OAuth](rails/remote-mcp-oauth.md#what-does-parchments-trading-mcp-server-do).
+- **UCP checkout profiles.** The third-party interim report found UCP profiles at only 11 of 147 stores and says a missing profile may reflect a block, an error or a different address, so how many stores actually support UCP checkout is unknown.[^as-01]
 - **Up MCP.** Which accounts are eligible, and any fees, are not stated.[^up-01] See [Banks and outside agents](personal-money/banks-and-outside-agents.md#what-do-banks-offer-their-own-customers-for-ai-tools).
 - **FINRA's 2027 report.** It covers member firms' own AI agents, not customers' agents, and whether FINRA will issue further rulemaking or guidance on AI is not settled; FINRA says it is assessing this.[^id-08] See [Mandates and data access](rails/mandates-and-data-access.md#what-does-finras-2027-report-say-about-ai-agents).
 - **MONEI agent checkout.** Pricing and how many merchants use it are not stated.[^mn-01]
@@ -240,6 +244,12 @@ These cards are prior art or competing directories. They are leads only: use the
 [^so-02]: [Pay-per-call & agents](sources/so-02.md). Solana (developer documentation), official, retrieved 2026-12-11.
 [^su-01]: [SukuPay Launches Agentic Remittances: Send Money Home with One Sentence, No App Required](sources/su-01.md). SukuPay (via ACCESS Newswire), official, retrieved 2026-12-11.
 [^ob-01]: [ワンバンク、日本初のAIエージェント専用 プリペイドカード「AIカード」を提供開始 (OneBank launches "AI Card", a prepaid card for AI agents)](sources/ob-01.md). Smartbank, official, retrieved 2026-12-15.
+[^ob-03]: [スマートバンク、国内のAIエージェント決済を後押しする共同実験パートナーを募集 (SmartBank Seeks Partners for Joint Experiments to Advance AI Agent Payments in Japan)](sources/ob-03.md). SmartBank (Smartbank), official, retrieved 2026-12-25.
+[^uy-01]: [中国银联正式启动智能体支付开放合作计划 (China UnionPay officially launches its agentic payment open cooperation plan)](sources/uy-01.md). China UnionPay (中国银联), official, retrieved 2026-12-25.
+[^uy-02]: [让 AI 的每一次行动都能被识别、授权、追溯与查验 (KYA: making every AI action identifiable, authorizable, traceable and verifiable)](sources/uy-02.md). China UnionPay (中国银联), official, retrieved 2026-12-25.
+[^pc-01]: [MCP server for AI agents (Parchment developer docs)](sources/pc-01.md). Parchment (docs.parchment.trade), official, retrieved 2026-12-25.
+[^pc-03]: [Parchment Launches MCP Server for Trading From Claude and Other AI Apps](sources/pc-03.md). SuiWire, third-party, retrieved 2026-12-25.
+[^as-01]: [State of Agentic Commerce · December 2026 (interim report)](sources/as-01.md). agentic-commerce.sh, third-party, retrieved 2026-12-25.
 [^up-01]: [Introducing Up MCP, a new way to explore your money](sources/up-01.md). Up, official, retrieved 2026-12-15.
 [^id-08]: [Artificial Intelligence: Continuing and Emerging Trends (FINRA 2027 oversight report)](sources/id-08.md). FINRA, official, retrieved 2026-12-15.
 [^mn-01]: [MONEI Checkout Is Now Ready for AI Shoppers](sources/mn-01.md). MONEI, official, retrieved 2026-12-15.

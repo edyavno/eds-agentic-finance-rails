@@ -5,7 +5,7 @@ title: Robinhood
 summary: Remote Trading MCP with OAuth. Agents read all Robinhood accounts but trade only in a dedicated agentic (MCP) account; per-order approval is an optional toggle.
 provider: Robinhood
 page_status: current
-last_verified: '2026-12-07'
+last_verified: '2026-12-25'
 status: official-mcp
 can_place_orders: ['yes']
 approval_model: [separate-account, per-order-confirm]
@@ -118,6 +118,11 @@ Robinhood's support article gives steps for seven AI apps. Each one adds the Tra
 
 If the connection misbehaves, Robinhood says to disconnect and reconnect the Trading MCP in your AI app.[^rh-01] The [Agentic Credit Card](../payments/robinhood-agentic-credit-card.md) uses a separate Banking MCP.[^rh-09]
 
+## How many clients use AI trading tools?
+
+- A secondary report summarizing a paywalled Bloomberg article says more than 2 million clients used AI trading tools at four brokerages in 2026, about 6% of their combined user base. It names Robinhood, Webull and eToro among the four, and gives no per-broker split, so Robinhood's own share is unknown.[^em-01]
+- The report also notes that the brokers mix in-app agents with MCP servers, so "AI user" does not mean the same thing at every firm, and that higher trade frequency is not the same as better customer outcomes.[^em-01]
+
 ## What is still unknown about Robinhood?
 
 - [Paper trading](../glossary.md#paper-trading) or [sandbox](../glossary.md#sandbox) for agents: unknown.
@@ -149,6 +154,7 @@ Every fact on this page links to a source card; "unknown" means no source we cit
 [^rh-14]: [Robinhood on X: "See what the analysts think, without leaving your chat."](../sources/rh-14.md). Robinhood (@RobinhoodApp on X), official, retrieved 2026-12-07.
 [^rh-06]: [robinhood.com llms.txt](../sources/rh-06.md). Robinhood, official, retrieved 2026-11-19.
 [^rh-09]: [Agentic Credit Card - Robinhood](../sources/rh-09.md). Robinhood, official, retrieved 2026-11-19.
+[^em-01]: [Over 2M Clients at Four Brokerages Used AI Trading Tools](../sources/em-01.md). Emergent (emergent.sh), third-party, retrieved 2026-12-25.
 
 ---
 

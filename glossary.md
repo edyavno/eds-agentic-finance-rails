@@ -94,6 +94,10 @@ The Agent Payments Protocol, an open protocol that carries signed proof of what 
 
 A secret string a program uses to prove it is allowed to call a service.
 
+## APOP
+
+China UnionPay's Agentic Payment Open Protocol framework (智能体支付开放协议框架) for payments by AI agents. On 2026-12-21 UnionPay said the framework had moved from standard setting and single-project technical checks into commercial rollout, and opened cooperation to industry partners.[^uy-01][^uy-03] See [China UnionPay APOP and KYA](payments/unionpay-apop.md).
+
 ## Approval model
 
 The rule for who or what has to say yes before an agent's order or payment goes through: a person, the provider, limits set in advance, or no one. This wiki sorts brokers into five [approval models](approval-models/README.md).
@@ -454,6 +458,8 @@ A protocol for paying for a resource as part of a web request, often used so an 
 [^sp-07]: [Agentic tokens - Stripe Documentation](sources/sp-07.md). Stripe Docs, official, retrieved 2026-12-09.
 [^pm-34]: [PayPal Agentic Commerce Merchant Virtual Card Terms](sources/pm-34.md). PayPal, official, retrieved 2026-11-25.
 [^gg-04]: [Put Gemini to work for you](sources/gg-04.md). Google, official, retrieved 2026-11-27.
+[^uy-01]: [中国银联正式启动智能体支付开放合作计划 (China UnionPay officially launches its agentic payment open cooperation plan)](sources/uy-01.md). China UnionPay (中国银联), official, retrieved 2026-12-25.
+[^uy-03]: [UnionPay opens its agentic payment framework to partners and starts a Know Your Agent registry](sources/uy-03.md). China Fintech (chinafintech.com), third-party, retrieved 2026-12-25.
 [^cf-02]: [AgentPay MCP](sources/cf-02.md). Cashfree, official, retrieved 2026-11-25.
 [^mn-01]: [MONEI Checkout Is Now Ready for AI Shoppers](sources/mn-01.md). MONEI, official, retrieved 2026-12-15.
 [^pv-01]: [AI Payments](sources/pv-01.md). paymove, official, retrieved 2026-11-27.

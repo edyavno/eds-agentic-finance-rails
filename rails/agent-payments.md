@@ -3,7 +3,7 @@ type: rail
 title: Agent payments
 summary: 'How agent payments work: card-network programs, scoped payment tokens, open commerce protocols and HTTP 402 payments. Also called agentic payments.'
 page_status: current
-last_verified: '2026-12-17'
+last_verified: '2026-12-25'
 ---
 
 # Agent payments
@@ -43,6 +43,7 @@ Agent payments, also called [agentic payments](../glossary.md#agentic-payments),
 | [Cross River and Skyfire Know Your Agent pilot](agent-identity.md#what-is-know-your-agent) | In a Black Friday pilot on Cross River-issued cards, Skyfire's tokens identified the agent behind each purchase; the companies report 100% checkout success with them versus 45% without | [^xr-01] |
 | [SukuPay](../personal-money/sukupay.md) | An agent that sends money from the US to Colombia from one message, on Stripe and the OUSD stablecoin, according to SukuPay's press release | [^su-01] |
 | [OneBank AI Card](../personal-money/onebank-ai-card.md) | A virtual Visa prepaid card for AI agents from OneBank in Japan, loaded with up to ¥100,000, with caps per purchase, day and month and a push alert on each payment | [^ob-01][^ob-02] |
+| [China UnionPay APOP](../payments/unionpay-apop.md) | China UnionPay opened its agentic payment framework to partners on 2026-12-21: six core services including agent identity, intent records, an authorization credential carrying amount limits, merchants and a time window, and a network upgrade so issuers can see and control agent transactions | [^uy-01][^uy-03] |
 | [Pine Labs Staq Wallet](../personal-money/pine-labs-staq-wallet.md) | A separate prepaid wallet in India: the agent gets a one-time credential for each purchase, within a limit set for that agent, and the customer approves every payment in the app. Waitlist | [^pl-01] |
 | [Prava](../payments/mastercard-agent-pay.md#who-says-they-work-with-it) | A developer API and SDK in the US that lets AI apps make Mastercard Agent Pay payments, each approved by the user within limits they set | [^pr-01] |
 | [MoneyHash a-stream](../payments/merchants-and-outside-agents.md#can-merchants-let-agents-check-out) | A merchant-side layer in early access: a customer approves a purchase once, with a spending limit and an end date, and each payment is checked against it | [^mh-01] |
@@ -158,6 +159,8 @@ Not always, according to an independent study of AP2, ACP, Visa's Trusted Agent 
 [^su-01]: [SukuPay Launches Agentic Remittances: Send Money Home with One Sentence, No App Required](../sources/su-01.md). SukuPay (via ACCESS Newswire), official, retrieved 2026-12-11.
 [^ob-01]: [ワンバンク、日本初のAIエージェント専用 プリペイドカード「AIカード」を提供開始 (OneBank launches "AI Card", a prepaid card for AI agents)](../sources/ob-01.md). Smartbank, official, retrieved 2026-12-15.
 [^ob-02]: [AIに買い物を頼むときに使える「AIカード」が登場しました (OneBank notice: the AI Card)](../sources/ob-02.md). OneBank (Smartbank), official, retrieved 2026-12-15.
+[^uy-01]: [中国银联正式启动智能体支付开放合作计划 (China UnionPay officially launches its agentic payment open cooperation plan)](../sources/uy-01.md). China UnionPay (中国银联), official, retrieved 2026-12-25.
+[^uy-03]: [UnionPay opens its agentic payment framework to partners and starts a Know Your Agent registry](../sources/uy-03.md). China Fintech (chinafintech.com), third-party, retrieved 2026-12-25.
 [^pl-01]: [Introducing Pine Labs Staq Wallet: Let AI agents pay, while you stay in control](../sources/pl-01.md). Pine Labs, official, retrieved 2026-12-17.
 [^pr-01]: [Prava Integrates Mastercard Agent Pay and Verifiable Intent to Enable Trusted, User-Authorized Payments With AI Agents](../sources/pr-01.md). Prava (via EIN Presswire), official, retrieved 2026-12-17.
 [^mh-01]: [MoneyHash Launches a-stream, the Infrastructure Connecting Businesses to Every AI Agent](../sources/mh-01.md). MoneyHash (via Newswire.com), official, retrieved 2026-12-17.

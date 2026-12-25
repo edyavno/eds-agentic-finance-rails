@@ -1385,7 +1385,7 @@
       "kind": "payment-mcp",
       "page": "payments/paypal.md",
       "page_status": "current",
-      "last_verified": "2026-12-11",
+      "last_verified": "2026-12-25",
       "summary": "PayPal offers an MCP server, run locally or hosted, and an agent toolkit that let AI agents use PayPal business APIs such as orders, invoices, subscriptions and disputes.",
       "operator": "PayPal",
       "agent_can": "Use PayPal APIs for orders, invoices, subscriptions, shipment tracking, transaction details and disputes",
@@ -1444,6 +1444,11 @@
         ]
       },
       "sources": [
+        {
+          "id": "as-01",
+          "url": "https://www.agentic-commerce.sh/en/research/state-of-agentic-commerce/2026-12/",
+          "card": "sources/as-01.md"
+        },
         {
           "id": "aw-04",
           "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-payments-agentic-e-commerce/",
@@ -3422,7 +3427,7 @@
       "kind": "agent-card",
       "page": "personal-money/onebank-ai-card.md",
       "page_status": "current",
-      "last_verified": "2026-12-15",
+      "last_verified": "2026-12-25",
       "summary": "OneBank, a Japanese wallet app, offers a virtual Visa prepaid card just for AI agents. You load up to ¥100,000, can cap spending per purchase, day and month, and get a push alert on every payment. Smartbank says its tests confirmed it works with Muse, Grok Bot and Instinct.",
       "operator": "Smartbank (OneBank)",
       "agent_can": "Pay with a virtual Visa prepaid card that the customer registers with an AI agent, from a separate prepaid balance loaded in advance, up to ¥100,000",
@@ -3481,6 +3486,11 @@
           "id": "ob-02",
           "url": "https://onebank.jp/news/entry/ai-card",
           "card": "sources/ob-02.md"
+        },
+        {
+          "id": "ob-03",
+          "url": "https://smartbank.co.jp/news/agenticcommerce_partner",
+          "card": "sources/ob-03.md"
         }
       ],
       "unknown_fields": [

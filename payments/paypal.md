@@ -4,7 +4,7 @@ id: paypal
 title: PayPal
 summary: PayPal offers an MCP server, run locally or hosted, and an agent toolkit that let AI agents use PayPal business APIs such as orders, invoices, subscriptions and disputes.
 page_status: current
-last_verified: '2026-12-11'
+last_verified: '2026-12-25'
 kind: payment-mcp
 operator: PayPal
 agent_can: Use PayPal APIs for orders, invoices, subscriptions, shipment tracking, transaction details and disputes
@@ -80,9 +80,17 @@ Since 2026-11-29, AWS's AgentCore payments can connect shopping agents to PayPal
 
 Google said on 2026-12-10 that more businesses will begin onboarding to its Universal Commerce Protocol checkout through PayPal "in the near future". No date is given.[^gg-05] See [AP2](ap2.md#where-it-fits).
 
+## UCP profiles and PayPal (third-party report)
+
+A third-party interim report dated 2026-12-25, written by a cofounder of Shopware, checked 147 US and German stores for UCP checkout profiles. Among the ten stores where an agent could reach checkout through UCP, seven accept PayPal in their own store, but none lists PayPal in its UCP profile, so an agent may see fewer payment options than the customer does in the store.[^as-01]
+
+The report discloses that PayPal is an investor in Shopware, which readers may want to weigh when reading its PayPal findings. It is a report about merchant profiles, not a PayPal statement, and the testers did not order or pay for anything.[^as-01]
+
 ## Unknown
 
 Whether a consumer's own agent can pay with a PayPal account through these tools, and any per-action approval. Which agent commerce services trigger an Agentic VC is also unknown. No cited source confirms either, so the wiki says unknown.
+
+Whether PayPal appears in any UCP checkout profile beyond the ten stores the third-party report checked is also unknown.
 
 All programs: [Payments](README.md).
 
@@ -96,6 +104,7 @@ All programs: [Payments](README.md).
 [^pm-25]: [Visa Expands Agentic Ready to Help Scale Trusted AI Commerce across Europe](../sources/pm-25.md). Visa (Visa UK newsroom), official, retrieved 2026-11-20.
 [^aw-04]: [Amazon Bedrock AgentCore payments now supports agentic e-commerce](../sources/aw-04.md). Amazon Web Services, official, retrieved 2026-11-30.
 [^gg-05]: [UCP checkout expands across Google and more platforms](../sources/gg-05.md). Google (The Keyword), official, retrieved 2026-12-11.
+[^as-01]: [State of Agentic Commerce · December 2026 (interim report)](../sources/as-01.md). agentic-commerce.sh, third-party, retrieved 2026-12-25.
 
 ---
 

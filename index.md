@@ -63,6 +63,7 @@ Every page in the wiki, generated from page headers.
 - [Robinhood Agentic Credit Card](payments/robinhood-agentic-credit-card.md) (current): A virtual card inside the Robinhood Gold Card that your AI agent uses through the Robinhood Banking MCP. You approve each purchase or set a required monthly limit.
 - [Stripe](payments/stripe.md) (current): Stripe offers shared payment tokens, which give a seller scoped, time-limited use of a customer's payment method for agent purchases, plus an official MCP server at mcp.stripe.com.
 - [TrueLayer agentic Pay by Bank](payments/truelayer.md) (current): In a UK pilot with Papa Johns, an AI agent paid by Pay by Bank from the customer's linked bank account, within a spending limit the customer set with their bank. The customer approves in the bank app and can cancel at any time.
+- [China UnionPay APOP and KYA](payments/unionpay-apop.md) (current): China UnionPay opened its agentic payment framework (APOP) to partners on 2026-12-21. Its KYA centre gives each AI agent a checkable identity, an authorization credential with limits, and a record of every step.
 - [Visa CLI](payments/visa-cli.md) (current): A Visa Crypto Labs product: after a US Visa card check, an agent gets a signing key, is listed in the Visa Agent Directory, and can take paid tasks and pay HTTP 402 requests in OUSD within limits the owner set.
 - [Visa Intelligent Commerce: how AI agents pay with Visa](payments/visa-intelligent-commerce.md) (current): Visa Intelligent Commerce is Visa's program for AI agent payments. Approved agent builders pay with tokenized Visa credentials under purchase instructions the consumer approved.
 - [x402](payments/x402.md) (current): An open payment standard built on HTTP 402 Payment Required: the server asks for payment inside the request, and the client pays and retries. Coinbase uses it.
@@ -134,6 +135,7 @@ Every page in the wiki, generated from page headers.
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-12-25](changelog/2026-12-25.md) (current): SmartBank's first-two-weeks AI Card data, China UnionPay's APOP and KYA framework, Parchment's MCP server, a UCP checkout survey, and a brokerage AI-tools report.
 - [What changed: 2026-12-23](changelog/2026-12-23.md) (current): OpenRouter's guide on letting an AI agent buy OpenRouter credits over the Machine Payments Protocol, paying with OUSD or USDC.e on Tempo or by card through Link, added to Stripe, Link wallet for agents and agent payments.
 - [What changed: 2026-12-17](changelog/2026-12-17.md) (current): A new page on Pine Labs Staq Wallet in India, plus updates on the new Gemini agent, Public Pro, Prava with Mastercard Agent Pay, MoneyHash, BTG Pactual's read-only MCP in Brazil, Sweetgreen ordering and OpenAI's report on website blocking.
 - [What changed: 2026-12-15](changelog/2026-12-15.md) (current): A new answer on which brokers have an MCP server and which let an AI agent paper trade, a clearer Visa Intelligent Commerce title and description, and a dated list of merchants that news reports say block AI shopping agents.
@@ -169,7 +171,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (379)
+## Sources (388)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -204,6 +206,7 @@ Every page in the wiki, generated from page headers.
 | [al-09](sources/al-09.md): Trading API MCP | Alpaca | Alpaca Docs | official | 2026-11-19 |
 | [an-01](sources/an-01.md): Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (Ant International page) | Mastercard Agent Pay | Mastercard (posted by Ant International) | official | 2026-11-20 |
 | [an-02](sources/an-02.md): Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (PR Newswire) | Mastercard Agent Pay | Mastercard (via PR Newswire) | official | 2026-11-20 |
+| [as-01](sources/as-01.md): State of Agentic Commerce · December 2026 (interim report) | State of Agentic Commerce interim report, December 2026 | agentic-commerce.sh | third-party | 2026-12-25 |
 | [au-01](sources/au-01.md): AllUnity brings agentic payments to European businesses as an alternative to US tech infrastructure | AllUnity | AllUnity | official | 2026-12-09 |
 | [aw-01](sources/aw-01.md): AWS Marketplace now supports agentic payments with AgentCore | Amazon Bedrock AgentCore payments | Amazon Web Services | official | 2026-11-20 |
 | [aw-02](sources/aw-02.md): Enable AI agents to pay for AWS Marketplace x402 products with Amazon Bedrock AgentCore payments | Amazon Bedrock AgentCore payments | Amazon Web Services (AWS Machine Learning Blog) | official | 2026-11-20 |
@@ -266,6 +269,7 @@ Every page in the wiki, generated from page headers.
 | [cr-02](sources/cr-02.md): GitHub - consumer-reports-innovation-lab/payment-choice-framework | Payment Choice Framework | Consumer Reports Innovation Lab (GitHub), with Affirm | official | 2026-11-23 |
 | [ea-01](sources/ea-01.md): EBA Innovation Trends Factsheet 2026 | Agentic payments | European Banking Authority | official | 2026-12-04 |
 | [eb-01](sources/eb-01.md): User Agreement \| eBay | eBay | eBay | official | 2026-11-15 |
+| [em-01](sources/em-01.md): Over 2M Clients at Four Brokerages Used AI Trading Tools | Emergent summary of a paywalled brokerage AI-trading report | Emergent (emergent.sh) | third-party | 2026-12-25 |
 | [en-01](sources/en-01.md): Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys | Emirates NBD | Emirates NBD | official | 2026-12-15 |
 | [es-01](sources/es-01.md): ESMA and national authorities to examine the use of AI in investment services | AI in investment services | European Securities and Markets Authority (ESMA) | official | 2026-12-11 |
 | [et-01](sources/et-01.md): Exclusive: Card firms struggle to address AI Pickle payment security concerns | AI agent card payments in Korea | Electronic Times (Korea), English edition | third-party | 2026-12-07 |
@@ -362,6 +366,7 @@ Every page in the wiki, generated from page headers.
 | [oa-10](sources/oa-10.md): Bringing dots to more people in ChatGPT | OpenAI dots | OpenAI | official | 2026-12-04 |
 | [ob-01](sources/ob-01.md): ワンバンク、日本初のAIエージェント専用 プリペイドカード「AIカード」を提供開始 (OneBank launches "AI Card", a prepaid card for AI agents) | OneBank AI Card | Smartbank | official | 2026-12-15 |
 | [ob-02](sources/ob-02.md): AIに買い物を頼むときに使える「AIカード」が登場しました (OneBank notice: the AI Card) | OneBank AI Card | OneBank (Smartbank) | official | 2026-12-15 |
+| [ob-03](sources/ob-03.md): スマートバンク、国内のAIエージェント決済を後押しする共同実験パートナーを募集 (SmartBank Seeks Partners for Joint Experiments to Advance AI Agent Payments in Japan) | OneBank AI Card usage and agentic commerce partner program | SmartBank (Smartbank) | official | 2026-12-25 |
 | [or-01](sources/or-01.md): Agent Credit Purchases - OpenRouter \| Documentation | OpenRouter agent credit purchases over the Machine Payments Protocol | OpenRouter | official | 2026-12-23 |
 | [pa-01](sources/pa-01.md): GitHub - mphinance/awesome-broker-mcp: Which brokers can an AI actually trade through? A verified directory of broker MCP servers — official vs commun | awesome-broker-mcp | mphinance (GitHub) | third-party | 2026-11-12 |
 | [pa-02](sources/pa-02.md): GitHub - BlockRunAI/awesome-finance-mcp: A curated list of MCP servers for AI finance agents · GitHub | awesome-finance-mcp | BlockRunAI (GitHub) | third-party | 2026-11-12 |
@@ -395,6 +400,9 @@ Every page in the wiki, generated from page headers.
 | [pb-21](sources/pb-21.md): Can I remove app access or delete my data from Plaid? (Plaid Consumer Help Center) | Plaid | Plaid Consumer Help Center | official | 2026-11-18 |
 | [pb-22](sources/pb-22.md): Product Updates: August 2026 (Plaid) | Plaid | Plaid | official | 2026-11-18 |
 | [pb-23](sources/pb-23.md): Perplexity’s Personal CFO comes to the UK and Europe | Perplexity Personal CFO | Plaid | official | 2026-12-17 |
+| [pc-01](sources/pc-01.md): MCP server for AI agents (Parchment developer docs) | Parchment MCP server for AI agents | Parchment (docs.parchment.trade) | official | 2026-12-25 |
+| [pc-02](sources/pc-02.md): FAQ (Parchment docs) | Parchment FAQ, including the AI agents answer | Parchment (docs.parchment.trade) | official | 2026-12-25 |
+| [pc-03](sources/pc-03.md): Parchment Launches MCP Server for Trading From Claude and Other AI Apps | SuiWire coverage of the Parchment MCP server launch | SuiWire | third-party | 2026-12-25 |
 | [pl-01](sources/pl-01.md): Introducing Pine Labs Staq Wallet: Let AI agents pay, while you stay in control | Pine Labs Staq Wallet | Pine Labs | official | 2026-12-17 |
 | [pm-01](sources/pm-01.md): Visa Developer Center | Visa Intelligent Commerce | Visa Developer | official | 2026-11-12 |
 | [pm-02](sources/pm-02.md): MCP docs \| Visa Developer | Visa Intelligent Commerce | Visa Developer | official | 2026-11-12 |
@@ -526,6 +534,9 @@ Every page in the wiki, generated from page headers.
 | [ua-02](sources/ua-02.md): Unauthorized third-party AI agents or assistants \| United Airlines | United Airlines | United Airlines | official | 2026-11-15 |
 | [up-01](sources/up-01.md): Introducing Up MCP, a new way to explore your money | Up MCP | Up | official | 2026-12-15 |
 | [up-02](sources/up-02.md): Up MCP: Connecting your Up data to AI tools | Up MCP | Up (blog) | official | 2026-12-15 |
+| [uy-01](sources/uy-01.md): 中国银联正式启动智能体支付开放合作计划 (China UnionPay officially launches its agentic payment open cooperation plan) | China UnionPay APOP agentic payment open cooperation plan | China UnionPay (中国银联) | official | 2026-12-25 |
+| [uy-02](sources/uy-02.md): 让 AI 的每一次行动都能被识别、授权、追溯与查验 (KYA: making every AI action identifiable, authorizable, traceable and verifiable) | UnionPay KYA (Know Your Agent) certification centre | China UnionPay (中国银联) | official | 2026-12-25 |
+| [uy-03](sources/uy-03.md): UnionPay opens its agentic payment framework to partners and starts a Know Your Agent registry | China UnionPay APOP and KYA, English summary | China Fintech (chinafintech.com) | third-party | 2026-12-25 |
 | [wb-01](sources/wb-01.md): Webull Agentic Trading — Let your AI agent trade the markets | Webull | Webull | official | 2026-11-19 |
 | [wb-02](sources/wb-02.md): Webull Cloud MCP Server \| Webull API | Webull | Webull Developer | official | 2026-11-19 |
 | [wb-03](sources/wb-03.md): GitHub - webull-inc/webull-openapi-mcp: Webull OpenAPI MCP · GitHub | Webull | Webull (GitHub) | official | 2026-11-19 |

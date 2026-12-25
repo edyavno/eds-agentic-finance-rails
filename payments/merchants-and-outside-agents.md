@@ -3,7 +3,7 @@ type: payment
 title: Merchants and outside agents
 summary: Some merchants forbid AI agents from buying. eBay, United and Booking.com ban them without permission, while Target and Gmarket let in only agents they have approved.
 page_status: current
-last_verified: '2026-12-17'
+last_verified: '2026-12-25'
 ---
 
 # Merchants and outside agents
@@ -87,6 +87,16 @@ When an agent pays through Stripe's [Link wallet](link-wallet-for-agents.md) wit
 
 PayPal's Agentic Commerce Merchant Virtual Card Terms, last updated 2026-11-23, describe what happens when a buyer pays with PayPal through an agent commerce service and PayPal settles to the merchant with a one-time virtual card (an [Agentic VC](../glossary.md#agentic-vc)). The merchant is responsible for the card-processor fees on that card, must refund to the same Agentic VC, and must show the buyer's payment method as "PayPal". These payments are not eligible under PayPal's Seller Protection program; disputes go through the card network's chargeback process. Which agent services trigger an Agentic VC is not listed in the terms, so it is unknown.[^pm-34] See [PayPal](paypal.md#agentic-vc-merchant-virtual-card-terms).
 
+## What does Smartbank report about agent card payments in Japan?
+
+Smartbank, issuer of the [OneBank AI Card](../personal-money/onebank-ai-card.md), published usage from the card's first two weeks, from launch on 2026-12-08 to 2026-12-21: several hundred payments.[^ob-03]
+
+By transaction count, Smartbank's own 12-category classification of payees puts daily necessities and household goods at about 18%, food and dining at about 13%, and general e-commerce and hobby purchases at about 11% each, with movie and event tickets and travel payments such as hotels and bullet-train fares besides.[^ob-03]
+
+Smartbank says many payments completed, and names five live challenges for AI agent payments: merchant fraud controls that flag AI payments as bot activity or treat payment wallets' overseas one-time card numbers as suspicious; authentication such as 3-D Secure that an AI alone cannot complete; no way to tell the AI why a payment was declined; statements that may show the payment service's name instead of the merchant's, with more than half of payments going through payment wallets; and charges finalized at shipment that delay balance updates and notifications.[^ob-03]
+
+From 2026-12-22 Smartbank is recruiting partner companies — AI agent developers and online merchants — for small joint experiments. The content, timing and form of anything it may offer are undecided.[^ob-03]
+
 ## What does Sardine say about agent checkouts?
 
 Sardine's blog and product page describe how it says merchants can tell a person's shopping agent from a malicious bot. Everything in this section is Sardine's own claim about its own product. The wiki found no independent test of it.[^sd-01][^sd-02]
@@ -126,6 +136,11 @@ Some platforms now let merchants choose to sell through agents.
 - **MONEI.** On 2026-12-07 MONEI, a payment provider, said AI agents can now open a MONEI checkout, read the order and pay by card or [Bizum](../glossary.md#bizum) for shoppers. Every MONEI hosted payment page and payment modal now offers payment tools to agents by default through [WebMCP](../glossary.md#webmcp). MONEI also has a payment handler for UCP checkouts: for Visa and Mastercard cards, the agent platform gets a single-use token tied to one checkout, capped at one amount and valid for 15 minutes; for Bizum, the agent sends the buyer's phone number and the buyer approves the purchase in their banking app. MONEI says every Bizum payment is confirmed in the customer's banking app. Pricing and how many merchants use it are unknown.[^mn-01] See [AP2](ap2.md#where-it-fits).
 - **MoneyHash a-stream.** On 2026-12-14 MoneyHash, a payment orchestration company, said it launched a-stream, a layer that lets AI agents read a business's catalog, check out and pay on a customer's behalf. Its Agentic Consent lets a customer approve a purchase once, for now or for later, and set the spending limit and how long the approval lasts; MoneyHash says every payment is checked against it and card details never reach the agent. It is available now with limited early-access spots for selected enterprise merchants, and connections to public AI agents roll out with pilot partners. Pricing and the pilot partners are unknown.[^mh-01]
 - **Sweetgreen.** The US restaurant chain lets customers build an order in an AI assistant, but checkout stays with Sweetgreen. PYMNTS says Sweetgreen launched ordering in ChatGPT and Claude on 18 November, and that checkout stays with Sweetgreen by design, according to its chief technology officer.[^py-01] QSR Magazine reported on 15 December that Muse, Meta's personal AI agent, was added too. Each order arrives as a link to Sweetgreen's online ordering, where the customer reviews the bag, applies loyalty rewards and checks out with saved payment methods.[^qs-01] Sweetgreen's own page says the bag waits in the Sweetgreen app or at order.sweetgreen.com, where the customer signs in, applies rewards and pays.[^sw-01] See [Meta Muse](../personal-money/meta-muse.md#where-can-muse-shop).
+- **UCP checkout profiles, measured (third-party).** A third-party interim report dated 2026-12-25, written by a cofounder of Shopware, checked 147 stores from the German and US top-30 merchant lists.[^as-01]
+  - A UCP profile could be read at 11 stores, and 10 of those offer checkout through UCP; all 10 list Google Pay, and 4 list Shop Pay.[^as-01]
+  - Seven of those 10 accept PayPal in their own store, but none lists PayPal in its UCP profile, so an agent may see fewer payment options than the customer does in the store.[^as-01]
+  - No profile came back from the other 136 stores, which may reflect a block, an error or a different address. The testers did not order or pay for anything, so the report measures profile availability, not sales.[^as-01]
+  - The report discloses that PayPal is an investor in Shopware, which readers may want to weigh when reading its PayPal findings.[^as-01]
 
 ## What do card companies in Korea say about agent card payments?
 
@@ -171,6 +186,7 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^bl-12]: [AI bots are using credit cards. Banks are racing to keep up. (The Wall Street Journal, via Mint)](../sources/bl-12.md). The Wall Street Journal (syndicated on Mint), third-party, retrieved 2026-11-19.
 [^bl-13]: [JPMorgan Stops AI Agents From Using Customer Credit Cards (PYMNTS)](../sources/bl-13.md). PYMNTS, third-party, retrieved 2026-11-19.
 [^pm-34]: [PayPal Agentic Commerce Merchant Virtual Card Terms](../sources/pm-34.md). PayPal, official, retrieved 2026-11-25.
+[^ob-03]: [スマートバンク、国内のAIエージェント決済を後押しする共同実験パートナーを募集 (SmartBank Seeks Partners for Joint Experiments to Advance AI Agent Payments in Japan)](../sources/ob-03.md). SmartBank (Smartbank), official, retrieved 2026-12-25.
 [^sd-02]: [Know Your Human (KYH) for Agentic Commerce - Sardine](../sources/sd-02.md). Sardine, official, retrieved 2026-11-20.
 [^ra-01]: [Personal agents are shopping this holiday season](../sources/ra-01.md). Cloudflare, official, retrieved 2026-11-27.
 [^ft-01]: [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](../sources/ft-01.md). Forter, official, retrieved 2026-11-27.
@@ -189,6 +205,7 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^py-01]: [Sweetgreen Turns a Lunch Prompt Into an Order](../sources/py-01.md). PYMNTS, third-party, retrieved 2026-12-17.
 [^qs-01]: [Sweetgreen customers can now order through Muse](../sources/qs-01.md). QSR Magazine, third-party, retrieved 2026-12-17.
 [^sw-01]: [Order sweetgreen in ChatGPT, Claude, and Muse](../sources/sw-01.md). Sweetgreen, official, retrieved 2026-12-17.
+[^as-01]: [State of Agentic Commerce · December 2026 (interim report)](../sources/as-01.md). agentic-commerce.sh, third-party, retrieved 2026-12-25.
 
 ---
 

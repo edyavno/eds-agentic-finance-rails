@@ -3,7 +3,7 @@ type: overview
 title: Providers
 summary: One page for each broker or exchange whose official AI agent access this wiki tracks, with its status and approval model. Every value is sourced on its page or says unknown.
 page_status: current
-last_verified: '2026-11-19'
+last_verified: '2026-12-25'
 ---
 
 # Providers
@@ -25,18 +25,26 @@ Alpaca, Coinbase, Interactive Brokers, Robinhood and Webull are the wiki's five 
 | [Interactive Brokers](interactive-brokers.md) | official-mcp | draft-then-submit; ai-partition | 2026-11-12 |
 | [Kraken](kraken.md) | official-mcp | per-order-confirm | 2026-11-19 |
 | [Public](public.md) | official-mcp | separate-account; per-order-confirm | 2026-12-17 |
-| [Robinhood](robinhood.md) | official-mcp | separate-account; per-order-confirm | 2026-12-07 |
+| [Robinhood](robinhood.md) | official-mcp | separate-account; per-order-confirm | 2026-12-25 |
 | [Safra](safra.md) | unknown | unknown | 2026-12-15 |
 | [Scalable Capital](scalable-capital.md) | official-mcp | per-order-confirm | 2026-11-19 |
-| [Webull](webull.md) | official-mcp | per-order-confirm; none | 2026-11-23 |
+| [Webull](webull.md) | official-mcp | per-order-confirm; none | 2026-12-25 |
 
 <!-- /listing -->
+
+A secondary report summarizing a paywalled Bloomberg article says more than 2 million clients across four brokerages used AI trading tools in 2026, about 6% of their combined user base. It names Robinhood, Webull and eToro among the four, and gives no per-broker split.[^em-01]
+
+The same report says the brokers mix in-app agents with MCP servers that let outside models reach trading systems, so "AI user" does not mean the same thing at every firm, and it reports eToro's claim that its AI users trade 30 to 50 times more often than its other clients.[^em-01]
 
 ## Where can I compare them?
 
 - [Trading](../trading.md) lists every provider's key fields in one table, including order types, assets and the connection endpoint.
 - [Which brokers let AI agents trade, and who approves each order?](../comparisons/launch-brokers.md) puts approval, read access and paper trading side by side.
 - [Glossary](../glossary.md) defines terms such as [paper trading](../glossary.md#paper-trading) and [OAuth](../glossary.md#oauth).
+
+## Sources
+
+[^em-01]: [Over 2M Clients at Four Brokerages Used AI Trading Tools](../sources/em-01.md). Emergent (emergent.sh), third-party, retrieved 2026-12-25.
 
 ---
 
