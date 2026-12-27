@@ -33,6 +33,7 @@ Public also documents a Claude and Claude Code connector for its MCP, and an off
 - Robinhood: an independent test found a dynamic client registration endpoint and PKCE.[^rh-02]
 - Coinbase: supports Dynamic Client Registration and Client ID Metadata Documents, but still allowlists clients; registration does not grant every scope or tool.[^cb-01]
 - Alpaca: hosted MCP setups ship fixed OAuth client IDs per client app.[^al-03]
+- Aries: the hosted server at `https://mcp.aries.com/mcp` uses OAuth 2.1 with PKCE and dynamic client registration, with no API key or Client ID, except Microsoft Copilot Studio, which needs its own Client ID and manual OAuth setup.[^ar-01] If you don't use the connection for 7 days, you are asked to sign in again.[^ar-01]
 - Coinbase Wallet MCP, a separate server at `https://wallet-mcp.coinbase.com` for self-custody wallets: you add it as a custom connector with OAuth sign-in, then allow the connection in Coinbase Wallet. Its setup guide covers Claude, ChatGPT, Perplexity, Claude Code, Codex, Cursor and Hermes.[^cb-15] See [Coinbase](../providers/coinbase.md#what-is-coinbase-wallet-mcp).
 
 ## What should builders check before connecting?
@@ -70,6 +71,7 @@ Whether the server is restricted by geography is unknown.[^pc-01]
 [^rh-02]: [Robinhood MCP Server: What 73 Tools and an OAuth Handshake Look Like Up Close — DeskTested](../sources/rh-02.md). DeskTested, third-party, retrieved 2026-11-12.
 [^cb-01]: [Coinbase MCP - Coinbase Developer Documentation](../sources/cb-01.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
 [^al-03]: [GitHub - alpacahq/agentic: Multi-platform plugin marketplace for Alpaca APIs · GitHub](../sources/al-03.md). Alpaca (GitHub), official, retrieved 2026-11-19.
+[^ar-01]: [One MCP for Stocks, Options, and Prediction Markets (Aries MCP)](../sources/ar-01.md). Aries (Finance.dev docs), official, retrieved 2026-12-26.
 [^cb-15]: [Wallet MCP (Coinbase Developer Documentation)](../sources/cb-15.md). Coinbase Developer Platform, official, retrieved 2026-12-04.
 [^pc-01]: [MCP server for AI agents (Parchment developer docs)](../sources/pc-01.md). Parchment (docs.parchment.trade), official, retrieved 2026-12-25.
 [^pc-03]: [Parchment Launches MCP Server for Trading From Claude and Other AI Apps](../sources/pc-03.md). SuiWire, third-party, retrieved 2026-12-25.

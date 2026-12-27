@@ -14,7 +14,7 @@ The biggest open questions are the brokers' agent terms and agreements, none of 
 
 ## Highest priority
 
-1. **Terms and agreements: none collected.** Needed: Robinhood agentic disclosures and crypto agreement, IBKR Autonomous Trading terms, Coinbase agent terms, Webull, Public, Scalable Capital and Kraken MCP terms.
+1. **Terms and agreements: none collected.** Needed: Robinhood agentic disclosures and crypto agreement, IBKR Autonomous Trading terms, Coinbase agent terms, Webull, Public, Scalable Capital, Kraken and Aries MCP terms.
 2. **Limits.** IBKR AI Partition funding limits ("limits apply"),[^ib-02] Coinbase trade-size and spend rules (announced as coming soon at launch,[^cb-07] since documented as available with the amounts set by each user,[^cb-10] while whether auto-stop cancels open orders is unknown), Public's hosted server (whether it has the 0.11.0 order gate with limits and confirmation),[^pu-11] Scalable Capital order size and spend limits, and order rate limits for every provider.
 3. **Paper trading for agents** at Robinhood, Coinbase, IBKR, Webull Cloud MCP and Scalable Capital.
 4. **Order types** for Coinbase, Webull, IBKR, Public and Scalable Capital agent orders. Alpaca's are now documented for its Trading MCP server.[^al-09]
@@ -23,7 +23,8 @@ The biggest open questions are the brokers' agent terms and agreements, none of 
 6. **Primary statements from blockers.** The JPMorgan and Morgan Stanley evidence is from news reports.[^bl-01][^bl-02]
    - Citi's and Chase's own user agreements are now cited on [Banks and outside agents](personal-money/banks-and-outside-agents.md#what-do-the-citi-and-chase-user-agreements-say).[^ci-01][^jp-02] The day each changed is unknown. Bank of America, Citizens and PNC are known only from a TechCrunch report, and PNC's wording is unknown.[^tc-01]
    - Wells Fargo's own agreement is now cited too, effective 2026-11-24.[^wf-01] Bank of America's own page is known only from a Reuters report.[^bl-15]
-7. **Independent tests.** Only Robinhood and IBKR have independent write-ups in our sources.[^rh-02][^ib-03]
+7. **Aries agent access.** When the MCP server launched, limits on agent orders, notifications when an agent places an order, whether the MCP consent screen lets you leave out trading permission, and whether Aries can revoke an MCP connection itself are not in the Aries pages read.[^ar-01][^ar-03] See [Aries](providers/aries.md#what-is-still-unknown-about-aries).
+8. **Independent tests.** Only Robinhood and IBKR have independent write-ups in our sources.[^rh-02][^ib-03]
 
 ## Payments and personal money agents
 
@@ -148,6 +149,8 @@ These cards are prior art or competing directories. They are leads only: use the
 [^tc-01]: [More banks say customers using AI agents are on their own — even if they get hacked (TechCrunch)](sources/tc-01.md). TechCrunch, third-party, retrieved 2026-11-20.
 [^wf-01]: [Wells Fargo Online Access Agreement](sources/wf-01.md). Wells Fargo, official, retrieved 2026-12-11.
 [^bl-15]: [US banks face pushback on efforts to shift liability for AI agents to consumers](sources/bl-15.md). Reuters (republished by Kitco), third-party, retrieved 2026-12-11.
+[^ar-01]: [One MCP for Stocks, Options, and Prediction Markets (Aries MCP)](sources/ar-01.md). Aries (Finance.dev docs), official, retrieved 2026-12-26.
+[^ar-03]: [Configure Approval Prompts in Claude Code (Aries guide)](sources/ar-03.md). Aries (Finance.dev docs), official, retrieved 2026-12-26.
 [^rh-02]: [Robinhood MCP Server: What 73 Tools and an OAuth Handshake Look Like Up Close — DeskTested](sources/rh-02.md). DeskTested, third-party, retrieved 2026-11-12.
 [^pm-19]: [Mastercard Developers Agent Toolkit](sources/pm-19.md). Mastercard Developers, official, retrieved 2026-11-19.
 [^pm-20]: [Use the MCP SDK (Mastercard Developers Agent Toolkit FAQ)](sources/pm-20.md). Mastercard Developers, official, retrieved 2026-11-19.

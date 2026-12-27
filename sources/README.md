@@ -35,6 +35,17 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Alpaca Launches MCP Servers in Public Beta for Broker Partners.](al-07.md) | Alpaca | official | 2026-11-12 |
 | [Broker API MCP (Alpaca Docs)](al-08.md) | Alpaca Docs | official | 2026-11-12 |
 | [Trading API MCP](al-09.md) | Alpaca Docs | official | 2026-11-19 |
+| [One MCP for Stocks, Options, and Prediction Markets (Aries MCP)](ar-01.md) | Aries (Finance.dev docs) | official | 2026-12-26 |
+| [Aries MCP Tools](ar-02.md) | Aries (Finance.dev docs) | official | 2026-12-26 |
+| [Configure Approval Prompts in Claude Code (Aries guide)](ar-03.md) | Aries (Finance.dev docs) | official | 2026-12-26 |
+| [MCP Servers for Trading: Which Brokers Have One (Aries guide)](ar-04.md) | Aries (Finance.dev docs) | official | 2026-12-26 |
+| [Paper Trading API: Test Orders Without a Second Key (Aries guide)](ar-05.md) | Aries (Finance.dev docs) | official | 2026-12-26 |
+| [OAuth2 Authentication Guide (Aries API)](ar-06.md) | Aries (Finance.dev docs) | official | 2026-12-26 |
+| [Disclosures (Aries)](ar-07.md) | Aries | official | 2026-12-26 |
+| [Pricing (Aries)](ar-08.md) | Aries | official | 2026-12-26 |
+| [Terms & Conditions (Aries)](ar-09.md) | Aries | official | 2026-12-26 |
+| [BrokerCheck firm summary: RAM Financial LLC (CRD 330235)](ar-10.md) | FINRA BrokerCheck | third-party | 2026-12-26 |
+| [Aries API: Stock Market API and MCP Server (Finance.dev welcome)](ar-11.md) | Aries (Finance.dev docs) | official | 2026-12-26 |
 | [Coinbase MCP - Coinbase Developer Documentation](cb-01.md) | Coinbase Developer Platform | official | 2026-11-12 |
 | [Coinbase for Agents setup skill (skill.md)](cb-03.md) | Coinbase Developer Platform | official | 2026-11-12 |
 | [Coinbase for Agents MCP: OAuth protected-resource metadata](cb-04.md) | Coinbase (endpoint metadata) | official | 2026-11-12 |

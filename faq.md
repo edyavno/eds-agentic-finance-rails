@@ -10,19 +10,19 @@ last_verified: '2026-11-12'
 
 Context: [shopping and merchant payments](glossary.md#shopping-and-merchant-payments), [investing and brokerage](glossary.md#investing-and-brokerage), and [reading account data only, no money moving](glossary.md#reading-account-data-only-no-money-moving)
 
-AI agents can already trade at eight brokers and pay through card-network programs, payment tokens and wallets, but each sets its own approval rules. Every answer below is short, cited and links to the page with the details; anything the sources do not confirm stays "unknown". Not investment advice.
+AI agents can already trade at nine brokers and pay through card-network programs, payment tokens and wallets, but each sets its own approval rules. Every answer below is short, cited and links to the page with the details; anything the sources do not confirm stays "unknown". Not investment advice.
 
 ## Which brokers let AI agents trade?
 
-Eight brokers publish an official [MCP](glossary.md#mcp) server for AI agents: the five launch brokers (Alpaca, Coinbase, Interactive Brokers, Robinhood and Webull) plus Kraken, Public and Scalable Capital.[^al-02][^cb-01][^ib-01][^kr-01][^pu-01][^rh-01][^sc-01][^wb-02] They differ on who approves each order. Details: [Which brokers let AI agents trade, and who approves each order?](comparisons/launch-brokers.md) and [Trading](trading.md).
+Nine brokers publish an official [MCP](glossary.md#mcp) server for AI agents: the five launch brokers (Alpaca, Coinbase, Interactive Brokers, Robinhood and Webull) plus Kraken, Public and Scalable Capital, and Aries, added on 2026-12-26.[^al-02][^ar-01][^cb-01][^ib-01][^kr-01][^pu-01][^rh-01][^sc-01][^wb-02] They differ on who approves each order. Details: [Which brokers let AI agents trade, and who approves each order?](comparisons/launch-brokers.md) and [Trading](trading.md).
 
 ## Who approves an AI agent's trades?
 
-It depends on the broker. Robinhood limits the agent to a separate account you fund, and per-order approval is an optional toggle.[^rh-01][^rh-04] With Webull's hosted Cloud MCP, you confirm each trade in the Webull app.[^wb-07] At Interactive Brokers, by default the AI drafts instructions you review and submit.[^ib-01][^ib-07] Alpaca documents no broker-side approval, so approval has to live in your agent or client.[^al-05][^al-03] See [approval models](approval-models/README.md).
+It depends on the broker. Robinhood limits the agent to a separate account you fund, and per-order approval is an optional toggle.[^rh-01][^rh-04] With Webull's hosted Cloud MCP, you confirm each trade in the Webull app.[^wb-07] At Interactive Brokers, by default the AI drafts instructions you review and submit.[^ib-01][^ib-07] Alpaca documents no broker-side approval, so approval has to live in your agent or client.[^al-05][^al-03] Aries's order tools ask the AI to show you each order first, but Aries says that is a prompted action, not an enforced approval.[^ar-04] See [approval models](approval-models/README.md).
 
 ## Can I test a trading agent without real money?
 
-Sometimes. Alpaca has a separate [paper trading](glossary.md#paper-trading) endpoint with a $100K simulated balance,[^al-01][^al-03] and Kraken's paper services run against live prices with no authentication.[^kr-01][^kr-02] Webull's local OpenAPI MCP defaults to the UAT [sandbox](glossary.md#sandbox); a sandbox for its Cloud MCP is unknown.[^wb-03] Public has no paper mode.[^pu-06] For Robinhood, Coinbase, Interactive Brokers and Scalable Capital, a paper option for agents is unknown. See the [broker comparison](comparisons/launch-brokers.md).
+Sometimes. Alpaca has a separate [paper trading](glossary.md#paper-trading) endpoint with a $100K simulated balance,[^al-01][^al-03] Aries offers paper trading with a simulation account,[^ar-01][^ar-04] and Kraken's paper services run against live prices with no authentication.[^kr-01][^kr-02] Webull's local OpenAPI MCP defaults to the UAT [sandbox](glossary.md#sandbox); a sandbox for its Cloud MCP is unknown.[^wb-03] Public has no paper mode.[^pu-06] For Robinhood, Coinbase, Interactive Brokers and Scalable Capital, a paper option for agents is unknown. See the [broker comparison](comparisons/launch-brokers.md).
 
 ## Can an AI agent pay for things for me?
 
@@ -43,6 +43,7 @@ Often not fully, according to news reports. They say several big US banks block 
 ## Sources
 
 [^al-02]: [GitHub - alpacahq/alpaca-mcp-server: Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strat](sources/al-02.md). Alpaca (GitHub), official, retrieved 2026-11-19.
+[^ar-01]: [One MCP for Stocks, Options, and Prediction Markets (Aries MCP)](sources/ar-01.md). Aries (Finance.dev docs), official, retrieved 2026-12-26.
 [^cb-01]: [Coinbase MCP - Coinbase Developer Documentation](sources/cb-01.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
 [^ib-01]: [Interactive Brokers AI Hub](sources/ib-01.md). Interactive Brokers, official, retrieved 2026-11-12.
 [^kr-01]: [MCP server - Kraken docs](sources/kr-01.md). Kraken, official, retrieved 2026-11-19.
@@ -55,6 +56,7 @@ Often not fully, according to news reports. They say several big US banks block 
 [^ib-07]: [AI Instructions](sources/ib-07.md). IBKR Guides, official, retrieved 2026-11-12.
 [^al-05]: [GitHub - alpacahq/cli: CLI for Trading API · GitHub](sources/al-05.md). Alpaca (GitHub), official, retrieved 2026-11-12.
 [^al-03]: [GitHub - alpacahq/agentic: Multi-platform plugin marketplace for Alpaca APIs · GitHub](sources/al-03.md). Alpaca (GitHub), official, retrieved 2026-11-19.
+[^ar-04]: [MCP Servers for Trading: Which Brokers Have One (Aries guide)](sources/ar-04.md). Aries (Finance.dev docs), official, retrieved 2026-12-26.
 [^al-01]: [Alpaca - Trade with AI Using Alpaca's MCP Server](sources/al-01.md). Alpaca, official, retrieved 2026-11-19.
 [^kr-02]: [kraken-cli - Kraken docs](sources/kr-02.md). Kraken, official, retrieved 2026-11-19.
 [^wb-03]: [GitHub - webull-inc/webull-openapi-mcp: Webull OpenAPI MCP · GitHub](sources/wb-03.md). Webull (GitHub), official, retrieved 2026-11-19.

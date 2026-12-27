@@ -1,18 +1,18 @@
 ---
 type: comparison
 title: "Which brokers let AI agents trade, and who approves each order?"
-summary: Eight brokers and exchanges publish an official MCP server for AI agents. Side by side, they differ on who approves an order, who enforces the guardrail, and whether paper trading exists.
+summary: Nine brokers and exchanges publish an official MCP server for AI agents. Side by side, they differ on who approves an order, who enforces the guardrail, and whether paper trading exists.
 page_status: current
-last_verified: '2026-11-19'
+last_verified: '2026-12-26'
 ---
 
 # Which brokers let AI agents trade, and who approves each order?
 
 Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
 
-Eight brokers and exchanges publish an official [MCP](../glossary.md#mcp) server that lets an AI agent connect to a trading account: Alpaca, Coinbase, Interactive Brokers, Kraken, Public, Robinhood, Scalable Capital and Webull.[^al-02][^cb-01][^ib-01][^kr-01][^pu-01][^rh-01][^sc-01][^wb-02] They differ most on who approves an agent's order and whether the broker or your own client enforces that guardrail. Some brokers ask you to confirm each order, some only draft it for you, some limit the agent to a separate funded account or partition, and Alpaca documents no broker-side approval at all.
+Nine brokers and exchanges publish an official [MCP](../glossary.md#mcp) server that lets an AI agent connect to a trading account: Alpaca, Aries, Coinbase, Interactive Brokers, Kraken, Public, Robinhood, Scalable Capital and Webull.[^al-02][^ar-01][^cb-01][^ib-01][^kr-01][^pu-01][^rh-01][^sc-01][^wb-02] They differ most on who approves an agent's order and whether the broker or your own client enforces that guardrail. Some brokers ask you to confirm each order, some only draft it for you, some limit the agent to a separate funded account or partition, and Alpaca and Aries document no broker-side approval.
 
-A [cheatsheet of who says yes and who enforces it](../approval-models/README.md#who-says-yes-and-who-enforces-it) places the five launch brokers on those two axes. Public, Scalable Capital and Kraken were added later. This is not investment advice, and the wiki does not rank brokers. For which brokers have an MCP server and which let an AI agent paper trade, see [Which brokers have an MCP server, and which let an AI agent paper trade?](../analyses/brokers-mcp-and-paper-trading.md).
+A [cheatsheet of who says yes and who enforces it](../approval-models/README.md#who-says-yes-and-who-enforces-it) places the five launch brokers on those two axes. Public, Scalable Capital and Kraken were added later, and Aries on 2026-12-26. This is not investment advice, and the wiki does not rank brokers. For which brokers have an MCP server and which let an AI agent paper trade, see [Which brokers have an MCP server, and which let an AI agent paper trade?](../analyses/brokers-mcp-and-paper-trading.md).
 
 ## Which brokers let AI agents trade, and who approves each order?
 
@@ -21,6 +21,7 @@ Each row stands on its own. "Unknown" means no cited source confirms the value.
 | Provider | Default path | Optional or second path | Guardrail enforced by | Paper or sandbox for agents | Sources |
 |---|---|---|---|---|---|
 | [Alpaca](../providers/alpaca.md) | No broker-side approval documented, so approval has to live in your agent or client | Paper endpoint for testing | Your client | Yes: a separate [paper trading](../glossary.md#paper-trading) endpoint with a $100K simulated balance; the local server defaults to paper trading | [^al-05][^al-03][^al-01][^al-09] |
+| [Aries](../providers/aries.md) | Order tools ask the AI to show you each order and wait for your OK; Aries calls this a prompted action, not an enforced approval | Client permission rules, such as Claude Code's `ask` rule, which Aries says are a client setting, not a broker-side check | Your client | Yes: an Aries simulation account, for eligible accounts; the account ID in each order decides whether the live or the simulation account trades | [^ar-01][^ar-04][^ar-03][^ar-05] |
 | [Coinbase](../providers/coinbase.md) | Agent trades in the portfolios you pick at sign-in, which can include the main account | Dedicated portfolio (spot crypto only); Coinbase-enforced limits on trade size, 24-hour volume and loss (auto-stop) | Broker for portfolio scope and limits; per-order approval depends on the client, and the official ChatGPT plugin shows Coinbase confirmation cards | unknown | [^cb-03][^cb-07][^cb-01][^cb-10][^cb-09] |
 | [Interactive Brokers](../providers/interactive-brokers.md) | AI Integration: you review and submit every instruction | Autonomous Trading in a funded [AI Partition](../glossary.md#ai-partition), for eligible accounts | Broker | unknown | [^ib-01][^ib-07][^ib-06] |
 | [Kraken](../providers/kraken.md) | The MCP server runs locally on your machine and asks you to approve each order, withdrawal or transfer | Starting it with `--allow-dangerous` turns that prompt off | Your local server; a client that cannot show the prompt gets none, so your AI client's tool-approval setting is the only check | Yes: `paper` (spot) and `futures-paper` services run against live prices with no authentication | [^kr-01][^kr-02] |
@@ -56,11 +57,11 @@ We read each provider's own documentation, announcements and code repositories. 
 
 ### Which brokers let AI agents trade?
 
-Eight publish an official MCP server for AI agents: Alpaca, Coinbase, Interactive Brokers, Kraken, Public, Robinhood, Scalable Capital and Webull.[^al-02][^cb-01][^ib-01][^kr-01][^pu-01][^rh-01][^sc-01][^wb-02] They differ on who approves each order, which the first table shows.
+Nine publish an official MCP server for AI agents: Alpaca, Aries, Coinbase, Interactive Brokers, Kraken, Public, Robinhood, Scalable Capital and Webull.[^al-02][^ar-01][^cb-01][^ib-01][^kr-01][^pu-01][^rh-01][^sc-01][^wb-02] They differ on who approves each order, which the first table shows.
 
 ### Who approves an AI agent's trades?
 
-It depends on the broker. Robinhood limits the agent to a separate account you fund, and per-order approval is an optional toggle.[^rh-01][^rh-04] With Webull's Cloud MCP you confirm each trade in the Webull app.[^wb-07] At Interactive Brokers the AI drafts instructions you review and submit by default.[^ib-01][^ib-07] Alpaca documents no broker-side approval.[^al-05][^al-03]
+It depends on the broker. Robinhood limits the agent to a separate account you fund, and per-order approval is an optional toggle.[^rh-01][^rh-04] With Webull's Cloud MCP you confirm each trade in the Webull app.[^wb-07] At Interactive Brokers the AI drafts instructions you review and submit by default.[^ib-01][^ib-07] Alpaca documents no broker-side approval.[^al-05][^al-03] Aries's order tools ask the AI to show you each order first, but Aries says that is a prompted action, not an enforced approval, and that whether it happens depends on the client and its settings.[^ar-04]
 
 ### Is it safe to let an AI agent trade?
 
@@ -68,11 +69,12 @@ The wiki cannot say whether a setup is safe for you. It shows who has to say yes
 
 ### Can I test a trading agent without real money?
 
-Sometimes. Alpaca has a separate paper endpoint with a $100K simulated balance,[^al-01][^al-03] and Kraken's paper services run against live prices with no authentication.[^kr-01][^kr-02] Webull's local OpenAPI MCP defaults to the UAT sandbox; a sandbox for its Cloud MCP is unknown.[^wb-03] Public has no paper mode.[^pu-06] For Robinhood, Coinbase, Interactive Brokers and Scalable Capital, a paper option for agents is unknown.
+Sometimes. Alpaca has a separate paper endpoint with a $100K simulated balance,[^al-01][^al-03] Aries offers paper trading with a simulation account,[^ar-01][^ar-04] and Kraken's paper services run against live prices with no authentication.[^kr-01][^kr-02] Webull's local OpenAPI MCP defaults to the UAT sandbox; a sandbox for its Cloud MCP is unknown.[^wb-03] Public has no paper mode.[^pu-06] For Robinhood, Coinbase, Interactive Brokers and Scalable Capital, a paper option for agents is unknown.
 
 ## Sources
 
 [^al-02]: [GitHub - alpacahq/alpaca-mcp-server: Alpaca’s official MCP Server lets you trade stocks, ETFs, crypto, and options, run data analysis, and build strat](../sources/al-02.md). Alpaca (GitHub), official, retrieved 2026-11-19.
+[^ar-01]: [One MCP for Stocks, Options, and Prediction Markets (Aries MCP)](../sources/ar-01.md). Aries (Finance.dev docs), official, retrieved 2026-12-26.
 [^cb-01]: [Coinbase MCP - Coinbase Developer Documentation](../sources/cb-01.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
 [^ib-01]: [Interactive Brokers AI Hub](../sources/ib-01.md). Interactive Brokers, official, retrieved 2026-11-12.
 [^kr-01]: [MCP server - Kraken docs](../sources/kr-01.md). Kraken, official, retrieved 2026-11-19.
@@ -84,6 +86,9 @@ Sometimes. Alpaca has a separate paper endpoint with a $100K simulated balance,[
 [^al-03]: [GitHub - alpacahq/agentic: Multi-platform plugin marketplace for Alpaca APIs · GitHub](../sources/al-03.md). Alpaca (GitHub), official, retrieved 2026-11-19.
 [^al-01]: [Alpaca - Trade with AI Using Alpaca's MCP Server](../sources/al-01.md). Alpaca, official, retrieved 2026-11-19.
 [^al-09]: [Trading API MCP](../sources/al-09.md). Alpaca Docs, official, retrieved 2026-11-19.
+[^ar-04]: [MCP Servers for Trading: Which Brokers Have One (Aries guide)](../sources/ar-04.md). Aries (Finance.dev docs), official, retrieved 2026-12-26.
+[^ar-03]: [Configure Approval Prompts in Claude Code (Aries guide)](../sources/ar-03.md). Aries (Finance.dev docs), official, retrieved 2026-12-26.
+[^ar-05]: [Paper Trading API: Test Orders Without a Second Key (Aries guide)](../sources/ar-05.md). Aries (Finance.dev docs), official, retrieved 2026-12-26.
 [^cb-03]: [Coinbase for Agents setup skill (skill.md)](../sources/cb-03.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
 [^cb-07]: [Coinbase for Agents: Your AI Agent Can Now Trade and Pay with Coinbase](../sources/cb-07.md). Coinbase, official, retrieved 2026-11-12.
 [^cb-10]: [Coinbase for Agents introduces new Agent Controls](../sources/cb-10.md). Coinbase, official, retrieved 2026-11-18.

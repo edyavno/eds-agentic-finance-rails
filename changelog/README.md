@@ -13,15 +13,16 @@ Every update to the wiki, newest first.
 
 | Measure | Count |
 |---|---|
-| Brokers | 9 |
+| Brokers | 10 |
 | Payment and money programs | 39 |
-| Source cards | 388 |
-| Official sources | 330 |
-| Broker fields still unknown | 31 of 108 |
-| Latest broker check | 2026-12-25 |
+| Source cards | 399 |
+| Official sources | 340 |
+| Broker fields still unknown | 33 of 120 |
+| Latest broker check | 2026-12-26 |
 
 ## Updates
 
+- [What changed: 2026-12-26](2026-12-26.md): Aries (RAM Financial LLC) joins the brokers with an official MCP server: OAuth sign-in, live and simulation accounts, and order confirmations that Aries says depend on your AI client.
 - [What changed: 2026-12-25](2026-12-25.md): SmartBank's first-two-weeks AI Card data, China UnionPay's APOP and KYA framework, Parchment's MCP server, a UCP checkout survey, and a brokerage AI-tools report.
 - [What changed: 2026-12-23](2026-12-23.md): OpenRouter's guide on letting an AI agent buy OpenRouter credits over the Machine Payments Protocol, paying with OUSD or USDC.e on Tempo or by card through Link, added to Stripe, Link wallet for agents and agent payments.
 - [What changed: 2026-12-17](2026-12-17.md): A new page on Pine Labs Staq Wallet in India, plus updates on the new Gemini agent, Public Pro, Prava with Mastercard Agent Pay, MoneyHash, BTG Pactual's read-only MCP in Brazil, Sweetgreen ordering and OpenAI's report on website blocking.

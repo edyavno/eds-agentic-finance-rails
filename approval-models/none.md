@@ -3,7 +3,7 @@ type: approval-model
 title: "Approval model: none at the broker"
 summary: The broker executes what the agent sends. Any approval step has to live in your agent, MCP client or local server.
 page_status: current
-last_verified: '2026-11-12'
+last_verified: '2026-12-26'
 ---
 
 # None at the broker
@@ -16,11 +16,12 @@ Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
 
 - **Alpaca:** the CLI has no confirmation prompts and every command executes immediately.[^al-05] Paper trading is available for testing.[^al-01]
 - **Webull local OpenAPI MCP:** places, modifies and cancels orders directly, with configurable notional limits, quantity limits and a symbol whitelist in the server you run.[^wb-03]
+- **Aries:** the order tools ask the AI to show you each order and wait for your OK, but Aries calls this "a prompted action, not an enforced approval" and says whether it happens depends on the client and its settings.[^ar-04][^ar-01] A permission rule in your AI client, such as Claude Code's `ask` rule, is a client setting, not a broker-side check, and does not restrict what your access token can do.[^ar-03] Paper trading is available with an Aries simulation account.[^ar-01]
 
 ## How do you add approval when the broker has none?
 
 - Put a human-in-the-loop step in your own client before live orders. See [Human-in-the-loop patterns](../build/human-in-the-loop.md).
-- Start on paper or sandbox endpoints where they exist.[^al-03][^wb-03]
+- Start on paper or sandbox endpoints where they exist.[^al-03][^wb-03] At Aries, use a simulation account, and check the account ID in every proposed order, because the same connection reaches live and simulation accounts.[^ar-05][^ar-03]
 
 [Back to approval models](README.md)
 
@@ -29,7 +30,11 @@ Context: [investing and brokerage](../glossary.md#investing-and-brokerage)
 [^al-05]: [GitHub - alpacahq/cli: CLI for Trading API · GitHub](../sources/al-05.md). Alpaca (GitHub), official, retrieved 2026-11-12.
 [^al-01]: [Alpaca - Trade with AI Using Alpaca's MCP Server](../sources/al-01.md). Alpaca, official, retrieved 2026-11-19.
 [^wb-03]: [GitHub - webull-inc/webull-openapi-mcp: Webull OpenAPI MCP · GitHub](../sources/wb-03.md). Webull (GitHub), official, retrieved 2026-11-19.
+[^ar-04]: [MCP Servers for Trading: Which Brokers Have One (Aries guide)](../sources/ar-04.md). Aries (Finance.dev docs), official, retrieved 2026-12-26.
+[^ar-01]: [One MCP for Stocks, Options, and Prediction Markets (Aries MCP)](../sources/ar-01.md). Aries (Finance.dev docs), official, retrieved 2026-12-26.
+[^ar-03]: [Configure Approval Prompts in Claude Code (Aries guide)](../sources/ar-03.md). Aries (Finance.dev docs), official, retrieved 2026-12-26.
 [^al-03]: [GitHub - alpacahq/agentic: Multi-platform plugin marketplace for Alpaca APIs · GitHub](../sources/al-03.md). Alpaca (GitHub), official, retrieved 2026-11-19.
+[^ar-05]: [Paper Trading API: Test Orders Without a Second Key (Aries guide)](../sources/ar-05.md). Aries (Finance.dev docs), official, retrieved 2026-12-26.
 
 ---
 

@@ -33,6 +33,7 @@ Every page in the wiki, generated from page headers.
 ## Providers
 
 - [Alpaca](providers/alpaca.md) (current): Alpaca's hosted Trading MCP uses OAuth for live and paper accounts; a local MCP and a CLI use API keys. No broker-side per-order approval is documented.
+- [Aries](providers/aries.md) (current): Aries (RAM Financial LLC) hosts an official MCP server with OAuth sign-in for live and simulation accounts. Its order tools ask the AI to show each order first, but Aries says that is not an enforced approval.
 - [Coinbase](providers/coinbase.md) (current): Coinbase for Agents: a remote MCP with OAuth for allowlisted clients, or a local CLI with an API key. Coinbase enforces trade limits, and a dedicated portfolio is optional.
 - [Interactive Brokers](providers/interactive-brokers.md) (current): Remote MCP connector. By default the AI drafts trade instructions you review and submit; eligible accounts can enable Autonomous Trading in an AI Partition.
 - [Kraken](providers/kraken.md) (current): Kraken ships a local MCP server with its CLI. It runs on your own machine, can trade live only when you turn on trading services, and asks you to approve each order, withdrawal or transfer.
@@ -121,13 +122,13 @@ Every page in the wiki, generated from page headers.
 ## Comparisons
 
 - [Comparisons](comparisons/README.md) (current): Side-by-side views of how providers handle approval, read access and safety for AI agents. Every value is sourced or says unknown.
-- [Which brokers let AI agents trade, and who approves each order?](comparisons/launch-brokers.md) (current): Eight brokers and exchanges publish an official MCP server for AI agents. Side by side, they differ on who approves an order, who enforces the guardrail, and whether paper trading exists.
+- [Which brokers let AI agents trade, and who approves each order?](comparisons/launch-brokers.md) (current): Nine brokers and exchanges publish an official MCP server for AI agents. Side by side, they differ on who approves an order, who enforces the guardrail, and whether paper trading exists.
 
 ## Analyses
 
 - [Analyses](analyses/README.md) (current): Saved answers to questions asked of the wiki, each with cited sources, on agent payment protocols, Visa and Mastercard agent payments, which AI agents can buy things, and Thanksgiving weekend shopping.
 - [AP2 vs ACP vs x402: which AI agent payment protocol does what?](analyses/ap2-vs-acp-vs-x402.md) (current): AP2 records what a person authorized an agent to do, ACP runs a checkout in an AI app, and x402 pays inside the request. All three are open specifications.
-- [Which brokers have an MCP server, and which let an AI agent paper trade?](analyses/brokers-mcp-and-paper-trading.md) (current): Eight brokers publish an official MCP server for AI agents. Alpaca and Kraken document paper trading for agents, Webull's local MCP defaults to a sandbox, and Public has no paper mode.
+- [Which brokers have an MCP server, and which let an AI agent paper trade?](analyses/brokers-mcp-and-paper-trading.md) (current): Nine brokers publish an official MCP server for AI agents. Alpaca, Aries and Kraken document paper trading for agents, Webull's local MCP defaults to a sandbox, and Public has no paper mode.
 - [Can ChatGPT, Grok or Claude buy things for me?](analyses/can-chatgpt-grok-or-claude-buy-things-for-me.md) (current): Sometimes, and always with an approval step. ChatGPT's dots, Grok Bot and Claude Duet can pay a merchant, while Finances in ChatGPT and Claude Personal Finance only read your accounts.
 - [Personal-agent shopping, Thanksgiving and Black Friday 2026](analyses/holiday-agent-shopping-2026.md) (current): What Forter, Adobe, Accertify, Stripe, Shopify, Cloudflare and HUMAN Security reported about AI agent shopping from Thanksgiving to Cyber Monday 2026.
 - [How do Visa and Mastercard agent payments compare?](analyses/visa-vs-mastercard-agent-payments.md) (current): Both let an AI agent pay with a tokenized card credential. Visa lets approved agent builders pay under consumer-approved instructions, and Mastercard lets only registered agents pay.
@@ -135,6 +136,7 @@ Every page in the wiki, generated from page headers.
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-12-26](changelog/2026-12-26.md) (current): Aries (RAM Financial LLC) joins the brokers with an official MCP server: OAuth sign-in, live and simulation accounts, and order confirmations that Aries says depend on your AI client.
 - [What changed: 2026-12-25](changelog/2026-12-25.md) (current): SmartBank's first-two-weeks AI Card data, China UnionPay's APOP and KYA framework, Parchment's MCP server, a UCP checkout survey, and a brokerage AI-tools report.
 - [What changed: 2026-12-23](changelog/2026-12-23.md) (current): OpenRouter's guide on letting an AI agent buy OpenRouter credits over the Machine Payments Protocol, paying with OUSD or USDC.e on Tempo or by card through Link, added to Stripe, Link wallet for agents and agent payments.
 - [What changed: 2026-12-17](changelog/2026-12-17.md) (current): A new page on Pine Labs Staq Wallet in India, plus updates on the new Gemini agent, Public Pro, Prava with Mastercard Agent Pay, MoneyHash, BTG Pactual's read-only MCP in Brazil, Sweetgreen ordering and OpenAI's report on website blocking.
@@ -171,7 +173,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (388)
+## Sources (399)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -206,6 +208,17 @@ Every page in the wiki, generated from page headers.
 | [al-09](sources/al-09.md): Trading API MCP | Alpaca | Alpaca Docs | official | 2026-11-19 |
 | [an-01](sources/an-01.md): Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (Ant International page) | Mastercard Agent Pay | Mastercard (posted by Ant International) | official | 2026-11-20 |
 | [an-02](sources/an-02.md): Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (PR Newswire) | Mastercard Agent Pay | Mastercard (via PR Newswire) | official | 2026-11-20 |
+| [ar-01](sources/ar-01.md): One MCP for Stocks, Options, and Prediction Markets (Aries MCP) | Aries | Aries (Finance.dev docs) | official | 2026-12-26 |
+| [ar-02](sources/ar-02.md): Aries MCP Tools | Aries | Aries (Finance.dev docs) | official | 2026-12-26 |
+| [ar-03](sources/ar-03.md): Configure Approval Prompts in Claude Code (Aries guide) | Aries | Aries (Finance.dev docs) | official | 2026-12-26 |
+| [ar-04](sources/ar-04.md): MCP Servers for Trading: Which Brokers Have One (Aries guide) | Aries | Aries (Finance.dev docs) | official | 2026-12-26 |
+| [ar-05](sources/ar-05.md): Paper Trading API: Test Orders Without a Second Key (Aries guide) | Aries | Aries (Finance.dev docs) | official | 2026-12-26 |
+| [ar-06](sources/ar-06.md): OAuth2 Authentication Guide (Aries API) | Aries | Aries (Finance.dev docs) | official | 2026-12-26 |
+| [ar-07](sources/ar-07.md): Disclosures (Aries) | Aries | Aries | official | 2026-12-26 |
+| [ar-08](sources/ar-08.md): Pricing (Aries) | Aries | Aries | official | 2026-12-26 |
+| [ar-09](sources/ar-09.md): Terms & Conditions (Aries) | Aries | Aries | official | 2026-12-26 |
+| [ar-10](sources/ar-10.md): BrokerCheck firm summary: RAM Financial LLC (CRD 330235) | Aries | FINRA BrokerCheck | third-party | 2026-12-26 |
+| [ar-11](sources/ar-11.md): Aries API: Stock Market API and MCP Server (Finance.dev welcome) | Aries | Aries (Finance.dev docs) | official | 2026-12-26 |
 | [as-01](sources/as-01.md): State of Agentic Commerce · December 2026 (interim report) | State of Agentic Commerce interim report, December 2026 | agentic-commerce.sh | third-party | 2026-12-25 |
 | [au-01](sources/au-01.md): AllUnity brings agentic payments to European businesses as an alternative to US tech infrastructure | AllUnity | AllUnity | official | 2026-12-09 |
 | [aw-01](sources/aw-01.md): AWS Marketplace now supports agentic payments with AgentCore | Amazon Bedrock AgentCore payments | Amazon Web Services | official | 2026-11-20 |

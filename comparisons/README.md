@@ -16,7 +16,7 @@ A comparison puts several providers next to each other on the same questions, so
 
 | Comparison | What it covers |
 |---|---|
-| [Which brokers let AI agents trade, and who approves each order?](launch-brokers.md) | How eight brokers let agents trade, who approves orders, where the guardrails are enforced, what the agent can see at the five launch brokers, and whether paper trading exists. |
+| [Which brokers let AI agents trade, and who approves each order?](launch-brokers.md) | How nine brokers let agents trade, who approves orders, where the guardrails are enforced, what the agent can see at the five launch brokers, and whether paper trading exists. |
 
 ## Where else are things compared?
 

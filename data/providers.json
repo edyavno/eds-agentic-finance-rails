@@ -232,6 +232,243 @@
       "unknown_count": 2
     },
     {
+      "id": "aries",
+      "provider": "Aries",
+      "page": "providers/aries.md",
+      "page_status": "current",
+      "last_verified": "2026-12-26",
+      "summary": "Aries (RAM Financial LLC) hosts an official MCP server with OAuth sign-in for live and simulation accounts. Its order tools ask the AI to show each order first, but Aries says that is not an enforced approval.",
+      "status": "official-mcp",
+      "can_place_orders": [
+        "yes"
+      ],
+      "approval_model": [
+        "none"
+      ],
+      "assets": [
+        "stocks",
+        "fractional shares",
+        "options (single-leg and 2 to 4 leg spreads)",
+        "prediction markets (order tools limited to a closed beta)"
+      ],
+      "order_types": [
+        "market",
+        "limit",
+        "stop",
+        "stop-limit"
+      ],
+      "auth": "OAuth 2.1 with PKCE and dynamic client registration; no API key or Client ID, except Microsoft Copilot Studio",
+      "endpoint": "https://mcp.aries.com/mcp",
+      "transport": [
+        "remote-http"
+      ],
+      "reads_portfolio": "yes",
+      "paper_trading": "yes",
+      "limits": "unknown",
+      "notifications": "unknown",
+      "endpoint_note": "One endpoint serves live and simulation accounts; the account ID in each order decides which one trades.",
+      "notes": "Brokerage services are offered through RAM Financial LLC, doing business as Aries. Aries asks connected clients to show proposed orders, but says whether confirmation is enforced depends on the client and its settings.",
+      "field_sources": {
+        "status": [
+          {
+            "id": "ar-01",
+            "url": "https://www.aries.com/docs/mcp-server",
+            "authority": "official"
+          },
+          {
+            "id": "ar-04",
+            "url": "https://www.aries.com/docs/guides/trading-mcp-servers",
+            "authority": "official"
+          }
+        ],
+        "can_place_orders": [
+          {
+            "id": "ar-01",
+            "url": "https://www.aries.com/docs/mcp-server",
+            "authority": "official"
+          },
+          {
+            "id": "ar-02",
+            "url": "https://www.aries.com/docs/mcp-server/tools",
+            "authority": "official"
+          }
+        ],
+        "approval_model": [
+          {
+            "id": "ar-03",
+            "url": "https://www.aries.com/docs/guides/ai-trading-agent",
+            "authority": "official"
+          },
+          {
+            "id": "ar-04",
+            "url": "https://www.aries.com/docs/guides/trading-mcp-servers",
+            "authority": "official"
+          },
+          {
+            "id": "ar-01",
+            "url": "https://www.aries.com/docs/mcp-server",
+            "authority": "official"
+          }
+        ],
+        "assets": [
+          {
+            "id": "ar-01",
+            "url": "https://www.aries.com/docs/mcp-server",
+            "authority": "official"
+          },
+          {
+            "id": "ar-02",
+            "url": "https://www.aries.com/docs/mcp-server/tools",
+            "authority": "official"
+          }
+        ],
+        "order_types": [
+          {
+            "id": "ar-01",
+            "url": "https://www.aries.com/docs/mcp-server",
+            "authority": "official"
+          },
+          {
+            "id": "ar-02",
+            "url": "https://www.aries.com/docs/mcp-server/tools",
+            "authority": "official"
+          }
+        ],
+        "auth": [
+          {
+            "id": "ar-01",
+            "url": "https://www.aries.com/docs/mcp-server",
+            "authority": "official"
+          },
+          {
+            "id": "ar-04",
+            "url": "https://www.aries.com/docs/guides/trading-mcp-servers",
+            "authority": "official"
+          },
+          {
+            "id": "ar-11",
+            "url": "https://www.aries.com/docs/welcome",
+            "authority": "official"
+          }
+        ],
+        "endpoint": [
+          {
+            "id": "ar-01",
+            "url": "https://www.aries.com/docs/mcp-server",
+            "authority": "official"
+          },
+          {
+            "id": "ar-04",
+            "url": "https://www.aries.com/docs/guides/trading-mcp-servers",
+            "authority": "official"
+          },
+          {
+            "id": "ar-11",
+            "url": "https://www.aries.com/docs/welcome",
+            "authority": "official"
+          }
+        ],
+        "transport": [
+          {
+            "id": "ar-01",
+            "url": "https://www.aries.com/docs/mcp-server",
+            "authority": "official"
+          },
+          {
+            "id": "ar-11",
+            "url": "https://www.aries.com/docs/welcome",
+            "authority": "official"
+          }
+        ],
+        "reads_portfolio": [
+          {
+            "id": "ar-01",
+            "url": "https://www.aries.com/docs/mcp-server",
+            "authority": "official"
+          },
+          {
+            "id": "ar-02",
+            "url": "https://www.aries.com/docs/mcp-server/tools",
+            "authority": "official"
+          }
+        ],
+        "paper_trading": [
+          {
+            "id": "ar-01",
+            "url": "https://www.aries.com/docs/mcp-server",
+            "authority": "official"
+          },
+          {
+            "id": "ar-04",
+            "url": "https://www.aries.com/docs/guides/trading-mcp-servers",
+            "authority": "official"
+          }
+        ]
+      },
+      "sources": [
+        {
+          "id": "ar-01",
+          "url": "https://www.aries.com/docs/mcp-server",
+          "card": "sources/ar-01.md"
+        },
+        {
+          "id": "ar-02",
+          "url": "https://www.aries.com/docs/mcp-server/tools",
+          "card": "sources/ar-02.md"
+        },
+        {
+          "id": "ar-03",
+          "url": "https://www.aries.com/docs/guides/ai-trading-agent",
+          "card": "sources/ar-03.md"
+        },
+        {
+          "id": "ar-04",
+          "url": "https://www.aries.com/docs/guides/trading-mcp-servers",
+          "card": "sources/ar-04.md"
+        },
+        {
+          "id": "ar-05",
+          "url": "https://www.aries.com/docs/guides/paper-trading-api",
+          "card": "sources/ar-05.md"
+        },
+        {
+          "id": "ar-06",
+          "url": "https://www.aries.com/docs/api-reference/oauth2/guide",
+          "card": "sources/ar-06.md"
+        },
+        {
+          "id": "ar-07",
+          "url": "https://www.aries.com/legal/disclosures",
+          "card": "sources/ar-07.md"
+        },
+        {
+          "id": "ar-08",
+          "url": "https://www.aries.com/pricing",
+          "card": "sources/ar-08.md"
+        },
+        {
+          "id": "ar-09",
+          "url": "https://www.aries.com/legal/terms",
+          "card": "sources/ar-09.md"
+        },
+        {
+          "id": "ar-10",
+          "url": "https://brokercheck.finra.org/firm/summary/330235",
+          "card": "sources/ar-10.md"
+        },
+        {
+          "id": "ar-11",
+          "url": "https://www.aries.com/docs/welcome",
+          "card": "sources/ar-11.md"
+        }
+      ],
+      "unknown_fields": [
+        "limits",
+        "notifications"
+      ],
+      "unknown_count": 2
+    },
+    {
       "id": "coinbase",
       "provider": "Coinbase",
       "page": "providers/coinbase.md",
