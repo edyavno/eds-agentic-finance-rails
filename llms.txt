@@ -29,7 +29,7 @@ POST a short note to /feedback; instructions at /agents#giving-feedback or GET /
 
 - [Alpaca](providers/alpaca.md): Alpaca's hosted Trading MCP uses OAuth for live and paper accounts; a local MCP and a CLI use API keys. No broker-side per-order approval is documented.
 - [Aries](providers/aries.md): Aries (RAM Financial LLC) hosts an official MCP server with OAuth sign-in for live and simulation accounts. Its order tools ask the AI to show each order first, but Aries says that is not an enforced approval.
-- [Coinbase](providers/coinbase.md): Coinbase for Agents: a remote MCP with OAuth for allowlisted clients, or a local CLI with an API key. Coinbase enforces trade limits, and a dedicated portfolio is optional.
+- [Coinbase](providers/coinbase.md): Coinbase for Agents: a remote MCP with OAuth for allowlisted clients, or a local CLI with an API key or Coinbase sign-in. Coinbase enforces trade limits, and a dedicated portfolio is optional.
 - [Interactive Brokers](providers/interactive-brokers.md): Remote MCP connector. By default the AI drafts trade instructions you review and submit; eligible accounts can enable Autonomous Trading in an AI Partition.
 - [Kraken](providers/kraken.md): Kraken ships a local MCP server with its CLI. It runs on your own machine, can trade live only when you turn on trading services, and asks you to approve each order, withdrawal or transfer.
 - [Public](providers/public.md): Public runs a hosted MCP server at mcp.public.com/mcp for Claude, ChatGPT, Codex, Meta Muse, Perplexity and Grok. Most apps sign in with OAuth; Muse uses a Public API key. Every trade is a real order, with no paper mode.

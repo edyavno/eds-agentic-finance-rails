@@ -473,8 +473,8 @@
       "provider": "Coinbase",
       "page": "providers/coinbase.md",
       "page_status": "current",
-      "last_verified": "2026-12-07",
-      "summary": "Coinbase for Agents: a remote MCP with OAuth for allowlisted clients, or a local CLI with an API key. Coinbase enforces trade limits, and a dedicated portfolio is optional.",
+      "last_verified": "2026-12-28",
+      "summary": "Coinbase for Agents: a remote MCP with OAuth for allowlisted clients, or a local CLI with an API key or Coinbase sign-in. Coinbase enforces trade limits, and a dedicated portfolio is optional.",
       "status": "official-mcp",
       "can_place_orders": [
         "yes"
@@ -489,7 +489,7 @@
         "x402 payments"
       ],
       "order_types": "unknown",
-      "auth": "OAuth via login.coinbase.com for the remote MCP; Dynamic Client Registration and Client ID Metadata Documents supported, but clients are allowlisted; the local CLI uses a CDP API key",
+      "auth": "OAuth via login.coinbase.com for the remote MCP; Dynamic Client Registration and Client ID Metadata Documents supported, but clients are allowlisted; the local CLI uses a CDP API key or Coinbase sign-in (Device OAuth), which uses the default portfolio",
       "endpoint": "https://agents.coinbase.com/mcp",
       "transport": [
         "remote-http",
@@ -554,6 +554,11 @@
             "id": "cb-04",
             "url": "https://agents.coinbase.com/.well-known/oauth-protected-resource",
             "authority": "official"
+          },
+          {
+            "id": "cb-19",
+            "url": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/coinbase-mcp",
+            "authority": "official"
           }
         ],
         "endpoint": [
@@ -586,6 +591,21 @@
           {
             "id": "cb-10",
             "url": "https://www.coinbase.com/blog/agent-controls",
+            "authority": "official"
+          },
+          {
+            "id": "cb-18",
+            "url": "https://docs.cdp.coinbase.com/get-started/changelog",
+            "authority": "official"
+          },
+          {
+            "id": "cb-19",
+            "url": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/coinbase-mcp",
+            "authority": "official"
+          },
+          {
+            "id": "cb-20",
+            "url": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/let-your-agent-pay",
             "authority": "official"
           }
         ]
@@ -665,6 +685,26 @@
           "id": "cb-17",
           "url": "https://x.com/CoinbaseDev/status/2128923884489732258",
           "card": "sources/cb-17.md"
+        },
+        {
+          "id": "cb-18",
+          "url": "https://docs.cdp.coinbase.com/get-started/changelog",
+          "card": "sources/cb-18.md"
+        },
+        {
+          "id": "cb-19",
+          "url": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/coinbase-mcp",
+          "card": "sources/cb-19.md"
+        },
+        {
+          "id": "cb-20",
+          "url": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/let-your-agent-pay",
+          "card": "sources/cb-20.md"
+        },
+        {
+          "id": "cb-21",
+          "url": "https://docs.cdp.coinbase.com/ai-agents/coinbase-for-agents/wallet-mcp",
+          "card": "sources/cb-21.md"
         }
       ],
       "unknown_fields": [

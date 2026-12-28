@@ -34,7 +34,7 @@ Every page in the wiki, generated from page headers.
 
 - [Alpaca](providers/alpaca.md) (current): Alpaca's hosted Trading MCP uses OAuth for live and paper accounts; a local MCP and a CLI use API keys. No broker-side per-order approval is documented.
 - [Aries](providers/aries.md) (current): Aries (RAM Financial LLC) hosts an official MCP server with OAuth sign-in for live and simulation accounts. Its order tools ask the AI to show each order first, but Aries says that is not an enforced approval.
-- [Coinbase](providers/coinbase.md) (current): Coinbase for Agents: a remote MCP with OAuth for allowlisted clients, or a local CLI with an API key. Coinbase enforces trade limits, and a dedicated portfolio is optional.
+- [Coinbase](providers/coinbase.md) (current): Coinbase for Agents: a remote MCP with OAuth for allowlisted clients, or a local CLI with an API key or Coinbase sign-in. Coinbase enforces trade limits, and a dedicated portfolio is optional.
 - [Interactive Brokers](providers/interactive-brokers.md) (current): Remote MCP connector. By default the AI drafts trade instructions you review and submit; eligible accounts can enable Autonomous Trading in an AI Partition.
 - [Kraken](providers/kraken.md) (current): Kraken ships a local MCP server with its CLI. It runs on your own machine, can trade live only when you turn on trading services, and asks you to approve each order, withdrawal or transfer.
 - [Public](providers/public.md) (current): Public runs a hosted MCP server at mcp.public.com/mcp for Claude, ChatGPT, Codex, Meta Muse, Perplexity and Grok. Most apps sign in with OAuth; Muse uses a Public API key. Every trade is a real order, with no paper mode.
@@ -174,7 +174,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (409)
+## Sources (413)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -269,6 +269,10 @@ Every page in the wiki, generated from page headers.
 | [cb-15](sources/cb-15.md): Wallet MCP (Coinbase Developer Documentation) | Coinbase | Coinbase Developer Platform | official | 2026-12-04 |
 | [cb-16](sources/cb-16.md): Introducing x402: a new standard for internet-native payments | x402 | Coinbase | official | 2026-12-06 |
 | [cb-17](sources/cb-17.md): Coinbase Developer Platform on X: "Agentic trading varies by harness." (spot vs. derivatives chart) | Coinbase | Coinbase Developer Platform (@CoinbaseDev on X) | official | 2026-12-07 |
+| [cb-18](sources/cb-18.md): Changelog - Coinbase Developer Documentation | Coinbase | Coinbase Developer Platform | official | 2026-12-28 |
+| [cb-19](sources/cb-19.md): Coinbase MCP - Coinbase Developer Documentation | Coinbase | Coinbase Developer Platform | official | 2026-12-28 |
+| [cb-20](sources/cb-20.md): Let Your Agent Pay - Coinbase Developer Documentation | Coinbase | Coinbase Developer Platform | official | 2026-12-28 |
+| [cb-21](sources/cb-21.md): Wallet MCP (Coinbase Developer Documentation) | Coinbase | Coinbase Developer Platform | official | 2026-12-28 |
 | [cf-01](sources/cf-01.md): Cashfree Wallet | Cashfree Wallet | Cashfree | official | 2026-11-25 |
 | [cf-02](sources/cf-02.md): AgentPay MCP | Cashfree Wallet | Cashfree | official | 2026-11-25 |
 | [cf-03](sources/cf-03.md): AgentPay MCP Integration Guide | Cashfree Wallet | Cashfree | official | 2026-11-25 |

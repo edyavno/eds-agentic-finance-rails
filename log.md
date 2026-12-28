@@ -483,3 +483,9 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 - No existing facts or footnotes removed.
 - Added changelog/2026-12-28.md; overview.md latest changelog link moved to 2026-12-28.
 - Unknown: which of the seven Japanese Muse connectors are live, and their checkout and permission details; whether the JCB MOU leads to anything specific; the text of BBVA's own notice; whether any Amazon deal follows.
+## [2026-12-28] ingest | Coinbase agent controls and Local Agent Wallet
+- Edward picked the seven recommended Coinbase items on 2026-12-28.
+- Retrieved and saved four official Coinbase source cards: cb-18 (changelog, 2026-12-17 entry), cb-19 (Coinbase MCP), cb-20 (Let Your Agent Pay) and cb-21 (Wallet MCP).
+- Edited providers/coinbase.md, payments/x402.md, rails/local-mcp-and-cli.md and glossary.md. No existing facts or footnotes removed. The product permissions entry remains marked coming soon.
+- Extended changelog/2026-12-28.md.
+- Preview only; production and push wait for Edward's OK.

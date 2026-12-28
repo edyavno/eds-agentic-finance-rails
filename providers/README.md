@@ -22,7 +22,7 @@ Alpaca, Coinbase, Interactive Brokers, Robinhood and Webull are the wiki's five 
 |---|---|---|---|
 | [Alpaca](alpaca.md) | official-mcp | none | 2026-12-15 |
 | [Aries](aries.md) | official-mcp | none | 2026-12-26 |
-| [Coinbase](coinbase.md) | official-mcp | separate-account | 2026-12-07 |
+| [Coinbase](coinbase.md) | official-mcp | separate-account | 2026-12-28 |
 | [Interactive Brokers](interactive-brokers.md) | official-mcp | draft-then-submit; ai-partition | 2026-11-12 |
 | [Kraken](kraken.md) | official-mcp | per-order-confirm | 2026-11-19 |
 | [Public](public.md) | official-mcp | separate-account; per-order-confirm | 2026-12-17 |

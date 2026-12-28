@@ -61,6 +61,9 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Coinbase for Agents adds support for self-custody wallets](cb-14.md) | Coinbase | official | 2026-12-04 |
 | [Wallet MCP (Coinbase Developer Documentation)](cb-15.md) | Coinbase Developer Platform | official | 2026-12-04 |
 | [Coinbase Developer Platform on X: "Agentic trading varies by harness." (spot vs. derivatives chart)](cb-17.md) | Coinbase Developer Platform (@CoinbaseDev on X) | official | 2026-12-07 |
+| [Changelog - Coinbase Developer Documentation](cb-18.md) | Coinbase Developer Platform | official | 2026-12-28 |
+| [Coinbase MCP - Coinbase Developer Documentation](cb-19.md) | Coinbase Developer Platform | official | 2026-12-28 |
+| [Wallet MCP (Coinbase Developer Documentation)](cb-21.md) | Coinbase Developer Platform | official | 2026-12-28 |
 | [Interactive Brokers AI Hub](ib-01.md) | Interactive Brokers | official | 2026-11-12 |
 | [Interactive Brokers Introduces Autonomous Trading](ib-02.md) | Interactive Brokers | official | 2026-11-12 |
 | [IBKR Autonomous Trading: What the AI Partition Lets an AI Trade Without Asking, Read Off IBKR's Pages — DeskTested](ib-03.md) | DeskTested | third-party | 2026-11-12 |
@@ -167,6 +170,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Accept payments - OpenAI Commerce](oa-04.md) | OpenAI Developers | official | 2026-11-15 |
 | [中国银联正式启动智能体支付开放合作计划 (China UnionPay officially launches its agentic payment open cooperation plan)](uy-01.md) | China UnionPay (中国银联) | official | 2026-12-25 |
 | [UnionPay opens its agentic payment framework to partners and starts a Know Your Agent registry](uy-03.md) | China Fintech (chinafintech.com) | third-party | 2026-12-25 |
+| [Let Your Agent Pay - Coinbase Developer Documentation](cb-20.md) | Coinbase Developer Platform | official | 2026-12-28 |
 | [Take payments through AI agents](gc-01.md) | GoCardless | official | 2026-11-27 |
 | [What we learned building the UK’s first agentic bank payment](gc-02.md) | GoCardless | official | 2026-11-27 |
 | [How we collected the UK’s first agentic account-to-account payment with Trussell](gc-03.md) | GoCardless | official | 2026-11-27 |

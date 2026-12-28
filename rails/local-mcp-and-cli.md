@@ -3,7 +3,7 @@ type: rail
 title: Local MCP servers and CLIs
 summary: Self-run MCP servers and CLIs authenticate with API keys you hold, so their guardrails are only as strong as your local setup.
 page_status: current
-last_verified: '2026-12-17'
+last_verified: '2026-12-28'
 ---
 
 # Local MCP servers and CLIs
@@ -16,7 +16,7 @@ Some providers publish servers or [CLIs](../glossary.md#cli) you run locally wit
 |---|---|---|---|---|
 | Alpaca | Trading [MCP](../glossary.md#mcp) v2 ([stdio](../glossary.md#stdio)) and CLI | [API key](../glossary.md#api-key) and secret | Tool filtering with `ALPACA_TOOLSETS`; CLI has no confirmation prompts | [^al-02][^al-05] |
 | Webull | [OpenAPI](../glossary.md#openapi) MCP and CLI (alpha) | App Key and App Secret, [2FA](../glossary.md#2fa) | [UAT](../glossary.md#uat) [sandbox](../glossary.md#sandbox) by default; notional, quantity and symbol limits | [^wb-03][^wb-05] |
-| Coinbase | CLI | CDP API key | Key scoped to chosen portfolios | [^cb-01] |
+| Coinbase | CLI | CDP API key, or Coinbase account sign-in with [Device OAuth](../glossary.md#device-oauth) | API key scoped to chosen portfolios. Device OAuth uses the default portfolio; to restrict the CLI to a separate spot portfolio, use a scoped API key. `coinbase env <name> --logout` revokes the Device OAuth sign-in tokens | [^cb-01][^cb-19] |
 | Public | Self-hosted MCP server (`publicdotcom-mcp-server`) | Not stated in the cited release notes | Release 0.11.0: optional per-order quantity and value limits in environment variables, a preflight of the exact order, and user confirmation (`auto`, `required` or `off`); `PUBLIC_COM_READ_ONLY=true` removes every tool not marked read-only | [^pu-11] |
 | tastytrade | Self-hosted MCP only | [OAuth](../glossary.md#oauth)2 [refresh token](../glossary.md#refresh-token) in env vars | Defaults to production; read-only mode available | [^tt-03][^tt-04] |
 
@@ -46,6 +46,7 @@ Valor International reported on 2026-12-04 that Safra's brokerage in Brazil is l
 [^wb-03]: [GitHub - webull-inc/webull-openapi-mcp: Webull OpenAPI MCP · GitHub](../sources/wb-03.md). Webull (GitHub), official, retrieved 2026-11-19.
 [^wb-05]: [GitHub - webull-inc/webull-openapi-cli · GitHub](../sources/wb-05.md). Webull (GitHub), official, retrieved 2026-11-12.
 [^cb-01]: [Coinbase MCP - Coinbase Developer Documentation](../sources/cb-01.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
+[^cb-19]: [Coinbase MCP - Coinbase Developer Documentation](../sources/cb-19.md). Coinbase Developer Platform, official, retrieved 2026-12-28.
 [^pu-11]: [Enforce preflight and user confirmation on every order — 0.11.0 (pull request 19)](../sources/pu-11.md). Public.com (GitHub), official, retrieved 2026-11-18.
 [^tt-03]: [MCP Server · tastytrade Developer Docs](../sources/tt-03.md). tastytrade Developer Docs, official, retrieved 2026-11-12.
 [^tt-04]: [OAuth2 authentication · tastytrade Developer Docs](../sources/tt-04.md). tastytrade Developer Docs, official, retrieved 2026-11-12.

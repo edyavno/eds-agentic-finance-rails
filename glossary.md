@@ -3,7 +3,7 @@ type: guide
 title: Glossary
 summary: Short, plain-English definitions of recurring terms in this wiki, including MCP, OAuth, paper trading, payment tokens, open banking, and related agent-finance vocabulary.
 page_status: current
-last_verified: '2026-12-17'
+last_verified: '2026-12-28'
 ---
 
 # Glossary
@@ -153,6 +153,10 @@ A timer that cancels all open orders automatically unless the program that set i
 ## Derivatives
 
 Contracts whose value depends on the price of something else, such as futures and perpetual contracts, often called "perps". Coinbase's chart of how agent users trade counts futures and perps as derivatives.[^cb-17] See [Spot trading](#spot-trading).
+
+## Device OAuth
+
+A form of [OAuth](#oauth) sign-in for a program on one device, such as a command-line tool. You approve the sign-in in a web browser, which can be on the same device or another one.
 
 ## Direct Debit
 
@@ -320,6 +324,14 @@ A preview of an order, including estimated cost or risk, shown before the order 
 
 A research paper posted publicly before, or without, review by independent experts (peer review). Its findings are the authors' own until others check them. See [AP2 vs ACP vs x402](analyses/ap2-vs-acp-vs-x402.md#does-the-approved-payee-reach-the-wallet).
 
+## Private key
+
+A secret value that proves control of a crypto wallet and is used to sign its transactions. Anyone who has it can move the wallet's funds.
+
+## Prompt injection
+
+An attack in which text that an AI agent reads, such as a web page, a message or a file, gives the agent instructions that its user did not give.
+
 ## PromptPay
 
 Thailand's national real-time interbank payment system. Mastercard and Krungthai Bank say a proof of concept for agent purchases may use it, where applicable, so a shopper can pay from a linked bank account.[^pm-35] See [Mastercard Agent Pay](payments/mastercard-agent-pay.md#what-did-mastercard-and-krungthai-bank-announce).
@@ -331,6 +343,10 @@ A published description of how a server expects a client to sign in, including t
 ## Rails
 
 The shared plumbing that agent access to money runs on, separate from any single provider: how agents connect, sign in, prove who they are, carry a person's consent and pay. See [Rails](rails/README.md).
+
+## Rate limit
+
+A cap on how many requests or actions are allowed in a given period. It limits how often something happens, not necessarily how much money is spent.
 
 ## Reading account data only, no money moving
 

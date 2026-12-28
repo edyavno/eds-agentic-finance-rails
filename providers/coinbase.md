@@ -2,16 +2,16 @@
 type: provider
 id: coinbase
 title: Coinbase
-summary: 'Coinbase for Agents: a remote MCP with OAuth for allowlisted clients, or a local CLI with an API key. Coinbase enforces trade limits, and a dedicated portfolio is optional.'
+summary: 'Coinbase for Agents: a remote MCP with OAuth for allowlisted clients, or a local CLI with an API key or Coinbase sign-in. Coinbase enforces trade limits, and a dedicated portfolio is optional.'
 provider: Coinbase
 page_status: current
-last_verified: '2026-12-07'
+last_verified: '2026-12-28'
 status: official-mcp
 can_place_orders: ['yes']
 approval_model: [separate-account]
 assets: [crypto spot, US derivatives (futures), eligible US equities, x402 payments]
 order_types: unknown
-auth: OAuth via login.coinbase.com for the remote MCP; Dynamic Client Registration and Client ID Metadata Documents supported, but clients are allowlisted; the local CLI uses a CDP API key
+auth: OAuth via login.coinbase.com for the remote MCP; Dynamic Client Registration and Client ID Metadata Documents supported, but clients are allowlisted; the local CLI uses a CDP API key or Coinbase sign-in (Device OAuth), which uses the default portfolio
 endpoint: https://agents.coinbase.com/mcp
 transport: [remote-http, cli]
 reads_portfolio: 'yes'
@@ -24,11 +24,11 @@ field_sources:
   can_place_orders: [cb-01]
   approval_model: [cb-01, cb-03, cb-07]
   assets: [cb-01]
-  auth: [cb-01, cb-04]
+  auth: [cb-01, cb-04, cb-19]
   endpoint: [cb-01, cb-04]
   transport: [cb-01]
   reads_portfolio: [cb-01]
-  limits: [cb-10]
+  limits: [cb-10, cb-18, cb-19, cb-20]
 ---
 
 # Coinbase
@@ -39,7 +39,7 @@ Context: [investing and brokerage](../glossary.md#investing-and-brokerage), and 
 
 Yes. Coinbase for Agents is a brokerage connection: it lets AI apps trade crypto, equities and derivatives and manage a portfolio. It also lets an agent make [x402](../glossary.md#x402) payments, which is a separate job from placing a trade.[^cb-01] It launched on 2026-06-11 with an [MCP](../glossary.md#mcp) server and a [CLI](../glossary.md#cli). At launch, crypto spot and derivatives were enabled and stocks were described as coming.[^cb-07] The current docs list eligible US stocks.[^cb-01]
 
-There are two ways in: a remote MCP server at `https://agents.coinbase.com/mcp` using [OAuth](../glossary.md#oauth), and a local CLI that uses a CDP [API key](../glossary.md#api-key).[^cb-01]
+There are two ways in: a remote MCP server at `https://agents.coinbase.com/mcp` using [OAuth](../glossary.md#oauth), and a local CLI that uses a CDP [API key](../glossary.md#api-key).[^cb-01] The CLI can also sign in with your Coinbase account instead of an API key.[^cb-19]
 
 The CDP CLI/MCP for the developer platform is a separate product for wallets and payments, not consumer account access.[^cb-05]
 
@@ -63,6 +63,7 @@ The CDP CLI/MCP for the developer platform is a separate product for wallets and
 - **[Scopes](../glossary.md#scopes) advertised:** include `mcp:orders:create`, `mcp:trades:create`, `mcp:transfers:create` and `mcp:portfolios:update`.[^cb-04]
 - **Account boundary:** you choose which portfolios the agent can reach on the OAuth approval screen.[^cb-03] Isolated agent portfolios are spot crypto only; US derivatives work only in the default portfolio.[^cb-01]
 - **CLI:** runs locally with a CDP API key; Coinbase calls it the most reliable way to execute trades across models.[^cb-01] You scope the API key to a chosen portfolio when you create it.[^cb-09]
+- **CLI sign-in:** instead of a CDP API key, the CLI can sign in to your Coinbase account with [Device OAuth](../glossary.md#device-oauth). You approve the sign-in in a browser on the same computer or another device. This sign-in uses your default portfolio; to restrict the CLI to a separate spot portfolio, use a CDP API key scoped to that portfolio. Your approved scopes govern what the CLI can do. Running `coinbase env <name> --logout` revokes the sign-in tokens at Coinbase and logs out.[^cb-19]
 - **Agent feedback:** official docs have a Send feedback section. They say you or your agent can send feedback about the Coinbase MCP through the `coinbase_feedback_submit` tool, that the team reads submitted feedback every day, that feedback is limited to 2,000 characters or less, and that each user can send up to 6 submissions per day. A tool table on the same page also says submissions are screened. The official docs describe this MCP tool and a local CLI command `coinbase feedback`; they do not document an HTTP path named `/feedback`.[^cb-09]
 
 ## What guardrails and risks apply at Coinbase?
@@ -72,13 +73,17 @@ The CDP CLI/MCP for the developer platform is a separate product for wallets and
 | Dedicated portfolio chosen at sign-in | Server side (broker), optional | [^cb-03][^cb-07] |
 | Main account access is also allowed | | [^cb-07] |
 | Client allowlisting, including DCR clients | Server side (broker) | [^cb-01] |
-| Maximum trade size and 24-hour volume limit | Server side (broker). Announced as "soon" at launch;[^cb-07] documented as available on 2026-11-11 | [^cb-10][^cb-07] |
-| Auto-stop after a set percentage portfolio loss | Server side (broker). The agent stops placing trades until you turn trading back on in the Coinbase app | [^cb-10] |
+| Maximum trade size and 24-hour volume limit | Server side (broker). Announced as "soon" at launch;[^cb-07] documented as available on 2026-11-11. A limit of 0 pauses all agent orders; with no limits set, orders are not capped | [^cb-10][^cb-07][^cb-19] |
+| Auto-stop after a set percentage portfolio loss | Server side (broker). The agent stops placing trades until you turn trading back on in the Coinbase app.[^cb-10] You choose a max drop from 1% to 100%; the default is 100%, which turns the stop off. A stopped agent can still view and cancel orders. Raising the max drop or resuming the agent needs [2FA](../glossary.md#2fa) | [^cb-10][^cb-18][^cb-19] |
 | Product permissions (crypto, equities, derivatives) | Marked "coming soon" by Coinbase, so not available yet | [^cb-10] |
 | Per-order confirmation | Client side. Coinbase documents that Claude previews and asks to confirm, while ChatGPT creates the order in one turn.[^cb-01] The official Coinbase plugin for ChatGPT shows Coinbase confirmation cards instead, and the custom MCP connection trades without per-trade approval | [^cb-09] |
 | KYT transaction monitoring on payments | Server side (broker) | [^cb-07] |
 | Revoking an agent's access | In your Coinbase account, under Account > Security > Connections. Coinbase says deleting a local skill or clearing a chat is not the same as revoking access | [^cb-09] |
 | CLI API key scope | Set when you create the key in the CDP Portal: you select the portfolio the agent trades from and enable Trade and Transfer. Transfer only moves money between your own portfolios and does not allow withdrawals to external addresses. US Derivatives (Futures) only work in your default portfolio, so that portfolio must be in the key's scope for futures | [^cb-09] |
+| CLI sign-in with Coinbase account | Server side (broker). Uses the default portfolio and the scopes you approved. `coinbase env <name> --logout` revokes the sign-in tokens | [^cb-19] |
+| Read and write permissions | Server side (broker). You approve which tools the agent can use and which portfolios it can reach when you connect it; Coinbase checks on every call | [^cb-19][^cb-20] |
+| No withdrawals | Server side (broker). No Coinbase MCP or CLI tool can withdraw crypto or cash; x402 payments to catalog providers are the one exception | [^cb-19] |
+| x402 payment limits | Server side (broker). Separate from order spend limits; `coinbase_x402_fetch` pays only catalog resources and their listed recipients | [^cb-20][^cb-19] |
 
 The advertised scopes include transfers, so check which tools your client exposes before connecting a funded account.[^cb-04]
 
@@ -92,6 +97,39 @@ Agent Controls are limits you set in the Coinbase app or on the web, from your l
 - **Product permissions:** a choice of which product categories the agent can trade, such as crypto, equities and derivatives. Coinbase marks this "coming soon".[^cb-10]
 
 Coinbase's post does not say whether auto-stop cancels open orders, so that is unknown.[^cb-10]
+
+### How do the order spend limits work?
+
+You view and edit order spend limits and the automatic stop at [coinbase.com/settings/agents](https://www.coinbase.com/settings/agents).[^cb-19][^cb-20]
+
+- **Defaults:** if you set no limits, orders are not capped by Agent Controls. Standard exchange product limits and account balance or margin requirements still apply. Setting a limit to 0 pauses all agent orders.[^cb-19]
+- **What they cover:** new orders, edits that change an order's size, price or stop price, and orders placed through ChatGPT confirmation cards. They apply to spot, futures, equities and international derivatives orders.[^cb-19]
+- **What they do not cover:** closing a position, take-profit and stop-loss exits attached to an order, converting between assets, and transfers between your own portfolios. Cancelling an order is never blocked by the spend limits or the automatic stop.[^cb-19]
+
+### How does the automatic stop work?
+
+Coinbase's 2026-12-17 changelog describes the automatic stop in more detail. You choose a max drop from 1% to 100%. The default is 100%, which the settings page shows as **No limit**, so the automatic stop is off until you choose a lower value.[^cb-18][^cb-19]
+
+- **Tracking:** one setting applies to every agent you connect, but Coinbase tracks each agent separately. Before certain actions, Coinbase checks the portfolio's dollar value and records the highest value seen for that agent in that portfolio. If the value has fallen more than your max drop below that high, Coinbase refuses the action and stops that agent in every portfolio. Your other agents and your own trading keep working. All CLI sessions signed in with Device OAuth on the same account count as one agent.[^cb-19]
+- **Actions covered:** creating, editing and closing orders, converting between assets, and transfers between your portfolios.[^cb-19]
+- **While stopped:** the agent can still list and view orders, cancel orders, and read its controls with `agent_controls_get`. Every other call is refused, including x402 payments.[^cb-19]
+- **Changing or resuming:** lowering the max drop does not need 2FA; raising it does. To resume a stopped agent, select **Resume** next to it at coinbase.com/settings/agents. Resuming needs 2FA and clears that agent's recorded highs, so tracking starts again from its next action.[^cb-19]
+
+### Can an agent read its own limits?
+
+Yes. With the `agent_controls_get` tool on the remote MCP, an agent can read its active order limits and x402 payment limits, and whether the automatic stop has paused it. That pause status can also be unknown; Coinbase says to treat unknown as possibly paused.[^cb-19]
+
+## What permissions does Coinbase ask for when you connect an agent?
+
+When you connect an agent, you approve which tools it can use and which portfolios it can reach. Coinbase checks that approval on every call.[^cb-20] Reading balances, orders and prices needs read access. Anything that places orders or moves funds needs write access.[^cb-19]
+
+No Coinbase MCP or CLI tool can withdraw crypto or cash. Transfers move funds only between your own portfolios. The one exception is an x402 payment to a data provider in Coinbase's catalog, within Coinbase's payment limits.[^cb-19]
+
+## What limits apply to Coinbase x402 payments?
+
+Coinbase enforces limits on x402 payments on its servers. These limits are separate from order spend limits and may change over time. Coinbase manages them; the agent can read the active limits with `agent_controls_get`.[^cb-19][^cb-20]
+
+The `coinbase_x402_fetch` tool pays only for resources in the catalog Coinbase selects, which `coinbase_x402_resources` lists. The payment must go to the recipient listed for that resource. An optional `max_amount` can lower the cap for one request, but cannot raise it. It does not set a session or daily budget.[^cb-20][^cb-19] See [x402](../payments/x402.md#where-it-shows-up).
 
 ## What does the official ChatGPT plugin change?
 
@@ -156,6 +194,7 @@ Wallet MCP is a second, separate way in. It connects an agent to a [self-custody
 - **Topping up.** Moving USDC or ETH on Base from your main wallet to the agent wallet needs your signature through an approval link. The default cap is $100 equivalent per request.[^cb-15]
 - **Connecting.** The server is `https://wallet-mcp.coinbase.com`, added as a custom connector with OAuth sign-in. Coinbase's setup guide covers Claude, ChatGPT, Perplexity, Claude Code, Codex, Cursor and Hermes.[^cb-15][^cb-14]
 - **Responsibility.** Coinbase's legal note says AI agents may fail and that you assume full responsibility for your agent's trades.[^cb-14]
+- **Local Agent Wallet.** Coinbase also documents a third, experimental mode. The agent creates its own wallet from a new [private key](../glossary.md#private-key) stored on your computer. It signs its own transactions, with no Coinbase Wallet sign-in and no approval for each transaction. You cannot set a spending limit in this mode; Coinbase applies only [rate limits](../glossary.md#rate-limit) per wallet address. Coinbase does not store, secure or recover the key. It warns that any command running as your user, including one caused by [prompt injection](../glossary.md#prompt-injection), can read the key and sign transactions, and advises funding the wallet only with an amount you are willing to lose.[^cb-21]
 
 Fees and the regions where the agent wallet is available are unknown.
 
@@ -221,6 +260,7 @@ Every fact on this page links to a source card; "unknown" means no source we cit
 
 ## What changed on this page?
 
+- 2026-12-28: Added details on the automatic stop and order spend limits, the tool an agent uses to read its limits, x402 payment controls, permissions approved at connection, CLI sign-in with a Coinbase account, and Wallet MCP's Local Agent Wallet mode.[^cb-18][^cb-19][^cb-20][^cb-21]
 - 2026-12-07: Added Coinbase's 2026-12-04 chart of spot and derivatives trading per user, by AI app, next to the 11/09 - 11/15 shares.[^cb-17]
 - 2026-12-04: Added Wallet MCP, which connects an agent to a self-custody Coinbase Wallet, with per-transaction approval or a separate agent wallet with spending limits.[^cb-14][^cb-15]
 - 2026-11-21: Added Coinbase's own chart of which AI apps trade the most on Coinbase for Agents, 11/09 - 11/15.[^cb-13]
@@ -235,16 +275,20 @@ Every fact on this page links to a source card; "unknown" means no source we cit
 
 [^cb-01]: [Coinbase MCP - Coinbase Developer Documentation](../sources/cb-01.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
 [^cb-07]: [Coinbase for Agents: Your AI Agent Can Now Trade and Pay with Coinbase](../sources/cb-07.md). Coinbase, official, retrieved 2026-11-12.
+[^cb-19]: [Coinbase MCP - Coinbase Developer Documentation](../sources/cb-19.md). Coinbase Developer Platform, official, retrieved 2026-12-28.
 [^cb-05]: [CDP MCP - Coinbase Developer Documentation](../sources/cb-05.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
 [^cb-10]: [Coinbase for Agents introduces new Agent Controls](../sources/cb-10.md). Coinbase, official, retrieved 2026-11-18.
 [^cb-04]: [Coinbase for Agents MCP: OAuth protected-resource metadata](../sources/cb-04.md). Coinbase (endpoint metadata), official, retrieved 2026-11-12.
 [^cb-03]: [Coinbase for Agents setup skill (skill.md)](../sources/cb-03.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
 [^cb-09]: [Coinbase MCP - Coinbase Developer Documentation](../sources/cb-09.md). Coinbase Developer Platform, official, retrieved 2026-11-19.
+[^cb-18]: [Changelog - Coinbase Developer Documentation](../sources/cb-18.md). Coinbase Developer Platform, official, retrieved 2026-12-28.
+[^cb-20]: [Let Your Agent Pay - Coinbase Developer Documentation](../sources/cb-20.md). Coinbase Developer Platform, official, retrieved 2026-12-28.
 [^cb-06]: [Coinbase Developer Platform docs llms.txt](../sources/cb-06.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
 [^cb-12]: [System Update: Take control of your money with Coinbase](../sources/cb-12.md). Coinbase, official, retrieved 2026-11-20.
 [^cb-11]: [Coinbase Advisor](../sources/cb-11.md). Coinbase, official, retrieved 2026-11-20.
 [^cb-14]: [Coinbase for Agents adds support for self-custody wallets](../sources/cb-14.md). Coinbase, official, retrieved 2026-12-04.
 [^cb-15]: [Wallet MCP (Coinbase Developer Documentation)](../sources/cb-15.md). Coinbase Developer Platform, official, retrieved 2026-12-04.
+[^cb-21]: [Wallet MCP (Coinbase Developer Documentation)](../sources/cb-21.md). Coinbase Developer Platform, official, retrieved 2026-12-28.
 [^cb-13]: [Coinbase on X: "Which AI agent is the most popular on Coinbase?" (with video chart)](../sources/cb-13.md). Coinbase (@coinbase on X), official, retrieved 2026-11-21.
 [^cb-17]: [Coinbase Developer Platform on X: "Agentic trading varies by harness." (spot vs. derivatives chart)](../sources/cb-17.md). Coinbase Developer Platform (@CoinbaseDev on X), official, retrieved 2026-12-07.
 [^cb-08]: [Coinbase’s new tool can help agents trade and pay for premium research - TechCrunch](../sources/cb-08.md). TechCrunch, third-party, retrieved 2026-11-12.
