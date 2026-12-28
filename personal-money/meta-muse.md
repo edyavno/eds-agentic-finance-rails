@@ -77,6 +77,13 @@ The points above are about reading account data. This section is about paying a 
 
 Yes, since 2026-12-07. Meta says Muse is available to anyone aged 18 and over in the EU from that day on iOS, Android and muse.ai, free for most uses, with subscription plans. It asks before actions such as sending an email or making a purchase, cannot see passwords or card details, and shows everything it has done.[^mm-06] In Germany, Meta names local partners including trivago, idealo, SIXT, GetYourGuide, MediaMarktSaturn, Flix, Kleinanzeigen, ahead and Le Petit Chef, and says Muse is also on WhatsApp there.[^mm-05]
 
+## What about Japan?
+
+Meta's Japanese newsroom says Muse became available in Japan on 2026-10-23, the first market outside North America, and that from then to 2026-12-22 the app held first place in Japan's App Store free-app ranking on all but one day.[^mm-07]
+On 2026-12-23 Meta announced seven new Japanese service connections: freee products led by freee Accounting, HIS, NEWT, STORES, TimeTree, Asoview! and Ikyu.com, in addition to earlier connections with Mercari, Money Forward ME and Ticket Pia.[^mm-07]
+Meta says the new connections will proceed in stages, so which of the seven are live today is unknown.[^mm-07]
+What each new connection lets Muse do, including any checkout or permission steps, is not stated in the announcement, so it is unknown.
+
 ## What you control
 
 - You choose whether to connect an account, and you can manage Plaid-powered connections in Plaid Portal.[^pb-01] [How a Plaid connection works](plaid.md#how-does-a-plaid-connection-work) and [what you can do in Plaid Portal](plaid.md#what-can-you-control-in-plaid-portal) explain the steps.
@@ -119,6 +126,7 @@ All pages: [Personal money agents](README.md).
 [^qs-01]: [Sweetgreen customers can now order through Muse](../sources/qs-01.md). QSR Magazine, third-party, retrieved 2026-12-17.
 [^sw-01]: [Order sweetgreen in ChatGPT, Claude, and Muse](../sources/sw-01.md). Sweetgreen, official, retrieved 2026-12-17.
 [^jd-01]: [JD partners with Meta as it launches Muse in UK](../sources/jd-01.md). JD Sports Fashion plc, official, retrieved 2026-11-25.
+[^mm-07]: [日本初、Museのポップアップイベント「Meet your Muse」が本日開始、国内で新たに7社との連携も発表](../sources/mm-07.md). Meta (Newsroom), official, retrieved 2026-12-28.
 [^mm-03]: [Introducing Muse (Meta newsroom)](../sources/mm-03.md). Meta, official, retrieved 2026-11-18.
 [^mm-02]: [How Muse works with Connectors (Meta Help Center)](../sources/mm-02.md). Meta, official, retrieved 2026-11-18.
 [^ob-01]: [ワンバンク、日本初のAIエージェント専用 プリペイドカード「AIカード」を提供開始 (OneBank launches "AI Card", a prepaid card for AI agents)](../sources/ob-01.md). Smartbank, official, retrieved 2026-12-15.

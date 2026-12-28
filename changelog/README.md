@@ -15,13 +15,14 @@ Every update to the wiki, newest first.
 |---|---|
 | Brokers | 10 |
 | Payment and money programs | 39 |
-| Source cards | 399 |
-| Official sources | 340 |
+| Source cards | 409 |
+| Official sources | 345 |
 | Broker fields still unknown | 33 of 120 |
 | Latest broker check | 2026-12-26 |
 
 ## Updates
 
+- [What changed: 2026-12-28](2026-12-28.md): Japan's Personal AI Forum proposes draft rules for personal agents in payments; JCB and Google Cloud Japan sign an exploratory MOU; Meta announces seven more Muse connectors in Japan; BBVA updates its Spanish contract for AI agents; Amazon is reported in talks with OpenAI and Meta.
 - [What changed: 2026-12-26](2026-12-26.md): Aries (RAM Financial LLC) joins the brokers with an official MCP server: OAuth sign-in, live and simulation accounts, and order confirmations that Aries says depend on your AI client.
 - [What changed: 2026-12-25](2026-12-25.md): SmartBank's first-two-weeks AI Card data, China UnionPay's APOP and KYA framework, Parchment's MCP server, a UCP checkout survey, and a brokerage AI-tools report.
 - [What changed: 2026-12-23](2026-12-23.md): OpenRouter's guide on letting an AI agent buy OpenRouter credits over the Machine Payments Protocol, paying with OUSD or USDC.e on Tempo or by card through Link, added to Stripe, Link wallet for agents and agent payments.

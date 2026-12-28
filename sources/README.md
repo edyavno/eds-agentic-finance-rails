@@ -177,6 +177,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [402 Payment Required](md-01.md) | MDN (Mozilla) | third-party | 2026-12-06 |
 | [RFC 2068, Hypertext Transfer Protocol -- HTTP/1.1 (section 10.4.3)](rf-01.md) | IETF (RFC Editor) | official | 2026-12-06 |
 | [RFC 9110, HTTP Semantics (section 15.5.3)](rf-02.md) | IETF (RFC Editor) | official | 2026-12-06 |
+| [JCB、Google Cloudと Agentic AI／Agentic Commerce 領域における協業検討に関する基本合意書（MOU）を締結](jc-01.md) | JCB (PR TIMES) | official | 2026-12-28 |
+| [JCB and Google Cloud Japan Sign MOU to Develop Secure AI-Driven Payment Infrastructure](jc-02.md) | Fintech Observer | third-party | 2026-12-28 |
 | [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](pm-29.md) | Klarna and Adyen (Business Wire release on Klarna's investor site) | official | 2026-11-23 |
 | [Cross River and Skyfire Deliver 100% Agent Checkout Success Through Know Your Agent](xr-01.md) | Cross River | official | 2026-12-11 |
 | [Lianlian DigiTech Launches LianLian XCard](ll-01.md) | Lianlian DigiTech (PR Newswire) | official | 2026-11-27 |
@@ -275,6 +277,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | Source card | Publisher | Official or third-party | Retrieved |
 |---|---|---|---|
 | [Speech by Governor Barr: Some Potential Financial Stability Implications of Artificial Intelligence](fr-01.md) | Board of Governors of the Federal Reserve System | official | 2026-11-23 |
+| [BBVA actualiza los contratos de sus clientes con un descargo de responsabilidad ante el mal uso que hagan de la IA](bv-01.md) | El Español | third-party | 2026-12-28 |
+| [BBVA to bar customers from sharing bank passwords with AI agents from February 24](bv-02.md) | Crypto Briefing | third-party | 2026-12-28 |
 | [BTG conecta contas ao ChatGPT e transforma o chatbot em “analista” da carteira (BTG connects accounts to ChatGPT and turns the chatbot into a portfolio “analyst”)](bt-01.md) | Exame | third-party | 2026-12-17 |
 | [BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok (BTG Pactual launches integration of client accounts with ChatGPT, Claude and Grok)](bt-02.md) | TI Inside | third-party | 2026-12-17 |
 | [BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok (Valor Econômico)](bt-03.md) | Valor Econômico | third-party | 2026-12-17 |
@@ -310,6 +314,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Introducing Muse in the UK: A Personal AI Agent You Control](mm-04.md) | Meta (Newsroom) | official | 2026-12-02 |
 | [Muse startet in Deutschland: der persönliche KI-Agent, den du steuerst](mm-05.md) | Meta (German newsroom) | official | 2026-12-09 |
 | [Meet Muse, Your Personal AI Agent, Now in the EU](mm-06.md) | Meta (Newsroom) | official | 2026-12-09 |
+| [日本初、Museのポップアップイベント「Meet your Muse」が本日開始、国内で新たに7社との連携も発表](mm-07.md) | Meta (Newsroom) | official | 2026-12-28 |
 | [Meta's Muse is attacking one of economy's most profitable weak spots](pb-03.md) | CNBC | third-party | 2026-11-12 |
 | [Plaid powers Meta's new AI agent, Muse \| Plaid](pb-01.md) | Plaid | official | 2026-11-12 |
 | [Frequently asked questions \| Nous](ns-01.md) | Nous | official | 2026-11-15 |
@@ -378,6 +383,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 
 | Source card | Publisher | Official or third-party | Retrieved |
 |---|---|---|---|
+| [Amazon is in talks with Meta and OpenAI about connecting their AI agents to its store](am-01.md) | The Next Web | third-party | 2026-12-28 |
 | [Agentic Credit Card \| Robinhood](rh-09.md) | Robinhood | official | 2026-11-19 |
 
 ### Blocking and restrictions
@@ -428,6 +434,10 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Artificial Intelligence: Continuing and Emerging Trends (FINRA 2027 oversight report)](id-08.md) | FINRA | official | 2026-12-15 |
 | [FINRA Publishes 2027 Regulatory Oversight Report to Help Firms Enhance Investor Protection](id-09.md) | FINRA | official | 2026-12-15 |
 | [Ranking Member Maxine Waters and Congresswoman Brittany Pettersen Urge Immediate FSOC Action Amid Growing AI Threats to Americans’ Financial Accounts and U.S. Financial Stability](hf-01.md) | House Financial Services Committee Democrats | official | 2026-12-11 |
+| [Personal AI Agenda 2026 (パーソナルAI白書2026): landing page](ja-01.md) | Japan Personal AI Forum (JPAIF) | official | 2026-12-28 |
+| [Personal AI Agenda 2026 (パーソナルAI白書2026) — full report PDF](ja-02.md) | Japan Personal AI Forum (JPAIF) | official | 2026-12-28 |
+| [日本初「パーソナルAI白書2026」を一般社団法人Japan Personal AI Forumが公開 (JPAIF publishes Personal AI Agenda 2026)](ja-03.md) | ASCII STARTUP (PR TIMES release by JPAIF) | official | 2026-12-28 |
+| [「送料込み1万円以内」という指示にAIが送料別で購入したら、損失は誰が負担するのでしょうか？ (If the AI buys with shipping charged separately, who bears the loss?)](ja-04.md) | TECHNO-EDGE | third-party | 2026-12-28 |
 | [Keynote address by the Managing Director of the Monetary Authority of Singapore at the Singapore FinTech Festival 2026](ma-01.md) | Monetary Authority of Singapore | official | 2026-11-20 |
 
 ### Prior art (leads only, not evidence)

@@ -51,6 +51,10 @@ The mandates chain together into an audit trail, whether or not the person is pr
 - On 2026-12-07 MONEI, a payment provider, said its checkout is live inside Universal Commerce Protocol (UCP) checkouts through the MONEI UCP payment handler. For Visa and Mastercard cards, the agent platform sends the card to MONEI and gets a single-use token tied to one checkout, capped at one amount and valid for 15 minutes. For [Bizum](../glossary.md#bizum), the buyer approves the purchase in their banking app.[^mn-01]
 - On 2026-12-14 Google said that, on eligible products, checkout in its new Gemini agent "will soon be powered by" UCP. It gave no date.[^gg-06] See [Tasks in Gemini](../personal-money/gemini-tasks.md#what-about-the-new-gemini-agent).
 - AP2 is a protocol, not a hosted service, so there is no endpoint.
+- On 2026-12-22 JCB, a Japanese payment network, announced that it and Google Cloud Japan signed an exploratory memorandum of understanding (MOU) on agentic AI and agentic commerce: JCB says the two companies will consider possible collaboration.[^jc-01]
+- JCB names three areas to explore: digital customer touchpoints in its member apps, technical proofs of concept on Google Cloud toward safe payments when an agent takes part in a transaction, and wider use of JCB cards through Google Wallet.[^jc-01]
+- JCB says the specific activities and timing are still to be decided through the two companies' discussions; the release does not say the MOU adopts or launches AP2.[^jc-01]
+- The same release notes that in October 2025 JCB announced it had joined the work on AP2.[^jc-01]
 
 More context: [Mandates and data access](../rails/mandates-and-data-access.md). All programs: [Payments](README.md).
 
@@ -67,6 +71,7 @@ Which wallets besides Gemini, and which merchants, support AP2 in production. Go
 [^gg-05]: [UCP checkout expands across Google and more platforms](../sources/gg-05.md). Google (The Keyword), official, retrieved 2026-12-11.
 [^mn-01]: [MONEI Checkout Is Now Ready for AI Shoppers](../sources/mn-01.md). MONEI, official, retrieved 2026-12-15.
 [^gg-06]: [Meet the new Gemini agent, built to stay steps ahead](../sources/gg-06.md). Google (The Keyword), official, retrieved 2026-12-17.
+[^jc-01]: [JCB、Google Cloudと Agentic AI／Agentic Commerce 領域における協業検討に関する基本合意書（MOU）を締結](../sources/jc-01.md). JCB (PR TIMES), official, retrieved 2026-12-28.
 
 ---
 

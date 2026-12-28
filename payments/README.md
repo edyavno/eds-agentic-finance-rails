@@ -40,6 +40,10 @@ This section covers [agent payments](../rails/agent-payments.md), often called [
 | [Merchants and outside agents](merchants-and-outside-agents.md) | Topic | eBay and United forbid AI agents from buying on their sites without permission.[^eb-01][^ua-01] |
 | [China UnionPay APOP](unionpay-apop.md) | Card network | China UnionPay opened its agentic payment framework (APOP) to partners on 2026-12-21, with agent identity (KYA), intent records and an authorization credential that carries amount limits, merchants and a time window.[^uy-01][^uy-03] |
 
+On 2026-12-22 JCB, a Japanese payment network, announced a memorandum of understanding with Google Cloud Japan to consider working together on agentic AI and agentic commerce.[^jc-01]
+JCB presents the memorandum as exploratory: the specific activities and timing are still to be decided, and the release does not say it adopts AP2.[^jc-01]
+A third-party summary in Fintech Observer describes the same memorandum and the same three areas of work.[^jc-02] See [AP2](ap2.md#where-it-fits).
+
 ## Klarna in Adyen Agentic checkout
 
 On 2026-11-20 Klarna and Adyen said shoppers can pay with Klarna when an AI agent checks out through [Adyen Agentic](https://www.adyen.com/agentic-commerce), Adyen's agentic commerce suite. Klarna is the first payment option beyond cards there. Merchants that already offer Klarna through Adyen can switch it on with no new integration. The agent shows the same Klarna options the merchant already offers, such as paying in full, in interest-free installments or with financing. Shoppers review and confirm every purchase before it is completed.[^pm-29]
@@ -493,6 +497,8 @@ Not investment advice.
 [^ua-01]: [Contract of Carriage Document - United Airlines](../sources/ua-01.md). United Airlines, official, retrieved 2026-11-15.
 [^uy-01]: [中国银联正式启动智能体支付开放合作计划 (China UnionPay officially launches its agentic payment open cooperation plan)](../sources/uy-01.md). China UnionPay (中国银联), official, retrieved 2026-12-25.
 [^uy-03]: [UnionPay opens its agentic payment framework to partners and starts a Know Your Agent registry](../sources/uy-03.md). China Fintech (chinafintech.com), third-party, retrieved 2026-12-25.
+[^jc-01]: [JCB、Google Cloudと Agentic AI／Agentic Commerce 領域における協業検討に関する基本合意書（MOU）を締結](../sources/jc-01.md). JCB (PR TIMES), official, retrieved 2026-12-28.
+[^jc-02]: [JCB and Google Cloud Japan Sign MOU to Develop Secure AI-Driven Payment Infrastructure](../sources/jc-02.md). Fintech Observer, third-party, retrieved 2026-12-28.
 [^pm-29]: [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](../sources/pm-29.md). Klarna and Adyen (Business Wire release on Klarna's investor site), official, retrieved 2026-11-23.
 [^au-01]: [AllUnity brings agentic payments to European businesses as an alternative to US tech infrastructure](../sources/au-01.md). AllUnity, official, retrieved 2026-12-09.
 [^sp-09]: [Pay with a Link balance - Stripe Documentation](../sources/sp-09.md). Stripe Docs, official, retrieved 2026-12-09.

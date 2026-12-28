@@ -20,6 +20,16 @@ Deutsche Bundesbank's September 2026 Monthly Report says the authorisation layer
 
 - **AP2 (Agent Payments Protocol):** a protocol for agent-initiated payments built on [mandates](../glossary.md#mandates), designed to work with A2A and [MCP](../glossary.md#mcp).[^pm-13] A reference implementation and samples are on GitHub.[^pm-12] Details: [AP2](../payments/ap2.md).
 
+## What does a Japanese industry forum propose for mandates?
+
+- Japan Personal AI Forum (JPAIF) describes itself as a forum bringing industry, academia and government together, founded on 2026-06-09.[^ja-01]
+- On 2026-12-25 it published Personal AI Agenda 2026, a white paper that JPAIF calls Japan's first with personal AI as the title or subject, a claim it attributes to its own survey.[^ja-01][^ja-03]
+
+- Its commerce recommendations are non-binding policy proposals: they are drafts under discussion and open to change, not law. JPAIF says the target dates are its own suggestions, not agreed with the government.[^ja-01]
+- On how a [mandate](../glossary.md#mandates) is recorded, JPAIF proposes that what a person delegates — amount caps, the types of goods or services, an expiry date, whether returns are allowed — be kept as a record that cannot be altered, in a form the seller can also check, and cancellable by the person at any time.[^ja-02]
+- The point of that record is verification of the scope of delegation. JPAIF proposes recording the mandate's content and scope so that the seller side can also verify it, before confirmation is limited to high-impact transactions.[^ja-02]
+- It also proposes standard log items shared across providers: the delegation conditions, the final amount and terms the seller showed, whether the person approved, and the order and payment results.[^ja-02]
+
 ## What rules cover agent access to financial data?
 
 This section is about reading or sharing account data, not about paying a merchant.
@@ -127,6 +137,12 @@ Wells Fargo's Online Access Agreement, effective 2026-11-24, treats an AI agent'
 
 Reuters reported on 2026-12-07 that California's consumer protection bureau is looking into whether bank terms like these unfairly shift AI-agent losses onto customers, and noted that Regulation E in most cases caps customer liability for unauthorized electronic transfers at $500.[^bl-15]
 
+BBVA, in Spain, has put similar wording in its own customer contract. El Español reported on 2026-12-24 that BBVA updated its Contrato Multicanal (Multichannel Contract) with a clause on third-party AI tools, effective 2027-02-24, with a two-month cancellation window for customers.[^bv-01]
+In the wording the report quotes, operations or contracts a customer makes using, based on or supported by third-party AI systems or models are binding on the customer, and BBVA is not responsible for the decisions, actions or errors of the third-party AI models or agents the customer uses.[^bv-01]
+The report also quotes BBVA saying the change reinforces the principle that access credentials must not be handed to third parties, including AI agents, outside channels expressly enabled by BBVA.[^bv-01]
+Crypto Briefing, an English-language outlet, reported the same change and says BBVA has signaled it could offer approved access channels for select AI models in the future.[^bv-02]
+See [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-has-bbva-in-spain-changed-in-its-contract-about-ai-agents).
+
 ## What will EU markets regulators review in 2027?
 
 The European Securities and Markets Authority (ESMA), the EU's financial markets regulator, said on 2026-12-01 that it will run a Common Supervisory Action with national regulators during 2027 on how investment firms use AI.[^es-01] It is a planned supervisory review of firms, not a new rule. It will look at:
@@ -157,6 +173,9 @@ In a UK pilot with Papa Johns, TrueLayer says an AI agent paid by [Pay by Bank](
 [^pm-13]: [AP2 - Agent Payments Protocol Documentation](../sources/pm-13.md). AP2 Protocol, official, retrieved 2026-11-12.
 [^bb-01]: [Agentic payments: when payments learn to think](../sources/bb-01.md). Deutsche Bundesbank, official, retrieved 2026-11-29.
 [^pm-12]: [GitHub - google-agentic-commerce/AP2: Building a Secure and Interoperable Future for AI-Driven Payments. · GitHub](../sources/pm-12.md). Google (GitHub), official, retrieved 2026-11-12.
+[^ja-01]: [Personal AI Agenda 2026 (パーソナルAI白書2026): landing page](../sources/ja-01.md). Japan Personal AI Forum (JPAIF), official, retrieved 2026-12-28.
+[^ja-03]: [日本初「パーソナルAI白書2026」を一般社団法人Japan Personal AI Forumが公開 (JPAIF publishes Personal AI Agenda 2026)](../sources/ja-03.md). ASCII STARTUP (PR TIMES release by JPAIF), official, retrieved 2026-12-28.
+[^ja-02]: [Personal AI Agenda 2026 (パーソナルAI白書2026) — full report PDF](../sources/ja-02.md). Japan Personal AI Forum (JPAIF), official, retrieved 2026-12-28.
 [^pb-05]: [Federal Register](../sources/pb-05.md). Federal Register, official, retrieved 2026-11-12.
 [^pb-04]: [AI agents scramble banks' fight with fintechs](../sources/pb-04.md). POLITICO, third-party, retrieved 2026-11-12.
 [^pb-01]: [Plaid powers Meta's new AI agent, Muse - Plaid](../sources/pb-01.md). Plaid, official, retrieved 2026-11-12.
@@ -187,6 +206,8 @@ In a UK pilot with Papa Johns, TrueLayer says an AI agent paid by [Pay by Bank](
 [^rb-02]: [Review of Payments System Regulation – Issues Prioritisation Paper (Media Release 2026-34)](../sources/rb-02.md). Reserve Bank of Australia, official, retrieved 2026-12-09.
 [^wf-01]: [Wells Fargo Online Access Agreement](../sources/wf-01.md). Wells Fargo, official, retrieved 2026-12-11.
 [^bl-15]: [US banks face pushback on efforts to shift liability for AI agents to consumers](../sources/bl-15.md). Reuters (republished by Kitco), third-party, retrieved 2026-12-11.
+[^bv-01]: [BBVA actualiza los contratos de sus clientes con un descargo de responsabilidad ante el mal uso que hagan de la IA](../sources/bv-01.md). El Español, third-party, retrieved 2026-12-28.
+[^bv-02]: [BBVA to bar customers from sharing bank passwords with AI agents from February 24](../sources/bv-02.md). Crypto Briefing, third-party, retrieved 2026-12-28.
 [^es-01]: [ESMA and national authorities to examine the use of AI in investment services](../sources/es-01.md). European Securities and Markets Authority (ESMA), official, retrieved 2026-12-11.
 [^cn-01]: [As AI Agents act on our behalf, whose interests do they serve?](../sources/cn-01.md). Consumers International, official, retrieved 2026-12-02.
 [^cn-02]: [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](../sources/cn-02.md). Consumers International, official, retrieved 2026-12-02.

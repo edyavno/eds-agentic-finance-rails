@@ -546,6 +546,11 @@
           "card": "sources/gg-06.md"
         },
         {
+          "id": "jc-01",
+          "url": "https://prtimes.jp/main/html/rd/p/000001527.000011361.html",
+          "card": "sources/jc-01.md"
+        },
+        {
           "id": "mn-01",
           "url": "https://monei.com/blog/ai-agents-can-pay-with-monei/",
           "card": "sources/mn-01.md"
@@ -3285,6 +3290,11 @@
           "id": "mm-06",
           "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/",
           "card": "sources/mm-06.md"
+        },
+        {
+          "id": "mm-07",
+          "url": "https://about.fb.com/ja/news/2026/12/meet-your-muse-and-new-connectors/",
+          "card": "sources/mm-07.md"
         },
         {
           "id": "ob-01",

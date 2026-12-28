@@ -70,6 +70,12 @@ CNBC also says some major retailers, such as Walmart and Sephora, have opened th
 - Coates said OpenAI is working on ways to tell websites that a visiting AI agent is authorized by an authentic ChatGPT user for "legitimate use cases" like shopping.[^bg-01]
 - Coates said OpenAI has been in talks with Shopify to introduce "human-in-the-loop" approvals that "attest that the user gave their explicit consent to move through something like a checkout." The report describes talks, not a launch.[^bg-01]
 
+**The Next Web, 26 December 2026.** The Next Web summarized Financial Times reporting, based on people familiar with the matter, about Amazon and outside AI agents. The account below follows The Next Web's summary of that reporting.[^am-01]
+
+- The Next Web reported that Amazon is in talks with Meta and OpenAI about connecting their AI agents to its store, that Amazon blocks both companies' agents today, and that no deal has been announced. The talks are unconfirmed.[^am-01]
+- It says the talks are moving slowly: Amazon's executives are wary of sharing data with Meta and of paying it a commission, and Amazon wants a fair fee for the value of its data.[^am-01]
+- It says Meta declined to comment and OpenAI did not respond, and that Amazon told the paper agents should be open about what they do and that stores should be able to refuse them.[^am-01]
+
 See [Agent identity](../rails/agent-identity.md#how-do-merchants-tell-a-persons-agent-from-a-bot).
 
 These reports are snapshots. A merchant's current rules are on its own terms or help pages, and rules may have changed since these dates.
@@ -80,6 +86,20 @@ These reports are snapshots. A merchant's current rules are on its own terms or 
 - United also says an agent that checks a passenger in automatically could violate FAA and DOT rules, because check-in requires a person to confirm that bags hold no banned substances.[^ua-02]
 - eBay's agreement gives no reason in the cited text.[^eb-01] The cited Booking.com terms give none for their agent rule either.[^bk-01]
 - Target's terms give no reason for limiting agents to a list. They say Target may restrict an agent's access for suspected fraud, misuse, policy violations or security concerns, and that it is not responsible for third-party agents' conduct.[^tg-01]
+
+## What does a Japanese forum propose about sellers, losses and agent identity?
+
+Japan Personal AI Forum (JPAIF), which describes itself as a forum bringing industry, academia and government together, published a white paper on 2026-12-25 with draft proposals to the Japanese government on purchases made through AI agents.[^ja-03]
+The proposals are non-binding policy proposals: they are drafts under discussion, not law and not an agreement with the government.[^ja-01]
+
+- **Loss allocation.** JPAIF proposes that orders within the delegated [mandate](../glossary.md#mandates) stay with the person, that losses from orders beyond the mandate are borne in principle by the AI provider, and that a seller that could have checked the delegated scope but did not bears a proportionate share of the loss.[^ja-01]
+- Its reasoning: a person has no way to see what the AI does inside, and only the business side is in a position to technically stop the agent going beyond the scope.[^ja-04]
+- **A worked example.** In the report's example, a person asks for one returnable item within 10,000 yen including shipping, and the AI picks an item priced at 9,800 yen.[^ja-04] Shipping of 800 yen added just before the order is finalized brings the total to 10,600 yen; the AI does not detect this and completes the order, and the report asks whether the contract is valid and who bears the loss.[^ja-04]
+- JPAIF asks ministries including the Digital Agency, the Consumer Affairs Agency and the Ministry of Economy, Trade and Industry to publish how current law treats such typical cases, as a case collection and Q&A, and also to clarify how far a term that makes the user responsible for everything the AI does would reach.[^ja-04]
+- **Agent identity and acceptance.** JPAIF proposes that an agent show its identity and delegated authority in a form the other side can verify.[^ja-04] It also proposes that sellers who restrict or reject agents state their conditions and reasons transparently, rather than excluding agents that show a verified identity across the board.[^ja-02]
+- **Hidden instructions.** JPAIF proposes treating the planting of invisible instruction text in product pages to bend an agent's judgement as an unfair practice that should not be allowed.[^ja-04]
+
+These are proposals to the government, not rules any merchant follows today. Whether any Japanese merchant or agent provider acts on them is unknown.
 
 ## What do merchants say about agent virtual cards?
 
@@ -183,6 +203,11 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^mb-02]: [Not so fast, bot: Companies are banning AI agents. Here's the list.](../sources/mb-02.md). Business Insider, third-party, retrieved 2026-12-15.
 [^bg-01]: [OpenAI Says Fewer Websites Are Blocking ChatGPT AI Agents (Bloomberg, as published by Deccan Chronicle)](../sources/bg-01.md). Bloomberg (via Deccan Chronicle), third-party, retrieved 2026-12-17.
 [^py-02]: [OpenAI Gets More Websites to Permit AI Agent Access](../sources/py-02.md). PYMNTS, third-party, retrieved 2026-12-17.
+[^am-01]: [Amazon is in talks with Meta and OpenAI about connecting their AI agents to its store](../sources/am-01.md). The Next Web, third-party, retrieved 2026-12-28.
+[^ja-03]: [日本初「パーソナルAI白書2026」を一般社団法人Japan Personal AI Forumが公開 (JPAIF publishes Personal AI Agenda 2026)](../sources/ja-03.md). ASCII STARTUP (PR TIMES release by JPAIF), official, retrieved 2026-12-28.
+[^ja-01]: [Personal AI Agenda 2026 (パーソナルAI白書2026): landing page](../sources/ja-01.md). Japan Personal AI Forum (JPAIF), official, retrieved 2026-12-28.
+[^ja-04]: [「送料込み1万円以内」という指示にAIが送料別で購入したら、損失は誰が負担するのでしょうか？ (If the AI buys with shipping charged separately, who bears the loss?)](../sources/ja-04.md). TECHNO-EDGE, third-party, retrieved 2026-12-28.
+[^ja-02]: [Personal AI Agenda 2026 (パーソナルAI白書2026) — full report PDF](../sources/ja-02.md). Japan Personal AI Forum (JPAIF), official, retrieved 2026-12-28.
 [^bl-12]: [AI bots are using credit cards. Banks are racing to keep up. (The Wall Street Journal, via Mint)](../sources/bl-12.md). The Wall Street Journal (syndicated on Mint), third-party, retrieved 2026-11-19.
 [^bl-13]: [JPMorgan Stops AI Agents From Using Customer Credit Cards (PYMNTS)](../sources/bl-13.md). PYMNTS, third-party, retrieved 2026-11-19.
 [^pm-34]: [PayPal Agentic Commerce Merchant Virtual Card Terms](../sources/pm-34.md). PayPal, official, retrieved 2026-11-25.

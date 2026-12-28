@@ -26,6 +26,7 @@ Most of what is known here comes from news reports, not from the banks. Each lin
 - The UK's Financial Conduct Authority published pages on 2026-11-24 for firms and for consumers about AI agents in financial services.[^fc-01][^fc-02]
 - In Australia, Up launched Up MCP on 2026-11-30, an optional, read-only connection from eligible accounts to ChatGPT or Claude. Up says a connected AI "cannot transfer money, make payments, change account settings or take action on a customer's behalf."[^up-01] See [banks' own connections for AI tools](#what-do-banks-offer-their-own-customers-for-ai-tools).
 - In the UAE, Emirates NBD launched an Agentic Control Centre in its ENBD X app on 2026-12-14, where cardholders can review and manage the AI agents connected to their cards and set monthly and per-transaction limits.[^en-01] See [banks' own connections for AI tools](#what-do-banks-offer-their-own-customers-for-ai-tools).
+- In Spain, El Español reported that BBVA updated its Multichannel Contract with a clause on third-party AI tools effective 2027-02-24, under which operations made with or relying on such tools are binding on the customer. A statement attributed to BBVA says access credentials must not be handed to third parties, including AI agents, outside channels expressly enabled by BBVA.[^bv-01]
 
 ## Bank by bank (news reports)
 
@@ -111,6 +112,18 @@ Some banks now offer their own way for customers to connect AI tools, or to cont
 - **Rollout.** It is being released to clients in phases.[^bt-01][^bt-03]
 - BTG's own terms, the dates for each client group, and any fees are unknown.
 
+## What has BBVA in Spain changed in its contract about AI agents?
+
+This account rests on two news reports. No public BBVA notice is published online, so the bank's own document is known only through the quotations those reports reproduce.[^bv-01]
+
+- El Español, a Spanish news outlet, reported on 2026-12-24 that BBVA sent customers an update to its Contrato Multicanal (Multichannel Contract) adding a clause on the use of third-party AI tools, and that the BBVA app's terms are updated too.[^bv-01]
+- The clause takes effect on 2027-02-24. Customers can cancel the Multichannel Contract during the two months after receiving the notice; otherwise the bank treats them as accepting the change.[^bv-01]
+- In the wording El Español quotes, operations or contracts made using, based on or supported by third-party AI systems or models are binding on the customer, who must take the resulting responsibilities.[^bv-01]
+- The same quoted text says BBVA will not be responsible for the decisions, actions or errors of third-party AI models or agents the customer uses, and that such tools can make mistakes, misread instructions or take actions the customer did not foresee.[^bv-01]
+- The quoted text also says BBVA may limit, suspend or interrupt a customer's activity for security, fraud-prevention or data-protection reasons.[^bv-01]
+- A statement the article attributes to BBVA says the change reinforces existing principles, including that access credentials must not be handed to third parties, including AI agents, outside channels expressly enabled by BBVA.[^bv-01]
+- Crypto Briefing, an English-language news outlet, reported the same change on 2026-12-26, attributing it to a post from Kalshi, and says BBVA has signaled it could offer approved access channels for select AI models in the future.[^bv-02]
+
 ## Why banks say they are worried
 
 - Banks are finding unvetted agents inside customer accounts. These usually log in with the customer's permission and password, which most banks' rules forbid. Some agents appear to act on their own, beyond the user's instructions.[^bl-02]
@@ -177,6 +190,7 @@ All pages: [Personal money agents](README.md).
 [^fc-02]: [Using AI agents](../sources/fc-02.md). Financial Conduct Authority, official, retrieved 2026-11-25.
 [^up-01]: [Introducing Up MCP, a new way to explore your money](../sources/up-01.md). Up, official, retrieved 2026-12-15.
 [^en-01]: [Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys](../sources/en-01.md). Emirates NBD, official, retrieved 2026-12-15.
+[^bv-01]: [BBVA actualiza los contratos de sus clientes con un descargo de responsabilidad ante el mal uso que hagan de la IA](../sources/bv-01.md). El Español, third-party, retrieved 2026-12-28.
 [^wf-02]: [We Are Updating Our Online Access Agreement](../sources/wf-02.md). Wells Fargo, official, retrieved 2026-12-11.
 [^tc-01]: [More banks say customers using AI agents are on their own — even if they get hacked (TechCrunch)](../sources/tc-01.md). TechCrunch, third-party, retrieved 2026-11-20.
 [^ma-01]: [Keynote address by the Managing Director of the Monetary Authority of Singapore at the Singapore FinTech Festival 2026](../sources/ma-01.md). Monetary Authority of Singapore, official, retrieved 2026-11-20.
@@ -188,6 +202,7 @@ All pages: [Personal money agents](README.md).
 [^bt-01]: [BTG conecta contas ao ChatGPT e transforma o chatbot em “analista” da carteira (BTG connects accounts to ChatGPT and turns the chatbot into a portfolio “analyst”)](../sources/bt-01.md). Exame, third-party, retrieved 2026-12-17.
 [^bt-02]: [BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok (BTG Pactual launches integration of client accounts with ChatGPT, Claude and Grok)](../sources/bt-02.md). TI Inside, third-party, retrieved 2026-12-17.
 [^bt-03]: [BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok (Valor Econômico)](../sources/bt-03.md). Valor Econômico, third-party, retrieved 2026-12-17.
+[^bv-02]: [BBVA to bar customers from sharing bank passwords with AI agents from February 24](../sources/bv-02.md). Crypto Briefing, third-party, retrieved 2026-12-28.
 [^pb-06]: [Introducing Agent Detection: building trust in the age of agentic finance](../sources/pb-06.md). Plaid, official, retrieved 2026-11-18.
 [^jp-01]: [JPMorganChase and Plaid announce an extension to their data access agreement](../sources/jp-01.md). JPMorganChase, official, retrieved 2026-11-18.
 [^oa-02]: [Making purchases with ChatGPT Wallet](../sources/oa-02.md). OpenAI Help Center, official, retrieved 2026-11-19.

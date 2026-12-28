@@ -55,6 +55,18 @@ Agent payments, also called [agentic payments](../glossary.md#agentic-payments),
 
 [Visa Intelligent Commerce](../payments/visa-intelligent-commerce.md) lets approved agent builders pay with tokenized Visa credentials, under purchase instructions the consumer approved.[^pm-01] [Mastercard Agent Pay](../payments/mastercard-agent-pay.md) lets only registered, verified agents pay, using agentic tokens, and Mastercard says each transaction is checked against authenticated user intent and explicit consent.[^pm-05][^pm-06] Both use tokenized credentials instead of the raw card number.[^pm-01][^pm-06] Mastercard has also announced a proof of concept with Krungthai Bank in Thailand that would let shoppers pay for agent purchases from a linked bank account, possibly over [PromptPay](../glossary.md#promptpay), not only with a card.[^pm-35] Fees, merchant coverage, and how widely each program is live in production are unknown. See the [side-by-side comparison](../analyses/visa-vs-mastercard-agent-payments.md) for who can join, the credential, how approval is recorded and how merchants recognize the agent.
 
+## What does a Japanese policy forum propose about confirming agent payments?
+
+Japan Personal AI Forum (JPAIF), the industry–academia–government forum behind the Personal AI Agenda 2026 white paper (see [Mandates and data access](mandates-and-data-access.md#what-does-a-japanese-industry-forum-propose-for-mandates)), published three draft proposals to the Japanese government on 2026-12-25 about purchases made through AI agents.[^ja-01]
+The proposals are non-binding policy proposals: they are not law and not agreed with the government, and JPAIF says the proposals and their target dates are at a draft stage and may change.[^ja-01]
+
+- **Tiered confirmation instead of approving everything.** JPAIF proposes that small, cancellable routine purchases could run automatically within conditions set in advance in a [mandate](../glossary.md#mandates).[^ja-02] High-priced goods, non-refundable goods, subscriptions, and purchases where the price or terms changed just before ordering would each need the person's explicit confirmation each time.[^ja-02]
+- **Why tiered.** JPAIF's reasoning is that requiring the person to confirm every purchase would spoil the point of delegating, while letting high-value purchases complete without any check would worry consumers. It proposes recording the delegation reliably and asking for the person's final confirmation only on high-impact transactions, so confirmation screens do not cause approval fatigue.[^ja-01]
+- **When something goes wrong.** JPAIF proposes a shared first-response procedure across providers: whichever provider a person contacts about a wrong order — the AI provider, the seller or the payment provider — the providers work together and quickly start considering stopping shipment or cancelling the payment.[^ja-04]
+- **Testing before rules.** JPAIF also proposes a government-led pilot ground with retailers, payment providers, agent providers and consumer groups, testing normal purchases plus abnormal cases such as orders beyond the delegated scope and last-minute price changes.[^ja-02]
+
+These are proposals to the government, not requirements any payment program follows today. Whether any Japanese provider or ministry acts on them is unknown.
+
 ## Which brokers also let agents pay?
 
 The rest of this page is about paying merchants or services. A few brokers also offer a payment feature, which is separate from placing a trade.
@@ -167,6 +179,9 @@ Not always, according to an independent study of AP2, ACP, Visa's Trusted Agent 
 [^mn-01]: [MONEI Checkout Is Now Ready for AI Shoppers](../sources/mn-01.md). MONEI, official, retrieved 2026-12-15.
 [^en-01]: [Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys](../sources/en-01.md). Emirates NBD, official, retrieved 2026-12-15.
 [^ls-01]: [Lightspark Launches Agent Accounts for AI Agents to Make and Receive Payments](../sources/ls-01.md). Lightspark (via GlobeNewswire), official, retrieved 2026-11-20.
+[^ja-01]: [Personal AI Agenda 2026 (パーソナルAI白書2026): landing page](../sources/ja-01.md). Japan Personal AI Forum (JPAIF), official, retrieved 2026-12-28.
+[^ja-02]: [Personal AI Agenda 2026 (パーソナルAI白書2026) — full report PDF](../sources/ja-02.md). Japan Personal AI Forum (JPAIF), official, retrieved 2026-12-28.
+[^ja-04]: [「送料込み1万円以内」という指示にAIが送料別で購入したら、損失は誰が負担するのでしょうか？ (If the AI buys with shipping charged separately, who bears the loss?)](../sources/ja-04.md). TECHNO-EDGE, third-party, retrieved 2026-12-28.
 [^cb-01]: [Coinbase MCP - Coinbase Developer Documentation](../sources/cb-01.md). Coinbase Developer Platform, official, retrieved 2026-11-12.
 [^cb-14]: [Coinbase for Agents adds support for self-custody wallets](../sources/cb-14.md). Coinbase, official, retrieved 2026-12-04.
 [^cb-15]: [Wallet MCP (Coinbase Developer Documentation)](../sources/cb-15.md). Coinbase Developer Platform, official, retrieved 2026-12-04.

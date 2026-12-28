@@ -136,6 +136,7 @@ Every page in the wiki, generated from page headers.
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-12-28](changelog/2026-12-28.md) (current): Japan's Personal AI Forum proposes draft rules for personal agents in payments; JCB and Google Cloud Japan sign an exploratory MOU; Meta announces seven more Muse connectors in Japan; BBVA updates its Spanish contract for AI agents; Amazon is reported in talks with OpenAI and Meta.
 - [What changed: 2026-12-26](changelog/2026-12-26.md) (current): Aries (RAM Financial LLC) joins the brokers with an official MCP server: OAuth sign-in, live and simulation accounts, and order confirmations that Aries says depend on your AI client.
 - [What changed: 2026-12-25](changelog/2026-12-25.md) (current): SmartBank's first-two-weeks AI Card data, China UnionPay's APOP and KYA framework, Parchment's MCP server, a UCP checkout survey, and a brokerage AI-tools report.
 - [What changed: 2026-12-23](changelog/2026-12-23.md) (current): OpenRouter's guide on letting an AI agent buy OpenRouter credits over the Machine Payments Protocol, paying with OUSD or USDC.e on Tempo or by card through Link, added to Stripe, Link wallet for agents and agent payments.
@@ -173,7 +174,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (399)
+## Sources (409)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -206,6 +207,7 @@ Every page in the wiki, generated from page headers.
 | [al-07](sources/al-07.md): Alpaca Launches MCP Servers in Public Beta for Broker Partners. | Alpaca | Alpaca | official | 2026-11-12 |
 | [al-08](sources/al-08.md): Broker API MCP (Alpaca Docs) | Alpaca | Alpaca Docs | official | 2026-11-12 |
 | [al-09](sources/al-09.md): Trading API MCP | Alpaca | Alpaca Docs | official | 2026-11-19 |
+| [am-01](sources/am-01.md): Amazon is in talks with Meta and OpenAI about connecting their AI agents to its store | Amazon | The Next Web | third-party | 2026-12-28 |
 | [an-01](sources/an-01.md): Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (Ant International page) | Mastercard Agent Pay | Mastercard (posted by Ant International) | official | 2026-11-20 |
 | [an-02](sources/an-02.md): Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (PR Newswire) | Mastercard Agent Pay | Mastercard (via PR Newswire) | official | 2026-11-20 |
 | [ar-01](sources/ar-01.md): One MCP for Stocks, Options, and Prediction Markets (Aries MCP) | Aries | Aries (Finance.dev docs) | official | 2026-12-26 |
@@ -249,6 +251,8 @@ Every page in the wiki, generated from page headers.
 | [bt-01](sources/bt-01.md): BTG conecta contas ao ChatGPT e transforma o chatbot em “analista” da carteira (BTG connects accounts to ChatGPT and turns the chatbot into a portfolio “analyst”) | BTG Pactual | Exame | third-party | 2026-12-17 |
 | [bt-02](sources/bt-02.md): BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok (BTG Pactual launches integration of client accounts with ChatGPT, Claude and Grok) | BTG Pactual | TI Inside | third-party | 2026-12-17 |
 | [bt-03](sources/bt-03.md): BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok (Valor Econômico) | BTG Pactual | Valor Econômico | third-party | 2026-12-17 |
+| [bv-01](sources/bv-01.md): BBVA actualiza los contratos de sus clientes con un descargo de responsabilidad ante el mal uso que hagan de la IA | BBVA | El Español | third-party | 2026-12-28 |
+| [bv-02](sources/bv-02.md): BBVA to bar customers from sharing bank passwords with AI agents from February 24 | BBVA | Crypto Briefing | third-party | 2026-12-28 |
 | [cb-01](sources/cb-01.md): Coinbase MCP - Coinbase Developer Documentation | Coinbase | Coinbase Developer Platform | official | 2026-11-12 |
 | [cb-03](sources/cb-03.md): Coinbase for Agents setup skill (skill.md) | Coinbase | Coinbase Developer Platform | official | 2026-11-12 |
 | [cb-04](sources/cb-04.md): Coinbase for Agents MCP: OAuth protected-resource metadata | Coinbase | Coinbase (endpoint metadata) | official | 2026-11-12 |
@@ -332,6 +336,12 @@ Every page in the wiki, generated from page headers.
 | [id-07](sources/id-07.md): ERC-8004: Trustless Agents | ERC-8004 | Ethereum Improvement Proposals | official | 2026-11-14 |
 | [id-08](sources/id-08.md): Artificial Intelligence: Continuing and Emerging Trends (FINRA 2027 oversight report) | FINRA | FINRA | official | 2026-12-15 |
 | [id-09](sources/id-09.md): FINRA Publishes 2027 Regulatory Oversight Report to Help Firms Enhance Investor Protection | FINRA | FINRA | official | 2026-12-15 |
+| [ja-01](sources/ja-01.md): Personal AI Agenda 2026 (パーソナルAI白書2026): landing page | JPAIF Personal AI Agenda 2026 | Japan Personal AI Forum (JPAIF) | official | 2026-12-28 |
+| [ja-02](sources/ja-02.md): Personal AI Agenda 2026 (パーソナルAI白書2026) — full report PDF | JPAIF Personal AI Agenda 2026 | Japan Personal AI Forum (JPAIF) | official | 2026-12-28 |
+| [ja-03](sources/ja-03.md): 日本初「パーソナルAI白書2026」を一般社団法人Japan Personal AI Forumが公開 (JPAIF publishes Personal AI Agenda 2026) | JPAIF Personal AI Agenda 2026 | ASCII STARTUP (PR TIMES release by JPAIF) | official | 2026-12-28 |
+| [ja-04](sources/ja-04.md): 「送料込み1万円以内」という指示にAIが送料別で購入したら、損失は誰が負担するのでしょうか？ (If the AI buys with shipping charged separately, who bears the loss?) | JPAIF Personal AI Agenda 2026 | TECHNO-EDGE | third-party | 2026-12-28 |
+| [jc-01](sources/jc-01.md): JCB、Google Cloudと Agentic AI／Agentic Commerce 領域における協業検討に関する基本合意書（MOU）を締結 | JCB | JCB (PR TIMES) | official | 2026-12-28 |
+| [jc-02](sources/jc-02.md): JCB and Google Cloud Japan Sign MOU to Develop Secure AI-Driven Payment Infrastructure | JCB | Fintech Observer | third-party | 2026-12-28 |
 | [jd-01](sources/jd-01.md): JD partners with Meta as it launches Muse in UK | Meta Muse | JD Sports Fashion plc | official | 2026-11-25 |
 | [jp-01](sources/jp-01.md): JPMorganChase and Plaid announce an extension to their data access agreement | JPMorgan and Plaid | JPMorganChase | official | 2026-11-18 |
 | [jp-02](sources/jp-02.md): Digital Services Agreement (J.P. Morgan Chase) | JPMorgan Chase | JPMorgan Chase | official | 2026-11-20 |
@@ -360,6 +370,7 @@ Every page in the wiki, generated from page headers.
 | [mm-04](sources/mm-04.md): Introducing Muse in the UK: A Personal AI Agent You Control | Meta Muse | Meta (Newsroom) | official | 2026-12-02 |
 | [mm-05](sources/mm-05.md): Muse startet in Deutschland: der persönliche KI-Agent, den du steuerst | Meta Muse | Meta (German newsroom) | official | 2026-12-09 |
 | [mm-06](sources/mm-06.md): Meet Muse, Your Personal AI Agent, Now in the EU | Meta Muse | Meta (Newsroom) | official | 2026-12-09 |
+| [mm-07](sources/mm-07.md): 日本初、Museのポップアップイベント「Meet your Muse」が本日開始、国内で新たに7社との連携も発表 | Meta Muse | Meta (Newsroom) | official | 2026-12-28 |
 | [mn-01](sources/mn-01.md): MONEI Checkout Is Now Ready for AI Shoppers | MONEI | MONEI | official | 2026-12-15 |
 | [nd-01](sources/nd-01.md): Industry Letter: Request for Information Regarding Consumer-Facing Agentic AI | Agentic AI regulation | New York State Department of Financial Services | official | 2026-12-04 |
 | [np-02](sources/np-02.md): PrimeXBT Launches AI-Assisted Trading with MCP Integration, Connecting ChatGPT and Claude to Trading Accounts | PrimeXBT | GlobeNewswire | official | 2026-11-12 |
