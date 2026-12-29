@@ -1,12 +1,12 @@
 ---
 type: payment
-title: Merchants and outside agents
+title: "Which merchants block AI shopping agents?"
 summary: Some merchants forbid AI agents from buying. eBay, United and Booking.com ban them without permission, while Target and Gmarket let in only agents they have approved.
 page_status: current
 last_verified: '2026-12-25'
 ---
 
-# Merchants and outside agents
+# Which merchants block AI shopping agents?
 
 Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
 

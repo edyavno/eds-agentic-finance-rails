@@ -56,7 +56,7 @@ OpenAI announced dots on 2026-09-29, rolling out to Pro and Business Premium use
 
 ## Which shops have opened checkout to dots?
 
-Korean marketplace Gmarket says it set up its website so dots can shop there. A dot can search and compare products, prices and delivery terms. After the customer logs in, it fills the cart, compares the customer's coupons and shows the final amount. When the customer asks to buy, it proceeds through payment with the saved delivery address and payment method. Gmarket says it lets in only pre-approved AI agents, within an agreed scope.[^gm-01] More on [Merchants and outside agents](../payments/merchants-and-outside-agents.md#can-merchants-let-agents-check-out).
+Korean marketplace Gmarket says it set up its website so dots can shop there. A dot can search and compare products, prices and delivery terms. After the customer logs in, it fills the cart, compares the customer's coupons and shows the final amount. When the customer asks to buy, it proceeds through payment with the saved delivery address and payment method. Gmarket says it lets in only pre-approved AI agents, within an agreed scope.[^gm-01] More on this topic: [Which merchants block AI shopping agents?](../payments/merchants-and-outside-agents.md#can-merchants-let-agents-check-out)
 
 ## Unknown
 

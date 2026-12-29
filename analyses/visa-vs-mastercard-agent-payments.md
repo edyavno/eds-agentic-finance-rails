@@ -1,12 +1,12 @@
 ---
 type: analysis
-title: "How do Visa and Mastercard agent payments compare?"
+title: "Visa Intelligent Commerce vs Mastercard Agent Pay"
 summary: Both let an AI agent pay with a tokenized card credential. Visa lets approved agent builders pay under consumer-approved instructions, and Mastercard lets only registered agents pay.
 page_status: current
 last_verified: '2026-12-02'
 ---
 
-# How do Visa and Mastercard agent payments compare?
+# Visa Intelligent Commerce vs Mastercard Agent Pay
 
 Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
 

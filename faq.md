@@ -28,11 +28,13 @@ Sometimes. Alpaca has a separate [paper trading](glossary.md#paper-trading) endp
 
 This is about paying a merchant or checking out, not about placing a trade.
 
-Yes, through several programs, each with limits. Visa lets approved agent builders pay with tokenized Visa credentials, under purchase instructions the consumer approved.[^pm-01] Mastercard lets only registered agents pay, using agentic tokens.[^pm-05][^pm-06] Stripe's shared [payment tokens](glossary.md#payment-token) carry usage and expiry limits.[^pm-08] Robinhood's Agentic Credit Card asks you to approve each purchase or set a monthly limit.[^rh-09] OpenAI's ChatGPT Wallet asks for a biometric check before each purchase, for ChatGPT Pro users in the US.[^oa-01] See [Payments](payments/README.md). For named AI apps, see [Can ChatGPT, Grok or Claude buy things for me?](analyses/can-chatgpt-grok-or-claude-buy-things-for-me.md), and for the two card networks, [How do Visa and Mastercard agent payments compare?](analyses/visa-vs-mastercard-agent-payments.md)
+Yes, through several programs, each with limits. Visa lets approved agent builders pay with tokenized Visa credentials, under purchase instructions the consumer approved.[^pm-01] Mastercard lets only registered agents pay, using agentic tokens.[^pm-05][^pm-06] Stripe's shared [payment tokens](glossary.md#payment-token) carry usage and expiry limits.[^pm-08] Robinhood's Agentic Credit Card asks you to approve each purchase or set a monthly limit.[^rh-09] OpenAI's ChatGPT Wallet asks for a biometric check before each purchase, for ChatGPT Pro users in the US.[^oa-01] See [Payments](payments/README.md). For named AI apps, see [Can ChatGPT, Grok or Claude buy things for me?](analyses/can-chatgpt-grok-or-claude-buy-things-for-me.md), and for the two card networks, [Visa Intelligent Commerce vs Mastercard Agent Pay](analyses/visa-vs-mastercard-agent-payments.md)
+
+See [How do I give an AI agent a card with a spending limit?](analyses/ai-agent-card-spending-limit.md)
 
 ## Can my AI agent buy from any website?
 
-No. Some merchants forbid agents in their terms. eBay bans buy-for-me agents without its prior express permission.[^eb-01] United bans the use of AI agents to make, change or service a ticket or to buy any product.[^ua-01] See [Merchants and outside agents](payments/merchants-and-outside-agents.md).
+No. Some merchants forbid agents in their terms. eBay bans buy-for-me agents without its prior express permission.[^eb-01] United bans the use of AI agents to make, change or service a ticket or to buy any product.[^ua-01] See [Which merchants block AI shopping agents?](payments/merchants-and-outside-agents.md)
 
 ## Do banks let outside AI agents into my account?
 

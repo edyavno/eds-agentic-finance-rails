@@ -37,7 +37,7 @@ This section covers [agent payments](../rails/agent-payments.md), often called [
 | [TrueLayer agentic Pay by Bank](truelayer.md) | Bank payment pilot | In a UK pilot with Papa Johns, an AI agent paid by Pay by Bank from the customer's linked bank account, within a spending limit the customer set with their bank.[^tl-01] |
 | [Amazon Bedrock AgentCore payments](agentcore-payments.md) | Cloud payment service | AWS service for agents to pay over x402 and MPP within per-session budgets, and to pay AWS Marketplace sellers in US dollars on the AWS bill.[^aw-01][^aw-02] |
 | [Lightspark Agent Accounts](lightspark-agent-accounts.md) | Agent account | Accounts where an agent holds and spends money within limits and approvals the owner sets, paying Visa merchants with a card valid for one purchase.[^ls-01][^ls-02] |
-| [Merchants and outside agents](merchants-and-outside-agents.md) | Topic | eBay and United forbid AI agents from buying on their sites without permission.[^eb-01][^ua-01] |
+| [Which merchants block AI shopping agents?](merchants-and-outside-agents.md) | Topic | eBay and United forbid AI agents from buying on their sites without permission.[^eb-01][^ua-01] |
 | [China UnionPay APOP](unionpay-apop.md) | Card network | China UnionPay opened its agentic payment framework (APOP) to partners on 2026-12-21, with agent identity (KYA), intent records and an authorization credential that carries amount limits, merchants and a time window.[^uy-01][^uy-03] |
 
 On 2026-12-22 JCB, a Japanese payment network, announced a memorandum of understanding with Google Cloud Japan to consider working together on agentic AI and agentic commerce.[^jc-01]
@@ -78,7 +78,7 @@ The sources describe four kinds of control. Most programs use more than one.
 
 ## Which controls does each program use?
 
-The same four controls, across the programs on this page. The topic page [Merchants and outside agents](merchants-and-outside-agents.md) is not a payment program, so it is not in the diagram.
+The same four controls, across the programs on this page. The diagram does not include [Which merchants block AI shopping agents?](merchants-and-outside-agents.md) because that page is not a payment program.
 
 <figure class="afr-cheatsheet-visual afr-cheatsheet-visual--desktop">
 <svg role="img" viewBox="0 0 800 604" xmlns="http://www.w3.org/2000/svg" aria-labelledby="pay-d-title pay-d-desc">
@@ -457,9 +457,10 @@ See [gaps](../gaps.md) for the full list.
 - [Agent identity](../rails/agent-identity.md): how merchants tell which agent is calling, including Visa's [Trusted Agent Protocol](../glossary.md#trusted-agent-protocol-tap) and Web Bot Auth.
 - [Mandates and data access](../rails/mandates-and-data-access.md): proof of authorization and the US data-rights rule.
 - [Personal money agents](../personal-money/README.md): agents that work with your bank and card data.
-- [Merchants and outside agents](merchants-and-outside-agents.md): merchants whose terms forbid AI agents.
+- [Which merchants block AI shopping agents?](merchants-and-outside-agents.md): merchants whose terms forbid AI agents.
 - [AP2 vs ACP vs x402](../analyses/ap2-vs-acp-vs-x402.md): the three open agent payment protocols compared side by side.
-- [How do Visa and Mastercard agent payments compare?](../analyses/visa-vs-mastercard-agent-payments.md): the two card-network programs side by side.
+- [How do I give an AI agent a card with a spending limit?](../analyses/ai-agent-card-spending-limit.md): Robinhood Agentic Credit Card and Stripe Link.
+- [Visa Intelligent Commerce vs Mastercard Agent Pay](../analyses/visa-vs-mastercard-agent-payments.md): the two card-network programs side by side.
 
 Not investment advice.
 

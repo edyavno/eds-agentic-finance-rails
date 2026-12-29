@@ -13,7 +13,8 @@ Answers to questions asked of the wiki that are worth keeping are saved here, wi
 
 - [AP2 vs ACP vs x402: which AI agent payment protocol does what?](ap2-vs-acp-vs-x402.md)
 - [Can ChatGPT, Grok or Claude buy things for me?](can-chatgpt-grok-or-claude-buy-things-for-me.md)
-- [How do Visa and Mastercard agent payments compare?](visa-vs-mastercard-agent-payments.md)
+- [Visa Intelligent Commerce vs Mastercard Agent Pay](visa-vs-mastercard-agent-payments.md)
+- [How do I give an AI agent a card with a spending limit?](ai-agent-card-spending-limit.md)
 - [Which brokers have an MCP server, and which let an AI agent paper trade?](brokers-mcp-and-paper-trading.md)
 - [Personal-agent shopping, Thanksgiving and Black Friday 2026](holiday-agent-shopping-2026.md)
 

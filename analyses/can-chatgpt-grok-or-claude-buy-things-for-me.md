@@ -42,7 +42,7 @@ Claude Duet can. It first opened as a research preview with a waitlist, and sinc
 
 ## Can an agent buy from any website?
 
-No. The merchant still decides whether to accept the agent. eBay bans buy-for-me agents without its prior express permission, United bans the use of AI agents to make, change or service a ticket or to buy any product, Booking.com bars automated assistants without its prior express written permission, and Target allows only agents on its Approved Agents list.[^eb-01][^ua-01][^bk-01][^tg-01] See [Merchants and outside agents](../payments/merchants-and-outside-agents.md).
+No. The merchant still decides whether to accept the agent. eBay bans buy-for-me agents without its prior express permission, United bans the use of AI agents to make, change or service a ticket or to buy any product, Booking.com bars automated assistants without its prior express written permission, and Target allows only agents on its Approved Agents list.[^eb-01][^ua-01][^bk-01][^tg-01] See [Which merchants block AI shopping agents?](../payments/merchants-and-outside-agents.md)
 
 ## What is still unknown?
 

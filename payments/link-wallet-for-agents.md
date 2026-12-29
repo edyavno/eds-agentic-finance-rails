@@ -173,7 +173,7 @@ A Wall Street Journal report of 2026-11-13, citing people familiar with the matt
 
 - **Agentic tokens.** The report says Link also uses [agentic tokens](../glossary.md#agentic-token) from Visa and Mastercard, and that Chase has been slow to implement them.[^bl-12]
 - **A December report.** The Information reported on 2026-12-07, citing one person familiar with the matter, that Muse and Instinct users can add Chase cards indirectly through Link or Shopify's Shop Pay. Stripe then issues a single-use virtual card for the purchase, so the charge shows on the customer's card as coming from Stripe, not from the merchant. JPMorgan declined to comment.[^bl-14] See [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-about-shopping-with-a-card).
-- **Cost to merchants.** Merchants are complaining to Visa and Mastercard that the virtual card costs them higher fees on average than the shopper's own card, because it is classified as a commercial card rather than a consumer card. Some merchant executives also say the temporary cards make returns harder to process.[^bl-12] See [Merchants and outside agents](merchants-and-outside-agents.md#what-do-merchants-say-about-agent-virtual-cards).
+- **Cost to merchants.** Merchants are complaining to Visa and Mastercard that the virtual card costs them higher fees on average than the shopper's own card, because it is classified as a commercial card rather than a consumer card. Some merchant executives also say the temporary cards make returns harder to process.[^bl-12] See [Which merchants block AI shopping agents?](merchants-and-outside-agents.md#what-do-merchants-say-about-agent-virtual-cards)
 
 ## How does Replit Agent buy with Link?
 

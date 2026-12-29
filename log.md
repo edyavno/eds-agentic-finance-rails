@@ -505,3 +505,10 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 - Everli's announcement is labeled as the company's plans, in development and not live.
 - Unknown: FSC participating companies, transaction limit amounts, exact start dates and standards text; Everli launch date, protocol order, payment method and enforcement of limits.
 - Added changelog/2026-12-30.md; overview.md latest changelog link moved to 2026-12-30.
+
+## [2026-12-29] query | AI-search citation fixes
+- Edward approved the three suggested fixes from the 2026-12-29 AI-search citation check, for preview.
+- Retitled payments/merchants-and-outside-agents.md to "Which merchants block AI shopping agents?" and analyses/visa-vs-mastercard-agent-payments.md to "Visa Intelligent Commerce vs Mastercard Agent Pay". URLs unchanged. Updated links that used the old titles.
+- Added analyses/ai-agent-card-spending-limit.md, "How do I give an AI agent a card with a spending limit?", using only existing source cards rh-09, sp-02 and sp-09. No new sources.
+- Added changelog/2026-12-29.md.
+- Preview only; production and push wait for Edward's OK.

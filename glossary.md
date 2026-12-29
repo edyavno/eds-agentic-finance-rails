@@ -116,7 +116,7 @@ A credential sent with a request, usually in an HTTP header, to prove the client
 
 ## Bizum
 
-A Spanish payment method that pays from the customer's bank account using their phone number. With MONEI's agent checkout, the buyer approves a Bizum payment in their banking app.[^mn-01] See [Merchants and outside agents](payments/merchants-and-outside-agents.md#can-merchants-let-agents-check-out).
+A Spanish payment method that pays from the customer's bank account using their phone number. With MONEI's agent checkout, the buyer approves a Bizum payment in their banking app.[^mn-01] See [Which merchants block AI shopping agents?](payments/merchants-and-outside-agents.md#can-merchants-let-agents-check-out)
 
 ## BLIK
 
@@ -228,7 +228,7 @@ A way for a bank or merchant to learn who an agent is and whom it represents, wh
 
 ## Know Your Human (KYH)
 
-Sardine's name for a way to tie the customer's own device to an agent's session, so a merchant can see signals from the person behind the agent. It is Sardine's own product, and the claims about it are Sardine's.[^sd-01] See [Merchants and outside agents](payments/merchants-and-outside-agents.md#what-does-sardine-say-about-agent-checkouts).
+Sardine's name for a way to tie the customer's own device to an agent's session, so a merchant can see signals from the person behind the agent. It is Sardine's own product, and the claims about it are Sardine's.[^sd-01] See [Which merchants block AI shopping agents?](payments/merchants-and-outside-agents.md#what-does-sardine-say-about-agent-checkouts)
 
 ## LLM client
 

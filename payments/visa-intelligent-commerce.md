@@ -31,7 +31,7 @@ field_sources:
 
 Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments)
 
-Visa Intelligent Commerce (VIC) lets agent providers, wallet providers and agent enablers buy things for consumers with Visa credentials. Visa says it provides network-level controls, consumer-approved purchase instructions, agent validation and tokenized payment credentials.[^pm-01] See [payment token](../glossary.md#payment-token). For a side-by-side with Mastercard's program, see [How do Visa and Mastercard agent payments compare?](../analyses/visa-vs-mastercard-agent-payments.md).
+Visa Intelligent Commerce (VIC) lets agent providers, wallet providers and agent enablers buy things for consumers with Visa credentials. Visa says it provides network-level controls, consumer-approved purchase instructions, agent validation and tokenized payment credentials.[^pm-01] See [payment token](../glossary.md#payment-token). For a side-by-side with Mastercard's program, see [Visa Intelligent Commerce vs Mastercard Agent Pay](../analyses/visa-vs-mastercard-agent-payments.md).
 
 ## Who can use it
 
@@ -85,7 +85,7 @@ On 2026-11-18 Visa announced the expansion of Agentic Ready to the acceptance ec
 - [Visa CLI](visa-cli.md), a separate Visa Crypto Labs product that lists new agents in the [Visa Agent Directory](../glossary.md#visa-agent-directory) and pays HTTP 402 requests in [OUSD](../glossary.md#ousd).[^pm-27][^pm-28]
 - Visa's Trusted Agent Protocol, on [agent identity](../rails/agent-identity.md).[^pm-03]
 - [Agentic Commerce Protocol (ACP)](agentic-commerce-protocol.md).
-- [How do Visa and Mastercard agent payments compare?](../analyses/visa-vs-mastercard-agent-payments.md).
+- [Visa Intelligent Commerce vs Mastercard Agent Pay](../analyses/visa-vs-mastercard-agent-payments.md).
 - All programs: [Payments](README.md).
 
 ## Unknown

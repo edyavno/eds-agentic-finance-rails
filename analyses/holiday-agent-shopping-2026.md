@@ -566,7 +566,7 @@ How the Cloudflare Radar page itself rounded these figures on the reading at abo
 
 ## Related
 
-- [Merchants and outside agents](../payments/merchants-and-outside-agents.md#what-do-holiday-traffic-reports-say-about-personal-agents)
+- [Which merchants block AI shopping agents?](../payments/merchants-and-outside-agents.md#what-do-holiday-traffic-reports-say-about-personal-agents)
 - [Link wallet for agents](../payments/link-wallet-for-agents.md#what-did-the-whole-black-friday-to-cyber-monday-weekend-show)
 - [Agent identity](../rails/agent-identity.md)
 - [Analyses](README.md)

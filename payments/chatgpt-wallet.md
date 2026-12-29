@@ -53,7 +53,7 @@ Wallet does not hold a balance, extend credit or move funds.[^oa-03] OpenAI says
 
 - **Card networks.** Built in partnership with American Express, Mastercard and Visa.[^oa-01] See [Mastercard Agent Pay](mastercard-agent-pay.md) and [Visa Intelligent Commerce](visa-intelligent-commerce.md). OpenAI does not say whether Wallet runs on those programs.
 - **Fraud and payment partners.** OpenAI names fraud prevention partners Forter, Riskified, Sardine and Signifyd, and payment service providers Adyen, Checkout.com and Stripe, as working to help their systems recognize legitimate agent purchases.[^oa-01] Separately, on 2026-11-20 Adyen and Klarna said merchants on Adyen Agentic can offer Klarna at agent checkout, with the shopper confirming every purchase. The announcement does not say that this is available in ChatGPT Wallet.[^pm-29]
-- **Merchant websites.** OpenAI asks merchants to recognize signed agent requests with [Web Bot Auth](../glossary.md#web-bot-auth), and warns that some sites may block agent purchases by accident.[^oa-01] Some merchants block agents on purpose: see [Merchants and outside agents](merchants-and-outside-agents.md).
+- **Merchant websites.** OpenAI asks merchants to recognize signed agent requests with [Web Bot Auth](../glossary.md#web-bot-auth), and warns that some sites may block agent purchases by accident.[^oa-01] Some merchants block agents on purpose: see [Which merchants block AI shopping agents?](merchants-and-outside-agents.md)
 
 ## Availability
 
