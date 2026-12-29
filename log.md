@@ -489,3 +489,11 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 - Edited providers/coinbase.md, payments/x402.md, rails/local-mcp-and-cli.md and glossary.md. No existing facts or footnotes removed. The product permissions entry remains marked coming soon.
 - Extended changelog/2026-12-28.md.
 - Preview only; production and push wait for Edward's OK.
+## [2026-12-28] ingest | Amazon announcement on Instinct and Alexa for Shopping
+- Edward approved adding Amazon's own announcement on 2026-12-28, for preview.
+- Retrieved and saved one official source card: am-02 (Amazon, published 2026-12-21).
+- Edited payments/merchants-and-outside-agents.md: added Amazon's account of the Instinct partnership, citing am-02. Retained am-01 and all existing facts and footnotes. The Meta and OpenAI talks remain an unconfirmed report from The Next Web, summarizing Financial Times reporting.
+- Note: am-01 describes the opening of Amazon's store to Instinct as 2026-12-22; Amazon's 2026-12-21 announcement says the experience started that day. The new text follows Amazon.
+- Unknown: fees and terms of the partnership; what data the two assistants share.
+- Extended changelog/2026-12-28.md.
+- Preview only; production and push wait for Edward's OK.

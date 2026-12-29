@@ -80,6 +80,12 @@ See [Agent identity](../rails/agent-identity.md#how-do-merchants-tell-a-persons-
 
 These reports are snapshots. A merchant's current rules are on its own terms or help pages, and rules may have changed since these dates.
 
+## What does Amazon say about Instinct?
+
+**Amazon, 21 December 2026.** Starting that day, [Instinct](../personal-money/instinct.md) users in the U.S. can ask Instinct for shopping help in iMessage and RCS messages and get product recommendations from Amazon's store through Alexa for Shopping.[^am-02] Users don't need to set anything up, log in to Amazon or link an Amazon account to get these recommendations.[^am-02]
+
+To buy, customers follow a link from that conversation to Alexa for Shopping on Amazon's website or app. There they can research products and prices and complete the purchase while logged in to their Amazon account.[^am-02] Amazon says the two assistants talk to each other directly, using Amazon's Shopping [Model Context Protocol (MCP)](../glossary.md#mcp).[^am-02] The fees and terms of the partnership are unknown.
+
 ## Why merchants say they restrict agents
 
 - United says agents with account access could expose personal information or make bookings, account changes or use of miles without the customer's approval. It wants standard integrations with privacy, security, authorization and accountability protections first.[^ua-02]
@@ -204,6 +210,7 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^bg-01]: [OpenAI Says Fewer Websites Are Blocking ChatGPT AI Agents (Bloomberg, as published by Deccan Chronicle)](../sources/bg-01.md). Bloomberg (via Deccan Chronicle), third-party, retrieved 2026-12-17.
 [^py-02]: [OpenAI Gets More Websites to Permit AI Agent Access](../sources/py-02.md). PYMNTS, third-party, retrieved 2026-12-17.
 [^am-01]: [Amazon is in talks with Meta and OpenAI about connecting their AI agents to its store](../sources/am-01.md). The Next Web, third-party, retrieved 2026-12-28.
+[^am-02]: [Amazon and Instinct partner to make agentic shopping easier](../sources/am-02.md). Amazon, official, retrieved 2026-12-28.
 [^ja-03]: [日本初「パーソナルAI白書2026」を一般社団法人Japan Personal AI Forumが公開 (JPAIF publishes Personal AI Agenda 2026)](../sources/ja-03.md). ASCII STARTUP (PR TIMES release by JPAIF), official, retrieved 2026-12-28.
 [^ja-01]: [Personal AI Agenda 2026 (パーソナルAI白書2026): landing page](../sources/ja-01.md). Japan Personal AI Forum (JPAIF), official, retrieved 2026-12-28.
 [^ja-04]: [「送料込み1万円以内」という指示にAIが送料別で購入したら、損失は誰が負担するのでしょうか？ (If the AI buys with shipping charged separately, who bears the loss?)](../sources/ja-04.md). TECHNO-EDGE, third-party, retrieved 2026-12-28.

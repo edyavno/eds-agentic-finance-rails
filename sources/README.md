@@ -388,6 +388,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | Source card | Publisher | Official or third-party | Retrieved |
 |---|---|---|---|
 | [Amazon is in talks with Meta and OpenAI about connecting their AI agents to its store](am-01.md) | The Next Web | third-party | 2026-12-28 |
+| [Amazon and Instinct partner to make agentic shopping easier](am-02.md) | Amazon | official | 2026-12-28 |
 | [Agentic Credit Card \| Robinhood](rh-09.md) | Robinhood | official | 2026-11-19 |
 
 ### Blocking and restrictions

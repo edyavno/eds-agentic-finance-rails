@@ -174,7 +174,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (413)
+## Sources (414)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -208,6 +208,7 @@ Every page in the wiki, generated from page headers.
 | [al-08](sources/al-08.md): Broker API MCP (Alpaca Docs) | Alpaca | Alpaca Docs | official | 2026-11-12 |
 | [al-09](sources/al-09.md): Trading API MCP | Alpaca | Alpaca Docs | official | 2026-11-19 |
 | [am-01](sources/am-01.md): Amazon is in talks with Meta and OpenAI about connecting their AI agents to its store | Amazon | The Next Web | third-party | 2026-12-28 |
+| [am-02](sources/am-02.md): Amazon and Instinct partner to make agentic shopping easier | Amazon | Amazon | official | 2026-12-28 |
 | [an-01](sources/an-01.md): Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (Ant International page) | Mastercard Agent Pay | Mastercard (posted by Ant International) | official | 2026-11-20 |
 | [an-02](sources/an-02.md): Mastercard and Ant International Advance Trusted Agentic Commerce in Asia Pacific (PR Newswire) | Mastercard Agent Pay | Mastercard (via PR Newswire) | official | 2026-11-20 |
 | [ar-01](sources/ar-01.md): One MCP for Stocks, Options, and Prediction Markets (Aries MCP) | Aries | Aries (Finance.dev docs) | official | 2026-12-26 |
