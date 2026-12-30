@@ -497,3 +497,11 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 - Unknown: fees and terms of the partnership; what data the two assistants share.
 - Extended changelog/2026-12-28.md.
 - Preview only; production and push wait for Edward's OK.
+
+## [2026-12-30] ingest | Korea FSC AI agent pilot, UK FCA consumer research, Everli grocery plans
+- Edward selected all three items from the 2026-12-30 candidates list and approved shipping them to production.
+- Retrieved and saved three official source cards: fs-01 (Korea FSC, published 2026-12-30), fc-05 (UK FCA, published 2026-12-29) and ev-01 (Everli via GlobeNewswire, published 2026-12-29).
+- Edited rails/agent-identity.md, rails/mandates-and-data-access.md, personal-money/banks-and-outside-agents.md, rails/agent-payments.md, personal-money/README.md, payments/merchants-and-outside-agents.md and payments/README.md. payments/README.md was used because the former directory.md page no longer exists. Added five glossary terms. Retained all existing facts and footnotes.
+- Everli's announcement is labeled as the company's plans, in development and not live.
+- Unknown: FSC participating companies, transaction limit amounts, exact start dates and standards text; Everli launch date, protocol order, payment method and enforcement of limits.
+- Added changelog/2026-12-30.md; overview.md latest changelog link moved to 2026-12-30.

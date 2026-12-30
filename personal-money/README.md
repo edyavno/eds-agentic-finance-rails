@@ -363,6 +363,12 @@ Testing used 30 payment-advice tasks, with and without the framework, across fou
 
 Some of these agents also pay a merchant at checkout, which is different from reading a bank account or sending cash. Stripe's [Link wallet for agents](../payments/link-wallet-for-agents.md) is used by Muse, Grok Bot and Instinct, Claude Duet pays with a one-time card from a wallet like it, and OpenAI's dots can pay merchants through [ChatGPT Wallet](../payments/chatgpt-wallet.md).[^sp-01][^cl-03][^oa-01] In the UK, helloBill's assistant can pay household bills, with the customer approving each payment in their own bank through GoCardless.[^gc-04] See [GoCardless agentic payments](../payments/gocardless.md#can-a-consumer-app-use-it-to-pay-bills). Copilot, Alexa+ and Apple's assistants have no page, because no primary source is cited for them yet.
 
+## What should you check before letting a personal agent handle money?
+
+On 29 December 2026, the UK Financial Conduct Authority (FCA) advised consumers to understand which accounts and information an AI agent can access and what it can do without asking again. It says never to share banking passwords or login details with an AI agent, and to set clear limits, check important actions and know how to stop the agent or remove its access.[^fc-05]
+
+In the FCA's December 2026 survey of 667 UK adults, 12% said they would be comfortable letting a personal AI agent invest £100 on their behalf without approving every trade.[^fc-05] More results: [Banks and outside agents](banks-and-outside-agents.md#what-did-the-fcas-december-2026-survey-find-about-ai-agents). Full guidance: [Mandates and data access](../rails/mandates-and-data-access.md#what-does-the-fca-advise-consumers-about-ai-agents-and-money).
+
 ## Related pages
 
 - [Robinhood Agentic Credit Card](../payments/robinhood-agentic-credit-card.md): a card your agent can spend with, with limits you set.
@@ -414,6 +420,7 @@ Not investment advice.
 [^cr-01]: [A Consumer-First Standard for AI Payments (Affirm and Consumer Reports case study)](../sources/cr-01.md). Affirm and Consumer Reports, official, retrieved 2026-11-23.
 [^cr-02]: [GitHub - consumer-reports-innovation-lab/payment-choice-framework](../sources/cr-02.md). Consumer Reports Innovation Lab (GitHub), with Affirm, official, retrieved 2026-11-23.
 [^gc-04]: [GoCardless brings agentic payments to UK household bills in partnership with AI startup helloBill](../sources/gc-04.md). GoCardless, official, retrieved 2026-12-09.
+[^fc-05]: [FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf](../sources/fc-05.md). Financial Conduct Authority, official, retrieved 2026-12-30.
 
 ---
 

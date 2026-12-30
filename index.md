@@ -136,6 +136,7 @@ Every page in the wiki, generated from page headers.
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2026-12-30](changelog/2026-12-30.md) (current): Korea's Financial Services Commission plans a phased AI agent pilot; the UK FCA publishes consumer research and guidance on AI agents; Everli announces plans for grocery shopping by AI agents.
 - [What changed: 2026-12-28](changelog/2026-12-28.md) (current): Japan's Personal AI Forum proposes draft rules for personal agents in payments; JCB and Google Cloud Japan sign an exploratory MOU; Meta announces seven more Muse connectors in Japan; BBVA updates its Spanish contract for AI agents; Amazon is reported in talks with OpenAI and Meta.
 - [What changed: 2026-12-26](changelog/2026-12-26.md) (current): Aries (RAM Financial LLC) joins the brokers with an official MCP server: OAuth sign-in, live and simulation accounts, and order confirmations that Aries says depend on your AI client.
 - [What changed: 2026-12-25](changelog/2026-12-25.md) (current): SmartBank's first-two-weeks AI Card data, China UnionPay's APOP and KYA framework, Parchment's MCP server, a UCP checkout survey, and a brokerage AI-tools report.
@@ -174,7 +175,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (414)
+## Sources (417)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -295,11 +296,14 @@ Every page in the wiki, generated from page headers.
 | [en-01](sources/en-01.md): Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys | Emirates NBD | Emirates NBD | official | 2026-12-15 |
 | [es-01](sources/es-01.md): ESMA and national authorities to examine the use of AI in investment services | AI in investment services | European Securities and Markets Authority (ESMA) | official | 2026-12-11 |
 | [et-01](sources/et-01.md): Exclusive: Card firms struggle to address AI Pickle payment security concerns | AI agent card payments in Korea | Electronic Times (Korea), English edition | third-party | 2026-12-07 |
+| [ev-01](sources/ev-01.md): Everli Is Building Autonomous Grocery Shopping for the Age of AI Agents | Everli | Everli (via GlobeNewswire) | official | 2026-12-30 |
 | [fc-01](sources/fc-01.md): Our approach to Agentic AI | Agentic AI regulation | Financial Conduct Authority | official | 2026-11-25 |
 | [fc-02](sources/fc-02.md): Using AI agents | Agentic AI regulation | Financial Conduct Authority | official | 2026-11-25 |
 | [fc-03](sources/fc-03.md): Supercharged Sandbox | TrueLayer | Financial Conduct Authority | official | 2026-11-30 |
 | [fc-04](sources/fc-04.md): Personal AI agents: good practice and areas for improvement | Agentic AI regulation | Financial Conduct Authority | official | 2026-12-04 |
+| [fc-05](sources/fc-05.md): FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf | Agentic AI regulation | Financial Conduct Authority | official | 2026-12-30 |
 | [fr-01](sources/fr-01.md): Speech by Governor Barr: Some Potential Financial Stability Implications of Artificial Intelligence | Banks and outside agents | Board of Governors of the Federal Reserve System | official | 2026-11-23 |
+| [fs-01](sources/fs-01.md): FSC Plans to Phase In Pilot Implementation of AI Agents to Ensure Safe Adoption in Financial Sector | Agentic AI regulation | Financial Services Commission (Korea) | official | 2026-12-30 |
 | [ft-01](sources/ft-01.md): Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026 | agentic commerce | Forter | official | 2026-11-27 |
 | [ft-02](sources/ft-02.md): Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026 | personal agents | Forter | official | 2026-11-30 |
 | [ft-03](sources/ft-03.md): Forter Intelligence API: AI agent commerce, 7-day window | personal agents | Forter | official | 2026-11-30 |

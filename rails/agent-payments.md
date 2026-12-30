@@ -20,14 +20,14 @@ Agent payments, also called [agentic payments](../glossary.md#agentic-payments),
 | [Visa CLI](../payments/visa-cli.md) | After a US Visa card check, an agent gets a signing key, is listed in the [Visa Agent Directory](../glossary.md#visa-agent-directory), and can pay HTTP 402 requests in [OUSD](../glossary.md#ousd) within owner-set limits | [^pm-27][^pm-28] |
 | [Mastercard Agent Pay](../payments/mastercard-agent-pay.md) | Registered, verified agents and agentic tokens | [^pm-05][^pm-06] |
 | [Mastercard Agent Pay for Machines](../payments/mastercard-agent-pay.md#what-is-agent-pay-for-machines) | Agents pay digital services within a business-set spending limit, signing a payment voucher; builds on x402; Early Access for developers | [^pm-23] |
-| [Mastercard and Krungthai Bank (Thailand)](../payments/mastercard-agent-pay.md#what-did-mastercard-and-krungthai-bank-announce) | A proof of concept for paying for agent purchases from a linked bank account, possibly over PromptPay, rather than with a card | [^pm-35] |
+| [Mastercard and Krungthai Bank (Thailand)](../payments/mastercard-agent-pay.md#what-did-mastercard-and-krungthai-bank-announce) | A [proof of concept](../glossary.md#proof-of-concept) for paying for agent purchases from a linked bank account, possibly over PromptPay, rather than with a card | [^pm-35] |
 | [Mastercard Developers MCP](../payments/mastercard-agent-pay.md#does-mastercard-have-an-mcp-server) | Official MCP server for Mastercard's developer documentation; not a way to pay | [^pm-19][^pm-20] |
 | [Agentic Commerce Protocol (ACP)](../payments/agentic-commerce-protocol.md) | Open standard for buyers, their agents and businesses; the spec is maintained by OpenAI and Stripe | [^pm-07] |
 | [Stripe Shared Payment Tokens](../payments/stripe.md) | A scoped, expiring payment credential with usage limits for agent purchases | [^pm-08] |
 | [Stripe agentic tokens (Vault for agents)](../payments/stripe.md#agentic-tokens-vault-for-agents) | For companies that build their own agent checkout: Stripe stores the cards and gets Visa, Mastercard and American Express agentic tokens, with a purchase mandate and a one-time code for each purchase. Private preview | [^sp-07][^sp-08] |
 | [Stripe Treasury for agents](../payments/stripe.md#treasury-for-agents) | Business accounts only, in public preview: agents can read financial data and, within limits the business sets, transfer funds, convert currencies and pay vendors | [^pm-30] |
 | [OpenRouter agent credit purchases](../payments/stripe.md#openrouter-credit-purchases-over-mpp) | An agent buys OpenRouter credits over the [Machine Payments Protocol](../glossary.md#mpp), paying with [OUSD](../glossary.md#ousd) or USDC.e on [Tempo](../glossary.md#tempo), or by card through Link. The owner gives the agent a billing-only key with an expiration; on the Link path, the person approves the charge if Link returns an approval URL. A 202 Accepted response means the purchase was accepted, not that the credits are ready | [^or-01] |
-| [PayPal Agent Ready](../payments/paypal.md#agent-ready) | Lets Braintree and PayPal merchants accept agent checkout on ChatGPT, Google AI Mode and Gemini over ACP or UCP | [^pm-32] |
+| [PayPal Agent Ready](../payments/paypal.md#agent-ready) | Lets Braintree and PayPal merchants accept agent checkout on ChatGPT, Google AI Mode and Gemini over [ACP](../glossary.md#acp) or [UCP](../glossary.md#ucp) | [^pm-32] |
 | [Stripe MCP](../payments/stripe.md#stripe-mcp-server) | Official Stripe MCP server for API actions and knowledge search, at `https://mcp.stripe.com`, with OAuth or agent API keys | [^pm-09] |
 | [PayPal MCP server and Agent Toolkit](../payments/paypal.md) | MCP server that runs locally or remotely | [^pm-10][^pm-11] |
 | [Aave MCP](../payments/aave-mcp.md) | Official MCP for Aave V3 and V4 markets and positions; the agent prepares unsigned transactions, and the user's wallet signs every state change | [^aa-01][^aa-03][^aa-04] |
@@ -117,6 +117,21 @@ The European Banking Authority's Innovation Trends Factsheet, published 3 Decemb
 - It says that without safeguards, handing payments to agents could bring new risks to consumers, such as unintended payments and fraud.[^ea-01]
 - The factsheet names no bank or product, so which banks these are is unknown.
 
+## What is Korea's planned K-agent payment protocol?
+
+On 30 December 2026, Korea's Financial Services Commission (FSC) announced a planned pilot for AI agents in finance, starting in the first quarter of 2027 under a [regulatory sandbox](../glossary.md#regulatory-sandbox). The first phase includes payments for general commerce within specified limits. Financial companies, such as banks, card companies and prepaid service providers, will act as payment agents for these payments.[^fs-01]
+
+At the FSC's meeting, the Korea Financial Telecommunications & Clearings Institute (KFTC) presented its plan to run the K-agent payment protocol as a domestic standard. Authorized agents would use it to connect to payment service providers.[^fs-01]
+
+- Only service providers that registered and were verified in advance could take part.[^fs-01]
+- The protocol would keep transaction records, check each stage of execution and look for suspicious transactions before payment.[^fs-01]
+- It is meant to be compatible with international open standards.[^fs-01]
+- KFTC plans a [proof of concept](../glossary.md#proof-of-concept) with 16 companies through February 2027, then to make the protocol available for the pilot.[^fs-01]
+
+KFTC, the Korea Credit Information Service (KCIS) and the Financial Security Institute (FSI) will set payment, data and security standards by February 2027 for the first phase. KCIS plans common data records and risk ratings for AI-powered services. FSI plans security standards, including extra authentication based on a transaction's risk, screening for suspicious transactions and a checklist for companies' internal checks; FSI will carry out final verification.[^fs-01]
+
+The names of the 16 companies, the text of the protocol and standards, and the amounts of the payment limits are unknown.[^fs-01] Every AI-powered transaction in the plan requires the user's final approval; see [Mandates and data access](mandates-and-data-access.md#what-does-koreas-financial-services-commission-plan-for-ai-agents).
+
 ## Is the approved payee protected all the way to payment?
 
 Not always, according to an independent study of AP2, ACP, Visa's Trusted Agent Protocol and x402 when a crypto wallet pays. It is a preprint and has not been peer reviewed. The authors found that none of the protocol combinations they studied that carry a payee address keeps it protected through to the wallet's signature.[^sk-01] Details: [AP2 vs ACP vs x402](../analyses/ap2-vs-acp-vs-x402.md#does-the-approved-payee-reach-the-wallet).
@@ -192,6 +207,7 @@ Not always, according to an independent study of AP2, ACP, Visa's Trusted Agent 
 [^gc-04]: [GoCardless brings agentic payments to UK household bills in partnership with AI startup helloBill](../sources/gc-04.md). GoCardless, official, retrieved 2026-12-09.
 [^nt-01]: [NETS and Ant International Deepen Partnership to Empower Singapore’s Businesses for a Future in Agentic Commerce with Agentic Mobile Protocol](../sources/nt-01.md). NETS (Network for Electronic Transfers), official, retrieved 2026-11-20.
 [^ea-01]: [EBA Innovation Trends Factsheet 2026](../sources/ea-01.md). European Banking Authority, official, retrieved 2026-12-04.
+[^fs-01]: [FSC Plans to Phase In Pilot Implementation of AI Agents to Ensure Safe Adoption in Financial Sector](../sources/fs-01.md). Financial Services Commission (Korea), official, retrieved 2026-12-30.
 [^sk-01]: [SoK: Trust Boundaries Between Agent Commerce Protocols and Crypto Wallets (arXiv preprint)](../sources/sk-01.md). Shengwei You, Aditya Joshi, Andrey Kuehlkamp and Jarek Nabrzyski (University of Notre Dame), on arXiv, third-party, retrieved 2026-12-04.
 
 ---

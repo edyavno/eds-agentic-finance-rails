@@ -32,6 +32,10 @@ In the UK and EU, a regulated service that reads a person's payment account data
 
 A bank payment from one account to another, rather than a card. GoCardless uses the term for Direct Debit and open-banking payments set up by an agent.[^gc-02][^gc-03]
 
+## ACP
+
+Agentic Commerce Protocol. An open standard developed by OpenAI and Stripe for buyers, their agents and businesses to complete purchases. See [Agentic Commerce Protocol (ACP)](payments/agentic-commerce-protocol.md).
+
 ## Agent Detection
 
 A service that tells a bank or merchant whether a session is a person or an AI agent, and which AI provider the agent belongs to, by looking at signals such as device, behavior and network. It detects an agent; it does not prove who the agent is.
@@ -328,6 +332,10 @@ A research paper posted publicly before, or without, review by independent exper
 
 A secret value that proves control of a crypto wallet and is used to sign its transactions. Anyone who has it can move the wallet's funds.
 
+## Proof of concept
+
+An early test to see whether an idea or a technology works, before it is put into wider use.
+
 ## Prompt injection
 
 An attack in which text that an AI agent reads, such as a web page, a message or a file, gives the agent instructions that its user did not give.
@@ -355,6 +363,10 @@ When an AI agent reads information such as balances and transactions, and does n
 ## Refresh token
 
 A credential an app can use to get a new access token without asking the person to sign in again.
+
+## Regulatory sandbox
+
+A program run by a regulator in which companies test new products or services under the regulator's oversight, within set conditions. Unlike the test environment described under [sandbox](#sandbox), it is about trying services under regulatory rules. Korea's Financial Services Commission plans to test AI agents in finance this way.[^fs-01]
 
 ## Request for information (RFI)
 
@@ -424,6 +436,10 @@ A Visa protocol that lets a merchant check an agent's identity using HTTP Messag
 
 User acceptance testing. A test environment used to try a system before using the live one. See also [sandbox](#sandbox).
 
+## UCP
+
+Universal Commerce Protocol. An open standard for commerce that Google co-developed, used for checkout in AI apps such as Gemini.[^gg-05] See [AP2](payments/ap2.md#where-it-fits).
+
 ## UPI
 
 India's real-time payment system for sending money between bank accounts, used from phone apps.
@@ -451,6 +467,10 @@ A draft web standard for bots and agents to sign their web requests, so a websit
 ## WebMCP
 
 A browser technology that lets a web page offer an AI agent ready-made tools, such as "fill payment form", instead of the agent reading and clicking through the page. Stripe has turned it on for its Checkout pages.[^sp-10]
+
+## White-label
+
+A white-label product or service is built by one company and offered to customers under another company's brand.
 
 ## Workload Authorization Grant (WAG)
 
@@ -497,10 +517,12 @@ A protocol for paying for a resource as part of a web request, often used so an 
 [^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.
 [^pm-29]: [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](sources/pm-29.md). Klarna and Adyen (Business Wire release on Klarna's investor site), official, retrieved 2026-11-23.
 [^pm-35]: [Mastercard and Krungthai Bank expand agentic commerce with bank account payments](sources/pm-35.md). Mastercard (via PR Newswire), official, retrieved 2026-12-02.
+[^fs-01]: [FSC Plans to Phase In Pilot Implementation of AI Agents to Ensure Safe Adoption in Financial Sector](sources/fs-01.md). Financial Services Commission (Korea), official, retrieved 2026-12-30.
 [^nd-01]: [Industry Letter: Request for Information Regarding Consumer-Facing Agentic AI](sources/nd-01.md). New York State Department of Financial Services, official, retrieved 2026-12-04.
 [^tx-02]: [TermiX on X: "TermiX Skills Security Alert"](sources/tx-02.md). TermiX (@termix_ai on X), official, retrieved 2026-12-07.
 [^cb-14]: [Coinbase for Agents adds support for self-custody wallets](sources/cb-14.md). Coinbase, official, retrieved 2026-12-04.
 [^pm-03]: [GitHub - visa/trusted-agent-protocol: Establishing a universal standard of trust between AI agents and merchants for the next phase of agentic commerc](sources/pm-03.md). Visa (GitHub), official, retrieved 2026-11-12.
+[^gg-05]: [UCP checkout expands across Google and more platforms](sources/gg-05.md). Google (The Keyword), official, retrieved 2026-12-11.
 [^pm-28]: [Visa CLI docs: What's live today](sources/pm-28.md). Visa CLI docs (Visa Crypto Labs), official, retrieved 2026-11-23.
 [^sp-10]: [How Stripe is designing Checkout for AI agents](sources/sp-10.md). Stripe (stripe.dev blog), official, retrieved 2026-12-09.
 [^cl-05]: [Workload Authorization Grant (Claude by Anthropic)](sources/cl-05.md). Anthropic, official, retrieved 2026-12-09.

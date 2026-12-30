@@ -86,6 +86,21 @@ These reports are snapshots. A merchant's current rules are on its own terms or 
 
 To buy, customers follow a link from that conversation to Alexa for Shopping on Amazon's website or app. There they can research products and prices and complete the purchase while logged in to their Amazon account.[^am-02] Amazon says the two assistants talk to each other directly, using Amazon's Shopping [Model Context Protocol (MCP)](../glossary.md#mcp).[^am-02] The fees and terms of the partnership are unknown.
 
+## What is Everli building for AI grocery agents?
+
+On 29 December 2026, Everli announced that it is developing autonomous grocery shopping for AI agents. This is the company's announcement of plans that are still in development and not live.[^ev-01]
+
+Everli describes itself as an e-grocery technology and fulfillment platform in Italy. It says it is building technology that would let a customer's personal AI agent, such as Anthropic's Claude, OpenAI's ChatGPT, Google's Gemini or Meta's Muse, do the weekly grocery shop: build the list, compare products, prices and offers across retailers, choose a delivery slot and place the order within the budget and rules the customer sets.[^ev-01]
+
+- **Store.** Everli intends to make its catalog across retailers readable and usable by AI agents, including products, prices, promotions, availability and delivery slots, so an agent can build and change a basket and complete the order for the customer.[^ev-01]
+- **Protocols.** Everli plans to support [Anthropic's Model Context Protocol (MCP)](../glossary.md#mcp), Google's [Universal Commerce Protocol (UCP)](../glossary.md#ucp) and [Agent Payments Protocol (AP2)](../glossary.md#ap2), and the [Agentic Commerce Protocol (ACP)](../glossary.md#acp) developed by OpenAI and Stripe. Everli says this would let agents connect without custom integrations and pay securely within limits the customer sets. These are Everli's claims about a planned service.[^ev-01]
+- **Delivery.** Everli says its network of independent shoppers picks orders in stores, handles substitutions and delivers them, with delivery available within about two hours.[^ev-01]
+- **Retailers' own stores.** Everli says it will offer the same capability through its [white-label](../glossary.md#white-label) services, which build and run grocery retailers' own branded websites and apps.[^ev-01]
+
+Everli says its marketplace already includes Italian grocery chains such as Esselunga, Lidl, Conad, Carrefour and Coop.[^ev-01] It says naming other companies' agents and protocols does not imply a partnership or endorsement, apart from its membership in Anthropic's Claude Partner Network, which it says it announced on 28 December 2026.[^ev-01]
+
+Everli expects to share more details, including when the first pilots with retail partners will begin, in the coming months. The launch date, which protocol will be supported first, the payment method, how customer limits will be enforced, and whether the customer approves each order are unknown.[^ev-01]
+
 ## Why merchants say they restrict agents
 
 - United says agents with account access could expose personal information or make bookings, account changes or use of miles without the customer's approval. It wants standard integrations with privacy, security, authorization and accountability protections first.[^ua-02]
@@ -211,6 +226,7 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^py-02]: [OpenAI Gets More Websites to Permit AI Agent Access](../sources/py-02.md). PYMNTS, third-party, retrieved 2026-12-17.
 [^am-01]: [Amazon is in talks with Meta and OpenAI about connecting their AI agents to its store](../sources/am-01.md). The Next Web, third-party, retrieved 2026-12-28.
 [^am-02]: [Amazon and Instinct partner to make agentic shopping easier](../sources/am-02.md). Amazon, official, retrieved 2026-12-28.
+[^ev-01]: [Everli Is Building Autonomous Grocery Shopping for the Age of AI Agents](../sources/ev-01.md). Everli (via GlobeNewswire), official, retrieved 2026-12-30.
 [^ja-03]: [日本初「パーソナルAI白書2026」を一般社団法人Japan Personal AI Forumが公開 (JPAIF publishes Personal AI Agenda 2026)](../sources/ja-03.md). ASCII STARTUP (PR TIMES release by JPAIF), official, retrieved 2026-12-28.
 [^ja-01]: [Personal AI Agenda 2026 (パーソナルAI白書2026): landing page](../sources/ja-01.md). Japan Personal AI Forum (JPAIF), official, retrieved 2026-12-28.
 [^ja-04]: [「送料込み1万円以内」という指示にAIが送料別で購入したら、損失は誰が負担するのでしょうか？ (If the AI buys with shipping charged separately, who bears the loss?)](../sources/ja-04.md). TECHNO-EDGE, third-party, retrieved 2026-12-28.

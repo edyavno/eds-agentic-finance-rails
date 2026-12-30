@@ -70,6 +70,14 @@ This term is used for both shopping and access to a financial account.
 - A third-party English summary describes the centre as binding the three elements, checking them at registration and recording the filings, and says the plan invites agent service providers, merchants, acquirers, card issuers and wallet operators.[^uy-03]
 - Details: [China UnionPay APOP](../payments/unionpay-apop.md).
 
+## How will Korea's planned AI agent pilot check identity?
+
+On 30 December 2026, Korea's Financial Services Commission (FSC) announced a plan to test AI agents in finance in phases, starting in the first quarter of 2027, under a [regulatory sandbox](../glossary.md#regulatory-sandbox). It is a plan, not a live service.[^fs-01]
+
+Under the plan, an AI-powered transaction will run only after three checks: who the AI agent is, the scope of the authority it was given, and the user's final approval.[^fs-01] The FSC says the authorities will assess the reliability, appropriateness and security of AI agent models and prepare standard protocols.[^fs-01]
+
+The Korea Financial Telecommunications & Clearings Institute (KFTC) presented its planned K-agent payment protocol at the same meeting. Only service providers that have registered and been verified in advance would take part in transactions.[^fs-01] See [Mandates and data access](mandates-and-data-access.md#what-does-koreas-financial-services-commission-plan-for-ai-agents) for the phases and [Agent payments](agent-payments.md#what-is-koreas-planned-k-agent-payment-protocol) for payments.
+
 ## How do merchants tell a person's agent from a bot?
 
 This section is about shopping and merchant payments.
@@ -122,6 +130,7 @@ BNY says its [Agentic Negotiation Protocol](../glossary.md#agentic-negotiation-p
 [^nt-01]: [NETS and Ant International Deepen Partnership to Empower Singapore’s Businesses for a Future in Agentic Commerce with Agentic Mobile Protocol](../sources/nt-01.md). NETS (Network for Electronic Transfers), official, retrieved 2026-11-20.
 [^xr-01]: [Cross River and Skyfire Deliver 100% Agent Checkout Success Through Know Your Agent](../sources/xr-01.md). Cross River, official, retrieved 2026-12-11.
 [^uy-03]: [UnionPay opens its agentic payment framework to partners and starts a Know Your Agent registry](../sources/uy-03.md). China Fintech (chinafintech.com), third-party, retrieved 2026-12-25.
+[^fs-01]: [FSC Plans to Phase In Pilot Implementation of AI Agents to Ensure Safe Adoption in Financial Sector](../sources/fs-01.md). Financial Services Commission (Korea), official, retrieved 2026-12-30.
 [^hu-01]: [How AI Agents Shopped on Black Friday and Cyber Monday](../sources/hu-01.md). HUMAN Security, official, retrieved 2026-12-02.
 [^ra-01]: [Personal agents are shopping this holiday season](../sources/ra-01.md). Cloudflare, official, retrieved 2026-11-27.
 [^ft-01]: [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](../sources/ft-01.md). Forter, official, retrieved 2026-11-27.

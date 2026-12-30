@@ -124,6 +124,24 @@ This account rests on two news reports. No public BBVA notice is published onlin
 - A statement the article attributes to BBVA says the change reinforces existing principles, including that access credentials must not be handed to third parties, including AI agents, outside channels expressly enabled by BBVA.[^bv-01]
 - Crypto Briefing, an English-language news outlet, reported the same change on 2026-12-26, attributing it to a post from Kalshi, and says BBVA has signaled it could offer approved access channels for select AI models in the future.[^bv-02]
 
+## What did the FCA's December 2026 survey find about AI agents?
+
+The UK Financial Conduct Authority (FCA) published consumer research on 29 December 2026. Attest conducted it for the FCA in December 2026 among a nationally representative sample of 667 UK adults aged 18 and over.[^fc-05]
+
+- **Investing.** When asked to imagine having £100 to invest, 12% said they would be comfortable letting a personal AI agent invest without approving every trade. In that scenario, 8% would allow the agent to invest within limits they had set, and 4% would allow it without predefined limits or approval.[^fc-05]
+- **Other actions.** 19% would be comfortable letting an agent recommend and carry out a switch of a financial product, and 18% a purchase, after the agent received their approval.[^fc-05]
+- **Moving money and paying.** 50% would not be comfortable letting an agent move money between their accounts, and 48% would not be comfortable letting it pay a bill or a friend.[^fc-05]
+- **Benefits and use.** Saving time on research was one benefit consumers saw (34%). 30% of 18–24-year-olds said they had already used a personal AI agent, compared with 16% of all adults.[^fc-05]
+- **Protection.** 32% would not expect any protection if an AI agent made an investment that lost money, and 18% did not know what protection might apply. The FCA says protections depend on the circumstances and the firms involved.[^fc-05]
+
+The FCA tells consumers never to share banking passwords or login details with an AI agent, and to check with their bank or financial provider whether agent access is permitted and what protections apply.[^fc-05] Its full guidance is on [Mandates and data access](../rails/mandates-and-data-access.md#what-does-the-fca-advise-consumers-about-ai-agents-and-money).
+
+## What does Korea's planned AI agent pilot mean for banks?
+
+On 30 December 2026, Korea's Financial Services Commission (FSC) announced plans for a pilot starting in the first quarter of 2027 under a [regulatory sandbox](../glossary.md#regulatory-sandbox). The first phase includes agents moving money between a user's own accounts, changing payment schedules and making general commerce payments within specified limits. For those payments, banks, card companies and prepaid service providers are examples of the financial companies that would act as payment agents.[^fs-01]
+
+Each AI-powered transaction would require checks of the agent's identity, the scope of its authority and the user's final approval. Which banks or other companies will take part is unknown; the application and selection process begins in the first quarter of 2027.[^fs-01] Details: [Mandates and data access](../rails/mandates-and-data-access.md#what-does-koreas-financial-services-commission-plan-for-ai-agents).
+
 ## Why banks say they are worried
 
 - Banks are finding unvetted agents inside customer accounts. These usually log in with the customer's permission and password, which most banks' rules forbid. Some agents appear to act on their own, beyond the user's instructions.[^bl-02]
@@ -203,6 +221,8 @@ All pages: [Personal money agents](README.md).
 [^bt-02]: [BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok (BTG Pactual launches integration of client accounts with ChatGPT, Claude and Grok)](../sources/bt-02.md). TI Inside, third-party, retrieved 2026-12-17.
 [^bt-03]: [BTG Pactual lança integração de contas de clientes com ChatGPT, Claude e Grok (Valor Econômico)](../sources/bt-03.md). Valor Econômico, third-party, retrieved 2026-12-17.
 [^bv-02]: [BBVA to bar customers from sharing bank passwords with AI agents from February 24](../sources/bv-02.md). Crypto Briefing, third-party, retrieved 2026-12-28.
+[^fc-05]: [FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf](../sources/fc-05.md). Financial Conduct Authority, official, retrieved 2026-12-30.
+[^fs-01]: [FSC Plans to Phase In Pilot Implementation of AI Agents to Ensure Safe Adoption in Financial Sector](../sources/fs-01.md). Financial Services Commission (Korea), official, retrieved 2026-12-30.
 [^pb-06]: [Introducing Agent Detection: building trust in the age of agentic finance](../sources/pb-06.md). Plaid, official, retrieved 2026-11-18.
 [^jp-01]: [JPMorganChase and Plaid announce an extension to their data access agreement](../sources/jp-01.md). JPMorganChase, official, retrieved 2026-11-18.
 [^oa-02]: [Making purchases with ChatGPT Wallet](../sources/oa-02.md). OpenAI Help Center, official, retrieved 2026-11-19.

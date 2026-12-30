@@ -164,6 +164,34 @@ On 2026-11-25 Consumers International published "Whose Side is the Agent On? A C
 
 This is a proposal from a consumer organisation, not a rule. Whether any payment network, agent provider or standards body has adopted it is unknown.
 
+## What does Korea's Financial Services Commission plan for AI agents?
+
+Korea's Financial Services Commission (FSC) announced on 30 December 2026 that it plans to phase in a pilot for AI agents in finance, starting in the first quarter of 2027. The pilot will run under a [regulatory sandbox](../glossary.md#regulatory-sandbox). The FSC chose this approach instead of overhauling the rules from the start.[^fs-01]
+
+- **First phase.** Low-risk services, such as moving money between a user's own accounts and changing payment schedules, and payments for general commerce within specified limits. For those payments, financial companies such as banks, card companies and prepaid service providers will act as payment agents.[^fs-01]
+- **Second phase.** Transfers to other people's accounts, and recommending and signing up for low-risk financial products, such as time deposits and travel insurance. The FSC will judge risk by looking at the product or service, the transaction and the kind of action the AI takes.[^fs-01]
+- **Checks before a transaction.** An AI-powered transaction will run only after checking the agent's identity, the scope of granted authority (see [mandates](../glossary.md#mandates)) and the user's final approval.[^fs-01]
+- **User control.** An agent's judgement will be kept separate from carrying out the action. The user must explicitly confirm and approve the final decision.[^fs-01]
+- **Recommendations and records.** When an agent recommends services or products, it must present several alternatives and give the key reasons. Its actions and the reasons for its judgements will be logged in a standard format.[^fs-01]
+- **Monitoring.** The FSC plans constant monitoring and feedback. Transaction limits, offering several alternatives and user approval will be additional requirements of the sandbox. After an interim assessment, the authorities may adjust or restrict services.[^fs-01]
+
+The pilot will begin in the first quarter of 2027 with an application and selection process for participating companies. Before the pilot, the FSC and its taskforce will work on standards for the authority and responsibility of AI agents and on an AI code of conduct.[^fs-01]
+
+The selected companies, the amounts of the transaction limits, the exact start day, the timing of the second phase and the text of the planned standards are unknown.[^fs-01] See [Agent payments](agent-payments.md#what-is-koreas-planned-k-agent-payment-protocol) and [Agent identity](agent-identity.md#how-will-koreas-planned-ai-agent-pilot-check-identity).
+
+## What does the FCA advise consumers about AI agents and money?
+
+On 29 December 2026, the UK Financial Conduct Authority (FCA) urged consumers to understand what they allow an AI agent to do before letting it act for them. That includes which financial information or accounts it can access and whether it can act without asking again.[^fc-05]
+
+The FCA encourages consumers to:[^fc-05]
+
+- Start by using AI for research before letting it act on their behalf.
+- Understand what accounts or information an agent can access and what it can do without asking again. Never share banking passwords or login details with an AI agent.
+- Set clear limits, check important actions and know how to stop the agent or remove its access.
+- Check with their bank or financial provider whether agent access is permitted and what protections apply, and use the FCA Firm Checker to see whether a financial firm is authorised.
+
+The FCA published these points with new consumer research. See [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-did-the-fcas-december-2026-survey-find-about-ai-agents) for the survey results.
+
 ## How does a bank-set limit work for an agent payment?
 
 In a UK pilot with Papa Johns, TrueLayer says an AI agent paid by [Pay by Bank](../glossary.md#pay-by-bank) using Lloyds' and NatWest's [variable recurring payment](../glossary.md#variable-recurring-payments-vrp) APIs. The customer sets up the mandate once, with limits per merchant or over set periods; the bank checks every payment and declines anything above the limit, and the customer can cancel at any time.[^tl-01] It ran in the FCA's Supercharged Sandbox.[^fc-03] See [TrueLayer agentic Pay by Bank](../payments/truelayer.md).
@@ -211,6 +239,8 @@ In a UK pilot with Papa Johns, TrueLayer says an AI agent paid by [Pay by Bank](
 [^es-01]: [ESMA and national authorities to examine the use of AI in investment services](../sources/es-01.md). European Securities and Markets Authority (ESMA), official, retrieved 2026-12-11.
 [^cn-01]: [As AI Agents act on our behalf, whose interests do they serve?](../sources/cn-01.md). Consumers International, official, retrieved 2026-12-02.
 [^cn-02]: [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](../sources/cn-02.md). Consumers International, official, retrieved 2026-12-02.
+[^fs-01]: [FSC Plans to Phase In Pilot Implementation of AI Agents to Ensure Safe Adoption in Financial Sector](../sources/fs-01.md). Financial Services Commission (Korea), official, retrieved 2026-12-30.
+[^fc-05]: [FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf](../sources/fc-05.md). Financial Conduct Authority, official, retrieved 2026-12-30.
 [^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](../sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.
 [^fc-03]: [Supercharged Sandbox](../sources/fc-03.md). Financial Conduct Authority, official, retrieved 2026-11-30.
 

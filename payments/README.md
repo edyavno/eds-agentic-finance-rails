@@ -61,6 +61,12 @@ On 2026-12-07 AllUnity, an e-money company licensed by Germany's financial regul
 
 This is mostly agents paying businesses for data and services, not shoppers. Volumes and which agents use it are unknown.
 
+## Everli's planned grocery shopping for AI agents
+
+On 29 December 2026, Everli announced that it is developing a service that would let personal AI agents place grocery orders within a customer's budget and rules. This is a company announcement of plans in development; the service is not live.[^ev-01] Everli plans to support [MCP](../glossary.md#mcp), [UCP](../glossary.md#ucp), [AP2](../glossary.md#ap2) and [ACP](../glossary.md#acp).[^ev-01]
+
+The launch date, payment method and how limits will be enforced are unknown. Details: [Merchants and outside agents](merchants-and-outside-agents.md#what-is-everli-building-for-ai-grocery-agents).
+
 ## How the controls work
 
 The sources describe four kinds of control. Most programs use more than one.
@@ -501,6 +507,7 @@ Not investment advice.
 [^jc-02]: [JCB and Google Cloud Japan Sign MOU to Develop Secure AI-Driven Payment Infrastructure](../sources/jc-02.md). Fintech Observer, third-party, retrieved 2026-12-28.
 [^pm-29]: [Adyen Merchants Can Now Offer Klarna in AI Agent Checkout](../sources/pm-29.md). Klarna and Adyen (Business Wire release on Klarna's investor site), official, retrieved 2026-11-23.
 [^au-01]: [AllUnity brings agentic payments to European businesses as an alternative to US tech infrastructure](../sources/au-01.md). AllUnity, official, retrieved 2026-12-09.
+[^ev-01]: [Everli Is Building Autonomous Grocery Shopping for the Age of AI Agents](../sources/ev-01.md). Everli (via GlobeNewswire), official, retrieved 2026-12-30.
 [^sp-09]: [Pay with a Link balance - Stripe Documentation](../sources/sp-09.md). Stripe Docs, official, retrieved 2026-12-09.
 [^aa-04]: [Aave MCP Safety](../sources/aa-04.md). Aave, official, retrieved 2026-11-23.
 

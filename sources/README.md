@@ -389,6 +389,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 |---|---|---|---|
 | [Amazon is in talks with Meta and OpenAI about connecting their AI agents to its store](am-01.md) | The Next Web | third-party | 2026-12-28 |
 | [Amazon and Instinct partner to make agentic shopping easier](am-02.md) | Amazon | official | 2026-12-28 |
+| [Everli Is Building Autonomous Grocery Shopping for the Age of AI Agents](ev-01.md) | Everli (via GlobeNewswire) | official | 2026-12-30 |
 | [Agentic Credit Card \| Robinhood](rh-09.md) | Robinhood | official | 2026-11-19 |
 
 ### Blocking and restrictions
@@ -488,6 +489,8 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Our approach to Agentic AI](fc-01.md) | Financial Conduct Authority | official | 2026-11-25 |
 | [Using AI agents](fc-02.md) | Financial Conduct Authority | official | 2026-11-25 |
 | [Personal AI agents: good practice and areas for improvement](fc-04.md) | Financial Conduct Authority | official | 2026-12-04 |
+| [FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf](fc-05.md) | Financial Conduct Authority | official | 2026-12-30 |
+| [FSC Plans to Phase In Pilot Implementation of AI Agents to Ensure Safe Adoption in Financial Sector](fs-01.md) | Financial Services Commission (Korea) | official | 2026-12-30 |
 | [Industry Letter: Request for Information Regarding Consumer-Facing Agentic AI](nd-01.md) | New York State Department of Financial Services | official | 2026-12-04 |
 | [Letter to the CFPB, OCC, FDIC and Federal Reserve on AI agent access to financial accounts](rg-01.md) | Office of US Senator Ruben Gallego | official | 2026-12-04 |
 | [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](ft-01.md) | Forter | official | 2026-11-27 |
