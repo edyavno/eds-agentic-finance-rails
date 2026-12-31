@@ -390,6 +390,9 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Amazon is in talks with Meta and OpenAI about connecting their AI agents to its store](am-01.md) | The Next Web | third-party | 2026-12-28 |
 | [Amazon and Instinct partner to make agentic shopping easier](am-02.md) | Amazon | official | 2026-12-28 |
 | [Everli Is Building Autonomous Grocery Shopping for the Age of AI Agents](ev-01.md) | Everli (via GlobeNewswire) | official | 2026-12-30 |
+| [Let Grok Bot bring you customers (Grok Bot merchants)](gb-07.md) | SpaceX Super Intelligence LLC | official | 2026-12-30 |
+| [Grok Bot on X: "Want your store, products, or dev tool to work with Bot?"](gb-08.md) | Grok Bot (@bot on X) | official | 2026-12-30 |
+| [Vault and secure sign-in (Grok Bot docs, 2026-12-30)](gb-09.md) | SpaceXSI Docs | official | 2026-12-30 |
 | [Agentic Credit Card \| Robinhood](rh-09.md) | Robinhood | official | 2026-11-19 |
 
 ### Blocking and restrictions

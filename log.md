@@ -512,3 +512,11 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 - Added analyses/ai-agent-card-spending-limit.md, "How do I give an AI agent a card with a spending limit?", using only existing source cards rh-09, sp-02 and sp-09. No new sources.
 - Added changelog/2026-12-29.md.
 - Preview only; production and push wait for Edward's OK.
+
+## [2026-12-30] ingest | Grok Bot merchant program
+- Edward approved researching how Grok Bot's merchant program works and adding it, for preview.
+- Saved three official source cards: gb-07 (Grok Bot merchant page), gb-08 (Grok Bot's X post of 2026-12-30) and gb-09 (Grok Bot Vault documentation on checkout payments).
+- Edited payments/merchants-and-outside-agents.md, rails/agent-identity.md and personal-money/grok-bot.md. Added CDN to the glossary. Retained all existing facts and footnotes.
+- Unknown: catalog format, merchant cost, countries served, further eligibility rules, launch date and program-specific payment method.
+- Extended changelog/2026-12-30.md.
+- Preview only; production and push wait for Edward's OK.

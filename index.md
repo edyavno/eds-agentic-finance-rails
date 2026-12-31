@@ -137,7 +137,7 @@ Every page in the wiki, generated from page headers.
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
-- [What changed: 2026-12-30](changelog/2026-12-30.md) (current): Korea's Financial Services Commission plans a phased AI agent pilot; the UK FCA publishes consumer research and guidance on AI agents; Everli announces plans for grocery shopping by AI agents.
+- [What changed: 2026-12-30](changelog/2026-12-30.md) (current): Korea's Financial Services Commission plans a phased AI agent pilot; the UK FCA publishes consumer research and guidance on AI agents; Everli announces plans for grocery shopping by AI agents; Grok Bot explains how merchants can work with it.
 - [What changed: 2026-12-29](changelog/2026-12-29.md) (current): New titles for the pages on merchants and outside agents and on Visa and Mastercard agent payments, and a new answer on giving an AI agent a card with a spending limit.
 - [What changed: 2026-12-28](changelog/2026-12-28.md) (current): Japan's Personal AI Forum proposes draft rules for personal agents in payments; JCB and Google Cloud Japan sign an exploratory MOU; Meta announces seven more Muse connectors in Japan; BBVA updates its Spanish contract for AI agents; Amazon is reported in talks with OpenAI and Meta.
 - [What changed: 2026-12-26](changelog/2026-12-26.md) (current): Aries (RAM Financial LLC) joins the brokers with an official MCP server: OAuth sign-in, live and simulation accounts, and order confirmations that Aries says depend on your AI client.
@@ -177,7 +177,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (417)
+## Sources (420)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -317,6 +317,9 @@ Every page in the wiki, generated from page headers.
 | [gb-04](sources/gb-04.md): Approvals, security, and privacy (Grok Bot docs) | Grok Bot | xAI Docs | official | 2026-11-18 |
 | [gb-05](sources/gb-05.md): Grok Bot changelog | Grok Bot | xAI | official | 2026-11-18 |
 | [gb-06](sources/gb-06.md): Grok Bot changelog | Grok Bot | xAI | official | 2026-11-30 |
+| [gb-07](sources/gb-07.md): Let Grok Bot bring you customers (Grok Bot merchants) | Grok Bot | SpaceX Super Intelligence LLC | official | 2026-12-30 |
+| [gb-08](sources/gb-08.md): Grok Bot on X: "Want your store, products, or dev tool to work with Bot?" | Grok Bot | Grok Bot (@bot on X) | official | 2026-12-30 |
+| [gb-09](sources/gb-09.md): Vault and secure sign-in (Grok Bot docs, 2026-12-30) | Grok Bot | SpaceXSI Docs | official | 2026-12-30 |
 | [gc-01](sources/gc-01.md): Take payments through AI agents | GoCardless | GoCardless | official | 2026-11-27 |
 | [gc-02](sources/gc-02.md): What we learned building the UK’s first agentic bank payment | GoCardless | GoCardless | official | 2026-11-27 |
 | [gc-03](sources/gc-03.md): How we collected the UK’s first agentic account-to-account payment with Trussell | GoCardless | GoCardless | official | 2026-11-27 |

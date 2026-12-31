@@ -15,14 +15,14 @@ Every update to the wiki, newest first.
 |---|---|
 | Brokers | 10 |
 | Payment and money programs | 39 |
-| Source cards | 417 |
-| Official sources | 353 |
+| Source cards | 420 |
+| Official sources | 356 |
 | Broker fields still unknown | 33 of 120 |
 | Latest broker check | 2026-12-28 |
 
 ## Updates
 
-- [What changed: 2026-12-30](2026-12-30.md): Korea's Financial Services Commission plans a phased AI agent pilot; the UK FCA publishes consumer research and guidance on AI agents; Everli announces plans for grocery shopping by AI agents.
+- [What changed: 2026-12-30](2026-12-30.md): Korea's Financial Services Commission plans a phased AI agent pilot; the UK FCA publishes consumer research and guidance on AI agents; Everli announces plans for grocery shopping by AI agents; Grok Bot explains how merchants can work with it.
 - [What changed: 2026-12-29](2026-12-29.md): New titles for the pages on merchants and outside agents and on Visa and Mastercard agent payments, and a new answer on giving an AI agent a card with a spending limit.
 - [What changed: 2026-12-28](2026-12-28.md): Japan's Personal AI Forum proposes draft rules for personal agents in payments; JCB and Google Cloud Japan sign an exploratory MOU; Meta announces seven more Muse connectors in Japan; BBVA updates its Spanish contract for AI agents; Amazon is reported in talks with OpenAI and Meta.
 - [What changed: 2026-12-26](2026-12-26.md): Aries (RAM Financial LLC) joins the brokers with an official MCP server: OAuth sign-in, live and simulation accounts, and order confirmations that Aries says depend on your AI client.

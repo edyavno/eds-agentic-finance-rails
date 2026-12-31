@@ -101,6 +101,17 @@ Everli says its marketplace already includes Italian grocery chains such as Esse
 
 Everli expects to share more details, including when the first pilots with retail partners will begin, in the coming months. The launch date, which protocol will be supported first, the payment method, how customer limits will be enforced, and whether the customer approves each order are unknown.[^ev-01]
 
+## How can merchants let Grok Bot browse and check out?
+
+Grok Bot has a page inviting stores and owners of products and developer tools to let it browse their sites and add their product catalogs. On 2026-12-30 its official X account said that this would help Grok Bot bring customers to them; this is Grok Bot's own claim.[^gb-08] Grok Bot says people ask it to find, recommend and buy products, and that it browses and shops in a web browser.[^gb-07]
+
+- **Recognizing Grok Bot.** Grok Bot says it signs its web requests with Web Bot Auth. It tells merchants to look for the `Signature-Agent` value `https://cursorusercontent.com` and to check each signature against the public keys at [Grok Bot's key directory](https://cursorusercontent.com/.well-known/http-message-signatures-directory). It asks merchants to allow verified requests in their [CDN](../glossary.md#cdn) or bot manager, including on account and checkout pages. It advises against identifying it by the User-Agent, the browser description sent with a request, because that value looks like ordinary Chrome and changes.[^gb-07]
+- **Which requests are signed.** Grok Bot says it signs page loads and the data requests that a page makes. It says images, scripts and loads inside embedded frames are not signed. One signature can cover several requests to the same site until it expires.[^gb-07]
+- **Catalog.** An employee signs in to the [merchant portal](https://portal.merchants.x.ai/accounts) with a work email on the store's domain and claims the site. If the merchant sells products online, it can add its product catalog. Grok Bot says a catalog helps it show those products more frequently.[^gb-07]
+- **Checkout.** Grok Bot claims that it goes through the merchant's checkout seamlessly and securely. The merchant page does not say which payment method it uses. Grok Bot's general documentation says it can fill in a saved card at checkout and that users can connect wallets such as Link, X Money or Shop Pay.[^gb-07][^gb-09]
+
+Grok Bot writes these instructions in the present tense, but its page does not give a launch date. The catalog format, the cost to merchants, the countries served, any other eligibility rules and how merchants can remove their catalog are unknown. It is also unknown whether this changes Amazon's reported blocking of Grok Bot.[^gb-07] See [Grok Bot](../personal-money/grok-bot.md#how-do-stores-work-with-grok-bot).
+
 ## Why merchants say they restrict agents
 
 - United says agents with account access could expose personal information or make bookings, account changes or use of miles without the customer's approval. It wants standard integrations with privacy, security, authorization and accountability protections first.[^ua-02]
@@ -227,6 +238,9 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^am-01]: [Amazon is in talks with Meta and OpenAI about connecting their AI agents to its store](../sources/am-01.md). The Next Web, third-party, retrieved 2026-12-28.
 [^am-02]: [Amazon and Instinct partner to make agentic shopping easier](../sources/am-02.md). Amazon, official, retrieved 2026-12-28.
 [^ev-01]: [Everli Is Building Autonomous Grocery Shopping for the Age of AI Agents](../sources/ev-01.md). Everli (via GlobeNewswire), official, retrieved 2026-12-30.
+[^gb-08]: [Grok Bot on X: "Want your store, products, or dev tool to work with Bot?"](../sources/gb-08.md). Grok Bot (@bot on X), official, retrieved 2026-12-30.
+[^gb-07]: [Let Grok Bot bring you customers (Grok Bot merchants)](../sources/gb-07.md). SpaceX Super Intelligence LLC, official, retrieved 2026-12-30.
+[^gb-09]: [Vault and secure sign-in (Grok Bot docs, 2026-12-30)](../sources/gb-09.md). SpaceXSI Docs, official, retrieved 2026-12-30.
 [^ja-03]: [日本初「パーソナルAI白書2026」を一般社団法人Japan Personal AI Forumが公開 (JPAIF publishes Personal AI Agenda 2026)](../sources/ja-03.md). ASCII STARTUP (PR TIMES release by JPAIF), official, retrieved 2026-12-28.
 [^ja-01]: [Personal AI Agenda 2026 (パーソナルAI白書2026): landing page](../sources/ja-01.md). Japan Personal AI Forum (JPAIF), official, retrieved 2026-12-28.
 [^ja-04]: [「送料込み1万円以内」という指示にAIが送料別で購入したら、損失は誰が負担するのでしょうか？ (If the AI buys with shipping charged separately, who bears the loss?)](../sources/ja-04.md). TECHNO-EDGE, third-party, retrieved 2026-12-28.

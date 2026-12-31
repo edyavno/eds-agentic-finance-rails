@@ -64,6 +64,10 @@ Grok Bot can read your balances, spending and investments from accounts you link
 - **A refused card is flagged.** If a bank refuses a saved card, Vault marks it Needs an update, and the Bot asks for the detail the bank refused before it reports the failure.[^gb-06]
 - **You approve the purchase.** A purchase that needs your approval shows an approval card that settles to Approved, Declined, or Expired to match the answer you gave.[^gb-06]
 
+## How do stores work with Grok Bot?
+
+Grok Bot asks stores to allow its requests, which it says are signed with [Web Bot Auth](../glossary.md#web-bot-auth), and to add their product catalogs through its merchant portal. It claims that a catalog helps it show a store's products more frequently to shoppers.[^gb-07][^gb-08] Its merchant page does not say how payments work at these stores. More details are on [Which merchants block AI shopping agents?](../payments/merchants-and-outside-agents.md#how-can-merchants-let-grok-bot-browse-and-check-out).
+
 ## What do you control?
 
 - You choose whether to link accounts, and the README says you can unlink or remove them from the Finance page on cursor.com.[^gb-02]
@@ -104,6 +108,8 @@ All pages: [Personal money agents](README.md).
 [^gb-06]: [Grok Bot changelog](../sources/gb-06.md). xAI, official, retrieved 2026-11-30.
 [^sp-04]: [Ernie Tedeschi on X: "The agentic story on the eve of the 2026 holiday season"](../sources/sp-04.md). Ernie Tedeschi (@ernietedeschi on X), Stripe's chief economist, personal account, third-party, retrieved 2026-11-22.
 [^gb-03]: [Vault and secure sign-in (Grok Bot docs)](../sources/gb-03.md). xAI Docs, official, retrieved 2026-11-18.
+[^gb-07]: [Let Grok Bot bring you customers (Grok Bot merchants)](../sources/gb-07.md). SpaceX Super Intelligence LLC, official, retrieved 2026-12-30.
+[^gb-08]: [Grok Bot on X: "Want your store, products, or dev tool to work with Bot?"](../sources/gb-08.md). Grok Bot (@bot on X), official, retrieved 2026-12-30.
 [^gb-04]: [Approvals, security, and privacy (Grok Bot docs)](../sources/gb-04.md). xAI Docs, official, retrieved 2026-11-18.
 [^cb-09]: [Coinbase MCP - Coinbase Developer Documentation](../sources/cb-09.md). Coinbase Developer Platform, official, retrieved 2026-11-19.
 [^cb-13]: [Coinbase on X: "Which AI agent is the most popular on Coinbase?" (with video chart)](../sources/cb-13.md). Coinbase (@coinbase on X), official, retrieved 2026-11-21.

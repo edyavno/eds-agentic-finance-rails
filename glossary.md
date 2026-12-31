@@ -126,6 +126,10 @@ A Polish payment method confirmed with a code in the customer's banking app. [pa
 
 A standard format for a Bitcoin [Lightning](#lightning) invoice. In the x402 Lightning scheme, the client pays a fresh BOLT11 invoice and returns the payment preimage.[^xf-01]
 
+## CDN
+
+Content delivery network. A network of servers that delivers a website's pages and files to visitors. A website can use its CDN's settings to decide which automated visitors, including AI agents, it lets through.
+
 ## CLI
 
 Command-line interface. A program you run by typing commands, rather than clicking in a graphical app.

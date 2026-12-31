@@ -10,7 +10,7 @@ last_verified: '2026-12-25'
 
 Context: [shopping and merchant payments](../glossary.md#shopping-and-merchant-payments), [investing and brokerage](../glossary.md#investing-and-brokerage), and [reading account data only, no money moving](../glossary.md#reading-account-data-only-no-money-moving)
 
-Agents can prove who they are to websites and merchants by signing their web requests, as Web Bot Auth and the card-network programs built on it do, by carrying proof that a real person delegated them, or through on-chain identity registries.[^id-01][^pm-03][^pm-06][^id-04][^id-07] The table lists each approach.
+Agents can prove who they are to websites and merchants by signing their web requests, as [Web Bot Auth](../glossary.md#web-bot-auth) and the card-network programs built on it do, by carrying proof that a real person delegated them, or through on-chain identity registries.[^id-01][^pm-03][^pm-06][^id-04][^id-07] The table lists each approach.
 
 | Approach | What it is | Sources |
 |---|---|---|
@@ -19,9 +19,10 @@ Agents can prove who they are to websites and merchants by signing their web req
 | [Trusted Agent Protocol](../glossary.md#trusted-agent-protocol-tap) (Visa) | Agent identity to merchants via HTTP Message Signatures | [^pm-03] |
 | Akamai and Visa TAP | Akamai's blog says agents registered with Visa TAP are identified in Akamai's bot directory, and that Akamai verifies TAP signatures at the edge against credentials tied to Visa's agent directory. These are Akamai's own claims | [^ak-01] |
 | [Visa Agent Directory](../glossary.md#visa-agent-directory) / [Visa CLI](../payments/visa-cli.md) | Visa CLI, a Visa Crypto Labs product, registers a newly connected agent's signing key in the Visa Agent Directory after the owner passes a US Visa card check. Since 2026-11-18, new agents are listed in the production directory | [^pm-27][^pm-28] |
-| Mastercard Agent Pay | Uses Web Bot Auth at the CDN to verify agents | [^pm-06] |
+| Mastercard Agent Pay | Uses Web Bot Auth at the [CDN](../glossary.md#cdn) to verify agents | [^pm-06] |
 | Plaid Agent Detection | A financial company's check on whether a session is a person or an AI agent, and which AI provider, from device, behavior, automation and network signals. It detects agents rather than verifying a signed identity | [^pb-06] |
 | OpenAI ChatGPT agents | OpenAI asks merchants to recognize its agents' signed requests with Web Bot Auth | [^oa-01] |
+| Grok Bot | Grok Bot says it signs its requests with Web Bot Auth, identifies itself as `https://cursorusercontent.com`, and publishes public keys for merchants to check those signatures | [^gb-07] |
 | World AgentKit | Proof-of-human delegation to agents, in beta | [^id-04] |
 | ERC-8004 (Trustless Agents) | Draft Ethereum ERC for on-chain identity, reputation, and validation registries, so agents can be discovered and trusted across organizational boundaries without pre-existing trust. Status on the official page: Draft. | [^id-07] |
 | Know Your Agent protocol (Monetary Authority of Singapore) | Planned. MAS says it will facilitate a protocol for banks and customer agents to exchange who the agent is, what authority and mandate it has, and what assurance exists about it. Text and date unknown | [^ma-01] |
@@ -92,6 +93,8 @@ Cloudflare Radar's Black Friday / Cyber Monday 2026 Spotlight, updated hourly, i
 
 Bloomberg reported on 2026-12-16 that OpenAI says it is working on ways to tell websites that a visiting AI agent is authorized by an authentic ChatGPT user for "legitimate use cases" like shopping, and that it has been in talks with Shopify about "human-in-the-loop" approvals that "attest that the user gave their explicit consent to move through something like a checkout." Those are talks, not a launch. OpenAI also says it cut bot-blocking rates "more than in half" across the top 1,000 websites over a couple of weeks in November; the rates and the method are unknown. These are OpenAI's own claims as reported.[^bg-01][^py-02] See [Which merchants block AI shopping agents?](../payments/merchants-and-outside-agents.md#which-merchants-do-news-reports-say-block-ai-shopping-agents)
 
+Grok Bot asks merchants to let requests with verified Web Bot Auth signatures through their CDN or bot manager. It says it does not sign requests for images, scripts or content inside embedded frames, and that merchants should not identify it by its User-Agent, which looks like ordinary Chrome.[^gb-07] See [How can merchants let Grok Bot browse and check out?](../payments/merchants-and-outside-agents.md#how-can-merchants-let-grok-bot-browse-and-check-out)
+
 ## How do agents from different firms identify each other?
 
 This section is about agents acting for firms, including investing and brokerage.
@@ -112,6 +115,7 @@ BNY says its [Agentic Negotiation Protocol](../glossary.md#agentic-negotiation-p
 [^pm-28]: [Visa CLI docs: What's live today](../sources/pm-28.md). Visa CLI docs (Visa Crypto Labs), official, retrieved 2026-11-23.
 [^pb-06]: [Introducing Agent Detection: building trust in the age of agentic finance](../sources/pb-06.md). Plaid, official, retrieved 2026-11-18.
 [^oa-01]: [Introducing ChatGPT Wallet](../sources/oa-01.md). OpenAI, official, retrieved 2026-11-15.
+[^gb-07]: [Let Grok Bot bring you customers (Grok Bot merchants)](../sources/gb-07.md). SpaceX Super Intelligence LLC, official, retrieved 2026-12-30.
 [^ma-01]: [Keynote address by the Managing Director of the Monetary Authority of Singapore at the Singapore FinTech Festival 2026](../sources/ma-01.md). Monetary Authority of Singapore, official, retrieved 2026-11-20.
 [^bn-01]: [BNY and Microsoft Complete First Agentic Negotiation of a U.S. Treasury Trade](../sources/bn-01.md). BNY, official, retrieved 2026-11-20.
 [^kb-01]: [KB Kookmin Bank Signs Agreement With KFTC to Build AI Agent Payment Ecosystem](../sources/kb-01.md). Financial News (Korea), English edition, third-party, retrieved 2026-12-04.
