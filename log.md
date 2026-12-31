@@ -520,3 +520,10 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 - Unknown: catalog format, merchant cost, countries served, further eligibility rules, launch date and program-specific payment method.
 - Extended changelog/2026-12-30.md.
 - Preview only; production and push wait for Edward's OK.
+
+## [2026-12-31] query | Bundesbank agentic payment layers
+- Edward approved adding a short section on the layers of agentic payments, for preview.
+- Added "How do the layers of agentic payments fit together?" to rails/README.md, using only existing source card bb-01. Added DLT and settlement to the glossary. Retained all existing facts and footnotes.
+- Unknown: which standards will prevail. The text does not describe the visual contents of the Bundesbank's Chart 5.2.
+- Added changelog/2026-12-31.md; overview.md latest changelog link moved to 2026-12-31.
+- Preview only; production and push wait for Edward's OK.

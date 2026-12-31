@@ -170,6 +170,10 @@ A form of [OAuth](#oauth) sign-in for a program on one device, such as a command
 
 A bank payment instruction that lets a business collect money from a customer's account, often on a recurring schedule. [GoCardless](payments/gocardless.md) lets an agent set up a Direct Debit mandate through a hosted MCP server, with the payer confirming in a secure form.[^gc-02]
 
+## DLT
+
+Distributed ledger technology. A way of keeping a shared record of transactions across several computers, rather than one central database. A blockchain is one example.
+
 ## Duty of loyalty
 
 A proposed rule that an agent must put the person who appointed it first. Consumers International's "Baseline Duty of Loyalty for AI Agents" says commissions, referral fees, paid placements and other payments from sellers to an agent's provider could not move an option up the agent's ranking, and that any such fee must be disclosed. It is a proposal. Whether anyone has adopted it is unknown.[^cn-02] See [Mandates and data access](rails/mandates-and-data-access.md#what-does-consumers-international-say-about-mandates-and-loyalty).
@@ -399,6 +403,10 @@ A list of words that can restore a crypto wallet. Anyone who has it can move eve
 ## Self-custody wallet
 
 A crypto wallet where you hold the keys that sign transactions, instead of a company holding the assets for you in an account. Coinbase Wallet is one; Coinbase's Wallet MCP connects agents to it.[^cb-14] See [Coinbase](providers/coinbase.md#what-is-coinbase-wallet-mcp).
+
+## Settlement
+
+The final transfer of money that completes a payment between the parties.
 
 ## Seven-day rolling average
 

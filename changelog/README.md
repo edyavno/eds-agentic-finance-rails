@@ -22,6 +22,7 @@ Every update to the wiki, newest first.
 
 ## Updates
 
+- [What changed: 2026-12-31](2026-12-31.md): A new section on Rails explains the layers of agentic payments and the protocols for each, as described by the Deutsche Bundesbank.
 - [What changed: 2026-12-30](2026-12-30.md): Korea's Financial Services Commission plans a phased AI agent pilot; the UK FCA publishes consumer research and guidance on AI agents; Everli announces plans for grocery shopping by AI agents; Grok Bot explains how merchants can work with it.
 - [What changed: 2026-12-29](2026-12-29.md): New titles for the pages on merchants and outside agents and on Visa and Mastercard agent payments, and a new answer on giving an AI agent a card with a spending limit.
 - [What changed: 2026-12-28](2026-12-28.md): Japan's Personal AI Forum proposes draft rules for personal agents in payments; JCB and Google Cloud Japan sign an exploratory MOU; Meta announces seven more Muse connectors in Japan; BBVA updates its Spanish contract for AI agents; Amazon is reported in talks with OpenAI and Meta.
