@@ -15,13 +15,14 @@ Every update to the wiki, newest first.
 |---|---|
 | Brokers | 10 |
 | Payment and money programs | 39 |
-| Source cards | 420 |
-| Official sources | 356 |
+| Source cards | 423 |
+| Official sources | 358 |
 | Broker fields still unknown | 33 of 120 |
 | Latest broker check | 2026-12-28 |
 
 ## Updates
 
+- [What changed: 2027-01-01](2027-01-01.md): The Bank of Jamaica's governor sets out principles for agent mandates; New York City's consumer agency calls for proposals on AI shopping agents; an independent estimate looks at x402 payment volume.
 - [What changed: 2026-12-31](2026-12-31.md): A new section on Rails explains the layers of agentic payments and the protocols for each, as described by the Deutsche Bundesbank.
 - [What changed: 2026-12-30](2026-12-30.md): Korea's Financial Services Commission plans a phased AI agent pilot; the UK FCA publishes consumer research and guidance on AI agents; Everli announces plans for grocery shopping by AI agents; Grok Bot explains how merchants can work with it.
 - [What changed: 2026-12-29](2026-12-29.md): New titles for the pages on merchants and outside agents and on Visa and Mastercard agent payments, and a new answer on giving an AI agent a card with a spending limit.

@@ -137,6 +137,7 @@ Every page in the wiki, generated from page headers.
 ## What changed
 
 - [What changed](changelog/README.md) (current): Every update to the wiki, newest first, with the current size of the wiki in numbers. Generated from page headers.
+- [What changed: 2027-01-01](changelog/2027-01-01.md) (current): The Bank of Jamaica's governor sets out principles for agent mandates; New York City's consumer agency calls for proposals on AI shopping agents; an independent estimate looks at x402 payment volume.
 - [What changed: 2026-12-31](changelog/2026-12-31.md) (current): A new section on Rails explains the layers of agentic payments and the protocols for each, as described by the Deutsche Bundesbank.
 - [What changed: 2026-12-30](changelog/2026-12-30.md) (current): Korea's Financial Services Commission plans a phased AI agent pilot; the UK FCA publishes consumer research and guidance on AI agents; Everli announces plans for grocery shopping by AI agents; Grok Bot explains how merchants can work with it.
 - [What changed: 2026-12-29](changelog/2026-12-29.md) (current): New titles for the pages on merchants and outside agents and on Visa and Mastercard agent payments, and a new answer on giving an AI agent a card with a spending limit.
@@ -178,7 +179,7 @@ Every page in the wiki, generated from page headers.
 - [schema/program.schema.json](schema/program.schema.json): payments and personal money program page headers
 - [schema/page.schema.json](schema/page.schema.json): all other page headers
 
-## Sources (420)
+## Sources (423)
 
 | Card | Subject | Publisher | Authority | Retrieved |
 |---|---|---|---|---|
@@ -237,6 +238,7 @@ Every page in the wiki, generated from page headers.
 | [ax-01](sources/ax-01.md): AXS Pioneers Agentic Bill Payments in South-East Asia, Opening Its Bill Payment Network to AI-Powered Partners | AXS agentic bill payments | AXS | official | 2026-11-20 |
 | [bb-01](sources/bb-01.md): Agentic payments: when payments learn to think | Agentic payments | Deutsche Bundesbank | official | 2026-11-29 |
 | [bg-01](sources/bg-01.md): OpenAI Says Fewer Websites Are Blocking ChatGPT AI Agents (Bloomberg, as published by Deccan Chronicle) | OpenAI agents and website blocking | Bloomberg (via Deccan Chronicle) | third-party | 2026-12-17 |
+| [bj-01](sources/bj-01.md): Regulatory perspectives on agentic banking, commerce and the new payments stack | Agentic AI regulation | Bank of Jamaica (speech posted by the Bank for International Settlements) | official | 2027-01-01 |
 | [bk-01](sources/bk-01.md): Booking.com: Terms and Conditions (Customer terms of service) | Booking.com | Booking.com | official | 2026-11-18 |
 | [bl-01](sources/bl-01.md): JPMorgan blocks outside AI agents like Muse, Instinct from account access | JPMorgan Chase | CNBC | third-party | 2026-11-12 |
 | [bl-02](sources/bl-02.md): Scoop: Unvetted AI agents are accessing U.S. bank accounts | Banks (JPM, MS, BofA, Citi, Wells) | Axios | third-party | 2026-11-12 |
@@ -297,6 +299,7 @@ Every page in the wiki, generated from page headers.
 | [eb-01](sources/eb-01.md): User Agreement \| eBay | eBay | eBay | official | 2026-11-15 |
 | [em-01](sources/em-01.md): Over 2M Clients at Four Brokerages Used AI Trading Tools | Emergent summary of a paywalled brokerage AI-trading report | Emergent (emergent.sh) | third-party | 2026-12-25 |
 | [en-01](sources/en-01.md): Emirates NBD becomes first bank in the region to launch agentic commerce capabilities and payment passkeys | Emirates NBD | Emirates NBD | official | 2026-12-15 |
+| [eo-01](sources/eo-01.md): State of Agents 2026: what AI agents pay for onchain | x402 | Enterprise Onchain | third-party | 2027-01-01 |
 | [es-01](sources/es-01.md): ESMA and national authorities to examine the use of AI in investment services | AI in investment services | European Securities and Markets Authority (ESMA) | official | 2026-12-11 |
 | [et-01](sources/et-01.md): Exclusive: Card firms struggle to address AI Pickle payment security concerns | AI agent card payments in Korea | Electronic Times (Korea), English edition | third-party | 2026-12-07 |
 | [ev-01](sources/ev-01.md): Everli Is Building Autonomous Grocery Shopping for the Age of AI Agents | Everli | Everli (via GlobeNewswire) | official | 2026-12-30 |
@@ -393,6 +396,7 @@ Every page in the wiki, generated from page headers.
 | [ns-02](sources/ns-02.md): Terms of use \| Nous | Nous | Nous | official | 2026-11-15 |
 | [ns-03](sources/ns-03.md): We've raised $17M to get Nous into every household that's had enough of life admin | Nous | Nous | official | 2026-11-15 |
 | [nt-01](sources/nt-01.md): NETS and Ant International Deepen Partnership to Empower Singapore’s Businesses for a Future in Agentic Commerce with Agentic Mobile Protocol | Agentic Mobile Protocol | NETS (Network for Electronic Transfers) | official | 2026-11-20 |
+| [ny-01](sources/ny-01.md): Call for Proposals on Agentic Shoppers | Agentic commerce regulation | New York City Department of Consumer and Worker Protection (DCWP) | official | 2027-01-01 |
 | [oa-01](sources/oa-01.md): Introducing ChatGPT Wallet | ChatGPT Wallet | OpenAI | official | 2026-11-15 |
 | [oa-02](sources/oa-02.md): Making purchases with ChatGPT Wallet | ChatGPT Wallet | OpenAI Help Center | official | 2026-11-19 |
 | [oa-03](sources/oa-03.md): ChatGPT Wallet terms | ChatGPT Wallet | OpenAI | official | 2026-11-15 |

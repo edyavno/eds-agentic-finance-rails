@@ -150,6 +150,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [AgentCore payments concepts](aw-05.md) | Amazon Web Services | official | 2026-11-30 |
 | [AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay](aw-06.md) | Amazon Web Services (AWS Machine Learning Blog) | official | 2026-12-11 |
 | [GitHub - agentic-commerce-protocol/agentic-commerce-protocol: The Agentic Commerce Protocol (ACP) is an interaction model and open standard for connec](pm-07.md) | ACP (GitHub) | official | 2026-11-12 |
+| [Call for Proposals on Agentic Shoppers](ny-01.md) | New York City Department of Consumer and Worker Protection (DCWP) | official | 2027-01-01 |
 | [NETS and Ant International Deepen Partnership to Empower Singapore’s Businesses for a Future in Agentic Commerce with Agentic Mobile Protocol](nt-01.md) | NETS (Network for Electronic Transfers) | official | 2026-11-20 |
 | [Agentic payments: when payments learn to think](bb-01.md) | Deutsche Bundesbank | official | 2026-11-29 |
 | [EBA Innovation Trends Factsheet 2026](ea-01.md) | European Banking Authority | official | 2026-12-04 |
@@ -269,6 +270,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | [Walmart’s Black Friday Deals Continue. Meta’s Muse Can Now Shop Them, Too.](wm-01.md) | Walmart | official | 2026-11-25 |
 | [Making It Possible for Agents to Shop on Behalf of Customers](wm-02.md) | Walmart | official | 2026-11-25 |
 | [Introducing x402: a new standard for internet-native payments](cb-16.md) | Coinbase | official | 2026-12-06 |
+| [State of Agents 2026: what AI agents pay for onchain](eo-01.md) | Enterprise Onchain | third-party | 2027-01-01 |
 | [Linux Foundation is Launching the x402 Foundation and Welcoming the Contribution of the x402 Protocol](lf-01.md) | The Linux Foundation | official | 2026-12-06 |
 | [Linux Foundation Announces Operational Launch of x402 Foundation to Standardize Internet-Native Payments for AI Agents and Applications](lf-02.md) | The Linux Foundation | official | 2026-12-06 |
 | [GitHub - x402-foundation/x402: A payments protocol for the internet. Built on HTTP. · GitHub](pm-14.md) | x402 Foundation (GitHub) | official | 2026-11-12 |
@@ -489,6 +491,7 @@ The cards are grouped by topic. Within a group they are sorted by subject, such 
 | Source card | Publisher | Official or third-party | Retrieved |
 |---|---|---|---|
 | [KB Kookmin Bank Signs Agreement With KFTC to Build AI Agent Payment Ecosystem](kb-01.md) | Financial News (Korea), English edition | third-party | 2026-12-04 |
+| [Regulatory perspectives on agentic banking, commerce and the new payments stack](bj-01.md) | Bank of Jamaica (speech posted by the Bank for International Settlements) | official | 2027-01-01 |
 | [Our approach to Agentic AI](fc-01.md) | Financial Conduct Authority | official | 2026-11-25 |
 | [Using AI agents](fc-02.md) | Financial Conduct Authority | official | 2026-11-25 |
 | [Personal AI agents: good practice and areas for improvement](fc-04.md) | Financial Conduct Authority | official | 2026-12-04 |

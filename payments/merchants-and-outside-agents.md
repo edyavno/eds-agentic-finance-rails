@@ -112,6 +112,10 @@ Grok Bot has a page inviting stores and owners of products and developer tools t
 
 Grok Bot writes these instructions in the present tense, but its page does not give a launch date. The catalog format, the cost to merchants, the countries served, any other eligibility rules and how merchants can remove their catalog are unknown. It is also unknown whether this changes Amazon's reported blocking of Grok Bot.[^gb-07] See [Grok Bot](../personal-money/grok-bot.md#how-do-stores-work-with-grok-bot).
 
+## What is New York City asking about AI shopping agents?
+
+In December 2026, the New York City Department of Consumer and Worker Protection (DCWP) asked for proposals for a workshop on the consumer protection implications of [genAI](../glossary.md#genai) "agentic shoppers": AI-powered tools that can help consumers research, compare and get recommendations, and in some cases complete purchases for them.[^ny-01] The workshop is set for February 19, 2027, presentation proposals are due January 8, 2027, and written comments are due March 16, 2027.[^ny-01] See [Mandates and data access](../rails/mandates-and-data-access.md#what-is-new-york-city-asking-about-ai-shopping-agents) for the details.
+
 ## Why merchants say they restrict agents
 
 - United says agents with account access could expose personal information or make bookings, account changes or use of miles without the customer's approval. It wants standard integrations with privacy, security, authorization and accountability protections first.[^ua-02]
@@ -241,6 +245,7 @@ How these merchants detect agents, whether eBay, United or Booking.com grant per
 [^gb-08]: [Grok Bot on X: "Want your store, products, or dev tool to work with Bot?"](../sources/gb-08.md). Grok Bot (@bot on X), official, retrieved 2026-12-30.
 [^gb-07]: [Let Grok Bot bring you customers (Grok Bot merchants)](../sources/gb-07.md). SpaceX Super Intelligence LLC, official, retrieved 2026-12-30.
 [^gb-09]: [Vault and secure sign-in (Grok Bot docs, 2026-12-30)](../sources/gb-09.md). SpaceXSI Docs, official, retrieved 2026-12-30.
+[^ny-01]: [Call for Proposals on Agentic Shoppers](../sources/ny-01.md). New York City Department of Consumer and Worker Protection (DCWP), official, retrieved 2027-01-01.
 [^ja-03]: [日本初「パーソナルAI白書2026」を一般社団法人Japan Personal AI Forumが公開 (JPAIF publishes Personal AI Agenda 2026)](../sources/ja-03.md). ASCII STARTUP (PR TIMES release by JPAIF), official, retrieved 2026-12-28.
 [^ja-01]: [Personal AI Agenda 2026 (パーソナルAI白書2026): landing page](../sources/ja-01.md). Japan Personal AI Forum (JPAIF), official, retrieved 2026-12-28.
 [^ja-04]: [「送料込み1万円以内」という指示にAIが送料別で購入したら、損失は誰が負担するのでしょうか？ (If the AI buys with shipping charged separately, who bears the loss?)](../sources/ja-04.md). TECHNO-EDGE, third-party, retrieved 2026-12-28.

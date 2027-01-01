@@ -79,6 +79,12 @@ Under the plan, an AI-powered transaction will run only after three checks: who 
 
 The Korea Financial Telecommunications & Clearings Institute (KFTC) presented its planned K-agent payment protocol at the same meeting. Only service providers that have registered and been verified in advance would take part in transactions.[^fs-01] See [Mandates and data access](mandates-and-data-access.md#what-does-koreas-financial-services-commission-plan-for-ai-agents) for the phases and [Agent payments](agent-payments.md#what-is-koreas-planned-k-agent-payment-protocol) for payments.
 
+## What does the Bank of Jamaica say about layered identity?
+
+In a speech posted by the Bank for International Settlements on 31 December 2026, Brian Langrin, Governor of the Bank of Jamaica, says identity becomes layered in an agentic world. He names four questions: the person or business, the agent acting for them, the institution behind that agent, and the person being paid. He says no single check answers them all.[^bj-01]
+
+He says that today digital identity confirms who a customer is, but that an agentic world will also need confirmation that an identified agent is acting for a verified person or business, and only within what they have allowed it to do. He lists questions for any stack: who the person or business behind the payment is, which agent is acting and for whom, what that agent is allowed to do, whether the payment is inside that authority, and what evidence remains if someone challenges the transaction later.[^bj-01] See [Mandates and data access](mandates-and-data-access.md#what-does-the-bank-of-jamaica-say-about-mandates) for his five principles.
+
 ## How do merchants tell a person's agent from a bot?
 
 This section is about shopping and merchant payments.
@@ -135,6 +141,7 @@ BNY says its [Agentic Negotiation Protocol](../glossary.md#agentic-negotiation-p
 [^xr-01]: [Cross River and Skyfire Deliver 100% Agent Checkout Success Through Know Your Agent](../sources/xr-01.md). Cross River, official, retrieved 2026-12-11.
 [^uy-03]: [UnionPay opens its agentic payment framework to partners and starts a Know Your Agent registry](../sources/uy-03.md). China Fintech (chinafintech.com), third-party, retrieved 2026-12-25.
 [^fs-01]: [FSC Plans to Phase In Pilot Implementation of AI Agents to Ensure Safe Adoption in Financial Sector](../sources/fs-01.md). Financial Services Commission (Korea), official, retrieved 2026-12-30.
+[^bj-01]: [Regulatory perspectives on agentic banking, commerce and the new payments stack](../sources/bj-01.md). Bank of Jamaica (speech posted by the Bank for International Settlements), official, retrieved 2027-01-01.
 [^hu-01]: [How AI Agents Shopped on Black Friday and Cyber Monday](../sources/hu-01.md). HUMAN Security, official, retrieved 2026-12-02.
 [^ra-01]: [Personal agents are shopping this holiday season](../sources/ra-01.md). Cloudflare, official, retrieved 2026-11-27.
 [^ft-01]: [Agentic BFCM: how AI agents shop Black Friday & Cyber Monday 2026](../sources/ft-01.md). Forter, official, retrieved 2026-11-27.

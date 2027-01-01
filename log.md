@@ -527,3 +527,11 @@ Format: `## [YYYY-MM-DD] operation | subject`, then a few bullet points.
 - Unknown: which standards will prevail. The text does not describe the visual contents of the Bundesbank's Chart 5.2.
 - Added changelog/2026-12-31.md; overview.md latest changelog link moved to 2026-12-31.
 - Preview only; production and push wait for Edward's OK.
+
+## [2027-01-01] ingest | Bank of Jamaica, NYC DCWP and Enterprise Onchain
+- Edward picked all three items on the Fri 2027-01-01 ingestion candidates list.
+- Saved private snapshots under sources/2027-01-01/ with MANIFEST.tsv.
+- Added source cards bj-01 (Bank of Jamaica speech posted by the BIS), ny-01 (NYC DCWP call for proposals) and eo-01 (Enterprise Onchain, third-party estimate).
+- Edited rails/mandates-and-data-access.md, rails/agent-identity.md, payments/merchants-and-outside-agents.md and payments/x402.md. Retained all existing facts and footnotes.
+- Unknown: the consultation publication date in the Bank of Jamaica speech; the exact December 2026 publication day of the NYC call, any later report date and whether rulemaking follows; the Enterprise Onchain publication date and whether its method was independently reviewed.
+- Added changelog/2027-01-01.md.

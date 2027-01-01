@@ -2242,6 +2242,11 @@
           "card": "sources/cb-20.md"
         },
         {
+          "id": "eo-01",
+          "url": "https://www.enterpriseonchain.com/state-of-agents",
+          "card": "sources/eo-01.md"
+        },
+        {
           "id": "lf-01",
           "url": "https://www.linuxfoundation.org/press/linux-foundation-is-launching-the-x402-foundation-and-welcoming-the-contribution-of-the-x402-protocol",
           "card": "sources/lf-01.md"

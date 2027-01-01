@@ -192,6 +192,39 @@ The FCA encourages consumers to:[^fc-05]
 
 The FCA published these points with new consumer research. See [Banks and outside agents](../personal-money/banks-and-outside-agents.md#what-did-the-fcas-december-2026-survey-find-about-ai-agents) for the survey results.
 
+## What does the Bank of Jamaica say about mandates?
+
+Brian Langrin, Governor of the Bank of Jamaica, gave opening remarks for a panel at TBRX 2026 in Green Island on 4 December 2026. The Bank for International Settlements (BIS) posted the speech on 31 December 2026. The BIS says the views are the speaker's and do not necessarily reflect those of the BIS. The speech sets out views, not a rule.[^bj-01]
+
+- **Delegation, not just a bank account.** He says agentic means AI that acts, not just advises. Authentication tells a regulator who the customer is, but agentic commerce also requires proof of what the agent was authorized to do.[^bj-01]
+- **Mandate before money.** He says industry work on signed [mandates](../glossary.md#mandates) is promising, but he would not regulate around any single protocol. He asks that an agent's authority be checkable across providers, not locked inside one platform, and that it be machine-readable, bounded, revocable and auditable. On instant rails, where [settlement](../glossary.md#settlement) is final, that proof must be checked before the money moves. He defines a mandate as what the customer has allowed the agent to do, and says: "mandate before money."[^bj-01]
+
+He sets out five principles for regulating agents:[^bj-01]
+
+1. **Accountability stays with someone identifiable.** An AI agent must never create an accountability vacuum.
+2. **Authority must be bounded:** how much, for what purpose, to whom and for how long. For higher-risk actions, a human should confirm again.
+3. **Identity becomes layered:** the person or business, the agent acting for them, the institution behind that agent, and the person being paid. See [Agent identity](agent-identity.md#what-does-the-bank-of-jamaica-say-about-layered-identity).
+4. **Auditability must be practical.** If a payment is challenged, a firm should be able to reconstruct what the agent saw, what authority applied and why the payment was allowed.
+5. **Autonomy needs brakes.** The more freedom an agent has, the stronger the limits, monitoring, revocation, kill switches and human override must be.
+
+He says he is not asking anyone to make agentic systems risk-free, but that the risk be attributable, observable and controllable.[^bj-01]
+
+For banks and fintechs, he says delegating a decision to an agent does not delegate away their regulatory obligations. He expects them to know which agents can reach which tools, accounts and data; to set risk-based limits, watch agents after deployment and be able to revoke their authority quickly; and to keep real redress for customers, with a human who is accountable.[^bj-01]
+
+On Jamaica, he says NIDS, its National Identification System, confirms who a customer is today. He describes a future model in which a person verifies once, sets clear limits for an agent, and those limits are checked before funds move, and says none of this is something NIDS or JAM-DEX does today.[^bj-01]
+
+He says the Bank would rather regulate underlying functions and risks, such as payments, custody, identity and data access, than write rules around today's architecture. He says the Payments and Fintech Vision 2031 consultation will be published in the coming weeks. The publication date is unknown.[^bj-01]
+
+## What is New York City asking about AI shopping agents?
+
+The New York City Department of Consumer and Worker Protection (DCWP), the city's consumer protection agency, published a call for proposals on "agentic shoppers" in December 2026. It describes agentic shoppers as AI-powered tools that can help consumers research products and services, compare options, provide recommendations, and in some cases complete purchases on a user's behalf. It says agentic commerce may offer significant benefits, but also creates new, unstudied risks to consumers and consumer markets.[^ny-01]
+
+- **Workshop.** On February 19, 2027, DCWP will host a workshop on how consumer protection regulators and advocates should prepare for and respond to the growth of agentic commerce. The full call describes a daylong workshop with two goals: to consolidate the state of learning about agentic commerce, and to provide recommendations on how DCWP and other consumer protection regulators should respond.[^ny-01]
+- **Presentation proposals** of no more than 500 words must be submitted by January 8, 2027. Selected presenters will receive an email from DCWP by January 22, 2027.[^ny-01]
+- **Written comments** proposing a regulatory approach, or offering analysis to help the Department determine its regulatory approach, must be submitted by March 16, 2027.[^ny-01]
+
+This is a call for proposals and comments, not a proposed rule. The date of any later report, and whether any rulemaking follows, are unknown.
+
 ## How does a bank-set limit work for an agent payment?
 
 In a UK pilot with Papa Johns, TrueLayer says an AI agent paid by [Pay by Bank](../glossary.md#pay-by-bank) using Lloyds' and NatWest's [variable recurring payment](../glossary.md#variable-recurring-payments-vrp) APIs. The customer sets up the mandate once, with limits per merchant or over set periods; the bank checks every payment and declines anything above the limit, and the customer can cancel at any time.[^tl-01] It ran in the FCA's Supercharged Sandbox.[^fc-03] See [TrueLayer agentic Pay by Bank](../payments/truelayer.md).
@@ -241,6 +274,8 @@ In a UK pilot with Papa Johns, TrueLayer says an AI agent paid by [Pay by Bank](
 [^cn-02]: [Whose Side is the Agent On? A Consumer Framework for Agentic Commerce (report PDF)](../sources/cn-02.md). Consumers International, official, retrieved 2026-12-02.
 [^fs-01]: [FSC Plans to Phase In Pilot Implementation of AI Agents to Ensure Safe Adoption in Financial Sector](../sources/fs-01.md). Financial Services Commission (Korea), official, retrieved 2026-12-30.
 [^fc-05]: [FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf](../sources/fc-05.md). Financial Conduct Authority, official, retrieved 2026-12-30.
+[^bj-01]: [Regulatory perspectives on agentic banking, commerce and the new payments stack](../sources/bj-01.md). Bank of Jamaica (speech posted by the Bank for International Settlements), official, retrieved 2027-01-01.
+[^ny-01]: [Call for Proposals on Agentic Shoppers](../sources/ny-01.md). New York City Department of Consumer and Worker Protection (DCWP), official, retrieved 2027-01-01.
 [^tl-01]: [Papa Johns and TrueLayer complete UK’s first agentic Pay by Bank payment](../sources/tl-01.md). TrueLayer, official, retrieved 2026-11-30.
 [^fc-03]: [Supercharged Sandbox](../sources/fc-03.md). Financial Conduct Authority, official, retrieved 2026-11-30.
 
